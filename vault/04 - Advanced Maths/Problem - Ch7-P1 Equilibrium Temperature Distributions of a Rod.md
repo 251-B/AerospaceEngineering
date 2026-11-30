@@ -77,6 +77,6 @@ $$c\rho\,B\,L = c\rho\int_0^L f(x)\,dx.$$
 
 ## Checks
 
-- Each profile satisfies the ODE and both boundary conditions (verified term by term above, and symbolically in `scripts/verify_ch7_all.py`).
+- Each profile satisfies the ODE and both boundary conditions (verified term by term above).
 - Limiting case $T_1 = T_2 = T$: Part 2 gives $u_E \equiv T$ and Part 3 gives $T + x(L-x)/2$.
-- Dimensions: with $k = 1$, $Q$ has units of temperature per unit time; $u_E'' = -Q$ then has $[\text{K}]/[\text{L}^2] = [\text{K}\,\text{T}^{-1}]$ once the unit diffusivity $[\text{L}^2\text{T}^{-1}]$ is restored.
+- Dimensions: with $k = 1$, $Q$ has units of temperature per unit time; with the diffusivity $k$ restored, $k\,u_E'' = -Q$ has dimensions $[\text{L}^2\text{T}^{-1}]\cdot[\text{K}\,\text{L}^{-2}] = [\text{K}\,\text{T}^{-1}] = [Q]$.

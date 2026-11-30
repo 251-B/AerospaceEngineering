@@ -7,7 +7,7 @@ tags:
 path: "sources/cuatrimestre-1/05-business-management/README.md"
 kind: other
 status: not-referenced
-bytes: 9475
+bytes: 9335
 ---
 
 # Source: README.md
@@ -18,7 +18,7 @@ bytes: 9475
 
 - **Path:** `sources/cuatrimestre-1/05-business-management/README.md`
 - **Kind:** other
-- **Size:** 9.5 kB
+- **Size:** 9.3 kB
 - **Status:** not referenced yet: no vault note mentions this file, so its content still has to be extracted
 - **Shared name:** the file name is shared with 7 other copy(ies) under `sources/`; a bare mention is credited to the notes of this subject only.
 

@@ -19,8 +19,19 @@ bytes: 34958
 - **Path:** `sources/cuatrimestre-1/04-advanced-maths/unit-05-fourier-series-pdes/problemas/probls_ch6_2627.pdf`
 - **Kind:** problemas
 - **Size:** 35.0 kB
-- **Status:** referenced by 1 note(s) below
+- **Status:** referenced by 12 note(s) below
 
 ## Referenced by
 
+- [[04 - Advanced Maths/Advanced Maths MOC]]
+- [[04 - Advanced Maths/Problem - Ch6-P1 Sturm-Liouville Eigenvalues under Four Boundary Conditions]]
+- [[04 - Advanced Maths/Problem - Ch6-P2 Non-Standard Constant-Coefficient Eigenvalue Problems]]
+- [[04 - Advanced Maths/Problem - Ch6-P3 Integrating Factor for Sturm-Liouville Self-Adjoint Form]]
+- [[04 - Advanced Maths/Problem - Ch6-P4 Euler-Cauchy Eigenvalue Problem and Rayleigh Quotient]]
+- [[04 - Advanced Maths/Problem - Ch6-P5 Fourier Series of Nine Functions]]
+- [[04 - Advanced Maths/Problem - Ch6-P6 Fourier Series via Trigonometric Identities without Integrating]]
+- [[04 - Advanced Maths/Problem - Ch6-P7 Orthogonality Relations of Sine and Cosine Families]]
+- [[04 - Advanced Maths/Problem - Ch6-P8 Sketching Fourier Series and Periodic Extensions]]
+- [[04 - Advanced Maths/Problem - Ch6-P9 Fourier Series of Even and Odd Periodic Functions]]
+- [[04 - Advanced Maths/Problem Set - Chapter 6]]
 - [[04 - Advanced Maths/Topic 6 - Heat Equation, Sturm-Liouville Problems and Fourier Series]]

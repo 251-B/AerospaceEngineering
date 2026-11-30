@@ -19,11 +19,15 @@ bytes: 3542621
 - **Path:** `sources/cuatrimestre-1/04-advanced-maths/unit-05-fourier-series-pdes/teoria/Notes09-12-Nov.pdf`
 - **Kind:** teoria
 - **Size:** 3.5 MB
-- **Status:** referenced by 4 note(s) below
+- **Status:** referenced by 8 note(s) below
 
 ## Referenced by
 
 - [[04 - Advanced Maths/Advanced Maths MOC]]
 - [[04 - Advanced Maths/Formula Sheet - Advanced Maths]]
+- [[04 - Advanced Maths/Problem - Ch6-P1 Sturm-Liouville Eigenvalues under Four Boundary Conditions]]
+- [[04 - Advanced Maths/Problem - Ch6-P2 Non-Standard Constant-Coefficient Eigenvalue Problems]]
+- [[04 - Advanced Maths/Problem - Ch6-P3 Integrating Factor for Sturm-Liouville Self-Adjoint Form]]
+- [[04 - Advanced Maths/Problem - Ch6-P4 Euler-Cauchy Eigenvalue Problem and Rayleigh Quotient]]
 - [[04 - Advanced Maths/Schedule - Advanced Maths 2026-27]]
 - [[04 - Advanced Maths/Topic 6 - Heat Equation, Sturm-Liouville Problems and Fourier Series]]

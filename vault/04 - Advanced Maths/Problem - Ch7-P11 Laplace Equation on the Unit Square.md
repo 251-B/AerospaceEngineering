@@ -30,7 +30,7 @@ Then $u = v + w$ satisfies $\Delta u = 0$ and on each side the boundary values a
 
 ## Problem for $v$ (data on the top)
 
-$u = X(x)Y(y)$ with $X'' + \lambda X = 0$, $X(0) = X(1) = 0$ gives $\lambda_n = n^2\pi^2$, $X_n = \sin n\pi x$; then $Y'' = n^2\pi^2Y$ with $Y(0) = 0$ gives $Y_n = \sinh n\pi y$:
+$v = X(x)Y(y)$ with $X'' + \lambda X = 0$, $X(0) = X(1) = 0$ gives $\lambda_n = n^2\pi^2$, $X_n = \sin n\pi x$; then $Y'' = n^2\pi^2Y$ with $Y(0) = 0$ gives $Y_n = \sinh n\pi y$:
 $$v = \sum_{n\ge1}a_n\sin n\pi x\,\sinh n\pi y,\qquad v(x,1) = f \Rightarrow a_n\sinh n\pi = 2\int_0^1f(x)\sin n\pi x\,dx.$$
 For $f = \sin\pi x$, orthogonality gives $a_1\sinh\pi = 1$ and $a_n = 0$ for $n\ge2$:
 $$v(x,y) = \frac{\sin\pi x\,\sinh\pi y}{\sinh\pi}.$$

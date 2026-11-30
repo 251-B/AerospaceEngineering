@@ -19,7 +19,6 @@ import re
 import sys
 import zipfile
 
-import pyarrow.parquet as pq
 import requests
 
 REPO = pathlib.Path(__file__).resolve().parents[2]
@@ -234,6 +233,7 @@ def _iter_source_records(source_name, path):
     if kind == "zip":
         yield from _iter_zip_records(path)
     elif kind == "parquet":
+        import pyarrow.parquet as pq  # only parquet sources need it
         for row in pq.read_table(path).to_pylist():
             yield row
     elif kind == "json":

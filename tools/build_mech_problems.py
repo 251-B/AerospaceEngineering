@@ -264,8 +264,9 @@ class Figures:
         self.count += 1
         self.used.append(name)
         cap = inl(html.unescape(emsol.REG.captions[name]))
+        cap = cap.rstrip().rstrip(".")
         return (f'<div class="diagram-card">\n{emsol.REG.web[name]}\n'
-                f'<div class="diagram-caption">Figure {self.count}. {cap.rstrip().rstrip('.')}.</div>\n</div>')
+                f'<div class="diagram-caption">Figure {self.count}. {cap}.</div>\n</div>')
 
 
 def render_sim(block, ctx):

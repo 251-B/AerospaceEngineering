@@ -10,8 +10,8 @@ tags:
 
 ## Coverage
 
-- Files: 88
-- Referenced by at least one note (a mention counts): 16
+- Files: 90
+- Referenced by at least one note (a mention counts): 18
 - Not referenced yet: 72
 - Build artifacts: 0
 - Working files: 0
@@ -163,3 +163,10 @@ tags:
 | :--- | :--- | :--- |
 | [[Source - 04-advanced-maths - unit-05-fourier-series-pdes - teoria - BookPDE's (pdf)\|BookPDE's.pdf]] | teoria | referenced |
 | [[Source - 04-advanced-maths - unit-05-fourier-series-pdes - teoria - Notes09-12-Nov (pdf)\|Notes09-12-Nov.pdf]] | teoria | referenced |
+| [[Source - 04-advanced-maths - unit-05-fourier-series-pdes - teoria - Notes_Sturm-Liouville_handwritten (pdf)\|Notes_Sturm-Liouville_handwritten.pdf]] | teoria | referenced |
+
+## unit-06-heat-wave-laplace/problemas
+
+| File | Kind | Status |
+| :--- | :--- | :--- |
+| [[Source - 04-advanced-maths - unit-06-heat-wave-laplace - problemas - probls_ch7_2627 (pdf)\|probls_ch7_2627.pdf]] | problemas | referenced |

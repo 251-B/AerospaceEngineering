@@ -503,7 +503,7 @@ This is **false**! In fact, the series on the right does not even converge for a
 
 ### 0. Why a general Sturm-Liouville problem? (Notes_Sturm-Liouville_handwritten.pdf, pp. 1–2)
 
-Separation of variables for the PDEs of this course produces eigenvalue problems of the "Fourier" type $\phi'' + \lambda\phi = 0$. To treat more general PDEs (inhomogeneous heat flow, inhomogeneous wave equation) the class notes consider the general equation $\big(p\phi'\big)' + q\phi + \lambda\sigma\phi = 0$ on $a < x < b$, with boundary conditions at $a$ and $b$ such as Dirichlet ($\phi = 0$), Neumann ($\phi' = 0$) or general combinations. It is called **regular** when $p,\ q,\ \sigma$ are continuous on $[a, b]$ and $p,\ \sigma > 0$ there.
+Separation of variables for the PDEs of this course produces eigenvalue problems of the "Fourier" type $\phi'' + \lambda\phi = 0$. To treat more general PDEs (inhomogeneous heat flow, inhomogeneous wave equation) the class notes consider the general equation $\big(p\phi'\big)' + q\phi + \lambda\sigma\phi = 0$ on $a < x < b$, with boundary conditions at $a$ and $b$ such as Dirichlet ($\phi = 0$), Neumann ($\phi' = 0$) or general combinations. It is called **regular** when $p,\ p',\ q,\ \sigma$ are continuous on $[a, b]$ and $p,\ \sigma > 0$ there.
 
 ### 1. Regular Sturm-Liouville form and key theorems (Haberman, Sec. 5.3, pp. 133–135; Notes_Sturm-Liouville_handwritten.pdf, pp. 2–3)
 

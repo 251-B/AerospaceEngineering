@@ -10,9 +10,9 @@ tags:
 
 ## Coverage
 
-- Files: 36
+- Files: 32
 - Referenced by at least one note (a mention counts): 23
-- Not referenced yet: 13
+- Not referenced yet: 9
 - Build artifacts: 0
 - Working files: 0
 
@@ -20,22 +20,8 @@ tags:
 
 | File | Kind | Status |
 | :--- | :--- | :--- |
+| [[Source - 05-business-management - EXAMPLES LIKE EXAMS EXERCISES (pdf)\|EXAMPLES LIKE EXAMS EXERCISES.pdf]] | other | not-referenced |
 | [[Source - 05-business-management - README (md)\|README.md]] | other | not-referenced |
-
-## business-plan/FeedbackOtherCorrections
-
-| File | Kind | Status |
-| :--- | :--- | :--- |
-| [[Source - 05-business-management - business-plan - FeedbackOtherCorrections - Feedback_Group46_Group_B (pdf)\|Feedback_Group46_Group_B.pdf]] | other | not-referenced |
-
-## business-plan/teoria
-
-| File | Kind | Status |
-| :--- | :--- | :--- |
-| [[Source - 05-business-management - business-plan - teoria - Business plan index confirmation (pdf)\|Business plan index confirmation.pdf]] | teoria | not-referenced |
-| [[Source - 05-business-management - business-plan - teoria - BUSINESS PLAN_guide_26_27 (pdf)\|BUSINESS PLAN_guide_26_27.pdf]] | teoria | not-referenced |
-| [[Source - 05-business-management - business-plan - teoria - Engineers  Managing_Business Plan_26-27 W1 (pdf)\|Engineers  Managing_Business Plan_26-27 W1.pdf]] | teoria | not-referenced |
-| [[Source - 05-business-management - business-plan - teoria - how-to-write-a-business-plan (pdf)\|how-to-write-a-business-plan.pdf]] | teoria | not-referenced |
 
 ## examenes
 

@@ -72,6 +72,8 @@ def collect(root, config):
         if path.name == ".gitkeep" or "__pycache__" in path.parts:
             continue
         parts = path.relative_to(sources).parts
+        if parts[0] == "libros":  # reference textbooks, not course sources (own manifest)
+            continue
         if parts[0] == "cuatrimestre-1":
             parts = parts[1:]
         if len(parts) == 1:
