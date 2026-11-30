@@ -455,7 +455,7 @@ This is **false**! In fact, the series on the right does not even converge for a
 >
 > **Slides:** Haberman, Sec. 2.4, pp. 51–60; Haberman, Sec. 5.8, pp. 167–172; probls_ch6_2627.pdf, p. 1
 
-> [!info] Sheet 6 coverage (Exercises 6.1 (i)–(iv); lectured Nov 24)
+> [!info] Sheet 6 coverage (Exercises 6.1 (i)–(iv))
 > All four cases below solve $\phi''(x) + \lambda\phi(x) = 0$ on $0 < x < L$ (Sheet 6 sets $L = 1$). The derivations follow Haberman, Sec. 2.4 (pp. 51–60) and Sec. 5.8 (pp. 167–172).
 
 | Boundary conditions on $(0, L)$ | Physical meaning (heat) | $\lambda < 0$ | $\lambda = 0$ | $\lambda > 0$: eigenvalues $\lambda_n$ ($n \ge 1$) | Eigenfunctions $\phi_n(x)$ |
@@ -498,10 +498,14 @@ This is **false**! In fact, the series on the right does not even converge for a
 >
 > **Slides:** Haberman, Sec. 5.3, pp. 133–141; Haberman, Sec. 5.6, pp. 159–162; probls_ch6_2627.pdf, p. 1
 
-> [!info] General Sturm-Liouville toolkit for Sheet 6 (Exercises 6.2, 6.3, 6.4; lectured Nov 24)
-> Everything in this section comes from Haberman, Sec. 5.3 (pp. 133–141) and Sec. 5.6 (pp. 159–162) to give full coverage of Sheet 6 and the November 24 lectures.
+> [!info] General Sturm-Liouville toolkit for Sheet 6 (Exercises 6.2, 6.3, 6.4)
+> Everything in this section comes from the handwritten class notes on Sturm-Liouville problems (Notes_Sturm-Liouville_handwritten.pdf, pp. 1–6) and from Haberman, Sec. 5.3 (pp. 133–141) and Sec. 5.6 (pp. 159–162), to give full coverage of Sheet 6.
 
-### 1. Regular Sturm-Liouville form and key theorems (Haberman, Sec. 5.3, pp. 133–135)
+### 0. Why a general Sturm-Liouville problem? (Notes_Sturm-Liouville_handwritten.pdf, pp. 1–2)
+
+Separation of variables for the PDEs of this course produces eigenvalue problems of the "Fourier" type $\phi'' + \lambda\phi = 0$. To treat more general PDEs (inhomogeneous heat flow, inhomogeneous wave equation) the class notes consider the general equation $\big(p\phi'\big)' + q\phi + \lambda\sigma\phi = 0$ on $a < x < b$, with boundary conditions at $a$ and $b$ such as Dirichlet ($\phi = 0$), Neumann ($\phi' = 0$) or general combinations. It is called **regular** when $p,\ q,\ \sigma$ are continuous on $[a, b]$ and $p,\ \sigma > 0$ there.
+
+### 1. Regular Sturm-Liouville form and key theorems (Haberman, Sec. 5.3, pp. 133–135; Notes_Sturm-Liouville_handwritten.pdf, pp. 2–3)
 
 A **regular Sturm-Liouville eigenvalue problem** on a finite interval $a < x < b$ is
 
@@ -515,7 +519,7 @@ with separated homogeneous boundary conditions $\beta_1\phi(a) + \beta_2\phi'(a)
    $$\int_{a}^{b} \phi_n(x)\phi_m(x)\,\sigma(x)\,dx = 0 \qquad (n \neq m).$$
 5. **Completeness:** any piecewise smooth function $f(x)$ on $[a, b]$ can be expanded in a generalised Fourier series $f(x) \sim \sum_{n=1}^\infty c_n\phi_n(x)$ with $c_n = \frac{\int_a^b f\phi_n\sigma\,dx}{\int_a^b \phi_n^2\sigma\,dx}$.
 
-### 1b. Lagrange's identity, Green's formula and self-adjointness (Lecture Nov 24; Haberman, Sec. 5.3, pp. 136–139)
+### 1b. Lagrange's identity, Green's formula and self-adjointness (Notes_Sturm-Liouville_handwritten.pdf, pp. 3–4; Haberman, Sec. 5.3, pp. 136–139)
 
 Define the Sturm-Liouville differential operator $L[\phi] = \big(p(x)\phi'(x)\big)' + q(x)\phi(x)$, so the eigenvalue equation reads $L[\phi] + \lambda\sigma(x)\phi = 0$. For any two smooth functions $u(x), v(x)$ on $[a, b]$, expanding $\big[p(u v' - v u')\big]'$ by the product rule yields **Lagrange's identity**:
 
@@ -531,6 +535,18 @@ $$(\lambda_n - \lambda_m)\int_{a}^{b}\phi_n(x)\phi_m(x)\,\sigma(x)\,dx = 0,$$
 
 proving weighted orthogonality whenever $\lambda_n \neq \lambda_m$, and confirming that all eigenvalues are real (by taking $u = \phi,\ v = \bar\phi$).
 
+### 1c. Computing the coefficients $a_n$ with the weight $\sigma$ (Notes_Sturm-Liouville_handwritten.pdf, p. 5)
+
+Expand $f(x) = \sum_{m=1}^\infty a_m\phi_m(x)$. Multiply by $\phi_n(x)\sigma(x)$ and integrate over $[a, b]$ (term by term):
+
+$$\int_a^b f\,\phi_n\,\sigma\,dx = \sum_{m=1}^\infty a_m\int_a^b\phi_m\,\phi_n\,\sigma\,dx = a_n\int_a^b\phi_n^2\,\sigma\,dx,$$
+
+because by weighted orthogonality only the term $m = n$ survives. Dividing by $\int_a^b\phi_n^2\sigma\,dx > 0$:
+
+$$\boxed{a_n = \frac{\int_a^b f(x)\,\phi_n(x)\,\sigma(x)\,dx}{\int_a^b \phi_n^2(x)\,\sigma(x)\,dx}}$$
+
+For $\sigma \equiv 1$ this reduces to the Fourier coefficients of Section 2 (for example $b_n = \frac{2}{L}\int_0^L f\sin\frac{n\pi x}{L}\,dx$, since $\int_0^L\sin^2\frac{n\pi x}{L}\,dx = \frac{L}{2}$).
+
 ### 2. Converting a general 2nd-order ODE via an integrating factor (Sheet 6, Ex. 6.3)
 
 Given $\phi''(x) + \alpha(x)\phi'(x) + \big[\lambda\beta(x) + \gamma(x)\big]\phi(x) = 0$, multiply through by an unknown positive function $\mu(x)$:
@@ -545,7 +561,7 @@ Then the equation is in exact Sturm-Liouville form with $p(x) = \mu(x)$, $\sigma
 
 *(Application to Sheet 6, Ex. 6.2: for constant-coefficient problems like $y'' + ay' + (b + c\lambda)y = 0$, solve directly via the characteristic equation $r^2 + ar + (b + c\lambda) = 0$, whose discriminant is $\Delta = a^2 - 4(b + c\lambda)$, and analyse the three sign cases $\Delta < 0$, $\Delta = 0$, $\Delta > 0$ — the integrating factor $\mu(x) = e^{ax}$ guarantees orthogonality with weight $e^{ax}$.)*
 
-### 3. The Rayleigh quotient (Haberman, Sec. 5.6, p. 159; Sheet 6, Ex. 6.4)
+### 3. The Rayleigh quotient (Haberman, Sec. 5.6, p. 159; Notes_Sturm-Liouville_handwritten.pdf, pp. 5–6; Sheet 6, Ex. 6.4)
 
 How do we prove $\lambda \ge 0$ (or $\lambda > 0$) *before* solving the ODE? Multiply $[p\phi']' + [\lambda\sigma + q]\phi = 0$ by $\phi(x)$ and integrate from $a$ to $b$:
 

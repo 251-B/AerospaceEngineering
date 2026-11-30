@@ -918,6 +918,16 @@
    "path": "sources/cuatrimestre-1/04-advanced-maths/unit-05-fourier-series-pdes/problemas/probls_ch6_2627.pdf",
    "label": "probls_ch6_2627.pdf",
    "pages": 2
+  },
+  "am-sl": {
+   "path": "sources/cuatrimestre-1/04-advanced-maths/unit-05-fourier-series-pdes/teoria/Notes_Sturm-Liouville_handwritten.pdf",
+   "label": "Notes_Sturm-Liouville_handwritten.pdf",
+   "pages": 7
+  },
+  "am-p7": {
+   "path": "sources/cuatrimestre-1/04-advanced-maths/unit-06-heat-wave-laplace/problemas/probls_ch7_2627.pdf",
+   "label": "probls_ch7_2627.pdf",
+   "pages": 5
   }
  },
  "lectures": {
@@ -3959,6 +3969,10 @@
      42
     ],
     [
+     "am-sl",
+     1
+    ],
+    [
      "am-p6",
      1
     ]
@@ -4093,6 +4107,105 @@
     "e9": [
      "am-p6",
      2
+    ]
+   }
+  },
+  "subjects/advanced-maths/problemas/topic-7-problems.html": {
+   "panel": [
+    [
+     "am-p7",
+     1
+    ],
+    [
+     "am-haberman",
+     "auto"
+    ],
+    [
+     "am-notes6",
+     1
+    ]
+   ],
+   "cite": {
+    "haberman": "am-haberman",
+    "notes": "am-notes6",
+    "sheet": "am-p7"
+   },
+   "cards": {
+    "e1": [
+     "am-p7",
+     1
+    ],
+    "e2": [
+     "am-p7",
+     1
+    ],
+    "e3": [
+     "am-p7",
+     1
+    ],
+    "e4": [
+     "am-p7",
+     2
+    ],
+    "e5": [
+     "am-p7",
+     2
+    ],
+    "e6": [
+     "am-p7",
+     2
+    ],
+    "e7": [
+     "am-p7",
+     2
+    ],
+    "e8": [
+     "am-p7",
+     3
+    ],
+    "e9": [
+     "am-p7",
+     3
+    ],
+    "e10": [
+     "am-p7",
+     3
+    ],
+    "e11": [
+     "am-p7",
+     4
+    ],
+    "e12": [
+     "am-p7",
+     4
+    ],
+    "e13": [
+     "am-p7",
+     4
+    ],
+    "e14": [
+     "am-p7",
+     4
+    ],
+    "e15": [
+     "am-p7",
+     5
+    ],
+    "e16": [
+     "am-p7",
+     5
+    ],
+    "e17": [
+     "am-p7",
+     5
+    ],
+    "e18": [
+     "am-p7",
+     5
+    ],
+    "e19": [
+     "am-p7",
+     5
     ]
    }
   }

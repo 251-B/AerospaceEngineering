@@ -433,6 +433,11 @@ window.AE_SOURCES = {
               "bytes": 3542621,
               "href": "sources/cuatrimestre-1/04-advanced-maths/unit-05-fourier-series-pdes/teoria/Notes09-12-Nov.pdf",
               "name": "Notes09-12-Nov.pdf"
+            },
+            {
+              "bytes": 1666829,
+              "href": "sources/cuatrimestre-1/04-advanced-maths/unit-05-fourier-series-pdes/teoria/Notes_Sturm-Liouville_handwritten.pdf",
+              "name": "Notes_Sturm-Liouville_handwritten.pdf"
             }
           ],
           "title": "Fourier Series Pdes"
@@ -441,7 +446,13 @@ window.AE_SOURCES = {
           "id": "unit-06-heat-wave-laplace",
           "number": 6,
           "other": [],
-          "problemas": [],
+          "problemas": [
+            {
+              "bytes": 47137,
+              "href": "sources/cuatrimestre-1/04-advanced-maths/unit-06-heat-wave-laplace/problemas/probls_ch7_2627.pdf",
+              "name": "probls_ch7_2627.pdf"
+            }
+          ],
           "slides": [],
           "teoria": [],
           "title": "Heat Wave Laplace"
@@ -922,7 +933,13 @@ window.AE_SOURCES = {
             "name": "BUSINESS_SECONDPARTIAL_2026_EXAMPLES_SOL.pdf"
           }
         ],
-        "other": [],
+        "other": [
+          {
+            "bytes": 467053,
+            "href": "sources/cuatrimestre-1/05-business-management/EXAMPLES%20LIKE%20EXAMS%20EXERCISES.pdf",
+            "name": "EXAMPLES LIKE EXAMS EXERCISES.pdf"
+          }
+        ],
         "problemas": [],
         "schedule": [],
         "slides": [],
@@ -1044,6 +1061,15 @@ window.AE_SOURCES = {
           "title": "Financial Management Statements"
         },
         {
+          "id": "unit-04-financial-analysis-ratios",
+          "number": 4,
+          "other": [],
+          "problemas": [],
+          "slides": [],
+          "teoria": [],
+          "title": "Financial Analysis Ratios"
+        },
+        {
           "id": "unit-04-production-function",
           "number": 4,
           "other": [],
@@ -1099,6 +1125,24 @@ window.AE_SOURCES = {
             }
           ],
           "title": "Marketing Sales"
+        },
+        {
+          "id": "unit-05-operations-marketing",
+          "number": 5,
+          "other": [],
+          "problemas": [],
+          "slides": [],
+          "teoria": [],
+          "title": "Operations Marketing"
+        },
+        {
+          "id": "unit-06-business-plan",
+          "number": 6,
+          "other": [],
+          "problemas": [],
+          "slides": [],
+          "teoria": [],
+          "title": "Business Plan"
         },
         {
           "id": "unit-06-management-function",
@@ -1373,6 +1417,15 @@ window.AE_SOURCES = {
           "title": "Dynamics Point Particle"
         },
         {
+          "id": "unit-02-particle-dynamics",
+          "number": 2,
+          "other": [],
+          "problemas": [],
+          "slides": [],
+          "teoria": [],
+          "title": "Particle Dynamics"
+        },
+        {
           "id": "unit-03-constraints-reactions",
           "number": 3,
           "other": [],
@@ -1438,6 +1491,15 @@ window.AE_SOURCES = {
           "title": "Kinematics Rigid Bodies Inertia"
         },
         {
+          "id": "unit-06-particle-systems",
+          "number": 6,
+          "other": [],
+          "problemas": [],
+          "slides": [],
+          "teoria": [],
+          "title": "Particle Systems"
+        },
+        {
           "id": "unit-07-dynamics-rigid-bodies",
           "number": 7,
           "other": [],
@@ -1456,6 +1518,15 @@ window.AE_SOURCES = {
           ],
           "teoria": [],
           "title": "Dynamics Rigid Bodies"
+        },
+        {
+          "id": "unit-07-rigid-body-kinematics",
+          "number": 7,
+          "other": [],
+          "problemas": [],
+          "slides": [],
+          "teoria": [],
+          "title": "Rigid Body Kinematics"
         },
         {
           "id": "unit-08-rigid-body-dynamics",

@@ -91,11 +91,31 @@
    "panel_pdfs": [["am-haberman", "auto"], ["am-notes6", 1]],
    "cite_map": {"haberman": "am-haberman", "notes": "am-notes6", "sheet": "am-p6"},
    "prev": ["topic-5-problems.html", "Chapter 5: Coupled Nonlinear Systems"],
-   "next": ["../teoria/topic-6.html", "Topic 6 Theory and Lecture Guide", "Review Foundations"],
+   "next": ["topic-7-problems.html", "Chapter 7: Heat, Wave and Laplace Equations", "Next Problem Set"],
    "nav_label": "6 · Sturm-Liouville & Fourier",
    "set_code": "Problems Sheet 6 • probls_ch6_2627.pdf",
    "desc": "Step-by-step solutions to all 9 exercises: Dirichlet/mixed/Neumann/Robin eigenvalues, integrating factors, Euler-Cauchy + Rayleigh quotient, nine Fourier series, trig-identity shortcuts, orthogonality, periodic sketches and even/odd symmetry.",
    "pills": ["E1: 4 Boundary Types", "E2: Non-Standard S-L", "E3: Integrating Factor", "E4: Euler & Rayleigh", "E5: 9 Fourier Series", "E6: Trig Shortcuts", "E7: Orthogonality", "E8: Periodic Sketches", "E9: Even/Odd Symmetry"]
+  },
+  {
+   "code": "Ch7",
+   "id_prefix": "e",
+   "page": "topic-7-problems.html",
+   "title": "Chapter 7 Problem Set: Heat, Wave and Laplace Equations",
+   "badge": "Problems Sheet 7",
+   "lead": "Complete, step-by-step solutions to the nineteen exercises of the Chapter 7 sheet: equilibrium profiles and energy methods for the heat equation, separation of variables with Dirichlet, Neumann and periodic conditions, uniqueness via the divergence theorem, Laplace's equation on rectangles, half discs and rings, the vibrating string, rectangular and circular membranes with Bessel functions, and damped waves.",
+   "pdf": "sources/cuatrimestre-1/04-advanced-maths/unit-06-heat-wave-laplace/problemas/probls_ch7_2627.pdf",
+   "pdf_key": "am-p7",
+   "pdf_pages": 5,
+   "cards": {"1": 1, "2": 1, "3": 1, "4": 2, "5": 2, "6": 2, "7": 2, "8": 3, "9": 3, "10": 3, "11": 4, "12": 4, "13": 4, "14": 4, "15": 5, "16": 5, "17": 5, "18": 5, "19": 5},
+   "panel_pdfs": [["am-haberman", "auto"], ["am-notes6", 1]],
+   "cite_map": {"haberman": "am-haberman", "notes": "am-notes6", "sheet": "am-p7"},
+   "prev": ["topic-6-problems.html", "Chapter 6: Sturm-Liouville Problems and Fourier Series"],
+   "next": ["../teoria/topic-6.html", "Topic 6 Theory and Lecture Guide", "Review Foundations"],
+   "nav_label": "7 Â· Heat, Wave & Laplace",
+   "set_code": "Problems Sheet 7 â€¢ probls_ch7_2627.pdf",
+   "desc": "Step-by-step solutions to all 19 exercises: heat equilibrium and energy, Dirichlet/Neumann/periodic series, Laplace on rectangles, half disc and ring, strings and membranes (Bessel), damped waves and uniqueness proofs.",
+   "pills": ["E1: Heat Equilibria", "E2: Energy Conservation", "E3-4: Heat Uniqueness", "E5: Dirichlet Series", "E6: Neumann Series", "E7: Heat in a Ring", "E8: Divergence Uniqueness", "E9-10: Laplace Rectangle", "E11: Unit Square", "E12-13: Polar Laplace", "E14: Wave Uniqueness", "E15: Vibrating String", "E16-17: Membranes", "E18-19: Damped Waves"]
   }
  ]
 }

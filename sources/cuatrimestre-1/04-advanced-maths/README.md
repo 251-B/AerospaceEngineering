@@ -3,7 +3,7 @@
 > **Course Code:** `251-15331` | **Degree:** BSc in Aerospace Engineering (UC3M) | **Term:** 2nd Year, 1st Term  
 > **NotebookLM ID:** `c27033c3-5a64-403f-a517-5847831aabcb`  
 > **Portal Web:** `subjects/04-advanced-maths/` | **Obsidian Vault:** `vault/04-advanced-maths/`  
-> **Last Synchronized:** `2026-11-17 23:20` | **Total Official Files:** `83` (92.9 MB)
+> **Last Synchronized:** `2026-11-30 12:19` | **Total Official Files:** `90` (103.7 MB)
 
 ---
 
@@ -11,8 +11,8 @@
 
 | Category | File Count | Status | Notes |
 | :--- | :---: | :---: | :--- |
-| 📖 **Theory & Slides** | `4` | 🟢 Active | Consolidated Notes & Session Slides |
-| ✏️ **Problem Sheets & Solutions** | `7` | 🟢 Active | Official problem sets & step-by-step solutions |
+| 📖 **Theory & Slides** | `7` | 🟢 Active | Consolidated Notes & Session Slides |
+| ✏️ **Problem Sheets & Solutions** | `11` | 🟢 Active | Official problem sets & step-by-step solutions |
 | 📝 **Official Exams** | `67` | 🟢 Active | Partial midterms & final exams |
 | 📅 **Course Schedule** | `3` | 🟢 Available | Weekly lecture & evaluation calendar |
 
@@ -90,9 +90,9 @@
 | 66 | `MATHS_SECONDPARTIAL_2025_G46_SOL.pdf` | 📝 Exam | 201.6 KB | `examenes/MATHS_SECONDPARTIAL_2025_G46_SOL.pdf` |
 | 67 | `MATHS_SECONDPARTIAL_2025_G47_SOL.pdf` | 📝 Exam | 368.3 KB | `examenes/MATHS_SECONDPARTIAL_2025_G47_SOL.pdf` |
 | 68 | `MATHS_OTHERUNI_2006_UC3M_INDUSTRIAL_ENGINEERING_NUMERICAL_METHODS_SOL.pdf` | 📝 Exam | 603.1 KB | `examenes/other-universities/MATHS_OTHERUNI_2006_UC3M_INDUSTRIAL_ENGINEERING_NUMERICAL_METHODS_SOL.pdf` |
-| 69 | `ODE_lecture_theory_to_Robinson_chapters.txt` | 📅 Schedule | 20.5 KB | `schedule/ODE_lecture_theory_to_Robinson_chapters.txt` |
-| 70 | `lecture_schedule_2026-27.txt` | 📅 Schedule | 5.6 KB | `schedule/lecture_schedule_2026-27.txt` |
-| 71 | `view.htm` | 📅 Schedule | 174.0 KB | `schedule/view.htm` |
+| 69 | `ODE_lecture_theory_to_Robinson_chapters.txt` | 📅 Schedule | 34.0 KB | `schedule/ODE_lecture_theory_to_Robinson_chapters.txt` |
+| 70 | `lecture_schedule_2026-27.txt` | 📅 Schedule | 7.6 KB | `schedule/lecture_schedule_2026-27.txt` |
+| 71 | `view.htm` | 📅 Schedule | 214.5 KB | `schedule/view.htm` |
 | 72 | `Notes.pdf` | 📖 Theory | 1.5 MB | `teoria/Notes.pdf` |
 | 73 | `definition_linear_ODE.pdf` | 📖 Theory | 98.4 KB | `teoria/definition_linear_ODE.pdf` |
 | 74 | `question-about-Wronskian.pdf` | 📖 Theory | 28.9 KB | `teoria/question-about-Wronskian.pdf` |
@@ -101,10 +101,17 @@
 | 77 | `ProblemsCh3.pdf` | ✏️ Problems | 41.3 KB | `unit-03-second-order-linear-odes/problemas/ProblemsCh3.pdf` |
 | 78 | `probls_ch3-ii_2627.pdf` | ✏️ Problems | 34.3 KB | `unit-03-second-order-linear-odes/problemas/probls_ch3-ii_2627.pdf` |
 | 79 | `probls_ch3_2627.pdf` | ✏️ Problems | 41.3 KB | `unit-03-second-order-linear-odes/problemas/probls_ch3_2627.pdf` |
-| 80 | `probls_ch4-i_2627_v2.pdf` | ✏️ Problems | 38.7 KB | `unit-04-systems-of-odes/problemas/probls_ch4-i_2627_v2.pdf` |
-| 81 | `probls_ch4-ii_2627.pdf` | ✏️ Problems | 32.7 KB | `unit-04-systems-of-odes/problemas/probls_ch4-ii_2627.pdf` |
-| 82 | `BookPDE's.pdf` | 📖 Theory | 6.2 MB | `unit-05-fourier-series-pdes/teoria/BookPDE's.pdf` |
-| 83 | `.gitkeep` | Other | 0.0 B | `unit-06-heat-wave-laplace/.gitkeep` |
+| 80 | `Solved_exer_nonlinear_system.pdf` | ✏️ Problems | 1.2 MB | `unit-04-systems-of-odes/problemas/Solved_exer_nonlinear_system.pdf` |
+| 81 | `probls_ch4-i_2627_v2.pdf` | ✏️ Problems | 38.7 KB | `unit-04-systems-of-odes/problemas/probls_ch4-i_2627_v2.pdf` |
+| 82 | `probls_ch4-ii_2627.pdf` | ✏️ Problems | 32.7 KB | `unit-04-systems-of-odes/problemas/probls_ch4-ii_2627.pdf` |
+| 83 | `probls_ch5_2627.pdf` | ✏️ Problems | 31.4 KB | `unit-04-systems-of-odes/problemas/probls_ch5_2627.pdf` |
+| 84 | `Notes03-05-Nov_v2.pdf` | 📖 Theory | 4.5 MB | `unit-04-systems-of-odes/teoria/Notes03-05-Nov_v2.pdf` |
+| 85 | `probls_ch6_2627.pdf` | ✏️ Problems | 34.1 KB | `unit-05-fourier-series-pdes/problemas/probls_ch6_2627.pdf` |
+| 86 | `BookPDE's.pdf` | 📖 Theory | 6.2 MB | `unit-05-fourier-series-pdes/teoria/BookPDE's.pdf` |
+| 87 | `Notes09-12-Nov.pdf` | 📖 Theory | 3.4 MB | `unit-05-fourier-series-pdes/teoria/Notes09-12-Nov.pdf` |
+| 88 | `Notes_Sturm-Liouville_handwritten.pdf` | 📖 Theory | 1.6 MB | `unit-05-fourier-series-pdes/teoria/Notes_Sturm-Liouville_handwritten.pdf` |
+| 89 | `.gitkeep` | Other | 0.0 B | `unit-06-heat-wave-laplace/.gitkeep` |
+| 90 | `probls_ch7_2627.pdf` | ✏️ Problems | 46.0 KB | `unit-06-heat-wave-laplace/problemas/probls_ch7_2627.pdf` |
 
 ---
 
@@ -149,7 +156,7 @@ This checklist tracks all academic materials required according to the official 
   * **Theory / Slides:**
     - [x] BookPDE's.pdf (Ch 1-2)
   * **Problems & Solutions:**
-    - [ ] Fourier Series Problem Sheet (Ch 5)
+    - [x] Fourier Series Problem Sheet (Ch 5)
 
 #### Unit 6: Classical PDEs (Heat, Wave & Laplace Equations) (`unit-06-classical-pdes/`)
   * **Theory / Slides:**

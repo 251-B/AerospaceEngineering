@@ -441,6 +441,10 @@ window.AE_NAV = {
             {
               "href": "subjects/advanced-maths/problemas/topic-6-problems.html",
               "label": "6 · Sturm-Liouville & Fourier"
+            },
+            {
+              "href": "subjects/advanced-maths/problemas/topic-7-problems.html",
+              "label": "7 Â· Heat, Wave & Laplace"
             }
           ]
         },

@@ -15,6 +15,14 @@
  */
 window.AE_UPDATES = [
   {
+    "id": "2026-11-30-maths-ch7-problems",
+    "date": "2026-11-30",
+    "tag": "Advanced Maths",
+    "title": "Chapter 7 problem set: heat, wave and Laplace equations",
+    "text": "Added all 19 solved exercises of Chapter 7, plus the class notes on Sturm-Liouville problems (motivation, coefficients and Rayleigh quotient) in Topic 6.",
+    "link": "subjects/advanced-maths/problemas/topic-7-problems.html"
+  },
+  {
     "id": "2026-11-25-maths-ch5-ch6-problems",
     "date": "2026-11-25",
     "tag": "Advanced Maths",

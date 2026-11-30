@@ -1,0 +1,1555 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-celestial-subject="advanced-maths">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chapter 7 Problem Set: Heat, Wave and Laplace Equations — Advanced Mathematics | UC3M</title>
+  
+  <!-- Google Fonts: Abril Fatface, Newsreader, Inter, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet">
+  
+  <!-- KaTeX CDN for Automatic Mathematical Typesetting -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          onload="renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$', right: '$', display: false}
+            ],
+            throwOnError: false
+          });"></script>
+
+  <!-- Celestial Sky & Aerospace Glassmorphism System -->
+  <link rel="stylesheet" href="../../../assets/css/celestial-sky.css">
+  <link rel="stylesheet" href="../../../assets/css/study-surface.css">
+
+  <style>
+    /* ========================================================
+       CSS VARIABLES & THEME SYSTEM
+       ======================================================== */
+    :root {
+      --font-display: 'Abril Fatface', cursive, Georgia, serif;
+      --font-body: 'Newsreader', Georgia, 'Times New Roman', serif;
+      --font-serif: 'Newsreader', Georgia, 'Times New Roman', serif;
+      --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: 'JetBrains Mono', 'Cascadia Code', monospace;
+
+      /* Subject Accent: Advanced Mathematics (Indigo #6366f1) */
+      --accent: #6366f1;
+      --accent-hover: #4f46e5;
+      --accent-light: #818cf8;
+      --accent-soft: rgba(99, 102, 241, 0.12);
+      --accent-border: rgba(99, 102, 241, 0.28);
+      --accent-glow: rgba(99, 102, 241, 0.18);
+
+      --transition: 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 20px;
+    }
+
+    [data-theme="dark"] {
+      --bg-primary: #070b14;
+      --bg-surface: #0f172a;
+      --bg-subtle: #1e293b;
+      --bg-card: rgba(15, 23, 42, 0.78);
+      --bg-card-hover: rgba(20, 30, 55, 0.92);
+      --bg-glass: rgba(255, 255, 255, 0.04);
+      --bg-input: rgba(255, 255, 255, 0.06);
+      --border-subtle: rgba(255, 255, 255, 0.08);
+      --border-card: rgba(255, 255, 255, 0.12);
+      --text-heading: #f8fafc;
+      --text-body: #cbd5e1;
+      --text-secondary: #94a3b8;
+      --text-muted: #64748b;
+      --shadow-card: 0 4px 24px rgba(0, 0, 0, 0.45);
+      background-color: #030712;
+      background-image: radial-gradient(circle at 50% 50%, rgba(99, 102, 241, 0.08) 1px, transparent 1px);
+      background-size: 32px 32px;
+    }
+
+    [data-theme="light"] {
+      --bg-primary: #f8fafc;
+      --bg-surface: #ffffff;
+      --bg-subtle: #f1f5f9;
+      --bg-card: rgba(255, 255, 255, 0.94);
+      --bg-card-hover: rgba(255, 255, 255, 0.98);
+      --bg-glass: rgba(0, 0, 0, 0.02);
+      --bg-input: rgba(0, 0, 0, 0.04);
+      --border-subtle: #e2e8f0;
+      --border-card: #cbd5e1;
+      --text-heading: #0f172a;
+      --text-body: #334155;
+      --text-secondary: #475569;
+      --text-muted: #94a3b8;
+      --shadow-card: 0 4px 24px rgba(0, 0, 0, 0.06);
+      background-color: #f8fafc;
+      background-image: radial-gradient(circle at 50% 50%, rgba(99, 102, 241, 0.03) 1px, transparent 1px);
+      background-size: 32px 32px;
+    }
+
+    *, *::before, *::after {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      background-color: var(--bg-primary);
+      color: var(--text-body);
+      font-family: var(--font-sans);
+      font-size: 15.5px;
+      line-height: 1.75;
+      min-height: 100vh;
+      transition: background-color var(--transition), color var(--transition);
+      position: relative;
+    }
+
+    .ambient-glow {
+      position: fixed;
+      top: -120px;
+      right: 12%;
+      width: 550px;
+      height: 550px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(99, 102, 241, 0.09) 0%, transparent 70%);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    /* ========================================================
+       TOP HEADER
+       ======================================================== */
+    header.site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: var(--bg-glass);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .header-inner {
+      max-width: 1060px;
+      margin: 0 auto;
+      padding: 12px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .brand-area {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .brand-badge {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 3px 10px;
+      border-radius: 6px;
+      border: 1px solid var(--accent-border);
+      letter-spacing: 0.5px;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--text-secondary);
+      text-decoration: none;
+      padding: 6px 14px;
+      border-radius: var(--radius-sm);
+      background: var(--bg-input);
+      border: 1px solid var(--border-subtle);
+      transition: all var(--transition);
+    }
+
+    .back-link:hover {
+      color: var(--accent);
+      background: var(--accent-soft);
+      border-color: var(--accent-border);
+    }
+
+    .theme-toggle {
+      width: 44px;
+      height: 24px;
+      border-radius: 12px;
+      background: var(--bg-input);
+      border: 1px solid var(--border-subtle);
+      cursor: pointer;
+      position: relative;
+      transition: background var(--transition);
+      display: flex;
+      align-items: center;
+      padding: 0 3px;
+    }
+
+    .theme-toggle::after {
+      content: '';
+      position: absolute;
+      top: 2px;
+      left: 2px;
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 8px var(--accent);
+      transition: transform var(--transition);
+    }
+
+    [data-theme="light"] .theme-toggle::after {
+      transform: translateX(20px);
+    }
+
+    /* ========================================================
+       ARTICLE LAYOUT & PROBLEMS CONTAINER
+       ======================================================== */
+    .article-container {
+      max-width: 1060px;
+      margin: 0 auto;
+      padding: 36px 24px 80px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .article-header {
+      margin-bottom: 36px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .article-meta-top {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 12px;
+      flex-wrap: wrap;
+    }
+
+    .topic-pill {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 3px 12px;
+      border-radius: 6px;
+      border: 1px solid var(--accent-border);
+    }
+
+    .course-tag {
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    h1.article-title {
+      font-family: var(--font-serif);
+      font-size: clamp(2rem, 4vw, 2.7rem);
+      font-weight: 700;
+      color: var(--text-heading);
+      line-height: 1.25;
+      margin-bottom: 12px;
+    }
+
+    .article-lead {
+      font-size: 1.08rem;
+      color: var(--text-secondary);
+      line-height: 1.7;
+    }
+
+    .source-box {
+      margin-top: 16px;
+      padding: 10px 16px;
+      border-radius: var(--radius-sm);
+      background: var(--bg-input);
+      border: 1px solid var(--accent-border);
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--accent-light);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* ========================================================
+       PROBLEM CARDS & 4-PHASE ARCHITECTURE
+       ======================================================== */
+    .problem-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-card);
+      border-left: 4px solid var(--accent);
+      border-radius: var(--radius-md);
+      padding: 32px 36px;
+      margin-bottom: 48px;
+      box-shadow: var(--shadow-card);
+      scroll-margin-top: 110px;
+      transition: border-color var(--transition), box-shadow var(--transition);
+    }
+
+    .problem-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 24px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border-subtle);
+      flex-wrap: wrap;
+    }
+
+    .problem-title-group {
+      flex: 1;
+    }
+
+    .problem-num-badge {
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 4px;
+    }
+
+    h2.problem-title {
+      font-family: var(--font-serif);
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: var(--text-heading);
+      line-height: 1.3;
+    }
+
+    .problem-meta-badge {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      font-weight: 600;
+      background: var(--bg-input);
+      color: var(--text-muted);
+      padding: 4px 12px;
+      border-radius: 6px;
+      border: 1px solid var(--border-subtle);
+    }
+
+    /* Phase Containers */
+    .phase-section {
+      margin-top: 26px;
+    }
+
+    .phase-badge-title {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-mono);
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      margin-bottom: 14px;
+      padding: 3px 10px;
+      border-radius: 4px;
+    }
+
+    .phase-1-badge { background: rgba(59, 130, 246, 0.15); color: #60a5fa; border: 1px solid rgba(59, 130, 246, 0.3); }
+    .phase-2-badge { background: rgba(168, 85, 247, 0.15); color: #c084fc; border: 1px solid rgba(168, 85, 247, 0.3); }
+    .phase-3-badge { background: rgba(245, 158, 11, 0.15); color: #fbbf24; border: 1px solid rgba(245, 158, 11, 0.3); }
+    .phase-4-badge { background: rgba(16, 185, 129, 0.15); color: #34d399; border: 1px solid rgba(16, 185, 129, 0.3); }
+
+    .problem-statement-box {
+      background: var(--bg-input);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-sm);
+      padding: 18px 22px;
+      font-size: 0.98rem;
+      line-height: 1.7;
+      color: var(--text-heading);
+      margin-bottom: 16px;
+    }
+
+    .math-block {
+      overflow-x: auto;
+      padding: 14px 18px;
+      margin: 16px 0;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-card);
+      border-radius: var(--radius-sm);
+      text-align: center;
+    }
+
+    .sub-case-card {
+      background: var(--bg-input);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-sm);
+      padding: 18px 20px;
+      margin: 16px 0;
+    }
+
+    .sub-case-header {
+      font-family: var(--font-mono);
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--accent-light);
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .result-box {
+      background: rgba(16, 185, 129, 0.08);
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      border-left: 4px solid #10b981;
+      border-radius: var(--radius-sm);
+      padding: 18px 22px;
+      margin: 18px 0;
+      box-shadow: 0 4px 16px rgba(16, 185, 129, 0.05);
+    }
+
+    .result-box-title {
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: #10b981;
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .note-box {
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      border-left: 4px solid var(--accent);
+      border-radius: var(--radius-sm);
+      padding: 16px 20px;
+      margin: 18px 0;
+      font-size: 0.94rem;
+    }
+
+    .note-box-title {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: var(--accent);
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .warning-box {
+      background: rgba(245, 158, 11, 0.08);
+      border: 1px solid rgba(245, 158, 11, 0.35);
+      border-left: 4px solid #f59e0b;
+      border-radius: var(--radius-sm);
+      padding: 16px 20px;
+      margin: 18px 0;
+      font-size: 0.94rem;
+    }
+
+    .warning-box-title {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: #f59e0b;
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    /* Structured Tables */
+    .table-container {
+      overflow-x: auto;
+      margin: 18px 0;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-card);
+    }
+
+    table.data-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+      text-align: left;
+    }
+
+    table.data-table th {
+      background: var(--bg-surface);
+      color: var(--text-heading);
+      padding: 12px 16px;
+      font-weight: 600;
+      border-bottom: 2px solid var(--accent);
+      white-space: nowrap;
+    }
+
+    table.data-table td {
+      padding: 12px 16px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    table.data-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    table.data-table tr:hover td {
+      background: var(--accent-soft);
+    }
+
+    /* Bottom Navigation */
+    .article-nav {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      margin-top: 60px;
+      padding-top: 28px;
+      border-top: 1px solid var(--border-subtle);
+      flex-wrap: wrap;
+    }
+
+    .nav-btn {
+      display: inline-flex;
+      flex-direction: column;
+      text-decoration: none;
+      padding: 14px 22px;
+      border-radius: var(--radius-sm);
+      background: var(--bg-card);
+      border: 1px solid var(--border-card);
+      transition: all var(--transition);
+      min-width: 240px;
+    }
+
+    .nav-btn:hover {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+      transform: translateY(-2px);
+    }
+
+    .nav-btn-label {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      font-family: var(--font-mono);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 4px;
+    }
+
+    .nav-btn-title {
+      font-size: 0.96rem;
+      font-weight: 600;
+      color: var(--text-heading);
+    }
+
+    footer.site-footer {
+      margin-top: 60px;
+      padding: 36px 0;
+      border-top: 1px solid var(--border-subtle);
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      line-height: 1.7;
+    }
+
+    @media (max-width: 680px) {
+      .problem-card { padding: 22px 20px; }
+    }
+
+    /* Problem-sheet additions: step headings, bullet lists, figures */
+    h4.step-heading { font-family: var(--font-mono); font-size: 0.82rem; font-weight: 700; letter-spacing: 0.4px; color: var(--accent-light); margin: 18px 0 6px; }
+    .problem-card p { margin: 8px 0; }
+    .problem-card ul.bullet-list, .problem-card ol.num-list { margin: 8px 0 8px 22px; }
+    .problem-card li { margin: 4px 0; }
+    .math-block { overflow-x: auto; }
+    .sub-case-card p { overflow-wrap: break-word; }
+    .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+    [data-theme="dark"] { --text-faint: #7c8aa0; }
+    [data-theme="light"] { --text-faint: #8a94a6; }
+    .diagram-card { background: var(--bg-surface); border: 1px solid var(--border-card); border-radius: 12px; padding: 16px; margin: 18px 0; text-align: center; }
+    .diagram-scroll svg { max-width: 360px; width: 100%; height: auto; display: block; margin: 0 auto; }
+    .diagram-caption { font-family: var(--font-sans); font-size: 0.85rem; color: var(--text-muted); margin-top: 10px; text-align: center; }
+    .diagram-open { display: inline-block; font-family: var(--font-mono); font-size: 0.75rem; margin-top: 6px; color: var(--accent); }
+    .diagram-row { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; }
+    .diagram-row .diagram-card { flex: 1 1 280px; max-width: 420px; margin: 10px 0; }
+    @media print { .diagram-open { display: none !important; } }
+    .diagram-card svg text tspan { text-decoration-thickness: 1px; }
+  </style>
+  <script src="../../../assets/js/theme.js"></script>
+  <script defer src="../../../assets/js/ask-ai.js"></script>
+  <script defer src="../../../assets/js/pdf-export.js"></script>
+  <link rel="stylesheet" href="../../../assets/css/responsive.css">
+  <style>
+    a.end-btn.end-btn { display: inline-flex; align-items: center; gap: 8px; padding: 10px 18px; border-radius: 8px;
+      background: var(--bg-card, var(--bg-surface)); border: 1px solid var(--border-card, var(--border-subtle));
+      color: var(--text-heading); text-decoration: none; font-weight: 500; transition: all var(--transition); }
+    a.end-btn.end-btn:hover { border-color: var(--accent); background: var(--accent-soft); color: var(--text-heading); }
+  </style>
+  <link rel="stylesheet" href="../../../assets/css/source-links.css" data-srclink>
+</head>
+<body>
+  <div class="ambient-glow" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand-area">
+        <a href="../../../index.html" class="back-link">
+          <span>←</span>
+          <span>Main Portal</span>
+        </a>
+        <span class="brand-badge">Problems Sheet 7 • 19 Solved</span>
+      </div>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" title="Toggle theme (Light / Dark)" aria-label="Toggle theme"></button>
+      </div>
+    </div>
+  </header>
+
+  <main class="article-container">
+
+    <header class="article-header">
+      <div class="article-meta-top">
+        <span class="topic-pill">Problems Sheet 7 • Official Solutions</span>
+        <span class="course-tag">Department of Mathematics • UC3M Aerospace Engineering</span>
+      </div>
+      <h1 class="article-title">Chapter 7 Problem Set: Heat, Wave and Laplace Equations</h1>
+      <p class="article-lead">Complete, step-by-step solutions to the nineteen exercises of the Chapter 7 sheet: equilibrium profiles and energy methods for the heat equation, separation of variables with Dirichlet, Neumann and periodic conditions, uniqueness via the divergence theorem, Laplace's equation on rectangles, half discs and rings, the vibrating string, rectangular and circular membranes with Bessel functions, and damped waves.</p>
+      <div class="source-box">
+        <span>Source Document:</span>
+        <code>sources/cuatrimestre-1/04-advanced-maths/unit-06-heat-wave-laplace/problemas/probls_ch7_2627.pdf</code>
+      </div>
+      <nav class="src-panel" data-srclink aria-label="Official material">
+        <span class="src-panel-label">Official material</span>
+        <a href="../../../sources/cuatrimestre-1/04-advanced-maths/unit-06-heat-wave-laplace/problemas/probls_ch7_2627.pdf" target="_blank" rel="noopener">probls_ch7_2627.pdf</a>
+        <a href="../../../sources/cuatrimestre-1/04-advanced-maths/unit-05-fourier-series-pdes/teoria/BookPDE%27s.pdf" target="_blank" rel="noopener">Haberman (BookPDE&#x27;s.pdf)</a>
+        <a href="../../../sources/cuatrimestre-1/04-advanced-maths/unit-05-fourier-series-pdes/teoria/Notes09-12-Nov.pdf" target="_blank" rel="noopener">Notes09-12-Nov.pdf</a>
+      </nav>
+    </header>
+
+    <article class="problem-card" id="e1">
+      <div class="problem-header">
+        <div class="problem-title-group">
+          <div class="problem-num-badge">Exercise 1</div>
+          <h2 class="problem-title">Equilibrium Temperature Distributions of a Rod</h2>
+      <a class="src-link" data-srclink href="../../../sources/cuatrimestre-1/04-advanced-maths/unit-06-heat-wave-laplace/problemas/probls_ch7_2627.pdf" target="_blank" rel="noopener">Original statement · probls_ch7_2627.pdf</a>
+        </div>
+        <span class="problem-meta-badge">Equilibrium profiles of a rod</span>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-1-badge">Statement</div>
+        <div class="problem-statement-box"><p>We consider a one-dimensional rod of length $L$ with constant mass density $\rho$ and constant specific heat $c$, whose temperature $u(x,t)$ is governed by the heat equation $u_t = u_{xx} + Q(x)$, with heat source $Q(x)$ and initial temperature $f(x) = u(x,0)$. Determine the equilibrium temperature distribution $u_E(x)$, independent of time $t$, for the following boundary conditions:</p><ol class="num-list"><li>$Q(x) = 0$ and $u_E(0) = u_E(L) = 0$.</li><li>$Q(x) = 0$ and $u_E(0) = T_1$, $u_E(L) = T_2$.</li><li>$Q(x) = 1$ and $u_E(0) = T_1$, $u_E(L) = T_2$.</li><li>$\dfrac{\partial u_E}{\partial x}(0) = \dfrac{\partial u_E}{\partial x}(L) = 0$. Show first that $u_E(x)$ must be constant. Then, use that the total thermal energy $e = \int_0^L c\rho\,u(x,t)\,dx$ is conserved, to calculate this constant in terms of $f(x)$.</li></ol></div>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-1-badge">Classification and Method</div>
+<p>The equation is linear, second order, parabolic, with a source. An equilibrium is a solution that does not depend on time, $u_t = 0$. Setting $u(x,t) = u_E(x)$ in the PDE removes the time derivative and leaves the ordinary differential equation</p>
+<p>$$ u_E''(x) = -Q(x),\qquad 0 &lt; x &lt; L, $$</p>
+<p>which is solved by integrating twice. The two integration constants are fixed by the two boundary conditions. (The heat equation is written with unit diffusivity, so $k = 1$ in these units; $\rho$ and $c$ only appear in the energy $e$.)</p>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-2-badge">Part 1: $Q = 0$, $u_E(0) = u_E(L) = 0$</div>
+<p>$u_E'' = 0 \Rightarrow u_E' = A \Rightarrow u_E = Ax + B$. The condition at $x = 0$ gives $B = u_E(0) = 0$. The condition at $x = L$ gives $AL = 0$, so $A = 0$ because $L &gt; 0$.</p>
+<div class="result-box"><div class="result-box-title">Part 1</div><p>$$ u_E(x) \equiv 0. $$</p><p>With both ends held at zero and no source, the rod cools down to zero everywhere.</p></div>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-3-badge">Part 2: $Q = 0$, $u_E(0) = T_1$, $u_E(L) = T_2$</div>
+<p>Again $u_E = Ax + B$. At $x = 0$: $B = T_1$. At $x = L$: $AL + T_1 = T_2$, so $A = (T_2 - T_1)/L$.</p>
+<div class="result-box"><div class="result-box-title">Part 2</div><p>$$ u_E(x) = T_1 + \frac{T_2 - T_1}{L}\,x. $$</p><p>Check: $u_E(0) = T_1$, $u_E(L) = T_1 + T_2 - T_1 = T_2$, $u_E'' = 0$ ✓. The profile is the straight line joining the two end temperatures; the heat flux $-u_E' = (T_1 - T_2)/L$ is constant and goes from the hot end to the cold end.</p></div>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-4-badge">Part 3: $Q = 1$, $u_E(0) = T_1$, $u_E(L) = T_2$</div>
+<p>Now $u_E'' = -1$. Integrate once: $u_E' = -x + A$. Integrate again, using $\int x\,dx = x^2/2$: $u_E = -\dfrac{x^2}{2} + Ax + B$.</p>
+<ul class="bullet-list"><li>$x = 0$: $B = T_1$.</li><li>$x = L$: $-\dfrac{L^2}{2} + AL + T_1 = T_2 \Rightarrow A = \dfrac{T_2 - T_1}{L} + \dfrac{L}{2}$.</li></ul>
+<p>Substituting,</p>
+<p>$$ u_E(x) = -\frac{x^2}{2} + \left(\frac{T_2 - T_1}{L} + \frac{L}{2}\right)x + T_1 = T_1 + \frac{T_2 - T_1}{L}\,x + \frac{x(L - x)}{2}. $$</p>
+<div class="result-box"><div class="result-box-title">Part 3</div><p>$$ u_E(x) = T_1 + \frac{T_2 - T_1}{L}\,x + \frac{x(L - x)}{2}. $$</p><p>Check: $u_E(0) = T_1$, $u_E(L) = T_1 + T_2 - T_1 + 0 = T_2$, and $u_E'' = 0 + \dfrac{d^2}{dx^2}\dfrac{Lx - x^2}{2} = -1 = -Q$ ✓. The term $x(L - x)/2 \ge 0$ is the extra heating produced by the source: a parabola, largest at $x = L/2$, where it equals $L^2/8$.</p></div>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-4-badge">Part 4: Insulated Ends</div>
+<p>We take $Q = 0$ (the statement gives no source; see the note below). The equilibrium solves $u_E'' = 0$, so $u_E = Ax + B$ and $u_E' = A$ is constant. The condition $u_E'(0) = 0$ gives $A = 0$. Hence $u_E(x) = B$ is constant, and the second condition $u_E'(L) = A = 0$ holds automatically.</p>
+<p>The constant is fixed by energy conservation. The energy of the rod at time $t$ is $e(t) = c\rho\int_0^L u(x,t)\,dx$. For the equation $u_t = u_{xx}$ with insulated ends, Exercise 2 proves $\dfrac{de}{dt} = 0$, so $e(t) = e(0) = c\rho\int_0^L f(x)\,dx$ for all $t$. Letting $t \to \infty$, the temperature tends to the constant $u_E = B$, whose energy is $c\rho\int_0^L B\,dx = c\rho BL$. Equating the two,</p>
+<p>$$ c\rho\,B\,L = c\rho\int_0^L f(x)\,dx. $$</p>
+<div class="result-box"><div class="result-box-title">Part 4</div><p>$$ u_E(x) \equiv \frac{1}{L}\int_0^L f(x)\,dx, $$</p><p>the mean of the initial temperature. Check: for $f \equiv f_0$ constant this returns $f_0$ ✓; $\rho c$ cancels, so the result does not depend on the material.</p></div>
+<div class="warning-box"><div class="warning-box-title">Note on the statement (Part 4)</div><p>The statement of Part 4 does not say what $Q$ is. With a source, $\dfrac{de}{dt} = c\rho\int_0^L Q\,dx + c\rho\,[u_x]_0^L = c\rho\int_0^L Q\,dx$, so energy is conserved only if $\int_0^L Q\,dx = 0$; moreover integrating $u_E'' = -Q$ from $0$ to $L$ gives $u_E'(L) - u_E'(0) = -\int_0^L Q\,dx$, so an insulated equilibrium exists only if $\int_0^L Q\,dx = 0$. We therefore take $Q = 0$, as in Parts 1 and 2. For $Q = 0$ the constant is the mean value above.</p></div>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-4-badge">Checks</div>
+<ul class="bullet-list"><li>Each profile satisfies the ODE and both boundary conditions (verified term by term above, and symbolically in <code>scripts/verify_ch7_all.py</code>).</li><li>Limiting case $T_1 = T_2 = T$: Part 2 gives $u_E \equiv T$ and Part 3 gives $T + x(L-x)/2$.</li><li>Dimensions: with $k = 1$, $Q$ has units of temperature per unit time; $u_E'' = -Q$ then has $[\text{K}]/[\text{L}^2] = [\text{K}\,\text{T}^{-1}]$ once the unit diffusivity $[\text{L}^2\text{T}^{-1}]$ is restored.</li></ul>
+      </div>
+
+    </article>
+
+    <article class="problem-card" id="e2">
+      <div class="problem-header">
+        <div class="problem-title-group">
+          <div class="problem-num-badge">Exercise 2</div>
+          <h2 class="problem-title">Conservation of Thermal Energy in an Insulated Rod</h2>
+      <a class="src-link" data-srclink href="../../../sources/cuatrimestre-1/04-advanced-maths/unit-06-heat-wave-laplace/problemas/probls_ch7_2627.pdf" target="_blank" rel="noopener">Original statement · probls_ch7_2627.pdf</a>
+        </div>
+        <span class="problem-meta-badge">Energy conservation</span>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-1-badge">Statement</div>
+        <div class="problem-statement-box"><p>We consider a one-dimensional rod of length $L$ with constant mass density $\rho$ and constant specific heat $c$, whose temperature $u(x,t)$ is governed by the heat equation $u_t = u_{xx}$, with initial temperature $f(x) = u(x,0)$. If the rod is insulated, that is, $\dfrac{\partial u_E}{\partial x}(0) = \dfrac{\partial u_E}{\partial x}(L) = 0$, show from the PDE that the total thermal energy $e(t) = \int_0^L c\rho\,u(x,t)\,dx$ is constant.</p><div class="warning-box"><div class="warning-box-title">Note on the statement</div><p>The insulation condition is written with the subscript $E$ (equilibrium), but the proof needs it for the temperature $u(x,t)$ at every time $t &gt; 0$: $u_x(0,t) = u_x(L,t) = 0$. An equilibrium profile alone does not say anything about $u(x,t)$. We use the condition in this form, which is the physical meaning of "the rod is insulated" (no heat flux, $-u_x = 0$, through the ends at any time).</p></div></div>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-1-badge">Classification and Method</div>
+<p>Linear parabolic equation with Neumann boundary conditions. We differentiate the energy with respect to time, replace $u_t$ using the PDE, and integrate the resulting exact derivative with Barrow's rule.</p>
+<p>Hypothesis: $u$ and $u_t$ are continuous on $[0,L]\times[0,\infty)$ and $u_{xx}$ is continuous there, so that we may differentiate under the integral sign (Leibniz rule, integration over a fixed finite interval).</p>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-2-badge">Derivation</div>
+<p>$$ \frac{de}{dt} = \frac{d}{dt}\int_0^L c\rho\,u(x,t)\,dx = c\rho\int_0^L u_t(x,t)\,dx \qquad(\text{Leibniz rule; } c, \rho \text{ constant}). $$</p>
+<p>Substitute the PDE $u_t = u_{xx}$:</p>
+<p>$$ \frac{de}{dt} = c\rho\int_0^L u_{xx}(x,t)\,dx. $$</p>
+<p>The integrand is the derivative with respect to $x$ of $u_x$, so Barrow's rule gives</p>
+<p>$$ \int_0^L u_{xx}\,dx = \Big[u_x(x,t)\Big]_{x=0}^{x=L} = u_x(L,t) - u_x(0,t) = 0 - 0 = 0. $$</p>
+<div class="result-box"><div class="result-box-title">Conservation of energy</div><p>$$ \frac{de}{dt} = 0 \ \text{ for all } t &gt; 0 \quad\Longrightarrow\quad e(t) = e(0) = c\rho\int_0^L f(x)\,dx. $$</p></div>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-3-badge">Physical Meaning and Checks</div>
+<ul class="bullet-list"><li>$-u_x$ is the heat flux (Fourier's law up to the constant $\kappa$). The integral $\int_0^L u_{xx}\,dx$ is the net flux entering through the two ends, so zero flux at both ends means that no energy enters or leaves.</li><li>With a source, $u_t = u_{xx} + Q$, the same steps give $de/dt = c\rho\int_0^L Q\,dx$, which is the total power of the source (see Problem - Ch7-P1 Equilibrium Temperature Distributions of a Rod, Part 4).</li><li>With Dirichlet ends $u = 0$ the integral $[u_x]_0^L$ does not vanish in general (heat leaves through the ends) and $e(t)$ decreases for positive temperatures, as expected.</li><li>Dimensions: $c\rho\,u\,dx$ has units $[\text{J kg}^{-1}\text{K}^{-1}][\text{kg m}^{-3}][\text{K}][\text{m}] = [\text{J m}^{-2}]$, energy per unit cross-sectional area ✓.</li><li>Consequence used in Exercise 1(4) and Exercise 6: the long-time limit of the insulated rod is the constant $\frac{1}{L}\int_0^L f\,dx$.</li></ul>
+      </div>
+
+    </article>
+
+    <article class="problem-card" id="e3">
+      <div class="problem-header">
+        <div class="problem-title-group">
+          <div class="problem-num-badge">Exercise 3</div>
+          <h2 class="problem-title">Uniqueness for the Dirichlet Heat Problem by the Energy Method</h2>
+      <a class="src-link" data-srclink href="../../../sources/cuatrimestre-1/04-advanced-maths/unit-06-heat-wave-laplace/problemas/probls_ch7_2627.pdf" target="_blank" rel="noopener">Original statement · probls_ch7_2627.pdf</a>
+        </div>
+        <span class="problem-meta-badge">Uniqueness by energy</span>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-1-badge">Statement</div>
+        <div class="problem-statement-box"><p>Show that the 1D heat equation with zero temperature at finite ends:</p><p>$$ \begin{cases} u_t = k\,u_{xx}, &amp; 0 &lt; x &lt; L\\ u(0,t) = u(L,t) = T, &amp; t &gt; 0\\ u(x,0) = f(x), &amp; 0 &lt; x &lt; L,\end{cases} $$</p><p>and $k &gt; 0$ has a unique solution, following these steps:</p><ol class="num-list"><li>Take two solutions $u_1(x,t)$ and $u_2(x,t)$ and show that the problem for the difference $u(x,t) := u_1(x,t) - u_2(x,t)$ has both boundary and initial conditions equal to $0$.</li><li>Define the energy $E(t) = \dfrac12\displaystyle\int_0^L u^2(x,t)\,dx$. Multiply the PDE $u_t = k\,u_{xx}$ by $u(x,t)$ and integrate by parts to show that $\dfrac{d}{dt}E(t) \le 0$.</li><li>Show that $E(0) = 0$, and since $E(t)$ is decreasing for $t &gt; 0$, deduce that $u(x,t) = 0$, so $u_1(x,t) = u_2(x,t)$ and the problem has unique solution.</li></ol><div class="note-box"><div class="note-box-title">Remark on the statement</div><p>The title says "zero temperature" but the boundary value is a constant $T$. The proof below works for any constant $T$ (indeed for any boundary data given as functions of $t$), because the boundary data cancel in the difference $u_1 - u_2$.</p></div></div>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-1-badge">Classification and Method</div>
+<p>Linear homogeneous-in-the-difference parabolic problem. Uniqueness is proved by the energy method: the difference of two solutions solves the same linear problem with zero data, and an energy that is non-negative, non-increasing and zero at $t = 0$ must vanish for all $t$.</p>
+<p>Hypotheses: $u_1, u_2$ are classical solutions, that is $u_i$, $u_{i,x}$ and $u_{i,t}$ are continuous on $[0,L]\times[0,\infty)$ and $u_{i,xx}$ is continuous on $[0,L]\times(0,\infty)$, so that all integrals below exist and may be differentiated under the integral sign.</p>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-2-badge">Step 1: Problem for the Difference</div>
+<p>The PDE is linear, so $u = u_1 - u_2$ satisfies</p>
+<p>$$ u_t = (u_1)_t - (u_2)_t = k(u_1)_{xx} - k(u_2)_{xx} = k\,u_{xx}. $$</p>
+<p>Boundary conditions: $u(0,t) = u_1(0,t) - u_2(0,t) = T - T = 0$ and $u(L,t) = T - T = 0$. Initial condition: $u(x,0) = f(x) - f(x) = 0$. Hence</p>
+<p>$$ u_t = k u_{xx},\qquad u(0,t) = u(L,t) = 0,\qquad u(x,0) = 0. $$</p>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-3-badge">Step 2: The Energy Decreases</div>
+<p>Differentiate under the integral sign, using the chain rule $\dfrac{\partial}{\partial t}\dfrac{u^2}{2} = u\,u_t$:</p>
+<p>$$ E'(t) = \int_0^L u\,u_t\,dx = k\int_0^L u\,u_{xx}\,dx, $$</p>
+<p>where the PDE was multiplied by $u$ as the statement asks. Integrate by parts with $U = u$, $dV = u_{xx}\,dx$, so $dU = u_x\,dx$ and $V = u_x$:</p>
+<p>$$ \int_0^L u\,u_{xx}\,dx = \Big[u\,u_x\Big]_0^L - \int_0^L (u_x)^2\,dx. $$</p>
+<p>By Barrow's rule the boundary term is $u(L,t)u_x(L,t) - u(0,t)u_x(0,t) = 0\cdot u_x(L,t) - 0\cdot u_x(0,t) = 0$ because $u(0,t) = u(L,t) = 0$. Therefore</p>
+<p>$$ \boxed{E'(t) = -k\int_0^L \big(u_x(x,t)\big)^2\,dx \le 0} $$</p>
+<p>since $k &gt; 0$ and the integrand is non-negative.</p>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-4-badge">Step 3: Conclusion</div>
+<p>At $t = 0$: $E(0) = \dfrac12\int_0^L u(x,0)^2\,dx = \dfrac12\int_0^L 0\,dx = 0$. Also $E(t) \ge 0$ for all $t$, because $u^2 \ge 0$. A non-increasing function bounded below by $0$ with $E(0) = 0$ satisfies, for every $t \ge 0$,</p>
+<p>$$ 0 \le E(t) \le E(0) = 0 \quad\Longrightarrow\quad E(t) = 0. $$</p>
+<p>So $\int_0^L u(x,t)^2\,dx = 0$ with a continuous non-negative integrand $u^2$, which forces $u(x,t)^2 = 0$ for every $x\in[0,L]$ (if $u(x_0,t)\neq 0$ at some point, continuity gives $u^2 &gt; \varepsilon$ on an interval around $x_0$ and the integral would be positive). Hence $u \equiv 0$.</p>
+<div class="result-box"><div class="result-box-title">Uniqueness</div><p>$u_1 \equiv u_2$: the Dirichlet problem for the heat equation has at most one classical solution (and the separation-of-variables series of Problem - Ch7-P5 Heat Equation with Zero Temperature at the Ends is that solution). The same proof works for any Dirichlet data $u(0,t) = a(t)$, $u(L,t) = b(t)$.</p></div>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-4-badge">Physical Meaning and Checks</div>
+<ul class="bullet-list"><li>$E(t)$ measures the size of the temperature difference. Heat conduction dissipates differences: $E'(t) = -k\int u_x^2\,dx$ is the (negative) rate at which the gradients smooth the difference out.</li><li>The sign of $k$ matters: with $k &lt; 0$ the identity gives $E' \ge 0$ and the argument fails, consistent with backward heat flow being ill-posed.</li><li>Dimensions: $[E] = [\text{K}^2\text{m}]$ and $[k\int u_x^2 dx] = [\text{m}^2\text{s}^{-1}][\text{K}^2\text{m}^{-2}][\text{m}] = [\text{K}^2\text{m}\,\text{s}^{-1}]$ ✓ matches $[dE/dt]$.</li></ul>
+      </div>
+
+    </article>
+
+    <article class="problem-card" id="e4">
+      <div class="problem-header">
+        <div class="problem-title-group">
+          <div class="problem-num-badge">Exercise 4</div>
+          <h2 class="problem-title">Uniqueness for the Neumann Heat Problem</h2>
+      <a class="src-link" data-srclink href="../../../sources/cuatrimestre-1/04-advanced-maths/unit-06-heat-wave-laplace/problemas/probls_ch7_2627.pdf#page=2" target="_blank" rel="noopener">Original statement · probls_ch7_2627.pdf, p. 2</a>
+        </div>
+        <span class="problem-meta-badge">Neumann uniqueness</span>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-1-badge">Statement</div>
+        <div class="problem-statement-box"><p>Use the ideas from the previous exercise to show that the 1D heat equation with Neumann boundary conditions</p><p>$$ \begin{cases} u_t = k\,u_{xx}, &amp; 0 &lt; x &lt; L\\ u_x(0,t) = u_x(L,t) = 0, &amp; t &gt; 0\\ u(x,0) = f(x), &amp; 0 &lt; x &lt; L,\end{cases} $$</p><p>and $k &gt; 0$ has a unique solution.</p></div>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-1-badge">Classification and Method</div>
+<p>Same energy method as Exercise 3. The only change is which boundary term vanishes in the integration by parts: now it is $u_x$ (not $u$) that is zero at both ends. The hypotheses on regularity are those of Exercise 3.</p>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-2-badge">Difference of Two Solutions</div>
+<p>Let $u_1, u_2$ be two solutions and $u = u_1 - u_2$. By linearity,</p>
+<p>$$ u_t = k u_{xx},\qquad u_x(0,t) = (u_1)_x(0,t) - (u_2)_x(0,t) = 0 - 0 = 0,\qquad u_x(L,t) = 0,\qquad u(x,0) = f - f = 0. $$</p>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-3-badge">Energy Estimate</div>
+<p>With $E(t) = \dfrac12\displaystyle\int_0^L u^2\,dx$, the chain rule gives $E'(t) = \displaystyle\int_0^L u\,u_t\,dx = k\int_0^L u\,u_{xx}\,dx$. Integrate by parts with $U = u$, $dV = u_{xx}\,dx$ ($dU = u_x\,dx$, $V = u_x$) and apply Barrow's rule:</p>
+<p>$$ \int_0^L u\,u_{xx}\,dx = \Big[u\,u_x\Big]_0^L - \int_0^L u_x^2\,dx = u(L,t)\cdot 0 - u(0,t)\cdot 0 - \int_0^L u_x^2\,dx = -\int_0^L u_x^2\,dx. $$</p>
+<p>Thus</p>
+<p>$$ E'(t) = -k\int_0^L u_x(x,t)^2\,dx \le 0,\qquad E(0) = \tfrac12\int_0^L 0\,dx = 0,\qquad E(t)\ge 0. $$</p>
+<p>Hence $0 \le E(t) \le E(0) = 0$, so $E \equiv 0$, and as in Exercise 3 the continuity of $u^2 \ge 0$ forces $u \equiv 0$.</p>
+<div class="result-box"><div class="result-box-title">Uniqueness</div><p>$u_1 \equiv u_2$: the Neumann problem for the heat equation has at most one classical solution.</p></div>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-4-badge">Remarks and Checks</div>
+<ul class="bullet-list"><li>The Neumann problem for the heat equation is unique, while the Neumann problem for the Laplace equation is unique only up to an additive constant (Problem - Ch7-P8 Uniqueness for Laplace and Poisson Problems via the Divergence Theorem). The difference lies in the initial condition: here the constant would have to be zero at $t = 0$, and by energy conservation (Problem - Ch7-P2 Conservation of Thermal Energy in an Insulated Rod) the mean of the difference stays zero.</li><li>Consistency check with the series of Problem - Ch7-P6 Heat Equation with Insulated Ends: the constant term $\frac1L\int f$ is determined by $f$, so there is no free constant.</li></ul>
+      </div>
+
+    </article>
+
+    <article class="problem-card" id="e5">
+      <div class="problem-header">
+        <div class="problem-title-group">
+          <div class="problem-num-badge">Exercise 5</div>
+          <h2 class="problem-title">Heat Equation with Zero Temperature at the Ends</h2>
+      <a class="src-link" data-srclink href="../../../sources/cuatrimestre-1/04-advanced-maths/unit-06-heat-wave-laplace/problemas/probls_ch7_2627.pdf#page=2" target="_blank" rel="noopener">Original statement · probls_ch7_2627.pdf, p. 2</a>
+        </div>
+        <span class="problem-meta-badge">Dirichlet heat series</span>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-1-badge">Statement</div>
+        <div class="problem-statement-box"><p>Solve by separation of variables the 1D heat equation with zero temperature at finite ends:</p><p>$$ \begin{cases} u_t = k\,u_{xx}, &amp; 0 &lt; x &lt; L\\ u(0,t) = u(L,t) = 0, &amp; t &gt; 0\\ u(x,0) = f(x), &amp; 0 &lt; x &lt; L.\end{cases} $$</p><p>Calculate the solution if the initial temperature is $u(x,0) = f(x) = \sin\left(\dfrac{\pi x}{L}\right) + \sin\left(\dfrac{2\pi x}{L}\right) - \sin\left(\dfrac{5\pi x}{L}\right)$, and then if $u(x,0) = f(x) = x(L - x)$.</p></div>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-1-badge">Classification and Method</div>
+<p>Linear homogeneous parabolic problem with homogeneous Dirichlet conditions. Method: look for product solutions $u = X(x)T(t)$, solve the Sturm-Liouville problem for $X$, superpose, and fit the initial data with a Fourier sine series.</p>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-2-badge">Separation of Variables</div>
+<p>Substitute $u = X(x)T(t)$ into $u_t = k u_{xx}$: $X T' = k X'' T$. Dividing by $kXT$ (where non-zero), $\dfrac{T'}{kT} = \dfrac{X''}{X} = -\lambda$, a constant, because the left side depends only on $t$ and the right side only on $x$. Hence</p>
+<p>$$ T' + k\lambda T = 0,\qquad X'' + \lambda X = 0,\qquad X(0) = X(L) = 0. $$</p>
+<p>The boundary conditions $u(0,t) = X(0)T(t) = 0$ and $u(L,t) = X(L)T(t) = 0$ must hold for all $t$ with $T\not\equiv 0$, giving the conditions on $X$.</p>
+<p><strong>Eigenvalue problem.</strong></p>
+<ul class="bullet-list"><li>$\lambda &lt; 0$, $\lambda = -\mu^2$: $X = A\cosh\mu x + B\sinh\mu x$; $X(0) = A = 0$; $X(L) = B\sinh\mu L = 0$ with $\sinh\mu L &gt; 0$ gives $B = 0$. Only the trivial solution.</li><li>$\lambda = 0$: $X = A + Bx$; $X(0) = A = 0$; $X(L) = BL = 0$ gives $B = 0$. Trivial.</li><li>$\lambda = \mu^2 &gt; 0$: $X = A\cos\mu x + B\sin\mu x$; $X(0) = A = 0$; $X(L) = B\sin\mu L = 0$ with $B \ne 0$ requires $\mu L = n\pi$.</li></ul>
+<div class="result-box"><div class="result-box-title">Eigenpairs and time factor</div><p>$$ \lambda_n = \left(\frac{n\pi}{L}\right)^2,\quad X_n(x) = \sin\frac{n\pi x}{L},\quad T_n(t) = e^{-k\lambda_n t} = e^{-k(n\pi/L)^2 t},\qquad n = 1, 2, 3, \dots $$</p></div>
+<p>By linearity and superposition (each product solves the PDE and the boundary conditions, and so does any linear combination),</p>
+<p>$$ u(x,t) = \sum_{n=1}^{\infty} b_n\,\sin\frac{n\pi x}{L}\,e^{-k(n\pi/L)^2 t}. $$</p>
+<p><strong>Fitting the initial data.</strong> At $t = 0$ we need $f(x) = \sum_{n\ge1} b_n\sin(n\pi x/L)$. Multiply by $\sin(m\pi x/L)$ and integrate over $[0,L]$. Orthogonality, $\int_0^L\sin\frac{n\pi x}{L}\sin\frac{m\pi x}{L}\,dx = \frac L2\delta_{nm}$ (from the product-to-sum identity $\sin a\sin b = \frac12[\cos(a-b) - \cos(a+b)]$ and Barrow's rule, each antiderivative vanishing at $0$ and $L$ for $n\neq m$), leaves $\frac L2 b_m = \int_0^L f\sin\frac{m\pi x}{L}\,dx$:</p>
+<p>$$ \boxed{b_n = \frac{2}{L}\int_0^L f(x)\sin\frac{n\pi x}{L}\,dx.} $$</p>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-3-badge">Case 1: $f = \sin\frac{\pi x}{L} + \sin\frac{2\pi x}{L} - \sin\frac{5\pi x}{L}$</div>
+<p>$f$ is already a finite combination of the eigenfunctions. By orthogonality, $b_n = \frac2L\int_0^L f\sin\frac{n\pi x}{L}dx$ picks the coefficient of the matching sine: each term contributes $\frac2L\cdot\frac L2 = 1$ times its coefficient, and every other term contributes $0$. So $b_1 = 1$, $b_2 = 1$, $b_5 = -1$ and all other $b_n = 0$.</p>
+<div class="result-box"><div class="result-box-title">Case 1</div><p>$$ u(x,t) = e^{-k\pi^2t/L^2}\sin\frac{\pi x}{L} + e^{-4k\pi^2t/L^2}\sin\frac{2\pi x}{L} - e^{-25k\pi^2t/L^2}\sin\frac{5\pi x}{L}. $$</p><p>Check: $u(x,0) = f(x)$ ✓; $u(0,t) = u(L,t) = 0$ ✓; for the first term $u_t = -k(\pi/L)^2u$ and $u_{xx} = -(\pi/L)^2u$, so $u_t = ku_{xx}$ ✓ (the same for $n = 2, 5$). Higher modes decay faster ($e^{-kn^2\pi^2t/L^2}$): for large $t$ the temperature approaches the fundamental mode.</p></div>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-4-badge">Case 2: $f = x(L - x)$</div>
+<p>$$ b_n = \frac2L\int_0^L x(L-x)\sin\frac{n\pi x}{L}\,dx. $$</p>
+<p>Substitute $x = L\xi$, $dx = L\,d\xi$, $\xi\in[0,1]$: $b_n = 2L^2\displaystyle\int_0^1\xi(1-\xi)\sin(n\pi\xi)\,d\xi$. Compute the two pieces by integration by parts, writing $a = n\pi$:</p>
+<ul class="bullet-list"><li>$\displaystyle\int_0^1\xi\sin a\xi\,d\xi = \Big[-\frac{\xi\cos a\xi}{a}\Big]_0^1 + \frac1a\int_0^1\cos a\xi\,d\xi = -\frac{\cos n\pi}{n\pi} + \frac{1}{a^2}\Big[\sin a\xi\Big]_0^1 = \frac{(-1)^{n+1}}{n\pi}$.</li><li>$\displaystyle\int_0^1\xi\cos a\xi\,d\xi = \Big[\frac{\xi\sin a\xi}{a}\Big]_0^1 - \frac1a\int_0^1\sin a\xi\,d\xi = 0 + \frac{1}{a^2}\Big[\cos a\xi\Big]_0^1 = \frac{(-1)^n - 1}{(n\pi)^2}$.</li><li>$\displaystyle\int_0^1\xi^2\sin a\xi\,d\xi = \Big[-\frac{\xi^2\cos a\xi}{a}\Big]_0^1 + \frac2a\int_0^1\xi\cos a\xi\,d\xi = -\frac{(-1)^n}{n\pi} + \frac{2\big((-1)^n - 1\big)}{(n\pi)^3}$.</li></ul>
+<p>Subtracting,</p>
+<p>$$ \int_0^1\xi(1-\xi)\sin n\pi\xi\,d\xi = \frac{(-1)^{n+1}}{n\pi} + \frac{(-1)^n}{n\pi} - \frac{2\big((-1)^n - 1\big)}{(n\pi)^3} = \frac{2\big(1 - (-1)^n\big)}{(n\pi)^3}. $$</p>
+<p>Hence $b_n = \dfrac{4L^2\big(1 - (-1)^n\big)}{(n\pi)^3}$: zero for even $n$ and $\dfrac{8L^2}{(n\pi)^3}$ for odd $n$.</p>
+<div class="result-box"><div class="result-box-title">Case 2</div><p>$$ u(x,t) = \frac{8L^2}{\pi^3}\sum_{\substack{n=1\\ n\ \text{odd}}}^{\infty}\frac{1}{n^3}\,\sin\frac{n\pi x}{L}\,e^{-k(n\pi/L)^2t} = \frac{8L^2}{\pi^3}\sum_{m=0}^\infty\frac{\sin\frac{(2m+1)\pi x}{L}}{(2m+1)^3}\,e^{-k(2m+1)^2\pi^2t/L^2}. $$</p></div>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-4-badge">Checks</div>
+<ul class="bullet-list"><li>Initial data at $x = L/2$: $f(L/2) = L^2/4$ and $\frac{8L^2}{\pi^3}\sum_{m\ge0}\frac{(-1)^m}{(2m+1)^3} = \frac{8L^2}{\pi^3}\cdot\frac{\pi^3}{32} = \frac{L^2}{4}$ ✓ (using $\sum_{m\ge0}(-1)^m/(2m+1)^3 = \pi^3/32$). The coefficients decay like $n^{-3}$ because the odd extension of $f$ is continuous with continuous derivative (it has a jump only in $f''$ at the nodes), so the series converges uniformly and quickly.</li><li>Symmetry: $f(x) = f(L - x)$, so only the modes symmetric about $L/2$ (odd $n$) appear ✓.</li><li>Limit $t\to\infty$: $u\to 0$, the Dirichlet equilibrium of Problem - Ch7-P1 Equilibrium Temperature Distributions of a Rod, Part 1.</li><li>Dimensions: $[L^2] = [\text{m}^2]$ is the unit of $f = x(L-x)$ (a temperature scale $\text{K}\,\text{m}^{-2}$ times it, understood), and $k(n\pi/L)^2t$ is dimensionless since $[k] = [\text{m}^2\text{s}^{-1}]$ ✓.</li></ul>
+      </div>
+
+    </article>
+
+    <article class="problem-card" id="e6">
+      <div class="problem-header">
+        <div class="problem-title-group">
+          <div class="problem-num-badge">Exercise 6</div>
+          <h2 class="problem-title">Heat Equation with Insulated Ends</h2>
+      <a class="src-link" data-srclink href="../../../sources/cuatrimestre-1/04-advanced-maths/unit-06-heat-wave-laplace/problemas/probls_ch7_2627.pdf#page=2" target="_blank" rel="noopener">Original statement · probls_ch7_2627.pdf, p. 2</a>
+        </div>
+        <span class="problem-meta-badge">Neumann heat series</span>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-1-badge">Statement</div>
+        <div class="problem-statement-box"><p>Solve by separation of variables the 1D heat equation with homogeneous open boundary conditions:</p><p>$$ \begin{cases} u_t = k\,u_{xx}, &amp; 0 &lt; x &lt; L\\ u_x(0,t) = u_x(L,t) = 0, &amp; t &gt; 0\\ u(x,0) = f(x), &amp; 0 &lt; x &lt; L.\end{cases} $$</p><p>Calculate the solution if the initial temperature is $u(x,0) = f(x) = x(L - x)$.</p></div>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-1-badge">Classification and Method</div>
+<p>Linear parabolic problem with homogeneous Neumann conditions (insulated ends). Separation of variables gives a cosine eigenbasis that includes the constant function ($\lambda = 0$).</p>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-2-badge">Separation of Variables</div>
+<p>With $u = X(x)T(t)$: $T' + k\lambda T = 0$ and $X'' + \lambda X = 0$, $X'(0) = X'(L) = 0$ (the conditions $u_x(0,t) = X'(0)T(t) = 0$ and $u_x(L,t) = X'(L)T(t) = 0$).</p>
+<ul class="bullet-list"><li>$\lambda &lt; 0$, $\lambda = -\mu^2$: $X = A\cosh\mu x + B\sinh\mu x$, $X' = \mu(A\sinh\mu x + B\cosh\mu x)$; $X'(0) = \mu B = 0$ gives $B = 0$; $X'(L) = \mu A\sinh\mu L = 0$ with $\sinh\mu L &gt; 0$ gives $A = 0$. Trivial.</li><li>$\lambda = 0$: $X = A + Bx$, $X' = B$; both conditions give $B = 0$, and $A$ is free. So $X_0 = 1$ <strong>is</strong> an eigenfunction (unlike the Dirichlet case).</li><li>$\lambda = \mu^2 &gt; 0$: $X = A\cos\mu x + B\sin\mu x$, $X' = \mu(-A\sin\mu x + B\cos\mu x)$; $X'(0) = \mu B = 0$ gives $B = 0$; $X'(L) = -\mu A\sin\mu L = 0$ with $A\ne0$ requires $\mu L = n\pi$.</li></ul>
+<div class="result-box"><div class="result-box-title">Eigenpairs</div><p>$$ \lambda_0 = 0,\ X_0 = 1;\qquad \lambda_n = \left(\frac{n\pi}{L}\right)^2,\ X_n = \cos\frac{n\pi x}{L},\ n = 1, 2, 3, \dots;\qquad T_n = e^{-k\lambda_nt}. $$</p></div>
+<p>Superposition: $u(x,t) = A_0 + \displaystyle\sum_{n=1}^\infty A_n\cos\frac{n\pi x}{L}\,e^{-k(n\pi/L)^2t}$. At $t = 0$ this is the cosine series of $f$. Orthogonality on $[0,L]$: $\int_0^L\cos\frac{n\pi x}{L}\cos\frac{m\pi x}{L}dx = \frac L2\delta_{nm}$ for $n,m\ge1$, $\int_0^L\cos\frac{n\pi x}{L}dx = 0$ for $n\ge1$, and $\int_0^L1\,dx = L$. Therefore</p>
+<p>$$ A_0 = \frac1L\int_0^Lf\,dx,\qquad A_n = \frac2L\int_0^Lf(x)\cos\frac{n\pi x}{L}\,dx\quad(n\ge1). $$</p>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-3-badge">Coefficients for $f = x(L - x)$</div>
+<p><strong>Mean value.</strong> $A_0 = \dfrac1L\displaystyle\int_0^L(Lx - x^2)\,dx = \dfrac1L\left[\dfrac{Lx^2}{2} - \dfrac{x^3}{3}\right]_0^L = \dfrac1L\left(\dfrac{L^3}{2} - \dfrac{L^3}{3}\right) = \dfrac{L^2}{6}$.</p>
+<p><strong>Cosine coefficients.</strong> With $x = L\xi$, $A_n = 2L^2\displaystyle\int_0^1\xi(1-\xi)\cos n\pi\xi\,d\xi$. By parts (here $a = n\pi$):</p>
+<ul class="bullet-list"><li>$\displaystyle\int_0^1\xi\cos a\xi\,d\xi = \Big[\frac{\xi\sin a\xi}{a}\Big]_0^1 - \frac1a\int_0^1\sin a\xi\,d\xi = 0 + \frac{1}{a^2}\Big[\cos a\xi\Big]_0^1 = \frac{(-1)^n - 1}{(n\pi)^2}$.</li><li>$\displaystyle\int_0^1\xi^2\cos a\xi\,d\xi = \Big[\frac{\xi^2\sin a\xi}{a}\Big]_0^1 - \frac2a\int_0^1\xi\sin a\xi\,d\xi = -\frac{2}{n\pi}\cdot\frac{(-1)^{n+1}}{n\pi} = \frac{2(-1)^n}{(n\pi)^2}$.</li></ul>
+<p>Hence $\displaystyle\int_0^1\xi(1-\xi)\cos n\pi\xi\,d\xi = \frac{(-1)^n - 1 - 2(-1)^n}{(n\pi)^2} = -\frac{1 + (-1)^n}{(n\pi)^2}$, and</p>
+<p>$$ A_n = -\frac{2L^2\big(1 + (-1)^n\big)}{(n\pi)^2} = \begin{cases}0, &amp; n\ \text{odd},\\[2pt] -\dfrac{4L^2}{(n\pi)^2}, &amp; n\ \text{even}.\end{cases} $$</p>
+<p>Writing $n = 2m$: $A_{2m} = -\dfrac{4L^2}{4m^2\pi^2} = -\dfrac{L^2}{m^2\pi^2}$.</p>
+<div class="result-box"><div class="result-box-title">Solution</div><p>$$ u(x,t) = \frac{L^2}{6} - \frac{L^2}{\pi^2}\sum_{m=1}^{\infty}\frac{1}{m^2}\cos\frac{2m\pi x}{L}\,e^{-4k m^2\pi^2t/L^2}. $$</p></div>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-4-badge">Checks and Physical Meaning</div>
+<ul class="bullet-list"><li>$t = 0$, $x = 0$: $\frac{L^2}{6} - \frac{L^2}{\pi^2}\sum_{m\ge1}\frac1{m^2} = \frac{L^2}{6} - \frac{L^2}{\pi^2}\cdot\frac{\pi^2}{6} = 0 = f(0)$ ✓. At $x = L/2$: $\frac{L^2}{6} - \frac{L^2}{\pi^2}\sum\frac{(-1)^m}{m^2} = \frac{L^2}{6} + \frac{L^2}{\pi^2}\cdot\frac{\pi^2}{12} = \frac{L^2}{4} = f(L/2)$ ✓ (using $\sum(-1)^m/m^2 = -\pi^2/12$).</li><li>Limit $t\to\infty$: $u\to L^2/6$, which is the mean $\frac1L\int_0^Lf\,dx$, as predicted by energy conservation (Problem - Ch7-P2 Conservation of Thermal Energy in an Insulated Rod) and by the equilibrium of Problem - Ch7-P1 Equilibrium Temperature Distributions of a Rod, Part 4. Consistency: $\int_0^Lu\,dx = L^3/6$ for every $t$, since each cosine integrates to zero.</li><li>Only even $n$ appear because $f(x) = f(L - x)$ is symmetric about $L/2$, and $\cos(n\pi x/L)$ with odd $n$ is antisymmetric about $L/2$.</li><li>Boundary conditions: $u_x = \sum\ldots\sin(\cdot)$ vanishes at $x = 0, L$ ✓.</li></ul>
+      </div>
+
+    </article>
+
+    <article class="problem-card" id="e7">
+      <div class="problem-header">
+        <div class="problem-title-group">
+          <div class="problem-num-badge">Exercise 7</div>
+          <h2 class="problem-title">Heat Equation in a Thin Circular Ring</h2>
+      <a class="src-link" data-srclink href="../../../sources/cuatrimestre-1/04-advanced-maths/unit-06-heat-wave-laplace/problemas/probls_ch7_2627.pdf#page=2" target="_blank" rel="noopener">Original statement · probls_ch7_2627.pdf, p. 2</a>
+        </div>
+        <span class="problem-meta-badge">Heat in a ring</span>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-1-badge">Statement</div>
+        <div class="problem-statement-box"><p>Solve by separation of variables the 1D heat equation in a thin circular ring of length $2L$:</p><p>$$ \begin{cases} u_t = k\,u_{xx}, &amp; 0 &lt; x &lt; L\\ u(-L,t) = u(L,t), &amp; t &gt; 0\\ u_x(-L,t) = u_x(L,t), &amp; t &gt; 0\\ u(x,0) = f(x), &amp; 0 &lt; x &lt; L.\end{cases} $$</p><p>Calculate the solution if the initial temperature is $u(x,0) = f(x) = \sin\left(\dfrac{\pi x}{L}\right) - \cos\left(\dfrac{2\pi x}{L}\right)$.</p><div class="warning-box"><div class="warning-box-title">Note on the statement</div><p>The ring has length $2L$ and the boundary conditions are written at $x = \pm L$, so the heat equation and the initial datum live on $-L &lt; x &lt; L$. The printed range $0 &lt; x &lt; L$ is a slip (it would make the two conditions at $x = -L$ meaningless). We solve on $-L &lt; x &lt; L$; for the given $f$ the formula is valid on the whole ring, hence in particular on $0 &lt; x &lt; L$.</p></div></div>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-1-badge">Classification and Method</div>
+<p>Linear parabolic problem with <strong>periodic</strong> boundary conditions: the temperature and its derivative are continuous around the ring (the points $x = -L$ and $x = L$ are the same point). Separation of variables gives a periodic eigenvalue problem whose eigenfunctions are the full trigonometric system.</p>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-2-badge">Separation of Variables</div>
+<p>With $u = X(x)T(t)$: $T' + k\lambda T = 0$, $X'' + \lambda X = 0$, $X(-L) = X(L)$, $X'(-L) = X'(L)$.</p>
+<ul class="bullet-list"><li>$\lambda = 0$: $X = A + Bx$; $X(-L) = X(L)$ gives $A - BL = A + BL$, so $B = 0$; then $X' = 0$ satisfies the derivative condition. $X_0 = 1$ is an eigenfunction.</li><li>$\lambda = -\mu^2 &lt; 0$: $X = Ae^{\mu x} + Be^{-\mu x}$. $X(L) - X(-L) = A(e^{\mu L} - e^{-\mu L}) + B(e^{-\mu L} - e^{\mu L}) = 2(A - B)\sinh\mu L = 0$, so $A = B$. $X'(L) - X'(-L) = \mu A(e^{\mu L} - e^{-\mu L}) - \mu B(e^{-\mu L} - e^{\mu L}) = 2\mu(A + B)\sinh\mu L = 0$, so $A = -B$. Both give $A = B = 0$ since $\sinh\mu L\neq0$. Trivial.</li><li>$\lambda = \mu^2 &gt; 0$: $X = A\cos\mu x + B\sin\mu x$, $X' = \mu(-A\sin\mu x + B\cos\mu x)$. Using parity ($\cos$ even, $\sin$ odd): $X(L) - X(-L) = 2B\sin\mu L = 0$ and $X'(L) - X'(-L) = -2\mu A\sin\mu L = 0$. Non-trivial solutions require $\sin\mu L = 0$, i.e. $\mu = n\pi/L$, and then <strong>both</strong> $A$ and $B$ are free.</li></ul>
+<div class="result-box"><div class="result-box-title">Eigenpairs</div><p>$$ \lambda_0 = 0:\ 1;\qquad \lambda_n = \left(\frac{n\pi}{L}\right)^2:\ \cos\frac{n\pi x}{L},\ \sin\frac{n\pi x}{L}\ (n\ge1),\qquad T_n = e^{-k\lambda_nt}. $$</p><p>Each positive eigenvalue has multiplicity two, in contrast to the Dirichlet and Neumann problems where it is simple.</p></div>
+<p>Superposition and Fourier coefficients on $[-L,L]$ (orthogonality of the trigonometric system there):</p>
+<p>$$ u(x,t) = a_0 + \sum_{n=1}^\infty\Big(a_n\cos\frac{n\pi x}{L} + b_n\sin\frac{n\pi x}{L}\Big)e^{-k(n\pi/L)^2t},\quad a_0 = \frac1{2L}\int_{-L}^Lf,\ a_n = \frac1L\int_{-L}^Lf\cos\frac{n\pi x}{L},\ b_n = \frac1L\int_{-L}^Lf\sin\frac{n\pi x}{L}. $$</p>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-3-badge">The Given Initial Temperature</div>
+<p>$f(x) = \sin\frac{\pi x}{L} - \cos\frac{2\pi x}{L}$ is already a combination of the basis functions: $\sin(\pi x/L)$ is the $n = 1$ sine and $\cos(2\pi x/L)$ the $n = 2$ cosine. By orthogonality of the trigonometric system, $b_1 = 1$, $a_2 = -1$ and every other coefficient (including $a_0$) is zero. For instance $a_0 = \frac1{2L}\int_{-L}^L\big(\sin\frac{\pi x}L - \cos\frac{2\pi x}L\big)dx = \frac1{2L}\big[-\frac L\pi\cos\frac{\pi x}{L} - \frac{L}{2\pi}\sin\frac{2\pi x}{L}\big]_{-L}^{L} = 0$ (Barrow: $\cos\pi = \cos(-\pi)$, $\sin 2\pi = \sin(-2\pi) = 0$).</p>
+<div class="result-box"><div class="result-box-title">Solution</div><p>$$ u(x,t) = e^{-k\pi^2t/L^2}\sin\frac{\pi x}{L} - e^{-4k\pi^2t/L^2}\cos\frac{2\pi x}{L}. $$</p></div>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-4-badge">Checks</div>
+<ul class="bullet-list"><li>Initial data: $u(x,0) = f(x)$ ✓. Periodicity: $\sin$ and $\cos$ of $n\pi x/L$ take equal values and equal derivatives at $x = \pm L$ ✓ (for $n = 1$: $\sin(\pm\pi) = 0$ and $\frac{d}{dx}\sin\frac{\pi x}{L} = \frac\pi L\cos\frac{\pi x}{L}$ equals $-\frac\pi L$ at both ends).</li><li>PDE: for the first term $u_t = -k\frac{\pi^2}{L^2}u$ and $u_{xx} = -\frac{\pi^2}{L^2}u$, so $u_t = ku_{xx}$ ✓; for the second, $u_t = -k\frac{4\pi^2}{L^2}(\cdot)$ and $u_{xx} = -\frac{4\pi^2}{L^2}(\cdot)$ ✓.</li><li>Limit $t\to\infty$: $u\to a_0 = 0$, the mean temperature of the initial datum around the ring. A ring has no boundary, so there is no heat exchange and the mean temperature $a_0$ is conserved: $\frac{d}{dt}\int_{-L}^Lu\,dx = k[u_x]_{-L}^{L} = 0$ by the second periodic condition.</li></ul>
+      </div>
+
+    </article>
+
+    <article class="problem-card" id="e8">
+      <div class="problem-header">
+        <div class="problem-title-group">
+          <div class="problem-num-badge">Exercise 8</div>
+          <h2 class="problem-title">Uniqueness for Laplace and Poisson Problems via the Divergence Theorem</h2>
+      <a class="src-link" data-srclink href="../../../sources/cuatrimestre-1/04-advanced-maths/unit-06-heat-wave-laplace/problemas/probls_ch7_2627.pdf#page=3" target="_blank" rel="noopener">Original statement · probls_ch7_2627.pdf, p. 3</a>
+        </div>
+        <span class="problem-meta-badge">Uniqueness via divergence</span>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-1-badge">Statement</div>
+        <div class="problem-statement-box"><p>Let $\Omega\subset\mathbb{R}^d$, $d\ge1$ be a regular bounded domain.</p><p>(i) Use the divergence theorem to rewrite $\displaystyle\int_\Omega u\,\Delta u$, where $u\in C^2(\Omega)$. Hint: from Calculus II, $\operatorname{div}(u\nabla u) = u\,\Delta u + \nabla u\cdot\nabla u$.</p><p>(ii) Using part (i), show that $u = 0$ is the unique solution of the homogeneous Dirichlet problem $\begin{cases}\Delta u = 0 &amp; \text{in }\Omega\\ u = 0 &amp; \text{in }\partial\Omega.\end{cases}$</p><p>(iii) Using linearity, show that there is uniqueness of solutions for the inhomogeneous Dirichlet problem $\begin{cases}\Delta u = f &amp; \text{in }\Omega\\ u = g &amp; \text{in }\partial\Omega.\end{cases}$</p><p>(iv) Adapt the previous parts to prove uniqueness, if possible, for the inhomogeneous Neumann problem $\begin{cases}\Delta u = f &amp; \text{in }\Omega\\ \nabla u\cdot\mathbf n = g &amp; \text{in }\partial\Omega.\end{cases}$</p><p>(v) Same question for the case of mixed or Robin boundary condition $\nabla u\cdot\mathbf n + hu = 0$ on $\partial\Omega$. Prove that uniqueness holds if $h &gt; 0$, which corresponds to Newton's law of cooling.</p></div>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-1-badge">Hypotheses</div>
+<p>$\Omega$ is bounded and has a piecewise $C^1$ boundary with outward unit normal $\mathbf n$ (so the divergence theorem applies), <strong>connected</strong> (a connected domain is needed for the statement "$\nabla w = 0\Rightarrow w$ constant"), and the solutions are classical: $u\in C^2(\Omega)\cap C^1(\overline\Omega)$.</p>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-2-badge">(i) Green&#x27;s First Identity</div>
+<p>Apply the divergence theorem $\int_\Omega\operatorname{div}\mathbf F\,dV = \int_{\partial\Omega}\mathbf F\cdot\mathbf n\,dS$ to $\mathbf F = u\nabla u$. By the product rule given in the hint, $\operatorname{div}(u\nabla u) = u\,\Delta u + |\nabla u|^2$. Therefore</p>
+<p>$$ \int_\Omega u\,\Delta u\,dV + \int_\Omega|\nabla u|^2\,dV = \int_{\partial\Omega}u\,\nabla u\cdot\mathbf n\,dS, $$</p>
+<div class="result-box"><div class="result-box-title">(i)</div><p>$$ \int_\Omega u\,\Delta u\,dV = \int_{\partial\Omega}u\,\frac{\partial u}{\partial n}\,dS - \int_\Omega|\nabla u|^2\,dV. $$</p><p>For $d = 1$, $\Omega = (a,b)$, this is the integration by parts $\int_a^bu\,u''\,dx = [u\,u']_a^b - \int_a^b(u')^2dx$ used in Exercises 3 and 4.</p></div>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-3-badge">(ii) Homogeneous Dirichlet Problem</div>
+<p>If $\Delta u = 0$ in $\Omega$ and $u = 0$ on $\partial\Omega$, the left side of (i) is $0$ and the boundary integral is $\int_{\partial\Omega}0\cdot\partial_nu\,dS = 0$. Hence $\int_\Omega|\nabla u|^2\,dV = 0$. The integrand is continuous and non-negative, so $|\nabla u|^2\equiv0$, that is, $\nabla u\equiv0$ in $\Omega$. A function with zero gradient on a connected open set is constant; $u$ is continuous up to the boundary where it vanishes, so the constant is $0$.</p>
+<div class="result-box"><div class="result-box-title">(ii)</div><p>$u\equiv0$ is the only solution of the homogeneous Dirichlet problem.</p></div>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-4-badge">(iii) Inhomogeneous Dirichlet Problem</div>
+<p>Let $u_1, u_2$ solve $\Delta u = f$ in $\Omega$, $u = g$ on $\partial\Omega$. The difference $w = u_1 - u_2$ satisfies, by linearity of $\Delta$, $\Delta w = f - f = 0$ in $\Omega$ and $w = g - g = 0$ on $\partial\Omega$. By (ii), $w\equiv0$.</p>
+<div class="result-box"><div class="result-box-title">(iii)</div><p>$u_1\equiv u_2$: the Dirichlet problem for Poisson's equation has at most one solution.</p></div>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-4-badge">(iv) Neumann Problem: Uniqueness Up to a Constant, plus a Compatibility Condition</div>
+<p>Let $u_1, u_2$ solve $\Delta u = f$, $\partial_nu = g$. The difference $w = u_1 - u_2$ solves $\Delta w = 0$ in $\Omega$, $\partial_nw = 0$ on $\partial\Omega$. Now (i) gives $\int_\Omega|\nabla w|^2dV = \int_{\partial\Omega}w\,\partial_nw\,dS - \int_\Omega w\Delta w\,dV = 0 - 0 = 0$, so $\nabla w\equiv0$ and $w\equiv C$ is constant. The constant is <strong>not</strong> forced to be zero: any constant has zero gradient and zero Laplacian.</p>
+<div class="result-box"><div class="result-box-title">(iv)</div><p>Uniqueness holds <strong>only up to an additive constant</strong>: if $u$ is a solution, so is $u + C$ for every $C\in\mathbb{R}$. Uniqueness is recovered by prescribing one more piece of information, for instance $u(\mathbf x_0) = 0$ at a point or $\int_\Omega u\,dV = 0$. Moreover, a solution can exist only if the data satisfy the <strong>compatibility condition</strong> $\int_\Omega f\,dV = \int_{\partial\Omega}g\,dS$ (divergence theorem with $\mathbf F = \nabla u$: $\int_\Omega\Delta u\,dV = \int_{\partial\Omega}\partial_nu\,dS$).</p></div>
+<p>This is why the Neumann problem for the heat equation (Exercise 4) is unique, while the steady-state Neumann problem is not: see Exercises 9 and 10.</p>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-4-badge">(v) Robin Condition</div>
+<p>Let $u_1, u_2$ solve $\Delta u = f$ with $\partial_nu + hu = g$ (the statement writes $g = 0$; the same works for any $g$). The difference $w$ satisfies $\Delta w = 0$ in $\Omega$ and $\partial_nw + hw = 0$, i.e. $\partial_nw = -hw$, on $\partial\Omega$. By (i),</p>
+<p>$$ 0 = \int_\Omega w\,\Delta w\,dV = \int_{\partial\Omega}w\,\partial_nw\,dS - \int_\Omega|\nabla w|^2dV = -h\int_{\partial\Omega}w^2\,dS - \int_\Omega|\nabla w|^2dV, $$</p>
+<p>so that</p>
+<p>$$ \int_\Omega|\nabla w|^2\,dV + h\int_{\partial\Omega}w^2\,dS = 0. $$</p>
+<p>If $h &gt; 0$ both terms are non-negative, hence both vanish: $\nabla w\equiv0$ gives $w\equiv C$, and $h\int_{\partial\Omega}C^2\,dS = hC^2|\partial\Omega| = 0$ gives $C = 0$.</p>
+<div class="result-box"><div class="result-box-title">(v)</div><p>For $h &gt; 0$ the Robin problem has a unique solution: $w\equiv0$. Physically $\partial_nu = -hu$ says that the outward heat flux is proportional to the temperature excess over the environment (Newton's law of cooling), which removes the free constant of the Neumann problem.</p></div>
+<div class="warning-box"><div class="warning-box-title">The sign of $h$ matters</div><p>For $h &lt; 0$ uniqueness can fail. Take $d = 1$, $\Omega = (0,L)$, $h = -2/L$ and $w(x) = 1 - 2x/L$. Then $w'' = 0$; at $x = L$ (outward normal $+$) $w' + hw = -\frac2L - \frac2L(1 - 2) = -\frac2L + \frac2L = 0$; at $x = 0$ (outward normal $-$) $-w' + hw = \frac2L - \frac2L = 0$. So $w\not\equiv0$ solves the homogeneous problem: the identity above only shows $\int|\nabla w|^2 = |h|\int_{\partial\Omega}w^2$, which has non-trivial solutions. For $h = 0$ it reduces to the Neumann case (iv).</p></div>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-4-badge">Checks</div>
+<ul class="bullet-list"><li>The three cases are summarised by $\int_\Omega|\nabla w|^2dV = \int_{\partial\Omega}w\,\partial_nw\,dS$ with $w\Delta w = 0$: the boundary term vanishes (Dirichlet, Neumann) or has a sign (Robin, $h&gt;0$).</li><li>One-dimensional check of (v) with $h &gt; 0$: $w'' = 0$ gives $w = A + Bx$; $\partial_nw + hw = 0$ at both ends gives $-B + hA = 0$ and $B + h(A + BL) = 0$; adding, $2hA + hBL = 0$, with $B = hA$: $hA(2 + hL) = 0$. For $h &gt; 0$ the bracket is positive, so $A = B = 0$ ✓.</li></ul>
+      </div>
+
+    </article>
+
+    <article class="problem-card" id="e9">
+      <div class="problem-header">
+        <div class="problem-title-group">
+          <div class="problem-num-badge">Exercise 9</div>
+          <h2 class="problem-title">Laplace Equation on a Rectangle with Dirichlet Data</h2>
+      <a class="src-link" data-srclink href="../../../sources/cuatrimestre-1/04-advanced-maths/unit-06-heat-wave-laplace/problemas/probls_ch7_2627.pdf#page=3" target="_blank" rel="noopener">Original statement · probls_ch7_2627.pdf, p. 3</a>
+        </div>
+        <span class="problem-meta-badge">Laplace, Dirichlet rectangle</span>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-1-badge">Statement</div>
+        <div class="problem-statement-box"><p>Consider Laplace's equation on the rectangle $\{0 &lt; x &lt; L,\ 0 &lt; y &lt; H\}$ with boundary conditions</p><p>$$ u(x,0) = u(x,H) = u(L,y) = 0,\qquad u(0,y) = g(y). $$</p><p>(i) Obtain a so-called compatibility condition so that the problem may have a solution. (ii) Solve the problem by separation of variables. Prove that the method provides a solution only under the compatibility condition derived in part (i). (iii) The solution obtained in (ii) depends on an arbitrary constant. Fix it by considering the relation of the problem with that of heat conduction on a rectangle with initial condition $u(x,y,0) = g(x,y)$.</p><div class="warning-box"><div class="warning-box-title">Reading of the statement</div><p>Parts (i) to (iii) are the template of the Neumann problem (Exercise 10), but the boundary conditions printed here are all of <strong>Dirichlet</strong> type ($u$ itself is prescribed on the four sides). For Dirichlet data there is <strong>no</strong> solvability condition and <strong>no</strong> arbitrary constant, as the work below shows; the answers to (i) and (iii) are therefore "none" and "unique". The only compatibility that remains is continuity at the corners, $g(0) = g(H) = 0$, which is needed for a solution continuous up to the boundary. We keep the order (i), (ii), (iii) of the sheet.</p></div></div>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-1-badge">(i) Compatibility</div>
+<p>For a Neumann problem the divergence theorem forces $\int_{\partial\Omega}\partial_nu\,dS = \int_\Omega\Delta u\,dV = 0$. Here the boundary data are values of $u$, not fluxes, so the divergence theorem imposes nothing on $g$. By Problem - Ch7-P8 Uniqueness for Laplace and Poisson Problems via the Divergence Theorem (ii) and (iii) the Dirichlet problem has at most one solution. The only requirement is continuity at the corners $(0,0)$ and $(0,H)$, where the side $x = 0$ meets sides on which $u = 0$: $g(0) = g(H) = 0$.</p>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-2-badge">(ii) Separation of Variables</div>
+<p>Let $u = X(x)Y(y)$: $X''Y + XY'' = 0$, so $\dfrac{Y''}{Y} = -\dfrac{X''}{X} = -\lambda$, giving</p>
+<p>$$ Y'' + \lambda Y = 0,\ Y(0) = Y(H) = 0;\qquad X'' - \lambda X = 0,\ X(L) = 0. $$</p>
+<p>The conditions on $Y$ come from the homogeneous sides $y = 0, H$; the homogeneous side $x = L$ gives the condition on $X$. The side $x = 0$ carries the data and is used last.</p>
+<p><strong>Eigenvalue problem for $Y$</strong> (it has two homogeneous conditions, so it is the Sturm-Liouville problem): as in Exercise 5, $\lambda\le0$ gives only $Y = 0$ and $\lambda&gt;0$ gives</p>
+<p>$$ \lambda_n = \left(\frac{n\pi}{H}\right)^2,\qquad Y_n(y) = \sin\frac{n\pi y}{H},\quad n = 1, 2, \dots $$</p>
+<p><strong>Equation for $X$:</strong> $X'' = \lambda_nX$ with $X(L) = 0$. The general solution is $A\cosh\mu_nx + B\sinh\mu_nx$ with $\mu_n = n\pi/H$; imposing $X(L) = 0$ it is a multiple of $\sinh\big(\mu_n(L - x)\big)$ (check: $\frac{d^2}{dx^2}\sinh\mu(L - x) = \mu^2\sinh\mu(L-x)$ and it vanishes at $x = L$). Hence</p>
+<p>$$ u(x,y) = \sum_{n=1}^\infty a_n\,\sinh\frac{n\pi(L - x)}{H}\,\sin\frac{n\pi y}{H}. $$</p>
+<p>At $x = 0$: $g(y) = \sum_n a_n\sinh\frac{n\pi L}{H}\sin\frac{n\pi y}{H}$, a Fourier sine series on $[0,H]$, so by orthogonality $a_n\sinh\frac{n\pi L}{H} = \frac2H\int_0^Hg(y)\sin\frac{n\pi y}{H}\,dy$.</p>
+<div class="result-box"><div class="result-box-title">Solution</div><p>$$ u(x,y) = \sum_{n=1}^{\infty}\frac{b_n}{\sinh(n\pi L/H)}\,\sinh\frac{n\pi(L-x)}{H}\,\sin\frac{n\pi y}{H},\qquad b_n = \frac2H\int_0^Hg(y)\sin\frac{n\pi y}{H}\,dy. $$</p><p>The method gives a solution for every admissible $g$ with no condition: the solvability condition of the sheet is empty for Dirichlet data. Each term is harmonic and satisfies the three homogeneous conditions, and $\sinh\frac{n\pi(L-x)}{H}/\sinh\frac{n\pi L}{H}\le e^{-n\pi x/H}$ decays with $n$ for $x&gt;0$, so the series is smooth in the interior.</p></div>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-3-badge">(iii) The Arbitrary Constant</div>
+<p>Searching for the term with $\lambda = 0$: $Y'' = 0$, $Y(0) = Y(H) = 0$ gives $Y\equiv0$, so there is no constant term $a_0$ in the Dirichlet problem (in the Neumann problem the zero eigenvalue survives and creates the free constant). Physically, $u$ is the steady state of $u_t = \Delta u$ with fixed boundary temperatures: the heat that enters or leaves through the boundary fixes the final temperature, and there is only one steady state, whatever the initial temperature $u(x,y,0)$. This agrees with the uniqueness theorem of Exercise 8.</p>
+<div class="result-box"><div class="result-box-title">(iii)</div><p>Nothing to fix: the solution above is <strong>the</strong> solution, with no free constant.</p></div>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-4-badge">Checks</div>
+<ul class="bullet-list"><li>Boundary: $u(x,0) = u(x,H) = 0$ since $\sin(0) = \sin(n\pi) = 0$; $u(L,y) = 0$ since $\sinh0 = 0$; $u(0,y) = \sum b_n\sin\frac{n\pi y}H = g$ ✓.</li><li>Harmonic: $\partial_{xx}\sinh\mu(L-x)\sin\mu y = \mu^2(\cdot)$ and $\partial_{yy} = -\mu^2(\cdot)$ ✓.</li><li>Test with $g = \sin(\pi y/H)$: $b_1 = 1$, $u = \dfrac{\sinh\frac{\pi(L-x)}{H}}{\sinh\frac{\pi L}{H}}\sin\frac{\pi y}{H}$. Maximum principle: $|u|\le\max|g|$ ✓.</li></ul>
+      </div>
+
+    </article>
+
+    <article class="problem-card" id="e10">
+      <div class="problem-header">
+        <div class="problem-title-group">
+          <div class="problem-num-badge">Exercise 10</div>
+          <h2 class="problem-title">Laplace Equation on a Rectangle with Neumann Data</h2>
+      <a class="src-link" data-srclink href="../../../sources/cuatrimestre-1/04-advanced-maths/unit-06-heat-wave-laplace/problemas/probls_ch7_2627.pdf#page=3" target="_blank" rel="noopener">Original statement · probls_ch7_2627.pdf, p. 3</a>
+        </div>
+        <span class="problem-meta-badge">Laplace, Neumann rectangle</span>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-1-badge">Statement</div>
+        <div class="problem-statement-box"><p>Consider Laplace's equation on the rectangle $\{0 &lt; x &lt; L,\ 0 &lt; y &lt; H\}$ with boundary conditions</p><p>$$ \partial_xu(0,y) = \partial_yu(x,0) = \partial_xu(L,y) = 0,\qquad \partial_yu(x,H) = f(x). $$</p><p>(i) Obtain a so-called compatibility condition so that the problem may have a solution. (ii) Solve the problem by separation of variables. Prove that the method provides a solution only under the compatibility condition derived in part (i). (iii) The solution obtained in (ii) depends on an arbitrary constant. Fix it by considering the relation of the problem with that of heat conduction on a rectangle with initial condition $u(x,y,0) = g(x,y)$.</p></div>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-1-badge">(i) Compatibility Condition</div>
+<p>Integrate $\Delta u = 0$ over the rectangle $\Omega$ and use the divergence theorem with $\mathbf F = \nabla u$:</p>
+<p>$$ 0 = \int_\Omega\Delta u\,dA = \oint_{\partial\Omega}\nabla u\cdot\mathbf n\,ds. $$</p>
+<p>On the left side $x = 0$ the outward normal is $-\mathbf e_x$ and $\nabla u\cdot\mathbf n = -u_x = 0$; on $x = L$ it is $u_x = 0$; on the bottom $y = 0$ it is $-u_y = 0$; only the top $y = H$ contributes, with $\mathbf n = +\mathbf e_y$ and $\nabla u\cdot\mathbf n = u_y = f(x)$.</p>
+<div class="result-box"><div class="result-box-title">(i)</div><p>$$ \int_0^Lf(x)\,dx = 0. $$</p><p>Physically, in steady state the net heat flux through the boundary must vanish (a body cannot be in equilibrium while being heated on average).</p></div>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-2-badge">(ii) Separation of Variables</div>
+<p>With $u = X(x)Y(y)$: $\dfrac{X''}{X} = -\dfrac{Y''}{Y} = -\lambda$, so</p>
+<p>$$ X'' + \lambda X = 0,\ X'(0) = X'(L) = 0;\qquad Y'' - \lambda Y = 0,\ Y'(0) = 0. $$</p>
+<p>The three homogeneous conditions give $X'(0) = X'(L) = 0$ (the $x$-sides) and $Y'(0) = 0$ (the bottom); the top carries the data.</p>
+<p>As in Exercise 6, the eigenpairs of the $X$-problem are $\lambda_0 = 0$ with $X_0 = 1$ and $\lambda_n = (n\pi/L)^2$ with $X_n = \cos\frac{n\pi x}{L}$, $n\ge1$.</p>
+<ul class="bullet-list"><li>$n = 0$: $Y'' = 0$, $Y = A + By$, $Y'(0) = B = 0$, so $Y_0 = 1$.</li><li>$n\ge1$: $Y'' = \mu_n^2Y$, $\mu_n = n\pi/L$, $Y = A\cosh\mu_ny + B\sinh\mu_ny$, $Y'(0) = \mu_nB = 0$, so $Y_n = \cosh\frac{n\pi y}{L}$.</li></ul>
+<p>$$ u(x,y) = A_0 + \sum_{n=1}^\infty A_n\cos\frac{n\pi x}{L}\cosh\frac{n\pi y}{L}. $$</p>
+<p>Impose $u_y(x,H) = f(x)$. Differentiating term by term, the constant $A_0$ disappears:</p>
+<p>$$ f(x) = \sum_{n=1}^\infty A_n\frac{n\pi}{L}\sinh\frac{n\pi H}{L}\cos\frac{n\pi x}{L}. $$</p>
+<p>The right side is a cosine series <strong>without constant term</strong>. The cosine series of $f$ on $[0,L]$ is $f = \frac{c_0}{2}+\sum c_n\cos\frac{n\pi x}L$ with $c_0 = \frac2L\int_0^Lf\,dx$; matching requires $c_0 = 0$, that is, $\int_0^Lf\,dx = 0$: the method works if and only if the compatibility condition of (i) holds. Under it,</p>
+<p>$$ A_n\frac{n\pi}{L}\sinh\frac{n\pi H}{L} = \frac2L\int_0^Lf(x)\cos\frac{n\pi x}{L}\,dx. $$</p>
+<div class="result-box"><div class="result-box-title">Solution (under $\int_0^Lf = 0$)</div><p>$$ u(x,y) = A_0 + \sum_{n=1}^{\infty}\frac{2}{n\pi\,\sinh(n\pi H/L)}\left[\int_0^Lf(s)\cos\frac{n\pi s}{L}\,ds\right]\cos\frac{n\pi x}{L}\,\cosh\frac{n\pi y}{L},\qquad A_0\ \text{arbitrary}. $$</p></div>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-3-badge">(iii) Fixing the Constant</div>
+<p>Laplace's equation is the steady state of the heat equation $u_t = \Delta u$ in the rectangle with the same boundary conditions: insulated sides and bottom and a prescribed flux $f$ through the top. Integrate the heat equation over the rectangle:</p>
+<p>$$ \frac{d}{dt}\int_\Omega u\,dA = \int_\Omega\Delta u\,dA = \oint\partial_nu\,ds = \int_0^Lf\,dx = 0 $$</p>
+<p>by the compatibility condition: the total heat is conserved, so for every $t$, $\int_\Omega u\,dA = \int_\Omega g\,dA$. As $t\to\infty$ the temperature tends to the steady state (the Laplace solution), which must therefore have the same total heat $\int_\Omega u\,dA = \int_\Omega g\,dA$. In the series, every term with $n\ge1$ integrates to zero over $x\in[0,L]$ ($\int_0^L\cos\frac{n\pi x}L\,dx = 0$), so only $A_0$ contributes: $A_0LH = \int_\Omega g\,dA$.</p>
+<div class="result-box"><div class="result-box-title">(iii)</div><p>$$ A_0 = \frac{1}{LH}\int_0^H\!\!\int_0^Lg(x,y)\,dx\,dy, $$</p><p>the mean of the initial temperature. Without that extra information, $u$ is only determined up to an additive constant, as predicted by Exercise 8 (iv).</p></div>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-4-badge">Checks</div>
+<ul class="bullet-list"><li>Boundary: $u_x = -\sum A_n\frac{n\pi}L\sin\frac{n\pi x}L\cosh(\cdot)$ vanishes at $x = 0, L$ ✓; $u_y = \sum A_n\frac{n\pi}L\cos\frac{n\pi x}L\sinh\frac{n\pi y}L$ vanishes at $y = 0$ ✓.</li><li>Example $f(x) = \cos\frac{\pi x}{L}$ ($\int f = 0$ ✓): $A_1 = \dfrac{1}{\frac\pi L\sinh\frac{\pi H}{L}}$ and $u = A_0 + \dfrac{L}{\pi\sinh(\pi H/L)}\cos\frac{\pi x}L\cosh\frac{\pi y}L$.</li><li>Counter-example: $f\equiv1$ (so $\int f = L\neq0$): any solution would need $\Delta u = 0$ with net flux $L\ne0$ entering, impossible by (i); the series fails because the constant term of $f$ cannot be matched.</li></ul>
+      </div>
+
+    </article>
+
+    <article class="problem-card" id="e11">
+      <div class="problem-header">
+        <div class="problem-title-group">
+          <div class="problem-num-badge">Exercise 11</div>
+          <h2 class="problem-title">Laplace Equation on the Unit Square</h2>
+      <a class="src-link" data-srclink href="../../../sources/cuatrimestre-1/04-advanced-maths/unit-06-heat-wave-laplace/problemas/probls_ch7_2627.pdf#page=4" target="_blank" rel="noopener">Original statement · probls_ch7_2627.pdf, p. 4</a>
+        </div>
+        <span class="problem-meta-badge">Laplace on a square</span>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-1-badge">Statement</div>
+        <div class="problem-statement-box"><p>Solve the PDE</p><p>$$ \begin{cases}u_{xx} + u_{yy} = 0, &amp; 0 &lt; x, y &lt; 1\\ u(x,0) = 0, &amp; 0 &lt; x &lt; 1\\ u(0,y) = 0, &amp; 0 &lt; y &lt; 1\\ u(x,1) = f(x), &amp; 0 &lt; x &lt; 1\\ u(1,y) = g(y), &amp; 0 &lt; y &lt; 1.\end{cases} $$</p><p>Find the solution when $f(x) = \sin(\pi x)$ and $g(y) = \sin(\pi y)\cos(\pi y)$. Hint: show first that you can write $u = v + w$, where $v$ and $w$ solve the same PDE but with only one non-zero boundary term.</p></div>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-1-badge">Superposition</div>
+<p>Laplace's equation and the boundary conditions are linear. Let $v$ and $w$ solve $\Delta v = \Delta w = 0$ with</p>
+<p>$$ v(x,0) = v(0,y) = v(1,y) = 0,\ v(x,1) = f(x);\qquad w(x,0) = w(0,y) = w(x,1) = 0,\ w(1,y) = g(y). $$</p>
+<p>Then $u = v + w$ satisfies $\Delta u = 0$ and on each side the boundary values add up: bottom $0 + 0$, left $0 + 0$, top $f + 0$, right $0 + g$. The corner values are compatible: $f(0) = 0$, $f(1) = \sin\pi = 0$, $g(0) = g(1) = 0$.</p>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-2-badge">Problem for $v$ (data on the top)</div>
+<p>$u = X(x)Y(y)$ with $X'' + \lambda X = 0$, $X(0) = X(1) = 0$ gives $\lambda_n = n^2\pi^2$, $X_n = \sin n\pi x$; then $Y'' = n^2\pi^2Y$ with $Y(0) = 0$ gives $Y_n = \sinh n\pi y$:</p>
+<p>$$ v = \sum_{n\ge1}a_n\sin n\pi x\,\sinh n\pi y,\qquad v(x,1) = f \Rightarrow a_n\sinh n\pi = 2\int_0^1f(x)\sin n\pi x\,dx. $$</p>
+<p>For $f = \sin\pi x$, orthogonality gives $a_1\sinh\pi = 1$ and $a_n = 0$ for $n\ge2$:</p>
+<p>$$ v(x,y) = \frac{\sin\pi x\,\sinh\pi y}{\sinh\pi}. $$</p>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-3-badge">Problem for $w$ (data on the right)</div>
+<p>Interchanging the roles of $x$ and $y$: $Y'' + \lambda Y = 0$, $Y(0) = Y(1) = 0$ gives $Y_n = \sin n\pi y$, $X_n = \sinh n\pi x$ (with $X(0) = 0$):</p>
+<p>$$ w = \sum_{n\ge1}b_n\sinh n\pi x\,\sin n\pi y,\qquad b_n\sinh n\pi = 2\int_0^1g(y)\sin n\pi y\,dy. $$</p>
+<p>Here $g(y) = \sin\pi y\cos\pi y = \tfrac12\sin2\pi y$ (double-angle formula), so $b_2\sinh2\pi = \frac12$ and the rest vanish:</p>
+<p>$$ w(x,y) = \frac{\sinh2\pi x\,\sin2\pi y}{2\sinh2\pi}. $$</p>
+<div class="result-box"><div class="result-box-title">Solution</div><p>$$ u(x,y) = \frac{\sin\pi x\,\sinh\pi y}{\sinh\pi} + \frac{\sinh2\pi x\,\sin2\pi y}{2\sinh2\pi}. $$</p></div>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-4-badge">Checks</div>
+<ul class="bullet-list"><li>$\Delta$: $\partial_{xx}(\sin\pi x\sinh\pi y) = -\pi^2(\cdot)$ and $\partial_{yy} = +\pi^2(\cdot)$, sum $0$; similarly $-4\pi^2 + 4\pi^2$ for the second term ✓.</li><li>$u(x,0) = 0$ (both terms contain $\sinh0$ or $\sin0$) ✓; $u(0,y) = 0$ ($\sin0$ and $\sinh0$) ✓.</li><li>$u(x,1) = \sin\pi x + \frac{\sinh 2\pi x\sin2\pi}{2\sinh2\pi} = \sin\pi x$ ✓ since $\sin2\pi = 0$; $u(1,y) = \frac{\sin\pi\sinh\pi y}{\sinh\pi} + \frac12\sin2\pi y = \frac12\sin 2\pi y = g(y)$ ✓.</li><li>Maximum principle: $|u|\le\max(\max|f|,\max|g|) = 1$ ✓ (e.g. at $(1/2,1)$: $u = 1$).</li></ul>
+      </div>
+
+    </article>
+
+    <article class="problem-card" id="e12">
+      <div class="problem-header">
+        <div class="problem-title-group">
+          <div class="problem-num-badge">Exercise 12</div>
+          <h2 class="problem-title">Laplace Equation in a Half Disc</h2>
+      <a class="src-link" data-srclink href="../../../sources/cuatrimestre-1/04-advanced-maths/unit-06-heat-wave-laplace/problemas/probls_ch7_2627.pdf#page=4" target="_blank" rel="noopener">Original statement · probls_ch7_2627.pdf, p. 4</a>
+        </div>
+        <span class="problem-meta-badge">Laplace in a half disc</span>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-1-badge">Statement</div>
+        <div class="problem-statement-box"><p>We consider Laplace's equation in a half disc, in polar coordinates $(r,\theta)$:</p><p>$$ \begin{cases}\Delta u = u_{rr} + \dfrac1ru_r + \dfrac1{r^2}u_{\theta\theta} = 0, &amp; 0 &lt; r &lt; 1,\ 0 &lt; \theta &lt; \pi,\\ u(r,0) = u(r,\pi) = 0,\\ u(1,\theta) = f(\theta).\end{cases} $$</p><p>(i) Solve the problem by separation of variables, assuming that $u(r,\theta)$ is bounded as $r\to0$. Hint: for the radial part look for solutions of the form $R(r) = r^\alpha$. (ii) Calculate the solution if $f(\theta) = \sin\theta + 2\sin2\theta$.</p></div>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-1-badge">(i) Separation of Variables</div>
+<p>Put $u = R(r)\Theta(\theta)$: $R''\Theta + \frac1rR'\Theta + \frac1{r^2}R\Theta'' = 0$. Multiplying by $r^2/(R\Theta)$,</p>
+<p>$$ \frac{r^2R'' + rR'}{R} = -\frac{\Theta''}{\Theta} = \lambda\qquad(\lambda\ \text{constant}), $$</p>
+<p>because the left side depends only on $r$ and the right side only on $\theta$. Hence</p>
+<p>$$ \Theta'' + \lambda\Theta = 0,\ \Theta(0) = \Theta(\pi) = 0;\qquad r^2R'' + rR' - \lambda R = 0. $$</p>
+<p><strong>Angular problem.</strong> $\lambda&lt;0$ gives $\Theta = A\cosh\mu\theta + B\sinh\mu\theta$ and the two zeros force $A = B = 0$; $\lambda = 0$ gives $\Theta = A + B\theta$, again trivial. For $\lambda = \mu^2&gt;0$, $\Theta = A\cos\mu\theta + B\sin\mu\theta$, $\Theta(0) = A = 0$, $\Theta(\pi) = B\sin\mu\pi = 0$, so $\mu = n$:</p>
+<p>$$ \lambda_n = n^2,\qquad\Theta_n = \sin n\theta,\ n = 1, 2, \dots $$</p>
+<p><strong>Radial problem (Euler equation).</strong> With $R = r^\alpha$: $R' = \alpha r^{\alpha-1}$, $R'' = \alpha(\alpha-1)r^{\alpha-2}$, so $r^2R'' + rR' - n^2R = [\alpha(\alpha-1) + \alpha - n^2]r^\alpha = (\alpha^2 - n^2)r^\alpha = 0$, i.e. $\alpha = \pm n$ and $R = c_1r^n + c_2r^{-n}$. Boundedness as $r\to0$ discards $r^{-n}$ ($n\ge1$ blows up), so $R_n = r^n$.</p>
+<p>$$ u(r,\theta) = \sum_{n=1}^\infty b_n\,r^n\sin n\theta. $$</p>
+<p>At $r = 1$: $f(\theta) = \sum b_n\sin n\theta$, so by orthogonality of $\sin n\theta$ on $[0,\pi]$ ($\int_0^\pi\sin^2n\theta\,d\theta = \pi/2$):</p>
+<div class="result-box"><div class="result-box-title">(i)</div><p>$$ u(r,\theta) = \sum_{n=1}^\infty b_n\,r^n\sin n\theta,\qquad b_n = \frac2\pi\int_0^\pi f(\theta)\sin n\theta\,d\theta. $$</p></div>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-2-badge">(ii) $f = \sin\theta + 2\sin2\theta$</div>
+<p>Already a finite sine combination, so $b_1 = 1$, $b_2 = 2$ and $b_n = 0$ otherwise:</p>
+<div class="result-box"><div class="result-box-title">(ii)</div><p>$$ u(r,\theta) = r\sin\theta + 2r^2\sin2\theta. $$</p><p>In Cartesian coordinates $r\sin\theta = y$ and $r^2\sin2\theta = 2r^2\sin\theta\cos\theta = 2xy$, so $u = y + 4xy$.</p></div>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-3-badge">Checks</div>
+<ul class="bullet-list"><li>$u = y + 4xy$ is harmonic: $u_{xx} = 0$, $u_{yy} = 0$ ✓.</li><li>On $\theta = 0$ and $\theta = \pi$ (the segment $y = 0$) $u = 0$ ✓; at $r = 1$, $u = \sin\theta + 2\sin2\theta$ ✓; bounded at $r\to0$ ✓ ($u\to0$).</li><li>The $r^{-n}$ solutions are harmonic away from the origin but singular there, which is why the boundedness hypothesis is needed for uniqueness.</li></ul>
+      </div>
+
+    </article>
+
+    <article class="problem-card" id="e13">
+      <div class="problem-header">
+        <div class="problem-title-group">
+          <div class="problem-num-badge">Exercise 13</div>
+          <h2 class="problem-title">Laplace Equation in a Quarter of a Ring</h2>
+      <a class="src-link" data-srclink href="../../../sources/cuatrimestre-1/04-advanced-maths/unit-06-heat-wave-laplace/problemas/probls_ch7_2627.pdf#page=4" target="_blank" rel="noopener">Original statement · probls_ch7_2627.pdf, p. 4</a>
+        </div>
+        <span class="problem-meta-badge">Laplace in a quarter ring</span>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-1-badge">Statement</div>
+        <div class="problem-statement-box"><p>Solve Laplace's equation in the quarter of a ring $\{a &lt; r &lt; b,\ 0 &lt; \theta &lt; \pi/2\}$ using the boundary conditions</p><p>$$ u(r,0) = u(r,\pi/2) = 0,\qquad u(a,\theta) = 0,\qquad u(b,\theta) = f(\theta). $$</p></div>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-1-badge">Separation of Variables</div>
+<p>With $u = R(r)\Theta(\theta)$ the equation $u_{rr} + \frac1ru_r + \frac1{r^2}u_{\theta\theta} = 0$ separates as in Exercise 12:</p>
+<p>$$ \Theta'' + \lambda\Theta = 0,\ \Theta(0) = \Theta(\pi/2) = 0;\qquad r^2R'' + rR' - \lambda R = 0,\ R(a) = 0. $$</p>
+<p><strong>Angular problem.</strong> As usual $\lambda\le0$ gives only $\Theta = 0$. For $\lambda = \mu^2&gt;0$: $\Theta = B\sin\mu\theta$ and $\Theta(\pi/2) = B\sin(\mu\pi/2) = 0$ gives $\mu\pi/2 = n\pi$, so $\mu = 2n$:</p>
+<p>$$ \lambda_n = 4n^2,\qquad\Theta_n = \sin2n\theta,\quad n = 1, 2, \dots $$</p>
+<p><strong>Radial problem.</strong> $R = r^\alpha$ gives $\alpha^2 = 4n^2$, $R = c_1r^{2n} + c_2r^{-2n}$. Here the origin is excluded from the domain, so both are allowed; the condition $R(a) = 0$ fixes the combination: $R_n\propto(r/a)^{2n} - (a/r)^{2n} = 2\sinh\big(2n\ln(r/a)\big)$ (which vanishes at $r = a$).</p>
+<p>$$ u(r,\theta) = \sum_{n=1}^\infty c_n\,\sinh\!\Big(2n\ln\frac ra\Big)\,\sin2n\theta. $$</p>
+<p>At $r = b$: $f(\theta) = \sum c_n\sinh\big(2n\ln\frac ba\big)\sin2n\theta$, a sine series in the functions $\sin2n\theta$ which are orthogonal on $[0,\pi/2]$ with $\int_0^{\pi/2}\sin^22n\theta\,d\theta = \pi/4$ (from $\sin^2 = \frac{1-\cos4n\theta}{2}$ and Barrow: $\frac\theta2 - \frac{\sin4n\theta}{8n}$ evaluated between $0$ and $\pi/2$ gives $\pi/4$). Hence</p>
+<p>$$ c_n\sinh\!\Big(2n\ln\frac ba\Big) = \frac4\pi\int_0^{\pi/2}f(\theta)\sin2n\theta\,d\theta. $$</p>
+<div class="result-box"><div class="result-box-title">Solution</div><p>$$ u(r,\theta) = \sum_{n=1}^\infty\frac{4}{\pi}\,I_n\,\frac{\sinh\big(2n\ln(r/a)\big)}{\sinh\big(2n\ln(b/a)\big)}\,\sin2n\theta,\qquad I_n = \int_0^{\pi/2}f(\theta)\sin2n\theta\,d\theta. $$</p><p>Equivalently $\dfrac{\sinh(2n\ln(r/a))}{\sinh(2n\ln(b/a))} = \dfrac{(r/a)^{2n} - (a/r)^{2n}}{(b/a)^{2n} - (a/b)^{2n}}$.</p></div>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-2-badge">Checks</div>
+<ul class="bullet-list"><li>$r = a$: $\ln(r/a) = 0$, so $u(a,\theta) = 0$ ✓. $r = b$: the ratio is $1$ and $u = \sum\frac4\pi I_n\sin2n\theta = f$ ✓. $\theta = 0, \pi/2$: $\sin2n\theta = 0$ ✓.</li><li>Each term is harmonic: $\sinh(2n\ln(r/a))$ is a combination of $r^{\pm2n}$, solutions of the Euler equation ✓.</li><li>Example $f = \sin2\theta$: $I_1 = \pi/4$, $u = \dfrac{\sinh(2\ln(r/a))}{\sinh(2\ln(b/a))}\sin2\theta = \dfrac{(r/a)^2 - (a/r)^2}{(b/a)^2 - (a/b)^2}\sin2\theta$. Limit $a\to0$: $u\to r^2\sin2\theta/b^2$, the bounded solution of the sector, as in Exercise 12 ✓.</li></ul>
+      </div>
+
+    </article>
+
+    <article class="problem-card" id="e14">
+      <div class="problem-header">
+        <div class="problem-title-group">
+          <div class="problem-num-badge">Exercise 14</div>
+          <h2 class="problem-title">Uniqueness for the Wave Equation by the Energy Method</h2>
+      <a class="src-link" data-srclink href="../../../sources/cuatrimestre-1/04-advanced-maths/unit-06-heat-wave-laplace/problemas/probls_ch7_2627.pdf#page=4" target="_blank" rel="noopener">Original statement · probls_ch7_2627.pdf, p. 4</a>
+        </div>
+        <span class="problem-meta-badge">Wave uniqueness</span>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-1-badge">Statement</div>
+        <div class="problem-statement-box"><p>Show that the 1D wave equation with zero boundary values</p><p>$$ \begin{cases}u_{tt} = c^2u_{xx}, &amp; 0 &lt; x &lt; L\\ u(0,t) = u(L,t) = 0, &amp; t &gt; 0\\ u(x,0) = f(x), &amp; 0 &lt; x &lt; L\\ u_t(x,0) = g(x), &amp; 0 &lt; x &lt; L\end{cases} $$</p><p>has a unique solution, following these steps: (1) take two solutions $u_1, u_2$ and show that the problem for $u = u_1 - u_2$ has boundary and initial conditions equal to $0$; (2) define $E(t) = \frac12\int_0^L\big(u_t^2 + c^2u_x^2\big)dx$, multiply the PDE $u_{tt} = c^2u_{xx}$ by $u_t$, integrate by parts and show $\frac{d}{dt}E = 0$; (3) show $E(0) = 0$ and deduce $u = 0$.</p><p>Hypothesis: classical solutions, $u\in C^2$ up to the boundary so that all derivatives below exist and are continuous (including the mixed derivative $u_{xt}$).</p></div>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-1-badge">Step 1: Problem for the Difference</div>
+<p>Let $u_1, u_2$ be solutions and $u = u_1 - u_2$. The PDE is linear, so $u_{tt} = u_{1,tt} - u_{2,tt} = c^2(u_{1,xx} - u_{2,xx}) = c^2u_{xx}$. The data subtract to</p>
+<p>$$ u(0,t) = 0 - 0 = 0,\quad u(L,t) = 0,\quad u(x,0) = f - f = 0,\quad u_t(x,0) = g - g = 0. $$</p>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-2-badge">Step 2: Conservation of Energy</div>
+<p>Multiply $u_{tt} = c^2u_{xx}$ by $u_t$ and integrate over $[0,L]$:</p>
+<p>$$ \int_0^Lu_tu_{tt}\,dx = c^2\int_0^Lu_tu_{xx}\,dx. $$</p>
+<p>The left side is $\frac{d}{dt}\frac12\int_0^Lu_t^2dx$, because $\frac{\partial}{\partial t}\frac12u_t^2 = u_tu_{tt}$ (chain rule). For the right side integrate by parts, $U = u_t$, $dV = u_{xx}dx$, $dU = u_{xt}dx$, $V = u_x$, and apply Barrow's rule:</p>
+<p>$$ \int_0^Lu_tu_{xx}\,dx = \Big[u_tu_x\Big]_0^L - \int_0^Lu_{xt}u_x\,dx. $$</p>
+<p>Since $u(0,t) = 0$ for every $t$, its time derivative $u_t(0,t) = 0$, and likewise $u_t(L,t) = 0$; the bracket is $u_t(L,t)u_x(L,t) - u_t(0,t)u_x(0,t) = 0$. Also $u_xu_{xt} = \frac12\frac{\partial}{\partial t}u_x^2$ (chain rule), so</p>
+<p>$$ \frac{d}{dt}\frac12\int_0^Lu_t^2\,dx = -c^2\int_0^L\frac12\frac{\partial}{\partial t}u_x^2\,dx = -\frac{d}{dt}\frac{c^2}2\int_0^Lu_x^2\,dx. $$</p>
+<p>Moving the right side to the left,</p>
+<p>$$ \frac{d}{dt}E(t) = \frac{d}{dt}\,\frac12\int_0^L\big(u_t^2 + c^2u_x^2\big)dx = 0. $$</p>
+<div class="result-box"><div class="result-box-title">Step 2</div><p>$E(t)$ is constant in time: $E'(t) = 0$. (Physically: kinetic plus elastic energy of a string with fixed ends is conserved.)</p></div>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-3-badge">Step 3: Conclusion</div>
+<p>At $t = 0$: $u(x,0) = 0$ for all $x$, so differentiating in $x$, $u_x(x,0) = 0$; and $u_t(x,0) = 0$ by Step 1. Hence $E(0) = \frac12\int_0^L(0 + 0)\,dx = 0$. Since $E$ is constant, $E(t) = 0$ for all $t\ge0$. The integrand $u_t^2 + c^2u_x^2$ is continuous and non-negative, so it vanishes identically: $u_t\equiv0$ and $u_x\equiv0$ (because $c\ne0$). A function with zero gradient in $(x,t)$ on the connected strip is constant, and $u(0,t) = 0$ fixes the constant to $0$.</p>
+<div class="result-box"><div class="result-box-title">Uniqueness</div><p>$u\equiv0$, i.e. $u_1\equiv u_2$: the wave problem with fixed ends has at most one classical solution.</p></div>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-4-badge">Checks</div>
+<ul class="bullet-list"><li>Dimensions: $[u_t^2] = [u]^2[\mathrm T]^{-2}$ and $[c^2u_x^2] = [\mathrm L\,\mathrm T^{-1}]^2[u]^2[\mathrm L]^{-2} = [u]^2[\mathrm T]^{-2}$: both terms of $E$ have the same units ✓.</li><li>Contrast with the heat equation (Problem - Ch7-P3 Uniqueness for the Dirichlet Heat Problem by the Energy Method): there $E'\le0$ (dissipation), here $E' = 0$ (conservation), but the conclusion is the same.</li><li>Test with the standing wave $u = \sin\frac{\pi x}L\cos\frac{\pi ct}L$: $u_t = -\frac{\pi c}L\sin\frac{\pi x}L\sin\frac{\pi ct}L$, $u_x = \frac\pi L\cos\frac{\pi x}L\cos\frac{\pi ct}L$; $E = \frac12\cdot\frac{\pi^2c^2}{L^2}\cdot\frac L2\big(\sin^2\frac{\pi ct}L + \cos^2\frac{\pi ct}L\big) = \frac{\pi^2c^2}{4L}$, independent of $t$ ✓.</li></ul>
+      </div>
+
+    </article>
+
+    <article class="problem-card" id="e15">
+      <div class="problem-header">
+        <div class="problem-title-group">
+          <div class="problem-num-badge">Exercise 15</div>
+          <h2 class="problem-title">Vibrating String with Fixed Ends</h2>
+      <a class="src-link" data-srclink href="../../../sources/cuatrimestre-1/04-advanced-maths/unit-06-heat-wave-laplace/problemas/probls_ch7_2627.pdf#page=5" target="_blank" rel="noopener">Original statement · probls_ch7_2627.pdf, p. 5</a>
+        </div>
+        <span class="problem-meta-badge">Vibrating string</span>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-1-badge">Statement</div>
+        <div class="problem-statement-box"><p>Solve the 1D wave equation</p><p>$$ \begin{cases}u_{tt} = c^2u_{xx}, &amp; 0 &lt; x &lt; L\\ u(0,t) = u(L,t) = 0, &amp; t &gt; 0\\ u(x,0) = f(x), &amp; 0 &lt; x &lt; L\\ u_t(x,0) = g(x), &amp; 0 &lt; x &lt; L\end{cases} $$</p><p>using separation of variables.</p></div>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-1-badge">Separation of Variables</div>
+<p>With $u = X(x)T(t)$: $XT'' = c^2X''T$, so $\dfrac{T''}{c^2T} = \dfrac{X''}{X} = -\lambda$, and</p>
+<p>$$ X'' + \lambda X = 0,\ X(0) = X(L) = 0;\qquad T'' + c^2\lambda T = 0. $$</p>
+<p>The spatial problem is that of Exercise 5: $\lambda_n = (n\pi/L)^2$, $X_n = \sin\frac{n\pi x}L$, $n\ge1$ ($\lambda\le0$ give only the trivial solution). With $\omega_n = \dfrac{n\pi c}{L}$ the time equation is $T'' + \omega_n^2T = 0$, whose general solution is $A_n\cos\omega_nt + B_n\sin\omega_nt$ (oscillation, not decay: the wave equation conserves energy, Problem - Ch7-P14 Uniqueness for the Wave Equation by the Energy Method).</p>
+<p>$$ u(x,t) = \sum_{n=1}^\infty\sin\frac{n\pi x}{L}\Big(A_n\cos\frac{n\pi ct}{L} + B_n\sin\frac{n\pi ct}{L}\Big). $$</p>
+<p><strong>Initial conditions.</strong></p>
+<ul class="bullet-list"><li>$u(x,0) = \sum A_n\sin\frac{n\pi x}L = f$, so $A_n = \dfrac2L\displaystyle\int_0^Lf(x)\sin\frac{n\pi x}Ldx$.</li><li>$u_t(x,t) = \sum\sin\frac{n\pi x}L\,\omega_n\big(-A_n\sin\omega_nt + B_n\cos\omega_nt\big)$, hence $u_t(x,0) = \sum\omega_nB_n\sin\frac{n\pi x}L = g$ and $\omega_nB_n = \dfrac2L\displaystyle\int_0^Lg\sin\frac{n\pi x}L\,dx$, so $B_n = \dfrac{2}{n\pi c}\displaystyle\int_0^Lg(x)\sin\frac{n\pi x}{L}\,dx$.</li></ul>
+<div class="result-box"><div class="result-box-title">Solution</div><p>$$ u(x,t) = \sum_{n=1}^\infty\Big(A_n\cos\frac{n\pi ct}{L} + B_n\sin\frac{n\pi ct}{L}\Big)\sin\frac{n\pi x}{L}, $$</p><p>$$ A_n = \frac2L\int_0^Lf(x)\sin\frac{n\pi x}Ldx,\qquad B_n = \frac{2}{n\pi c}\int_0^Lg(x)\sin\frac{n\pi x}Ldx. $$</p></div>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-2-badge">Checks</div>
+<ul class="bullet-list"><li>Dimensions: $[B_n] = \dfrac{1}{[\mathrm L\,\mathrm T^{-1}]}\cdot[g\,L]$ with $[g] = [u]\,\mathrm T^{-1}$, so $[B_n] = [u]$, the same as $[A_n]$ ✓.</li><li>Test $f = \sin\frac{\pi x}L$, $g = 0$: $u = \sin\frac{\pi x}L\cos\frac{\pi ct}L$; $u_{tt} = -\frac{\pi^2c^2}{L^2}u = c^2u_{xx}$ ✓. Period of mode $n$: $2L/(nc)$; fundamental frequency $c/(2L)$.</li><li>d'Alembert consistency: $\sin\frac{n\pi x}L\cos\frac{n\pi ct}L = \frac12\big[\sin\frac{n\pi(x-ct)}L + \sin\frac{n\pi(x+ct)}L\big]$, a superposition of a left- and a right-travelling wave, so the series is the odd, $2L$-periodic extension of $f$ evolved by d'Alembert's formula.</li></ul>
+      </div>
+
+    </article>
+
+    <article class="problem-card" id="e16">
+      <div class="problem-header">
+        <div class="problem-title-group">
+          <div class="problem-num-badge">Exercise 16</div>
+          <h2 class="problem-title">Vibrations of a Rectangular Membrane</h2>
+      <a class="src-link" data-srclink href="../../../sources/cuatrimestre-1/04-advanced-maths/unit-06-heat-wave-laplace/problemas/probls_ch7_2627.pdf#page=5" target="_blank" rel="noopener">Original statement · probls_ch7_2627.pdf, p. 5</a>
+        </div>
+        <span class="problem-meta-badge">Rectangular membrane</span>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-1-badge">Statement</div>
+        <div class="problem-statement-box"><p>Solve the problem for the vibrations of a rectangular membrane with clamped sides,</p><p>$$ \begin{cases}\partial_t^2u = c^2\Delta u, &amp; 0 &lt; x &lt; L,\ 0 &lt; y &lt; H,\ t &gt; 0\\ u(0,y,t) = u(L,y,t) = 0, &amp; t &gt; 0\\ u(x,0,t) = u(x,H,t) = 0, &amp; t &gt; 0\\ u(x,y,0) = f(x,y), &amp; 0 &lt; x &lt; L,\ 0 &lt; y &lt; H\\ \partial_tu(x,y,0) = g(x,y), &amp; 0 &lt; x &lt; L,\ 0 &lt; y &lt; H.\end{cases} $$</p></div>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-1-badge">Separation of Variables</div>
+<p>Let $u = X(x)Y(y)T(t)$. Then $XYT'' = c^2(X''YT + XY''T)$ and dividing by $c^2XYT$,</p>
+<p>$$ \frac{T''}{c^2T} = \frac{X''}{X} + \frac{Y''}{Y} = -\lambda. $$</p>
+<p>The left side depends on $t$ only and the right on $(x,y)$ only, so both equal a constant $-\lambda$. Repeating the argument on $\frac{X''}X + \frac{Y''}Y = -\lambda$, where the two terms depend on different variables, $\frac{X''}X = -\mu$ and $\frac{Y''}Y = -\nu$ with $\mu + \nu = \lambda$:</p>
+<p>$$ X'' + \mu X = 0,\ X(0) = X(L) = 0;\qquad Y'' + \nu Y = 0,\ Y(0) = Y(H) = 0;\qquad T'' + c^2(\mu + \nu)T = 0. $$</p>
+<p>The two Sturm-Liouville problems are those of Exercise 5 (the clamping gives the homogeneous conditions):</p>
+<p>$$ \mu_m = \Big(\frac{m\pi}L\Big)^2,\ X_m = \sin\frac{m\pi x}L;\qquad\nu_n = \Big(\frac{n\pi}H\Big)^2,\ Y_n = \sin\frac{n\pi y}H,\qquad m, n\ge1. $$</p>
+<p>Then $T'' + \omega_{mn}^2T = 0$ with</p>
+<p>$$ \omega_{mn} = c\pi\sqrt{\frac{m^2}{L^2} + \frac{n^2}{H^2}},\qquad T_{mn} = A_{mn}\cos\omega_{mn}t + B_{mn}\sin\omega_{mn}t. $$</p>
+<p>$$ u(x,y,t) = \sum_{m=1}^\infty\sum_{n=1}^\infty\big(A_{mn}\cos\omega_{mn}t + B_{mn}\sin\omega_{mn}t\big)\sin\frac{m\pi x}L\sin\frac{n\pi y}H. $$</p>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-2-badge">Initial Conditions</div>
+<p>At $t = 0$: $f = \sum\sum A_{mn}\sin\frac{m\pi x}L\sin\frac{n\pi y}H$ and $g = \sum\sum\omega_{mn}B_{mn}\sin\frac{m\pi x}L\sin\frac{n\pi y}H$. The products $\sin\frac{m\pi x}L\sin\frac{n\pi y}H$ are orthogonal on the rectangle, since the integral factors into $\int_0^L\sin\frac{m\pi x}L\sin\frac{m'\pi x}Ldx\cdot\int_0^H\sin\frac{n\pi y}H\sin\frac{n'\pi y}Hdy = \frac L2\delta_{mm'}\cdot\frac H2\delta_{nn'}$. Multiplying by a product and integrating:</p>
+<div class="result-box"><div class="result-box-title">Solution</div><p>$$ u = \sum_{m,n\ge1}\big(A_{mn}\cos\omega_{mn}t + B_{mn}\sin\omega_{mn}t\big)\sin\frac{m\pi x}L\sin\frac{n\pi y}H,\quad\omega_{mn} = c\pi\sqrt{\tfrac{m^2}{L^2} + \tfrac{n^2}{H^2}}, $$</p><p>$$ A_{mn} = \frac{4}{LH}\int_0^H\!\!\int_0^Lf\,\sin\frac{m\pi x}L\sin\frac{n\pi y}H\,dx\,dy,\qquad B_{mn} = \frac{4}{LH\,\omega_{mn}}\int_0^H\!\!\int_0^Lg\,\sin\frac{m\pi x}L\sin\frac{n\pi y}H\,dx\,dy. $$</p></div>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-3-badge">Checks</div>
+<ul class="bullet-list"><li>One mode satisfies the PDE: $u = \sin\frac{m\pi x}L\sin\frac{n\pi y}H\cos\omega t$ gives $u_{tt} = -\omega^2u$ and $c^2\Delta u = -c^2\pi^2\big(\frac{m^2}{L^2} + \frac{n^2}{H^2}\big)u = -\omega_{mn}^2u$ ✓.</li><li>Boundary: every product vanishes on $x = 0, L$ and $y = 0, H$ ✓.</li><li>Limit $H\to\infty$ (or $n$ fixed with $H$ large): $\omega_{m n}\to cm\pi/L$, the string frequencies of Exercise 15. For a <strong>square</strong> ($L = H$) the frequencies $\omega_{mn} = \omega_{nm}$ coincide for $m\ne n$: degenerate modes (two different nodal patterns with the same pitch), unlike the string.</li><li>Dimensions: $[\omega_{mn}] = [\mathrm L\mathrm T^{-1}][\mathrm L^{-1}] = [\mathrm T^{-1}]$ ✓; $[B_{mn}] = [g]/[\omega] = [u]$ ✓.</li></ul>
+      </div>
+
+    </article>
+
+    <article class="problem-card" id="e17">
+      <div class="problem-header">
+        <div class="problem-title-group">
+          <div class="problem-num-badge">Exercise 17</div>
+          <h2 class="problem-title">Vibrations of a Circular Membrane</h2>
+      <a class="src-link" data-srclink href="../../../sources/cuatrimestre-1/04-advanced-maths/unit-06-heat-wave-laplace/problemas/probls_ch7_2627.pdf#page=5" target="_blank" rel="noopener">Original statement · probls_ch7_2627.pdf, p. 5</a>
+        </div>
+        <span class="problem-meta-badge">Circular membrane (Bessel)</span>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-1-badge">Statement</div>
+        <div class="problem-statement-box"><p>Solve the problem for the vibrations of a circular membrane of radius $R$ with clamped boundary,</p><p>$$ \begin{cases}\partial_t^2u = c^2\Delta u, &amp; 0 &lt; r &lt; R,\ -\pi &lt; \theta &lt; \pi,\ t &gt; 0\\ u(R,\theta,t) = 0, &amp; t &gt; 0\\ u(r,\theta,0) = f(r,\theta), &amp; 0 &lt; r &lt; R,\ -\pi &lt; \theta &lt; \pi\\ \partial_tu(r,\theta,0) = g(r,\theta), &amp; 0 &lt; r &lt; R,\ -\pi &lt; \theta &lt; \pi.\end{cases} $$</p></div>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-1-badge">Separation of Variables</div>
+<p>In polar coordinates $\Delta u = u_{rr} + \frac1ru_r + \frac1{r^2}u_{\theta\theta}$. Put $u = \rho(r)\Theta(\theta)T(t)$ (the letter $\rho$ avoids a clash with the radius $R$):</p>
+<p>$$ \frac{T''}{c^2T} = \frac{\rho'' + \rho'/r}{\rho} + \frac{\Theta''}{r^2\Theta} = -\lambda. $$</p>
+<p><strong>Angular problem.</strong> $\Theta$ must be $2\pi$-periodic in $\theta$ (the point $(r,\theta)$ and $(r,\theta + 2\pi)$ coincide), together with $\Theta'$: $\Theta'' + \kappa\Theta = 0$, $\Theta(-\pi) = \Theta(\pi)$, $\Theta'(-\pi) = \Theta'(\pi)$. As in Exercise 7, $\kappa_m = m^2$ with $\Theta = \cos m\theta,\ \sin m\theta$ ($m\ge1$), and $\kappa_0 = 0$ with $\Theta = 1$.</p>
+<p><strong>Radial problem.</strong> Multiplying by $r^2$ and using $\Theta''/\Theta = -m^2$: $r^2\rho'' + r\rho' + (\lambda r^2 - m^2)\rho = 0$. For $\lambda&gt;0$, with $s = \sqrt\lambda\,r$ it becomes the Bessel equation of order $m$, whose only solution bounded at $r = 0$ is $J_m(\sqrt\lambda\,r)$ (the second solution $Y_m$ is unbounded, which is excluded because the membrane has finite displacement at the centre). The clamped boundary $\rho(R) = 0$ requires $J_m(\sqrt\lambda\,R) = 0$, i.e. $\sqrt\lambda R = j_{m,k}$, the $k$-th positive zero of $J_m$. (For $\lambda\le0$ the equation has no non-trivial bounded solution vanishing at $R$: the same energy argument as in the Dirichlet Laplacian shows $\lambda&gt;0$.)</p>
+<p>$$ \lambda_{mk} = \Big(\frac{j_{m,k}}R\Big)^2,\qquad\rho_{mk}(r) = J_m\Big(\frac{j_{m,k}\,r}R\Big),\qquad\omega_{mk} = c\sqrt{\lambda_{mk}} = \frac{c\,j_{m,k}}R. $$</p>
+<p>The time factor solves $T'' + \omega_{mk}^2T = 0$.</p>
+<p>$$ u(r,\theta,t) = \sum_{m=0}^\infty\sum_{k=1}^\infty J_m\Big(\frac{j_{m,k}r}R\Big)\Big[\big(a_{mk}\cos m\theta + b_{mk}\sin m\theta\big)\cos\omega_{mk}t + \big(\alpha_{mk}\cos m\theta + \beta_{mk}\sin m\theta\big)\sin\omega_{mk}t\Big], $$</p>
+<p>with $b_{0k} = \beta_{0k} = 0$ since $\sin0\theta = 0$.</p>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-2-badge">Coefficients</div>
+<p>The radial functions are orthogonal with weight $r$ (singular Sturm-Liouville): $\displaystyle\int_0^RJ_m\Big(\frac{j_{m,k}r}R\Big)J_m\Big(\frac{j_{m,k'}r}R\Big)r\,dr = \frac{R^2}2J_{m+1}(j_{m,k})^2\,\delta_{kk'}$. In the angle, $\int_{-\pi}^{\pi}\cos^2m\theta\,d\theta = \int_{-\pi}^\pi\sin^2m\theta\,d\theta = \pi$ for $m\ge1$ and $\int_{-\pi}^\pi1\,d\theta = 2\pi$ for $m = 0$. Setting $t = 0$ in $u$ and $u_t$, multiplying by $J_m\cos m\theta\,r$ (or $J_m\sin m\theta\,r$) and integrating over the disc:</p>
+<div class="result-box"><div class="result-box-title">Solution</div><p>$$ u = \sum_{m,k}J_m\Big(\tfrac{j_{m,k}r}R\Big)\Big[\big(a_{mk}\cos m\theta + b_{mk}\sin m\theta\big)\cos\tfrac{c\,j_{m,k}t}R + \big(\alpha_{mk}\cos m\theta + \beta_{mk}\sin m\theta\big)\sin\tfrac{c\,j_{m,k}t}R\Big], $$</p><p>with, for $m\ge1$ and $N_{mk} = \pi R^2J_{m+1}(j_{m,k})^2/2$ (and $2N_{0k}$ in place of $N_{mk}$ when $m = 0$),</p><p>$$ a_{mk} = \frac1{N_{mk}}\int_{-\pi}^\pi\!\!\int_0^RfJ_m\Big(\tfrac{j_{m,k}r}R\Big)\cos m\theta\,r\,dr\,d\theta,\qquad b_{mk} = \frac1{N_{mk}}\int\!\!\int fJ_m\sin m\theta\,r\,dr\,d\theta, $$</p><p>and $\alpha_{mk}$, $\beta_{mk}$ the same integrals of $g$ divided by $\omega_{mk} = c\,j_{m,k}/R$. For $m = 0$: $a_{0k} = \dfrac{1}{\pi R^2J_1(j_{0,k})^2}\displaystyle\iint fJ_0\big(\tfrac{j_{0,k}r}R\big)r\,dr\,d\theta$.</p></div>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-3-badge">Checks</div>
+<ul class="bullet-list"><li>$\Delta$ of one mode: $\big[\partial_{rr} + \frac1r\partial_r - \frac{m^2}{r^2}\big]J_m(\sqrt\lambda r) = -\lambda J_m(\sqrt\lambda r)$ by Bessel's equation, so $u_{tt} = -\omega^2u = c^2\Delta u$ with $\omega^2 = c^2\lambda$ ✓. Boundary: $J_m(j_{m,k}) = 0$ ✓.</li><li>Radially symmetric data ($f, g$ independent of $\theta$): only $m = 0$ survives, with $\omega_{0k} = c\,j_{0,k}/R$, $j_{0,1}\approx2.4048$, $j_{0,2}\approx5.5201$, and the ratio $j_{0,2}/j_{0,1}\approx2.295$ shows why a drum is not harmonic (its overtones are not integer multiples of the fundamental, unlike a string).</li><li>Dimensions: $[\omega] = [\mathrm L\mathrm T^{-1}]/[\mathrm L] = [\mathrm T^{-1}]$ ✓; the zeros $j_{m,k}$ are dimensionless.</li></ul>
+      </div>
+
+    </article>
+
+    <article class="problem-card" id="e18">
+      <div class="problem-header">
+        <div class="problem-title-group">
+          <div class="problem-num-badge">Exercise 18</div>
+          <h2 class="problem-title">Wave Equation with Damping and Potential Term</h2>
+      <a class="src-link" data-srclink href="../../../sources/cuatrimestre-1/04-advanced-maths/unit-06-heat-wave-laplace/problemas/probls_ch7_2627.pdf#page=5" target="_blank" rel="noopener">Original statement · probls_ch7_2627.pdf, p. 5</a>
+        </div>
+        <span class="problem-meta-badge">Damped wave with potential</span>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-1-badge">Statement</div>
+        <div class="problem-statement-box"><p>Solve the PDE</p><p>$$ \begin{cases}u_{tt} - u_{xx} + 2u_t + u = 0, &amp; 0 &lt; x &lt; 1,\ t &gt; 0\\ u(0,t) = u(1,t) = 0, &amp; t &gt; 0\\ u(x,0) = f(x), &amp; 0 &lt; x &lt; 1\\ u_t(x,0) = 0, &amp; 0 &lt; x &lt; 1.\end{cases} $$</p><p>Find the solution if $f(x) = x(1 - x)$.</p></div>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-1-badge">Separation of Variables</div>
+<p>Look for $u = X(x)T(t)$: $XT'' - X''T + 2XT' + XT = 0$. Dividing by $XT$ and moving the spatial term,</p>
+<p>$$ \frac{T'' + 2T' + T}{T} = \frac{X''}{X} = -\lambda, $$</p>
+<p>so $X'' + \lambda X = 0$ with $X(0) = X(1) = 0$, which gives (Exercise 5 with $L = 1$) $\lambda_n = n^2\pi^2$, $X_n = \sin n\pi x$, and</p>
+<p>$$ T'' + 2T' + (1 + n^2\pi^2)T = 0. $$</p>
+<p>The characteristic equation is $r^2 + 2r + 1 + n^2\pi^2 = 0$, i.e. $(r + 1)^2 = -n^2\pi^2$, so $r = -1\pm in\pi$ (underdamped for every $n$):</p>
+<p>$$ T_n(t) = e^{-t}\big(A_n\cos n\pi t + B_n\sin n\pi t\big). $$</p>
+<p><strong>Initial conditions.</strong> $T_n(0) = A_n$ and, differentiating with the product rule, $T_n'(t) = e^{-t}\big[(-A_n + n\pi B_n)\cos n\pi t + (-B_n - n\pi A_n)\sin n\pi t\big]$, so $T_n'(0) = -A_n + n\pi B_n$. Hence</p>
+<p>$$ u(x,0) = \sum A_n\sin n\pi x = f\ \Rightarrow\ A_n = 2\int_0^1f(x)\sin n\pi x\,dx,\qquad u_t(x,0) = \sum(-A_n + n\pi B_n)\sin n\pi x = 0\ \Rightarrow\ B_n = \frac{A_n}{n\pi}. $$</p>
+<p><strong>Coefficients for $f = x(1-x)$.</strong> From Exercise 5 (Case 2 with $L = 1$), $A_n = \dfrac{4(1 - (-1)^n)}{(n\pi)^3}$, i.e. $A_n = \dfrac{8}{(n\pi)^3}$ for odd $n$ and $0$ for even $n$.</p>
+<div class="result-box"><div class="result-box-title">Solution</div><p>$$ u(x,t) = \frac{8}{\pi^3}\,e^{-t}\sum_{\substack{n=1\\ n\ \text{odd}}}^\infty\frac{1}{n^3}\Big[\cos n\pi t + \frac{1}{n\pi}\sin n\pi t\Big]\sin n\pi x. $$</p></div>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-2-badge">Checks</div>
+<ul class="bullet-list"><li>A shortcut that explains the structure: with $u = e^{-t}v$, $u_t = e^{-t}(v_t - v)$, $u_{tt} = e^{-t}(v_{tt} - 2v_t + v)$, so $u_{tt} + 2u_t + u = e^{-t}\big[v_{tt} - 2v_t + v + 2v_t - 2v + v\big] = e^{-t}v_{tt}$. The equation becomes the plain wave equation $v_{tt} = v_{xx}$ with $v(x,0) = f$ and $v_t(x,0) = u_t(x,0) + u(x,0) = f$, whose solution by Exercise 15 has $A_n$ as above and $B_n = \frac{2}{n\pi}\int f\sin n\pi x = A_n/(n\pi)$ ✓ (same result).</li><li>$u_t(x,0)$: $\frac{d}{dt}\big[e^{-t}(\cos n\pi t + \frac{\sin n\pi t}{n\pi})\big]_{t=0} = -1 + 1 = 0$ ✓. $u(0,t) = u(1,t) = 0$ ✓.</li><li>Amplitude decays like $e^{-t}$ (damping coefficient $2$ gives rate $2/2 = 1$): $\max|u|\le\frac{8}{\pi^3}\sum n^{-3}(1 + \frac{1}{n\pi})e^{-t}\to0$.</li></ul>
+      </div>
+
+    </article>
+
+    <article class="problem-card" id="e19">
+      <div class="problem-header">
+        <div class="problem-title-group">
+          <div class="problem-num-badge">Exercise 19</div>
+          <h2 class="problem-title">Damped Wave Equation Regimes</h2>
+      <a class="src-link" data-srclink href="../../../sources/cuatrimestre-1/04-advanced-maths/unit-06-heat-wave-laplace/problemas/probls_ch7_2627.pdf#page=5" target="_blank" rel="noopener">Original statement · probls_ch7_2627.pdf, p. 5</a>
+        </div>
+        <span class="problem-meta-badge">Damping regimes</span>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-1-badge">Statement</div>
+        <div class="problem-statement-box"><p>Solve the following problem for the wave equation with damping:</p><p>$$ \begin{cases}\partial_t^2u = c^2\partial_x^2u - \alpha\partial_tu, &amp; 0 &lt; x &lt; \pi,\ t &gt; 0\\ u(0,t) = u(\pi,t) = 0, &amp; t &gt; 0\\ u(x,0) = \sin2x, &amp; 0 &lt; x &lt; \pi\\ \partial_tu(x,0) = 0, &amp; 0 &lt; x &lt; \pi,\end{cases} $$</p><p>where $\alpha$ is a positive constant.</p></div>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-1-badge">Separation of Variables</div>
+<p>With $u = X(x)T(t)$: $XT'' = c^2X''T - \alpha XT'$, so $\dfrac{T'' + \alpha T'}{c^2T} = \dfrac{X''}{X} = -\lambda$:</p>
+<p>$$ X'' + \lambda X = 0,\ X(0) = X(\pi) = 0;\qquad T'' + \alpha T' + c^2\lambda T = 0. $$</p>
+<p>On $(0,\pi)$ the eigenpairs are $\lambda_n = n^2$, $X_n = \sin nx$ (Exercise 5 with $L = \pi$). The initial profile is a single eigenfunction, $u(x,0) = \sin2x = X_2$; by orthogonality of $\{\sin nx\}$ the coefficients of every other mode vanish at $t = 0$ (and $u_t(x,0) = 0$), so only $n = 2$ is excited:</p>
+<p>$$ u(x,t) = T(t)\sin2x,\qquad T'' + \alpha T' + 4c^2T = 0,\quad T(0) = 1,\ T'(0) = 0. $$</p>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-2-badge">Time Equation: Three Regimes</div>
+<p>The characteristic equation $r^2 + \alpha r + 4c^2 = 0$ has roots $r = \dfrac{-\alpha\pm\sqrt{\alpha^2 - 16c^2}}{2}$ and the discriminant $\alpha^2 - 16c^2$ decides the regime (critical damping at $\alpha = 4c$).</p>
+<p><strong>Underdamped, $0&lt;\alpha&lt;4c$.</strong> Put $\omega_d = \frac12\sqrt{16c^2 - \alpha^2}$, so $r = -\frac\alpha2\pm i\omega_d$ and $T = e^{-\alpha t/2}(A\cos\omega_dt + B\sin\omega_dt)$. $T(0) = A = 1$; $T'(0) = -\frac\alpha2A + \omega_dB = 0$ gives $B = \frac{\alpha}{2\omega_d}$.</p>
+<p><strong>Critical, $\alpha = 4c$.</strong> Double root $r = -\alpha/2 = -2c$: $T = (A + Bt)e^{-2ct}$, $T(0) = A = 1$, $T'(0) = -2cA + B = 0$, so $B = 2c$.</p>
+<p><strong>Overdamped, $\alpha&gt;4c$.</strong> Put $s = \frac12\sqrt{\alpha^2 - 16c^2}$ (so $0&lt;s&lt;\alpha/2$), $r = -\frac\alpha2\pm s$, $T = e^{-\alpha t/2}(A\cosh st + B\sinh st)$, $A = 1$, $-\frac\alpha2 + sB = 0$, $B = \frac{\alpha}{2s}$.</p>
+<div class="result-box"><div class="result-box-title">Solution</div><p>$$ u(x,t) = T(t)\sin2x,\qquad T(t) = \begin{cases}e^{-\alpha t/2}\Big[\cos\omega_dt + \dfrac{\alpha}{2\omega_d}\sin\omega_dt\Big], &amp; 0&lt;\alpha&lt;4c,\ \ \omega_d = \tfrac12\sqrt{16c^2-\alpha^2},\\[8pt] e^{-2ct}\,(1 + 2ct), &amp; \alpha = 4c,\\[4pt] e^{-\alpha t/2}\Big[\cosh st + \dfrac{\alpha}{2s}\sinh st\Big], &amp; \alpha&gt;4c,\ \ s = \tfrac12\sqrt{\alpha^2-16c^2}.\end{cases} $$</p></div>
+      </div>
+
+      <div class="phase-section">
+        <div class="phase-badge-title phase-3-badge">Checks and Meaning</div>
+<ul class="bullet-list"><li>$u(0,t) = u(\pi,t) = 0$ since $\sin0 = \sin2\pi = 0$ ✓; $u(x,0) = T(0)\sin2x = \sin2x$ ✓; $T'(0) = 0$ in the three cases (shown above) ✓.</li><li>Continuity in $\alpha$: as $\alpha\to4c$ from below, $\omega_d\to0$, $\cos\omega_dt\to1$ and $\frac{\sin\omega_dt}{\omega_d}\to t$, so $T\to e^{-2ct}(1 + 2ct)$, the critical case; from above $\cosh st\to1$, $\frac{\sinh st}{s}\to t$, the same limit ✓.</li><li>Limit $\alpha\to0$: $\omega_d\to2c$, $T\to\cos2ct$, the undamped standing wave $\sin2x\cos2ct$ (mode $n = 2$ of Exercise 15 with $L = \pi$) ✓.</li><li>All three regimes decay to $0$: the real part of the roots is negative ($-\alpha/2$ in the first two cases, and in the overdamped case the slower root is $-\frac\alpha2 + s&lt;0$). In the overdamped case the decay is slower than $e^{-\alpha t/2}$: it is dominated by $e^{(-\alpha/2 + s)t}$. Energy decreases ($E' = -\alpha\int u_t^2\,dx\le0$), in agreement with the uniqueness argument of Exercise 14 adapted to damping.</li></ul>
+      </div>
+
+    </article>
+
+    <nav class="article-nav" aria-label="Topic Navigation">
+      <a href="topic-6-problems.html" class="nav-btn">
+        <span class="nav-btn-label">← Previous Problem Set</span>
+        <span class="nav-btn-title">Chapter 6: Sturm-Liouville Problems and Fourier Series</span>
+      </a>
+      <a href="../teoria/topic-6.html" class="nav-btn" style="text-align: right;">
+        <span class="nav-btn-label">Review Foundations →</span>
+        <span class="nav-btn-title">Topic 6 Theory and Lecture Guide</span>
+      </a>
+    </nav>
+
+    <footer class="site-footer">
+      <p>Bachelor in Aerospace Engineering — Universidad Carlos III de Madrid (UC3M)</p>
+      <p>Advanced Mathematics • Chapter 7 Problem Set: Heat, Wave and Laplace Equations • Grounded in probls_ch7_2627.pdf</p>
+      <p style="margin-top: 8px;">
+        <a class="end-btn" href="../../../index.html">← Return to Main Aerospace Study Portal</a>
+      </p>
+    </footer>
+
+    <section class="container" style="max-width: 920px; margin: 48px auto 24px; padding: 0 24px;">
+      <div id="quoteContainer"></div>
+    </section>
+  </main>
+
+  <script src="../../../assets/js/quotes.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      if (window.initAerospaceQuote) {
+        initAerospaceQuote('#quoteContainer');
+      }
+    });
+  </script>
+</body>
+</html>

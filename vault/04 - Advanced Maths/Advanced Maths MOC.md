@@ -153,6 +153,26 @@ flowchart TD
   7. [[04 - Advanced Maths/Problem - Ch6-P7 Orthogonality Relations of Sine and Cosine Families|Problem 6.7: Orthogonality Relations of Sine and Cosine Families]]
   8. [[04 - Advanced Maths/Problem - Ch6-P8 Sketching Fourier Series and Periodic Extensions|Problem 6.8: Sketching Fourier Series and Periodic Extensions]]
   9. [[04 - Advanced Maths/Problem - Ch6-P9 Fourier Series of Even and Odd Periodic Functions|Problem 6.9: Fourier Series of Even and Odd Periodic Functions]]
+* **Problem Sheet 7 (19 exercises, step by step):** [[04 - Advanced Maths/Problem Set - Chapter 7|Problem Set - Chapter 7]] (`probls_ch7_2627.pdf`). Web page: `subjects/advanced-maths/problemas/topic-7-problems.html`.
+  1. [[04 - Advanced Maths/Problem - Ch7-P1 Equilibrium Temperature Distributions of a Rod|Problem 7.1: Equilibrium Temperature Distributions of a Rod]]
+  2. [[04 - Advanced Maths/Problem - Ch7-P2 Conservation of Thermal Energy in an Insulated Rod|Problem 7.2: Conservation of Thermal Energy in an Insulated Rod]]
+  3. [[04 - Advanced Maths/Problem - Ch7-P3 Uniqueness for the Dirichlet Heat Problem by the Energy Method|Problem 7.3: Uniqueness for the Dirichlet Heat Problem by the Energy Method]]
+  4. [[04 - Advanced Maths/Problem - Ch7-P4 Uniqueness for the Neumann Heat Problem|Problem 7.4: Uniqueness for the Neumann Heat Problem]]
+  5. [[04 - Advanced Maths/Problem - Ch7-P5 Heat Equation with Zero Temperature at the Ends|Problem 7.5: Heat Equation with Zero Temperature at the Ends]]
+  6. [[04 - Advanced Maths/Problem - Ch7-P6 Heat Equation with Insulated Ends|Problem 7.6: Heat Equation with Insulated Ends]]
+  7. [[04 - Advanced Maths/Problem - Ch7-P7 Heat Equation in a Thin Circular Ring|Problem 7.7: Heat Equation in a Thin Circular Ring]]
+  8. [[04 - Advanced Maths/Problem - Ch7-P8 Uniqueness for Laplace and Poisson Problems via the Divergence Theorem|Problem 7.8: Uniqueness for Laplace and Poisson Problems via the Divergence Theorem]]
+  9. [[04 - Advanced Maths/Problem - Ch7-P9 Laplace Equation on a Rectangle with Dirichlet Data|Problem 7.9: Laplace Equation on a Rectangle with Dirichlet Data]]
+  10. [[04 - Advanced Maths/Problem - Ch7-P10 Laplace Equation on a Rectangle with Neumann Data|Problem 7.10: Laplace Equation on a Rectangle with Neumann Data]]
+  11. [[04 - Advanced Maths/Problem - Ch7-P11 Laplace Equation on the Unit Square|Problem 7.11: Laplace Equation on the Unit Square]]
+  12. [[04 - Advanced Maths/Problem - Ch7-P12 Laplace Equation in a Half Disc|Problem 7.12: Laplace Equation in a Half Disc]]
+  13. [[04 - Advanced Maths/Problem - Ch7-P13 Laplace Equation in a Quarter of a Ring|Problem 7.13: Laplace Equation in a Quarter of a Ring]]
+  14. [[04 - Advanced Maths/Problem - Ch7-P14 Uniqueness for the Wave Equation by the Energy Method|Problem 7.14: Uniqueness for the Wave Equation by the Energy Method]]
+  15. [[04 - Advanced Maths/Problem - Ch7-P15 Vibrating String with Fixed Ends|Problem 7.15: Vibrating String with Fixed Ends]]
+  16. [[04 - Advanced Maths/Problem - Ch7-P16 Vibrations of a Rectangular Membrane|Problem 7.16: Vibrations of a Rectangular Membrane]]
+  17. [[04 - Advanced Maths/Problem - Ch7-P17 Vibrations of a Circular Membrane|Problem 7.17: Vibrations of a Circular Membrane]]
+  18. [[04 - Advanced Maths/Problem - Ch7-P18 Wave Equation with Damping and Potential Term|Problem 7.18: Wave Equation with Damping and Potential Term]]
+  19. [[04 - Advanced Maths/Problem - Ch7-P19 Damped Wave Equation Regimes|Problem 7.19: Damped Wave Equation Regimes]]
 * *Status: Topic 6 theory and problem web pages available (`subjects/advanced-maths/teoria/topic-6.html`, `subjects/advanced-maths/problemas/topic-6-problems.html`).*
 
 ---
