@@ -10,9 +10,9 @@ tags:
 
 ## Coverage
 
-- Files: 206
+- Files: 210
 - Referenced by at least one note (a mention counts): 20
-- Not referenced yet: 186
+- Not referenced yet: 190
 - Build artifacts: 0
 - Working files: 0
 
@@ -317,6 +317,20 @@ tags:
 | [[Source - 03-engineering-mechanics - laboratorios - lab-2 - Lab2_Hector - latex_source - figures - Fig_5 (png)\|Fig_5.png]] | laboratorio | not-referenced |
 | [[Source - 03-engineering-mechanics - laboratorios - lab-2 - Lab2_Hector - latex_source - figures - Fig_6 (png)\|Fig_6.png]] | laboratorio | not-referenced |
 | [[Source - 03-engineering-mechanics - laboratorios - lab-2 - Lab2_Hector - latex_source - figures - Fig_7 (png)\|Fig_7.png]] | laboratorio | not-referenced |
+
+## laboratorios/lab-3
+
+| File | Kind | Status |
+| :--- | :--- | :--- |
+| [[Source - 03-engineering-mechanics - laboratorios - lab-3 - GUIA_Lab3-4_Hector (md)\|GUIA_Lab3-4_Hector.md]] | laboratorio | not-referenced |
+
+## laboratorios/lab-3/material_profesor
+
+| File | Kind | Status |
+| :--- | :--- | :--- |
+| [[Source - 03-engineering-mechanics - laboratorios - lab-3 - material_profesor - Lab_3-4_notes (pdf)\|Lab_3-4_notes.pdf]] | laboratorio | not-referenced |
+| [[Source - 03-engineering-mechanics - laboratorios - lab-3 - material_profesor - Track_Video_DoublePendulum_v2 (m)\|Track_Video_DoublePendulum_v2.m]] | laboratorio | not-referenced |
+| [[Source - 03-engineering-mechanics - laboratorios - lab-3 - material_profesor - video_preproc (m)\|video_preproc.m]] | laboratorio | not-referenced |
 
 ## problemas
 
