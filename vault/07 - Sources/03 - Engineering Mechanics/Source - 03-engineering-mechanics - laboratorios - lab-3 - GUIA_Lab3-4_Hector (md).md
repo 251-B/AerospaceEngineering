@@ -7,7 +7,7 @@ tags:
 path: "sources/cuatrimestre-1/03-engineering-mechanics/laboratorios/lab-3/GUIA_Lab3-4_Hector.md"
 kind: laboratorio
 status: not-referenced
-bytes: 25890
+bytes: 29193
 ---
 
 # Source: GUIA_Lab3-4_Hector.md
@@ -18,7 +18,7 @@ bytes: 25890
 
 - **Path:** `sources/cuatrimestre-1/03-engineering-mechanics/laboratorios/lab-3/GUIA_Lab3-4_Hector.md`
 - **Kind:** laboratorio
-- **Size:** 25.9 kB
+- **Size:** 29.2 kB
 - **Status:** not referenced yet: no vault note mentions this file, so its content still has to be extracted
 
 ## Referenced by
