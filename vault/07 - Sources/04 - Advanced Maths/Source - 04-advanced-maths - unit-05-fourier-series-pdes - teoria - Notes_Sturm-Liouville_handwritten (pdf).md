@@ -19,8 +19,12 @@ bytes: 1666829
 - **Path:** `sources/cuatrimestre-1/04-advanced-maths/unit-05-fourier-series-pdes/teoria/Notes_Sturm-Liouville_handwritten.pdf`
 - **Kind:** teoria
 - **Size:** 1.7 MB
-- **Status:** referenced by 1 note(s) below
+- **Status:** referenced by 5 note(s) below
 
 ## Referenced by
 
+- [[04 - Advanced Maths/Exam Analysis - Midterm 2 Prediction 2026-27]]
+- [[04 - Advanced Maths/Problem Set - Midterm 2 Model Exam A]]
+- [[04 - Advanced Maths/Problem Set - Midterm 2 Model Exam B]]
+- [[04 - Advanced Maths/Problem Set - Midterm 2 Model Exam C]]
 - [[04 - Advanced Maths/Topic 6 - Heat Equation, Sturm-Liouville Problems and Fourier Series]]

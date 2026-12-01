@@ -19,11 +19,12 @@ bytes: 4685361
 - **Path:** `sources/cuatrimestre-1/04-advanced-maths/unit-04-systems-of-odes/teoria/Notes03-05-Nov_v2.pdf`
 - **Kind:** teoria
 - **Size:** 4.7 MB
-- **Status:** referenced by 11 note(s) below
+- **Status:** referenced by 15 note(s) below
 
 ## Referenced by
 
 - [[04 - Advanced Maths/Advanced Maths MOC]]
+- [[04 - Advanced Maths/Exam Analysis - Midterm 2 Prediction 2026-27]]
 - [[04 - Advanced Maths/Formula Sheet - Advanced Maths]]
 - [[04 - Advanced Maths/Problem - Ch5-P1 Linearisation Failure at a Centre]]
 - [[04 - Advanced Maths/Problem - Ch5-P10 Quadratically Damped Pendulum and Lyapunov Stability]]
@@ -32,5 +33,8 @@ bytes: 4685361
 - [[04 - Advanced Maths/Problem - Ch5-P7 Damped Particle on a Wire Qualitative Equivalence]]
 - [[04 - Advanced Maths/Problem - Ch5-P8 Simple Pendulum Energy Conservation and Phase Portrait]]
 - [[04 - Advanced Maths/Problem - Ch5-P9 Damped Simple Pendulum Energy Dissipation and Regimes]]
+- [[04 - Advanced Maths/Problem Set - Midterm 2 Model Exam A]]
+- [[04 - Advanced Maths/Problem Set - Midterm 2 Model Exam B]]
+- [[04 - Advanced Maths/Problem Set - Midterm 2 Model Exam C]]
 - [[04 - Advanced Maths/Schedule - Advanced Maths 2026-27]]
 - [[04 - Advanced Maths/Topic 5 - Coupled Nonlinear Systems and the Phase Plane]]
