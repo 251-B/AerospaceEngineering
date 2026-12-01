@@ -153,5 +153,5 @@ With $y'(0) = y'(\pi) = 0$ the boundary term vanishes, so $\lambda = \dfrac{\int
 | Problem | Parent | Relation |
 | :--- | :--- | :--- |
 | P1 | probls_ch5 Ex 2(vii), $x(3-x-y)$, $y(-2+x)$, and Ex 2(v); class 3 Nov (populations) | same technique, other data |
-| P2 | class counterexample $f(x) = x$ (lecture after 12 Nov; Notes09-12-Nov.pdf pp. 13-14); probls_ch6 Ex 5 | almost identical to the class example, with a sum added |
-| P3 | probls_ch6 Ex 2(iii) ($y'' - 3y' + 3(1+\lambda)y = 0$, Neumann; not logged as done in class), Ex 3 (integrating factor), Ex 4 (Rayleigh, 24 Nov) | same technique, other data |
+| P2 | probls_ch6 Ex 5(ii), $f(x) = x$ (done in class on 12 Nov), and the counterexample $f(x) = x$ of the next class (Notes09-12-Nov.pdf pp. 13-14) | almost identical to the class example, on $[-1,1]$ with a sum added |
+| P3 | probls_ch6 Ex 2(iii) ($y'' - 3y' + 3(1+\lambda)y = 0$, Neumann; not logged as done in class), Ex 3 (integrating factor, 26 Nov), Ex 4 (Rayleigh, 24 Nov) | same technique, other data |

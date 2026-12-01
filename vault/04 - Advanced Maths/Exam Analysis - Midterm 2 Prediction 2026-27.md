@@ -48,7 +48,17 @@ No paper in `examenes/` reproduces the 2026 header or the `[a+b=c points]` forma
 
 ## 4. Classes since the first midterm
 
-The schedule (`schedule/lecture_schedule_2026-27`) logs classes up to 12 Nov **[evidence]**; later dates come from the student's own report and could not be checked against a source. 3 Nov: nonlinear coupled systems, populations, Newtonian dynamics by energy, pendulum, steps 1-2. 5 Nov: steps 3-4, simple pendulum, damped pendulum steps 1-2. 9 Nov: damped pendulum local and global, Ex 5.4(ii), Ex 5.2(ii) started. 10 Nov: Ex 5.2(ii), 5.4(ii), introduction to PDEs and Fourier. 12 Nov: Fourier for heat with zero Dirichlet data, $a_0$, $a_n$, $b_n$, Ex 6.5(ii). Date not given: even and odd extensions, piecewise smooth functions, convergence and term-by-term differentiation theorems, counterexample $f(x) = x$, Ex 6.5(iv), (viii). 24 Nov: Ex 6.6, regular Sturm-Liouville (form, four-point theorem), Lagrange identity, Green's formula, self-adjointness, coefficients $a_n$, Rayleigh quotient (Ex 6.4), hint for 6.2(i). 26 Nov: Ex 6.2(i), 6.3, 6.2(ii). 1 Dec: Ex 6.1(iii), derivation of the heat equation, heat, wave and Laplace equations, Ex 7.3, Ex 7.8.
+The schedule (`schedule/lecture_schedule_2026-27`) logs classes up to 12 Nov **[evidence]**. The later classes come from the lecture log the student copied from the course (English, same style as the schedule file), not from a file in `sources/`. 3 Nov: nonlinear coupled systems, populations, Newtonian dynamics by energy, pendulum, steps 1-2. 5 Nov: steps 3-4, simple pendulum, damped pendulum steps 1-2. 9 Nov: damped pendulum local and global, Ex 5.4(ii), Ex 5.2(ii) started. 10 Nov: Ex 5.2(ii), 5.4(ii), introduction to PDEs and Fourier.
+
+| Class | Content (lecture log) |
+| :--- | :--- |
+| 12 Nov | Fourier series from the heat equation with zero Dirichlet data; the three questions for a general $f$ (does the series converge, and to $f$? can it be differentiated term by term? how are the coefficients calculated?); derivation of $a_0$, $a_n$, $b_n$; Ex 6.5(ii), $f(x) = x$ |
+| next class (headed "November 24th" in the log, like the following one; real date not given) | even and odd extensions and the simplified series; piecewise smooth functions; convergence theorem; term-by-term differentiation theorem; counterexample $f(x) = x$; Ex 6.5(iv), 6.5(viii) |
+| 24 Nov | Ex 6.6; Sturm-Liouville equation, regular problems; theorem (real eigenvalues; infinitely many, a smallest and no largest; one eigenfunction with $n-1$ zeros; generalised Fourier basis and orthogonality); Lagrange's identity, Green's formula, self-adjointness; coefficients $a_n$; Rayleigh quotient to estimate eigenvalues (Ex 6.4, "but don't calculate the eigenvalues and eigenfunctions"); hint for Ex 6.2(i) |
+| 26 Nov | Ex 6.2(i), 6.3, 6.2(ii) |
+| 1 Dec | Ex 6.1(iii) |
+
+Not done in class: Ex 6.1(i), (ii), (iv); 6.2(iii); the eigenpairs of 6.4; 6.5(i), (iii), (v)-(vii), (ix); 6.7-6.9. No Ch. 7 (heat, wave, Laplace) class is logged.
 
 The theory of the Sturm-Liouville class is written out in Notes_Sturm-Liouville_handwritten.pdf **[evidence, read page by page]**: regular form and general separated boundary conditions (pp. 1-2), the theorem (real eigenvalues, $\lambda_1 < \lambda_2 < \dots \to \infty$, one eigenfunction per eigenvalue with $n-1$ zeros, generalised Fourier basis with $\sigma$-orthogonality, pp. 2-3), Lagrange's identity and Green's formula (p. 3), self-adjointness and the proof of orthogonality (pp. 4-5), the coefficient formula $a_n = \int f\varphi_n\sigma / \int\varphi_n^2\sigma$ (p. 5), and the Rayleigh quotient (pp. 5-6). The nonlinear four-step method and the linearisation theorem are in Notes03-05-Nov_v2.pdf (Poincaré p. 9, Hartman-Grobman p. 10). The Fourier convergence theorem is in Notes09-12-Nov.pdf p. 13 and the term-by-term theorem on pp. 13-14.
 
@@ -77,8 +87,9 @@ A reviewer that received only the sources and the task, not this analysis (Antig
 | Nonlinear system | stationary points (0.5), linearisation and classification with the theorem (about 1.5), global portrait with nullclines or energy (about 1); a population model or a Newtonian system with a potential; at least one non-hyperbolic point or a saddle plus spiral or node | [evidence] 2025 G46 P3, probls_ch5 Ex 2, 4, 8, 9; [inference] split |
 | Fourier | series of a piecewise or half-range function (about 2), then a numerical sum or a convergence or differentiation question (about 1) | [evidence] 2025 G46/G47; class on the theorems |
 | Sturm-Liouville | eigenvalues by cases $\lambda <, =, > $ (about 2); theory or a second part (about 2): orthogonality proof, Rayleigh quotient, S-L form by integrating factor, or a coefficient $a_n$ | [evidence] 2025 G46 P2 (2+2), notes pp. 3-6 |
-| Likely parents | undone siblings of class exercises: 5.2 other items, 5.4(i) or (iii), 6.5 (iii), (v), (vi), (vii), (ix), 6.1(ii) or (iv), 6.2(iii) | [inference] pattern of section 3 |
-| Low probability | a heat, wave or Laplace problem as a full exercise (Ch. 7 started on 1 Dec and is not in the announced list); it may appear only as the source of a Sturm-Liouville problem | [inference] |
+| Likely parents | undone siblings of class exercises: 5.2 other items, 5.4(i) or (iii), 6.5 (iii), (v), (vi), (vii), (ix), 6.1(i), (ii) or (iv), 6.2(iii), and the eigenpairs of 6.4 (the class did only its Rayleigh part, "don't calculate the eigenvalues and eigenfunctions") | [inference] pattern of section 3 + lecture log |
+| Theory questions | the "three questions" of 12 Nov (convergence, term-by-term differentiation, coefficients) and the S-L theorem, Green and Rayleigh of 24 Nov are each taught as a named result | [evidence] lecture log; [inference] that they are examined |
+| Low probability | a heat, wave or Laplace problem as a full exercise: no Ch. 7 class is logged and it is not in the announced list; the heat equation may appear only as the origin of a Fourier or Sturm-Liouville problem | [inference] |
 
 ## 7. The model exams
 
@@ -92,6 +103,6 @@ SymPy checked every Jacobian and eigenvalue, every Fourier coefficient and sum, 
 
 ## 8. Limits
 
-- The classes after 12 Nov come from the student's report; the schedule file stops at 12 Nov.
+- The classes after 12 Nov come from the lecture log the student copied (two entries are headed "November 24th"; the date of the first is unknown); the schedule file in `sources/` stops at 12 Nov.
 - Duration and lecturer are inferences. The split could be 4 + 3 + 3 with the system at 4 points (the reviewer's alternative).
 - The scanned notes (Notes03-05-Nov_v2, Notes09-12-Nov, the S-L notes) have no text layer; page numbers were read from page images.

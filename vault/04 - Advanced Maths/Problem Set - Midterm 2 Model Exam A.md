@@ -154,6 +154,6 @@ because $\alpha - \beta = (n-m)\pi$ and $\alpha + \beta = (n+m-1)\pi$ are both m
 | Problem | Parent | Relation |
 | :--- | :--- | :--- |
 | P1 | probls_ch5 Ex 2(iii), $x(2-x-3y)$, $y(2-2y-3x)$; class 3 Nov (populations); 2025-26 second midterm G46 Problem 3 (wording) | same technique, other data |
-| P2 | probls_ch6 Ex 5 ($x^2$ in its list); 2025-26 second midterm G46/G47 (series then sum) | same technique, other interval |
+| P2 | probls_ch6 Ex 5(v), $f(x) = x^2$ (not done in class; its siblings 5(ii), (iv), (viii) were); 2025-26 second midterm G46/G47 (series then sum) | same technique, other interval |
 | P3.1 | probls_ch6 Ex 1(ii), same boundary conditions $\varphi(0) = \varphi'(1) = 0$ on $(0,1)$; not logged as done in class | almost identical |
 | P3.2 | Notes_Sturm-Liouville_handwritten.pdf pp. 3-5 (class 24 Nov) | theory from the notes |

@@ -152,4 +152,4 @@ In the variable $t$ this is the sine series of $e^t$ on $(0,1)$, which converges
 | :--- | :--- | :--- |
 | P1 | probls_ch5 Ex 4 (potentials, e.g. (ii) $\frac12x^4 - x^2$) and Ex 1 (failure at a centre); classes 3, 5 and 9 Nov (Newtonian dynamics by energy, pendulum) | same technique, other data |
 | P2 | probls_ch6 Ex 5 and Ex 9 (half-range and even/odd extensions); class after 12 Nov (convergence and term-by-term theorems) | same technique, new function |
-| P3 | probls_ch6 Ex 4 ($x^2\varphi'' + x\varphi' + \lambda\varphi = 0$ on $[1,2]$), Ex 3 (integrating factor); coefficient formula of 24 Nov | same technique, other data |
+| P3 | probls_ch6 Ex 4 ($x^2\varphi'' + x\varphi' + \lambda\varphi = 0$ on $[1,2]$; in class on 24 Nov only its Rayleigh part, without the eigenvalues and eigenfunctions), Ex 3 (integrating factor, 26 Nov); coefficient formula of 24 Nov | same technique, other data |
