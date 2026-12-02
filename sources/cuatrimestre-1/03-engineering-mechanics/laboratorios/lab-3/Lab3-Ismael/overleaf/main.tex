@@ -1,0 +1,406 @@
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[top=1.7cm,bottom=1.8cm,left=1.8cm,right=1.8cm]{geometry}
+\usepackage{amsmath,amssymb,bm}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{float}
+\usepackage{caption}
+\usepackage{tocloft}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+
+\captionsetup{font=small,labelfont=bf,skip=3pt}
+\setlength{\textfloatsep}{6pt plus 2pt minus 1pt}
+\setlength{\intextsep}{6pt plus 2pt minus 1pt}
+\setlength{\abovedisplayskip}{4pt plus 1pt minus 1pt}
+\setlength{\belowdisplayskip}{4pt plus 1pt minus 1pt}
+\titlespacing*{\section}{0pt}{8pt plus 2pt minus 1pt}{4pt plus 1pt}
+\titlespacing*{\subsection}{0pt}{6pt plus 2pt minus 1pt}{3pt plus 1pt}
+
+% Compact Table of Contents styling at top of page 2
+\setcounter{tocdepth}{2}
+\renewcommand{\contentsname}{Contents}
+\renewcommand{\cfttoctitlefont}{\normalsize\bfseries}
+\setlength{\cftbeforetoctitleskip}{0pt}
+\setlength{\cftaftertoctitleskip}{3pt}
+\setlength{\cftbeforesecskip}{2pt}
+\setlength{\cftbeforesubsecskip}{0.5pt}
+\renewcommand{\cftsecfont}{\small\bfseries}
+\renewcommand{\cftsecpagefont}{\small\bfseries}
+\renewcommand{\cftsubsecfont}{\small}
+\renewcommand{\cftsubsecpagefont}{\small}
+
+% Course notation macros (vectors bold without hats/dots; tensors double-bar)
+\newcommand{\vect}[1]{\boldsymbol{#1}}
+\newcommand{\tens}[1]{\overline{\overline{#1}}}
+\newcommand{\ddt}[2]{\left.\frac{\mathrm{d}#1}{\mathrm{d}t}\right|_{#2}}
+
+\begin{document}
+
+% =========================================================================
+% TITLE PAGE (UC3M style matching Lab 1)
+% =========================================================================
+\begin{titlepage}
+    \centering
+    \vspace*{1.8cm}
+    {\LARGE \textsc{Universidad Carlos III de Madrid}\par}
+    \vspace{0.35cm}
+    {\large Bachelor in Aerospace Engineering\par}
+    \vspace{1.5cm}
+    {\large Mechanics Applied to Aerospace Engineering\par}
+    \vspace{1.2cm}
+    \rule{\linewidth}{1.1pt}\par
+    \vspace{0.45cm}
+    {\LARGE \bfseries Compound Double Pendulum\par}
+    \vspace{0.45cm}
+    \rule{\linewidth}{1.1pt}\par
+    \vspace{0.9cm}
+    {\large Laboratory Sessions 3 \& 4\par}
+    \vspace{2.6cm}
+    \begin{flushleft}
+        \hspace{1.2cm}\textit{Authors (Laboratory Group LB):}\\
+        \hspace{1.2cm}Ismael Mart\'{\i}n D\'{\i}ez\\
+        \hspace{1.2cm}David Mart\'{\i}n Garc\'{\i}a\\
+        \hspace{1.2cm}Alejandro Ranz Remart\'{\i}nez
+    \end{flushleft}
+    \vfill
+    {\normalsize \textbf{Report date:} December 2026\par}
+    \vspace{1.2cm}
+\end{titlepage}
+
+% Compact Contents on top of page 2 directly above Section 1
+{\small
+\tableofcontents
+}
+\vspace{2pt}
+\hrule
+\vspace{5pt}
+
+% =========================================================================
+% 1. INTRODUCTION
+% =========================================================================
+\section{Introduction}
+
+This report studies the planar dynamics of a compound double pendulum through both rigid-body modeling and video-based laboratory testing. Unlike an idealized double pendulum made of massless rods and point masses, each limb here is a rigid bar of finite width and rounded ends. Mass is distributed continuously along every link, so rotational inertia enters the angular momentum balance alongside translational acceleration of each center of mass. At low energy the two bodies swing periodically, whereas at higher energy the coupled nonlinear terms generate irregular oscillations, repeated full rotations, and acute sensitivity to initial state.
+
+The work follows the lab guidelines~\cite{lab_guidelines} and the session slides~\cite{lab34_slides}. The equations of motion are derived from the Newton--Euler equations, the centroidal moments of inertia are computed by splitting each bar into a rectangle and two semicircles and applying the Steiner theorem in two steps, and the resulting first-order system is integrated in MATLAB with \texttt{ode23s}. The energy balance then separates the energy exchanged between the two bars from the total mechanical energy, which is conserved.
+
+Section~\ref{sec:method} covers the video-tracking procedure, the derivation of the model and the numerical set-up. Section~\ref{sec:results} presents the trajectories, phase portraits, energy balance, the comparison with the experiment and the perturbation study at $\theta_0 = 45^\circ$ and $135^\circ$. Section~\ref{sec:concl} summarizes the main findings.
+
+% =========================================================================
+% 2. METHODOLOGY
+% =========================================================================
+\section{Methodology}\label{sec:method}
+
+\subsection{Experimental Setup and Data Processing}
+
+In the laboratory hardware, two physical limbs are selected from three standardized rigid-bar geometries listed in Table~\ref{tab:limb_props}. Each link has uniform rectangular cross-section thickness $t = 12.5\text{ mm}$, constant width $w = 50\text{ mm}$, and semi-circular tips of radius $r = w/2 = 25\text{ mm}$. The two pivot holes lie on the bar axis, symmetric about its centre and $L = l - w - 3\text{ mm}$ apart, so each hole sits $1.5\text{ mm}$ inside the centre of its end arc. Colored markers are mounted at three physical points: fixed upper pivot $P_1$, connecting pin pivot $P_2$, and lower reference pin $P_3$. Although $P_3$ introduces no dynamical constraint, tracking its pixel coordinates allows direct extraction of the lower-limb orientation $\theta_2(t)$ and tip trajectory $\vect{r}_0^{P_3}(t)$.
+
+\begin{table}[H]
+    \centering
+    \caption{Geometrical and mass specifications of the laboratory pendulum limbs.}
+    \label{tab:limb_props}
+    \small
+    \begin{tabular}{ccccc}
+        \toprule
+        Limb Type & Length $l$ [mm] & Pivot Distance $L$ [mm] & Mass $m$ [g] & Width $w$ / Thickness $t$ [mm] \\
+        \midrule
+        Long   & $350$ & $297$ & $560 \pm 1$ & $50.0 \;/\; 12.5$ \\
+        Medium & $300$ & $247$ & $480 \pm 1$ & $50.0 \;/\; 12.5$ \\
+        Short  & $250$ & $197$ & $400 \pm 1$ & $50.0 \;/\; 12.5$ \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+During Session~4, the pendulum is released from an initial configuration and recorded for at least $20\text{ s}$ with a stationary camera positioned perpendicular to the plane of motion at a high frame rate (typically $60\text{ fps}$, $\Delta t \approx 0.0167\text{ s}$). From each video frame, color segmentation isolates the pixel centroids $(X_k, Y_k)$ of markers $P_1, P_2, P_3$. \textit{[Pending Session~4: insert assigned upper/lower limb combination for Group LB, measured recording duration and frame rate, and frames removed before the release.]} The markers are blue at $P_1$, red at $P_2$ and green at $P_3$.
+
+The pixel centroids $(X_k, Y_k)$ are image coordinates whose row index $Y$ grows downwards. In \texttt{main\_exp.m} they are converted into coordinates of $S_0$ in one pass: the row is flipped once, $Y \to H - Y$ with $H$ the image height; missed samples are filled by shape-preserving (\texttt{pchip}) interpolation; the origin is placed at the median position of $P_1$; the tracks are smoothed with a 7-frame Savitzky--Golay filter; and the scale follows from the known pivot distance $L_1$, taking the median over all frames:
+\begin{equation}
+    s = \frac{L_1}{\operatorname{median}_k \big\lVert \vect{p}_k^{P_2} - \vect{p}_k^{P_1} \big\rVert}, \qquad
+    \vect{r}_0^{P_j}(t_k) = s\,\big(\vect{p}_k^{P_j} - \operatorname{median}_k \vect{p}_k^{P_1}\big), \qquad
+    \vect{p}_k^{P_j} = \begin{bmatrix} X_k^{P_j} \\ H - Y_k^{P_j} \end{bmatrix},
+    \label{eq:px_scaling}
+\end{equation}
+where $\vect{p}_k^{P_j}$ is the flipped pixel position of marker $P_j$ in frame $k$. The tracked arm lengths are printed as a check of the tracking. The angles, measured counterclockwise from the downward vertical, are recovered without $2\pi$ jumps with \texttt{atan2} and \texttt{unwrap}:
+\begin{equation}
+    \theta_1 = \operatorname{unwrap}\!\big(\operatorname{atan2}(x_{P_2} - x_{P_1}, -(y_{P_2} - y_{P_1}))\big), \qquad
+    \theta_2 = \operatorname{unwrap}\!\big(\operatorname{atan2}(x_{P_3} - x_{P_2}, -(y_{P_3} - y_{P_2}))\big).
+    \label{eq:angle_extract}
+\end{equation}
+Since $R_i = L_i/2$, the centres of mass are the midpoints $\vect{r}_0^{G_1} = (\vect{r}_0^{P_1}+\vect{r}_0^{P_2})/2$ and $\vect{r}_0^{G_2} = (\vect{r}_0^{P_2}+\vect{r}_0^{P_3})/2$. The tracking gives samples $f_k = f(t_k)$ spaced by $\Delta t$, so the rates $\dot{\theta}_i$ and the velocities of $G_i$ needed for the kinetic energy are obtained by finite differences~\cite{lab34_slides}. Second-order formulas are used at every sample: central differences inside the record and one-sided three-point differences at its two ends:
+\begin{equation}
+    \left.\frac{\mathrm{d}f}{\mathrm{d}t}\right|_{1} \approx \frac{-3f_1 + 4f_2 - f_3}{2\Delta t}, \qquad
+    \left.\frac{\mathrm{d}f}{\mathrm{d}t}\right|_{k} \approx \frac{f_{k+1} - f_{k-1}}{2\Delta t}, \qquad
+    \left.\frac{\mathrm{d}f}{\mathrm{d}t}\right|_{N} \approx \frac{3f_N - 4f_{N-1} + f_{N-2}}{2\Delta t}.
+    \label{eq:central_diff}
+\end{equation}
+All three formulas have truncation error $\mathcal{O}(\Delta t^2)$ and the central one introduces no time shift, so kinetic and potential energy are evaluated at the same instants and the initial rates $\dot\theta_i(0)$ keep second-order accuracy. The first experimental state $[\theta_1(0), \theta_2(0), \dot{\theta}_1(0), \dot{\theta}_2(0)]^{\mathsf{T}}$ will be passed as the initial condition to the numerical solver once Session~4 tracking data are available.
+
+% -------------------------------------------------------------------------
+\subsection{Theoretical Model}\label{sec:model}
+
+Figure~\ref{fig:geom_fbd}, adapted from the session slides~\cite{lab34_slides}, defines the geometry, the mass decomposition of a rounded bar, and the external and joint loads. The inertial reference frame $S_0 : \{P_1; B_0\}$ is attached to the fixed pivot $P_1(0,0)$, with orthonormal basis $B_0 : \{\vect{i}, \vect{j}, \vect{k}_0\}$, where $\vect{i}$ points horizontally right, $\vect{j}$ points vertically upward against gravity, and $\vect{k}_0 = \vect{i} \times \vect{j}$ points out of the plane. Two rigid links $B_1$ (upper) and $B_2$ (lower) move strictly in the $xy$ plane. Because each planar rigid body initially requires three coordinates, the unconstrained pair holds six degrees of freedom. Fixed pin $P_1$ removes two translational coordinates via $\vect{r}_0^{P_1} = \vect{0}$, and joint $P_2$ imposes two scalar compatibility conditions via $\vect{r}_0^{P_2(B_1)} = \vect{r}_0^{P_2(B_2)}$. Both constraints are holonomic, leaving $\text{C.D.O.F.} = 6 - 2 - 2 = 2$, parameterized by the angles $\theta_1$ and $\theta_2$ measured counterclockwise from the downward vertical $-\vect{j}$. Assuming uniform density, and since both pivot holes are symmetric about the bar centre, each center of mass $G_i$ lies along its inter-pivot axis at distance $R_i = L_i/2$ ($\phi = 0$).
+
+\begin{figure}[H]
+    \centering
+    \begin{minipage}[c]{0.52\textwidth}
+        \centering
+        \includegraphics[width=0.88\textwidth]{figures/fig1a_model.png}\\[2pt]
+        {\small \textbf{(a)} Model geometry and dimensions}\\[4pt]
+        \includegraphics[width=0.82\textwidth]{figures/fig1b_inertia.png}\\[2pt]
+        {\small \textbf{(b)} Rounded-tip inertia decomposition}
+    \end{minipage}\hfill
+    \begin{minipage}[c]{0.34\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{figures/fig1c_forces.png}\\[2pt]
+        {\small \textbf{(c)} Pin reactions and gravity forces}
+    \end{minipage}
+    \caption{Rigid-body compound double pendulum model: (a) generalized coordinates $(\theta_1,\theta_2)$ and pivot spacing, (b) decomposition into central rectangle and semi-circular tips with symmetry axes and arc center $C$, and (c) pin reaction components $\vect{T}_1$, $\vect{T}_2$ and weights (with $-\vect{T}_2$ acting on $B_2$ by Newton's third law).}
+    \label{fig:geom_fbd}
+\end{figure}
+
+To compute the centroidal moment of inertia $I_i \equiv I_{z,G_i}^{B_i}$ accurately, observe that symmetry about the body planes $x_b z_b$ and $y_b z_b$ guarantees principal centroidal axes along $(x_b, y_b, z_b)$, so $[\tens{\mathcal{I}}_{G_i}^{B_i}]_{bb} = \operatorname{diag}(I_{x,G_i}, I_{y,G_i}, I_{z,G_i})$. Since planar rotation $\vect{\omega}_{i0} = \dot{\theta}_i \vect{k}_0$ is strictly along $z_b$, only $I_i \equiv I_{z,G_i}^{B_i}$ enters the dynamics. With uniform thickness $t$ and surface density $\sigma = m/A_{\mathrm{tot}}$, each bar splits into a central rectangle of length $l-w$ and width $w$, plus two end semicircles of radius $r = w/2$ whose arc centers $C$ sit at distance $d_C = (l-w)/2$ from $G$ (Fig.~\ref{fig:geom_fbd}b):
+\begin{equation}
+    A_{\mathrm{rect}} = (l-w)w, \qquad A_{\mathrm{semi}} = \frac{1}{2}\pi r^2, \qquad
+    A_{\mathrm{tot}} = (l-w)w + \pi r^2, \qquad
+    m_{\mathrm{rect}} = m\frac{A_{\mathrm{rect}}}{A_{\mathrm{tot}}}, \qquad m_{\mathrm{semi}} = m\frac{A_{\mathrm{semi}}}{A_{\mathrm{tot}}},
+    \label{eq:area_mass}
+\end{equation}
+with combined tip mass $m_{\mathrm{circ}} = 2m_{\mathrm{semi}} = m - m_{\mathrm{rect}}$. The rectangle already shares centroid $G$:
+\begin{equation}
+    I_{z,G}^{\mathrm{rect}} = \frac{1}{12}m_{\mathrm{rect}}\left[(l-w)^2 + w^2\right].
+    \label{eq:I_rect}
+\end{equation}
+For each semicircle, its tabulated moment of inertia about arc center $C$ is $I_{z,C}^{\mathrm{semi}} = \frac{1}{2}m_{\mathrm{semi}}r^2$, whereas its own center of mass $G_{\mathrm{semi}}$ is shifted outward by $x_C^{G_{\mathrm{semi}}} = \frac{4r}{3\pi}$. The parallel-axis theorem $\tens{\mathcal{I}}_0 = \tens{\mathcal{I}}_G + m\big[(r_0^G)^2\tens{\mathcal{U}} - \vect{r}_0^G \otimes \vect{r}_0^G\big]$ reduces for the $z$-component to $I_{z0} = I_{zG} + m[(x_0^G)^2 + (y_0^G)^2]$ and must be applied in two steps because $C$ is neither $G_{\mathrm{semi}}$ nor $G$:
+\begin{equation}
+    I_{z,G_{\mathrm{semi}}}^{\mathrm{semi}} = I_{z,C}^{\mathrm{semi}} - m_{\mathrm{semi}}\left(\frac{4r}{3\pi}\right)^2, \qquad
+    I_{z,G}^{\mathrm{semi}} = I_{z,G_{\mathrm{semi}}}^{\mathrm{semi}} + m_{\mathrm{semi}}\left(d_C + \frac{4r}{3\pi}\right)^2
+    = m_{\mathrm{semi}}\!\left[\frac{r^2}{2} + d_C^2 + 2d_C\frac{4r}{3\pi}\right].
+    \label{eq:steiner_two_step}
+\end{equation}
+Adding Eq.~(\ref{eq:I_rect}) and twice Eq.~(\ref{eq:steiner_two_step}) ($m_{\mathrm{circ}} = 2m_{\mathrm{semi}}$, $2d_C = l-w$) yields the exact centroidal inertia of a rounded-tip limb:
+\begin{equation}
+    I_i = \frac{1}{12}m_{\mathrm{rect}}\left[(l-w)^2 + w^2\right] + m_{\mathrm{circ}}\left[\frac{r^2}{2} + \left(\frac{l-w}{2}\right)^2 + (l-w)\frac{4r}{3\pi}\right].
+    \label{eq:I_exact}
+\end{equation}
+Evaluated across Table~\ref{tab:limb_props}, Eq.~(\ref{eq:I_exact}) produces $5.5020\times 10^{-3}$, $3.4584\times 10^{-3}$, and $2.0005\times 10^{-3}\text{ kg}\cdot\text{m}^2$ for the Long, Medium, and Short bars, whereas a naive full-rectangle approximation $\frac{1}{12}m(l^2+w^2)$ overestimates them by $6.02\%$, $6.99\%$, and $8.31\%$.
+
+The planar kinematics in $S_0$ follow from Fig.~\ref{fig:geom_fbd}a: the position vectors $\vect{r}_0^{G_1} = \vect{P_1 G_1}$, $\vect{r}_0^{P_2} = \vect{P_1 P_2}$, and $\vect{r}_0^{G_2} = \vect{P_1 P_2} + \vect{P_2 G_2}$ give the Cartesian center-of-mass coordinates:
+\begin{equation}
+    x_1 = R_1\sin\theta_1, \quad y_1 = -R_1\cos\theta_1, \qquad
+    x_2 = L_1\sin\theta_1 + R_2\sin\theta_2, \quad y_2 = -L_1\cos\theta_1 - R_2\cos\theta_2.
+    \label{eq:pos_G}
+\end{equation}
+Differentiating $\vect{r}_0^{G_i}$ in $S_0$ ($\vect{v}_0^{G_i} = \ddt{\vect{r}_0^{G_i}}{0}$, $\vect{a}_0^{G_i} = \ddt{\vect{v}_0^{G_i}}{0}$) gives the linear velocities and accelerations:
+\begin{align}
+    \dot{x}_1 &= \dot{\theta}_1 R_1\cos\theta_1, & \dot{y}_1 &= \dot{\theta}_1 R_1\sin\theta_1, \nonumber \\
+    \dot{x}_2 &= \dot{\theta}_1 L_1\cos\theta_1 + \dot{\theta}_2 R_2\cos\theta_2, &
+    \dot{y}_2 &= \dot{\theta}_1 L_1\sin\theta_1 + \dot{\theta}_2 R_2\sin\theta_2, \label{eq:vel_G} \\
+    \ddot{x}_1 &= -\dot{\theta}_1^2 R_1\sin\theta_1 + \ddot{\theta}_1 R_1\cos\theta_1, &
+    \ddot{y}_1 &= \dot{\theta}_1^2 R_1\cos\theta_1 + \ddot{\theta}_1 R_1\sin\theta_1, \label{eq:acc_G1}
+\end{align}
+\begin{align}
+    \ddot{x}_2 &= -\dot{\theta}_1^2 L_1\sin\theta_1 + \ddot{\theta}_1 L_1\cos\theta_1 - \dot{\theta}_2^2 R_2\sin\theta_2 + \ddot{\theta}_2 R_2\cos\theta_2, \nonumber\\
+    \ddot{y}_2 &= \dot{\theta}_1^2 L_1\cos\theta_1 + \ddot{\theta}_1 L_1\sin\theta_1 + \dot{\theta}_2^2 R_2\cos\theta_2 + \ddot{\theta}_2 R_2\sin\theta_2, \label{eq:acc_G2}
+\end{align}
+while angular velocities and accelerations satisfy $\vect{\omega}_{i0} = \dot{\theta}_i \vect{k}_0$ and $\vect{\alpha}_{i0} = \ddot{\theta}_i \vect{k}_0$ ($i = 1, 2$). Pin locations $\vect{r}_0^{P_2} = L_1\sin\theta_1\,\vect{i} - L_1\cos\theta_1\,\vect{j}$ and $\vect{r}_0^{P_3} = \vect{r}_0^{P_2} + L_2\sin\theta_2\,\vect{i} - L_2\cos\theta_2\,\vect{j}$ follow identically for plotting and comparison.
+
+Newton's second law $m_i\vect{a}_0^{G_i} = \vect{F}_i$ and Euler's rotational equation $\ddt{\vect{H}_{G_i,0}^{B_i}}{0} = \vect{M}_{G_i}$, with $\vect{H}_{G_i,0}^{B_i} = \tens{\mathcal{I}}_{G_i}^{B_i} \cdot \vect{\omega}_{i0} = I_i\dot{\theta}_i\vect{k}_0$, are applied to the force diagram in Fig.~\ref{fig:geom_fbd}c. Here $\vect{T}_1 = T_{1x}\vect{i}+T_{1y}\vect{j}$ acts on $B_1$ at $P_1$, $\vect{T}_2 = T_{2x}\vect{i}+T_{2y}\vect{j}$ acts on $B_1$ at $P_2$, $-\vect{T}_2$ acts on $B_2$ at $P_2$ by Newton's third law, and weights $\vect{W}_i = -m_i g\vect{j}$ act at $G_i$. Projecting onto $B_0$ gives six scalar equations; for a known state $(\theta_i, \dot\theta_i)$ their six unknowns are $(T_{1x}, T_{1y}, T_{2x}, T_{2y}, \ddot\theta_1, \ddot\theta_2)$:
+\begin{align}
+    m_1\ddot{x}_1 &= T_{1x} + T_{2x}, & m_1\ddot{y}_1 &= T_{1y} + T_{2y} - m_1 g, \label{eq:NE_B1_trans} \\
+    I_1\ddot{\theta}_1 &= -(R_1\sin\theta_1\,T_{1y} + R_1\cos\theta_1\,T_{1x}) + (L_1 - R_1)\sin\theta_1\,T_{2y} + (L_1 - R_1)\cos\theta_1\,T_{2x}, \label{eq:NE_B1_rot} \\
+    m_2\ddot{x}_2 &= -T_{2x}, & m_2\ddot{y}_2 &= -T_{2y} - m_2 g, \nonumber \\
+    I_2\ddot{\theta}_2 &= R_2\sin\theta_2\,T_{2y} + R_2\cos\theta_2\,T_{2x}. \label{eq:NE_B2}
+\end{align}
+To eliminate the reaction forces, isolate $T_{2x} = -m_2\ddot{x}_2$ and $T_{2y} = -m_2(\ddot{y}_2 + g)$ from Eq.~(\ref{eq:NE_B2}), then obtain $T_{1x} = m_1\ddot{x}_1 + m_2\ddot{x}_2$ and $T_{1y} = m_1(\ddot{y}_1 + g) + m_2(\ddot{y}_2 + g)$ from Eq.~(\ref{eq:NE_B1_trans}). Substituting these into the rotational balances Eqs.~(\ref{eq:NE_B1_rot}) and (\ref{eq:NE_B2}), inserting Eqs.~(\ref{eq:acc_G1})--(\ref{eq:acc_G2}), and collecting via $\sin^2\theta_i + \cos^2\theta_i = 1$, $\cos(\theta_1-\theta_2)$, and $\sin(\theta_1-\theta_2)$ produces a symmetric $2\times 2$ linear system in $(\ddot{\theta}_1, \ddot{\theta}_2)$:
+\begin{equation}
+    \begin{bmatrix}
+        I_1 + m_1 R_1^2 + m_2 L_1^2 & m_2 L_1 R_2 \cos(\theta_1-\theta_2) \\
+        m_2 L_1 R_2 \cos(\theta_1-\theta_2) & I_2 + m_2 R_2^2
+    \end{bmatrix}
+    \begin{bmatrix} \ddot{\theta}_1 \\ \ddot{\theta}_2 \end{bmatrix} =
+    \begin{bmatrix}
+        -m_2 L_1 R_2 \sin(\theta_1-\theta_2)\dot{\theta}_2^2 - (m_1 R_1 + m_2 L_1)g\sin\theta_1 \\
+        m_2 L_1 R_2 \sin(\theta_1-\theta_2)\dot{\theta}_1^2 - m_2 g R_2\sin\theta_2
+    \end{bmatrix}.
+    \label{eq:sys_2x2}
+\end{equation}
+Writing $\Delta = \theta_1 - \theta_2$ and inverting Eq.~(\ref{eq:sys_2x2}) with Cramer's rule (using $\cos^2\Delta = \tfrac{1}{2}(1 + \cos 2\Delta)$) gives the equations of motion in explicit form:
+\begin{equation}
+\begin{split}
+    \ddot{\theta}_1 = -\frac{1}{\mathcal{D}}\Big\{ & 2gm_1R_1(I_2 + m_2R_2^2)\sin\theta_1 + gL_1m_2(2I_2 + m_2R_2^2)\sin\theta_1 + gL_1m_2^2R_2^2\sin(\theta_1 - 2\theta_2) \\
+    & + 2L_1m_2R_2\big[(I_2 + m_2R_2^2)\dot{\theta}_2^2 + L_1m_2R_2\cos\Delta\,\dot{\theta}_1^2\big]\sin\Delta \Big\},
+\end{split}
+    \label{eq:ode_th1}
+\end{equation}
+\begin{equation}
+\begin{split}
+    \ddot{\theta}_2 = \frac{m_2R_2}{\mathcal{D}}\Big\{ & -g(2I_1 + L_1^2m_2 + 2m_1R_1^2)\sin\theta_2 + gL_1m_1R_1\sin\theta_2 + gL_1(m_1R_1 + L_1m_2)\sin(2\theta_1 - \theta_2) \\
+    & + 2L_1(I_1 + L_1^2m_2 + m_1R_1^2)\dot{\theta}_1^2\sin\Delta + L_1^2m_2R_2\,\dot{\theta}_2^2\sin 2\Delta \Big\},
+\end{split}
+    \label{eq:ode_th2}
+\end{equation}
+where $\mathcal{D}$, twice the determinant of the mass matrix, is strictly positive:
+\begin{equation}
+    \mathcal{D} = 2I_1(I_2 + m_2R_2^2) + 2I_2(m_1R_1^2 + m_2L_1^2) + 2m_1m_2R_1^2R_2^2 + 2m_2^2L_1^2R_2^2\sin^2\Delta > 0.
+    \label{eq:denom_D}
+\end{equation}
+
+Finally, the kinetic energy $T_0^{B_i}$, gravitational potential energy $V_0^{B_i}$, and mechanical energy $E_0^{B_i}$ of each rigid body, together with those of the complete assembly, are written using the inertial frame velocities Eq.~(\ref{eq:vel_G}) and heights Eq.~(\ref{eq:pos_G}):
+\begin{equation}
+    T_0^{B_i} = \frac{1}{2}I_i\dot{\theta}_i^2 + \frac{1}{2}m_i(\dot{x}_i^2 + \dot{y}_i^2), \qquad
+    V_0^{B_i} = m_i g y_i, \qquad
+    E_0^{B_i} = T_0^{B_i} + V_0^{B_i}, \qquad
+    E_0 = E_0^{B_1} + E_0^{B_2}.
+    \label{eq:energy_defs}
+\end{equation}
+In the ideal frictionless model, reaction $\vect{T}_1$ acts at stationary pivot $P_1$ ($\vect{v}_0^{P_1} = \vect{0}$) and does zero work. At internal joint $P_2$, however, $\vect{T}_2$ delivers mechanical power $\frac{\mathrm{d}E_0^{B_1}}{\mathrm{d}t} = \vect{T}_2 \cdot \vect{v}_0^{P_2}$ to body $B_1$ while $-\vect{T}_2$ delivers $\frac{\mathrm{d}E_0^{B_2}}{\mathrm{d}t} = -\vect{T}_2 \cdot \vect{v}_0^{P_2}$ to body $B_2$. Hence $E_0^{B_1}(t)$ and $E_0^{B_2}(t)$ vary continuously as work crosses pivot $P_2$, whereas their sum cancels identically so $\frac{\mathrm{d}E_0}{\mathrm{d}t} = 0$ and total energy $E_0$ remains strictly conserved. The energy scale used below is the energy released between the start and the hanging rest state, $E_{\mathrm{av}} = E_0(0) - V_{0,\min}$ with $V_{0,\min} = -g\,[m_1R_1 + m_2(L_1 + R_2)]$.
+
+% -------------------------------------------------------------------------
+\subsection{Numerical Implementation}
+
+For the numerical integration, Eqs.~(\ref{eq:ode_th1})--(\ref{eq:ode_th2}) are rewritten as a first-order initial value problem $\frac{\mathrm{d}\vect{X}}{\mathrm{d}t} = \vect{F}(t, \vect{X})$ using the four-element column state vector with generalized positions first and velocities second:
+\begin{equation}
+    \vect{X} = \begin{bmatrix} \theta_1 & \theta_2 & \dot{\theta}_1 & \dot{\theta}_2 \end{bmatrix}^{\mathsf{T}}, \qquad
+    \frac{\mathrm{d}\vect{X}}{\mathrm{d}t} = \begin{bmatrix} \dot{\theta}_1 & \dot{\theta}_2 & \ddot{\theta}_1(\vect{X}) & \ddot{\theta}_2(\vect{X}) \end{bmatrix}^{\mathsf{T}},
+    \label{eq:state_vec}
+\end{equation}
+implemented in the local function \texttt{diffeq} of \texttt{main\_num.m}. The system is integrated with \texttt{ode23s}, the solver required by the lab guidelines~\cite{lab_guidelines}, with \texttt{RelTol = 1e-8} and \texttt{AbsTol = 1e-10} for the main simulation. Because the motion is chaotic, the solver error grows in time like any other small perturbation, so a small local tolerance does not bound the global error. Its effect is measured by repeating the main simulation with tolerances 1000 times tighter (\texttt{RelTol = 1e-11}, \texttt{AbsTol = 1e-13}): the two solutions for $\theta_2$ differ by more than $0.1\text{ rad}$ from $t_{\mathrm{h}} = 5.65\text{ s}$ on. Values before $t_{\mathrm{h}}$ are results of the model; after it only the qualitative behaviour is meaningful. Until the Session~4 data are available, the parameters and initial conditions are the nominal ones of Table~\ref{tab:sim_params}. Once \texttt{exp\_data.mat} exists, \texttt{main\_num.m} takes from it the assigned bars, the measured initial state $\vect{X}(0)$ and the duration of the recording, so every number in Section~\ref{sec:results}, the perturbation study included, will change with the assigned pair.
+
+\begin{table}[H]
+    \centering
+    \caption{Nominal pre-experimental simulation parameters ($t_{\mathrm{end}} = 10\text{ s}$, $g = 9.81\text{ m/s}^2$).}
+    \label{tab:sim_params}
+    \small
+    \begin{tabular}{ccccccc}
+        \toprule
+        Body & $l_i$ [m] & $L_i$ [m] & $R_i$ [m] & $m_i$ [kg] & $I_i$ [$\text{kg}\cdot\text{m}^2$] (Eq.~\ref{eq:I_exact}) & Nominal ICs \\
+        \midrule
+        $B_1$ (Long)   & $0.350$ & $0.297$ & $0.1485$ & $0.560$ & $5.5020\times 10^{-3}$ & $\theta_1(0) = \pi/2\text{ rad},\;\dot{\theta}_1(0) = 0$ \\
+        $B_2$ (Medium) & $0.300$ & $0.247$ & $0.1235$ & $0.480$ & $3.4584\times 10^{-3}$ & $\theta_2(0) = \pi/2\text{ rad},\;\dot{\theta}_2(0) = 0$ \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+% =========================================================================
+% 3. RESULTS AND DISCUSSION
+% =========================================================================
+\section{Results and Discussion}\label{sec:results}
+
+\subsection{Experimental Kinematics and Energy}
+
+\textit{[Section reserved for Session~4 experimental processing via \texttt{main\_exp.m}. Once the raw tracking file of the video is processed, insert Fig.~\ref{fig:exp_results} below and discuss: (1) experimental angular extrema and peak angular speeds computed with Eq.~(\ref{eq:central_diff}), (2) high-frequency differentiation noise amplified by finite $\Delta t$ in $\dot{\theta}_i$, and (3) decay of experimental total mechanical energy $E_0^{\mathrm{exp}}(t)$ caused by bearing friction at $P_1, P_2$ and aerodynamic drag.]}
+
+\begin{figure}[H]
+    \centering
+    \fbox{\parbox[c][5.4cm][c]{0.98\textwidth}{\centering
+        \textbf{[Pending Session~4: Experimental Kinematics and Energy (\texttt{figures/exp\_kinematics\_energy.png})]}\\[4pt]
+        \small Four-panel $17\times 6.8\text{ cm}$ layout generated by \texttt{main\_exp.m}: (a) $\theta_i^{\mathrm{exp}}(t)$, (b) $\dot{\theta}_i^{\mathrm{exp}}(t)$ from Eq.~(\ref{eq:central_diff}), (c) trajectories of $P_2$, $P_3$, $G_1$ and $G_2$, and (d) experimental energies $T_0, V_0, E_0$.
+    }}
+    \caption{Placeholder for experimental kinematics, planar pivot trajectories, and mechanical energy measured in Session~4.}
+    \label{fig:exp_results}
+\end{figure}
+
+% -------------------------------------------------------------------------
+\subsection{Numerical Simulation and Phase Portraits}
+
+Figure~\ref{fig:num_kinematics} shows the \texttt{ode23s} solution over $10\text{ s}$ for the horizontal release $[\theta_1(0), \theta_2(0), \dot{\theta}_1(0), \dot{\theta}_2(0)]^{\mathsf{T}} = [\pi/2, \pi/2, 0, 0]^{\mathsf{T}}$; the angles in Fig.~\ref{fig:num_kinematics}a are wrapped to $[-\pi, \pi]$. Up to $t_{\mathrm{h}} = 5.65\text{ s}$, where the solution does not depend on the tolerances, $\theta_1 \in [-1.64, 1.80]\text{ rad}$ and $\theta_2 \in [-8.99, 1.64]\text{ rad}$ (unwrapped), with peak rates $|\dot{\theta}_1| = 12.8\text{ rad/s}$ and $|\dot{\theta}_2| = 23.6\text{ rad/s}$. The upper bar $B_1$ never goes over its pivot in this run ($|\theta_1| < \pi$), so $P_2$ and $G_1$ stay on circular arcs of radii $L_1 = 0.297\text{ m}$ and $R_1 = 0.1485\text{ m}$ (Fig.~\ref{fig:num_kinematics}c). The lower bar $B_2$ goes over the top for the first time at $t = 3.48\text{ s}$ and from then on alternates swings and full turns, so $P_3$ and $G_2$ fill a region bounded by the maximum reach $L_1 + L_2 = 0.544\text{ m}$ with paths that do not repeat.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{figures/num_kinematics_traj.png}
+    \caption{Numerical solution with \texttt{ode23s} for horizontal release $\theta_1(0) = \theta_2(0) = \pi/2\text{ rad}$: (a) joint angles wrapped to $[-\pi,\pi]$, (b) angular velocities $\dot{\theta}_1, \dot{\theta}_2$, and (c) paths of the pivots $P_2$, $P_3$ and of the centres of mass $G_1$, $G_2$ ($P_1$ fixed at the origin).}
+    \label{fig:num_kinematics}
+\end{figure}
+
+Figure~\ref{fig:phase_portraits} shows the three kinds of phase portrait of the session slides~\cite{lab34_slides}: each angle against its own rate (panels a and b), $\theta_2$ against $\theta_1$ (panel c), and $\dot{\theta}_2$ against $\dot{\theta}_1$ (panel d); filled dots mark the initial state.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{figures/phase_portraits.png}
+    \caption{Phase portraits over $t \in [0, 10]\text{ s}$, angles wrapped to $[-\pi,\pi]$, filled dots at the initial state: (a) $\dot{\theta}_1$ vs. $\theta_1$, (b) $\dot{\theta}_2$ vs. $\theta_2$, (c) $\theta_2$ vs. $\theta_1$, and (d) $\dot{\theta}_2$ vs. $\dot{\theta}_1$.}
+    \label{fig:phase_portraits}
+\end{figure}
+
+In Fig.~\ref{fig:phase_portraits}a the curve of $B_1$ stays inside $|\theta_1| < \pi$ and crosses $\dot{\theta}_1 = 0$ at every turning point of its swing. In Fig.~\ref{fig:phase_portraits}b the curve of $B_2$ has loops around $\theta_2 = 0$, which are swings, and branches that leave through $\theta_2 = \pm\pi$, which are full turns over $P_2$. Panels~(c) and (d) never close: the angles and the rates of the two bars keep no fixed relation, the signature of irregular motion.
+
+% -------------------------------------------------------------------------
+\subsection{Numerical Energy Conservation}
+
+Figure~\ref{fig:num_energies} decomposes Eq.~(\ref{eq:energy_defs}) across both bars over the whole run (energy is a check of the integration, so the ranges are not limited to $t_{\mathrm{h}}$). In Fig.~\ref{fig:num_energies}a, upper bar $B_1$ transfers energy back and forth between kinetic energy ($T_0^{B_1} \in [0, 1.5188]\text{ J}$) and potential energy ($V_0^{B_1} \in [-0.8158, 0.1817]\text{ J}$), while its individual mechanical energy fluctuates strongly across $E_0^{B_1} \in [-0.7909, 0.7086]\text{ J}$. Lower bar $B_2$ (Fig.~\ref{fig:num_energies}b) experiences even larger swings ($T_0^{B_2} \in [0, 2.7665]\text{ J}$, $V_0^{B_2} \in [-1.9797, 0.1800]\text{ J}$) and an opposite mechanical-energy variation $E_0^{B_2} \in [-0.7086, 0.7909]\text{ J}$.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{figures/num_energies.png}
+    \caption{Mechanical energy decomposition from Eq.~(\ref{eq:energy_defs}): (a) kinetic, potential, and mechanical energy of $B_1$, (b) energy partition of $B_2$, (c) assembly comparison $E_0^{B_1} + E_0^{B_2} = E_0$, and (d) numerical drift $E_0(t) - E_0(0)$.}
+    \label{fig:num_energies}
+\end{figure}
+
+Plotting both mechanical energies together in Fig.~\ref{fig:num_energies}c confirms the work--energy coupling of Section~\ref{sec:model}: every drop of $E_0^{B_1}$ is matched by a rise of $E_0^{B_2}$, because the pin force $\vect{T}_2$ transfers the power $\vect{T}_2\cdot\vect{v}_0^{P_2}$ from one bar to the other. No external force does work, so $E_0(t)$ stays at $E_0(0) = 0\text{ J}$ (black line; both centres of mass start at $y = 0$). The residual $E_0(t) - E_0(0)$ in Fig.~\ref{fig:num_energies}d is not physical: it mostly decreases, during the fast turns of $B_2$, and reaches $\max|E_0 - E_0(0)| = 1.23\times 10^{-5}\text{ J}$, that is $4.4\times 10^{-6}$ of the released energy $E_{\mathrm{av}} = 2.80\text{ J}$. With the tighter tolerances the same quantity drops to $9.0\times 10^{-8}\text{ J}$, so this loss is numerical damping introduced by the solver, not a property of the model.
+
+% -------------------------------------------------------------------------
+\subsection{Comparison Between Experimental and Numerical Results}
+
+\textit{[Section reserved for Session~4 experimental--numerical validation generated by \texttt{main\_num.m} with \texttt{exp\_data.mat}. Insert Fig.~\ref{fig:exp_vs_num} below and analyze: (1) the initial time window where measured and simulated angles agree, (2) transition to phase divergence and loss of synchronization in the chaotic regime, and (3) quantitative sources of discrepancy, including joint bearing friction, air drag, initial velocity estimation error from Eq.~(\ref{eq:central_diff}), and marker pixel localization noise.]}
+
+\begin{figure}[H]
+    \centering
+    \fbox{\parbox[c][5.4cm][c]{0.98\textwidth}{\centering
+        \textbf{[Pending Session~4: Experimental vs. Numerical Comparison (\texttt{figures/exp\_vs\_num.png})]}\\[4pt]
+        \small Four-panel $17\times 6.8\text{ cm}$ layout generated by \texttt{main\_num.m} when \texttt{exp\_data.mat} is present: (a) $\theta_1(t)$, (b) $\theta_2(t)$, (c) trajectories of $P_2$, $P_3$, $G_1$ and $G_2$ while both agree, and (d) $E_0^{\mathrm{exp}}(t)$ vs. $E_0^{\mathrm{num}}(t)$.
+    }}
+    \caption{Placeholder for comparison between Session~4 experimental measurements and \texttt{ode23s} predictions.}
+    \label{fig:exp_vs_num}
+\end{figure}
+
+% -------------------------------------------------------------------------
+\subsection{Perturbation in Initial Conditions (Extra Credit)}
+
+To quantify the sensitivity to initial conditions, releases from rest with $\theta_1(0) = \theta_2(0) = \theta_0$ are compared with releases perturbed by $\varepsilon = 10^{-10}\text{ rad}$ ($\theta_1(0) = \theta_2(0) = \theta_0 + \varepsilon$) over $20\text{ s}$, for $\theta_0 = 45^\circ$ and $\theta_0 = 135^\circ$ (Fig.~\ref{fig:perturbation}). The perturbation $\varepsilon$ is the value suggested by the lab guidelines~\cite{lab_guidelines}. To resolve it, the solver error must stay well below $10^{-10}\text{ rad}$, which the low-order \texttt{ode23s} cannot achieve on this motion; these runs therefore use the high-order \texttt{ode89} with \texttt{RelTol = 1e-13} and \texttt{AbsTol = 1e-15}. To check that the measured separation comes from the dynamics and not from the solver, the $135^\circ$ case is also integrated with tolerances 10 times looser; the difference between both integrations is the dotted curve of Fig.~\ref{fig:perturbation}c.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{figures/perturbation_study.png}
+    \caption{Sensitivity to initial perturbation $\varepsilon = 10^{-10}\text{ rad}$ over $20\text{ s}$: (a) regular lower-limb oscillation at $\theta_0 = 45^\circ$, (b) diverging lower-limb angles at $\theta_0 = 135^\circ$, and (c) growth of $|\Delta\theta_2(t)| = |\theta_2^{\mathrm{pert}}(t) - \theta_2^{\mathrm{nom}}(t)|$, with the solver error of the $135^\circ$ case (dotted).}
+    \label{fig:perturbation}
+\end{figure}
+
+At $\theta_0 = 45^\circ$ (Fig.~\ref{fig:perturbation}a), the released energy is too small for full turns, and the lower-limb oscillations remain bounded within $|\theta_2|_{\max} = 1.0575\text{ rad}$. Nominal and perturbed $\theta_2(t)$ curves overlap completely for the full $20\text{ s}$ run: angular separation never exceeds $|\Delta\theta_1|_{\max} = 5.170\times 10^{-10}\text{ rad}$ and $|\Delta\theta_2|_{\max} = 1.224\times 10^{-9}\text{ rad}$, ending at $1.736\times 10^{-10}\text{ rad}$. Motion in this low-energy basin is regular and long-term predictable.
+
+At $\theta_0 = 135^\circ$ (Fig.~\ref{fig:perturbation}b) the bars start above the horizontal with much more potential energy, and $B_2$ turns over its pivot repeatedly. Figure~\ref{fig:perturbation}c shows that the separation grows exponentially: it passes $10^{-6}\text{ rad}$ at $t = 3.25\text{ s}$, $10^{-2}\text{ rad}$ at $t = 7.00\text{ s}$, $0.1\text{ rad}$ at $t = 7.75\text{ s}$ and $1\text{ rad}$ at $t = 8.11\text{ s}$, after which the two histories of Fig.~\ref{fig:perturbation}b are unrelated. Between $10^{-6}$ and $10^{-2}\text{ rad}$ the separation grows by a factor $10^4$ in $3.75\text{ s}$, a rate of about $2.5\text{ s}^{-1}$. The solver error (dotted) grows at the same rate, as expected in a chaotic system, which amplifies every error alike, but it stays below $10\,\%$ of the separation up to $t = 9.53\text{ s}$, after the last crossing; these times therefore describe the model and not the integration. With \texttt{ode23s} at \texttt{RelTol = 1e-11}, by contrast, the solver error was about 100 times larger than the separation, and the same crossings came up to $2\text{ s}$ late. An uncertainty of $10^{-10}\text{ rad}$ in the release angle, far below anything that can be measured, therefore limits the prediction of this motion to about $8\text{ s}$; with the real uncertainty of the video, of order $10^{-2}\text{ rad}$, the window is much shorter, which is why the experimental and numerical histories can only be expected to agree during the first seconds.
+
+% =========================================================================
+% 4. CONCLUSION
+% =========================================================================
+\section{Conclusion}\label{sec:concl}
+
+\begin{itemize}[leftmargin=*, itemsep=2pt, topsep=3pt]
+    \item Applying Newton--Euler laws in the inertial basis $B_0$ and eliminating the four pin reaction components yields the symmetric $2\times 2$ mass-matrix system of Eq.~(\ref{eq:sys_2x2}) and, from it, the coupled nonlinear equations of motion, Eqs.~(\ref{eq:ode_th1})--(\ref{eq:ode_th2}). Accounting explicitly for the semi-circular end caps via the two-step Steiner theorem avoids the $6.02\%\text{--}8.31\%$ inertia overestimation introduced by a simple rectangle formula.
+
+    \item Integrated with \texttt{ode23s}, the horizontal release gives an upper bar that only swings and a lower bar that alternates swings and full turns. Because the motion is chaotic, the solution is independent of the solver tolerances only up to $t_{\mathrm{h}} = 5.65\text{ s}$; later values are qualitative. The three kinds of phase portrait confirm the irregular motion.
+
+    \item Energy decomposition shows continuous power transfer across internal joint $P_2$ between $E_0^{B_1}$ and $E_0^{B_2}$ while the total mechanical energy $E_0 = E_0^{B_1} + E_0^{B_2}$ is conserved; the remaining drift, $4.4\times 10^{-6}$ of the released energy, is numerical damping of the solver and shrinks with tighter tolerances.
+
+    \item Perturbing the initial state by $\varepsilon = 10^{-10}\text{ rad}$ separates two regimes: at $\theta_0 = 45^\circ$ the separation stays below $1.3\times 10^{-9}\text{ rad}$ over $20\text{ s}$, whereas at $\theta_0 = 135^\circ$ it grows exponentially and exceeds $1\text{ rad}$ at $t = 8.11\text{ s}$.
+
+    \item \textit{[Pending Session~4: insert final conclusion bullet summarizing experimental angle tracking accuracy, experimental energy dissipation percentage, and time-window agreement with the frictionless numerical model.]}
+\end{itemize}
+
+% =========================================================================
+% REFERENCES (both cited in the text, as the lab guidelines require)
+% =========================================================================
+\begin{thebibliography}{9}
+    \small
+    \bibitem{lab_guidelines}
+    Aerospace Engineering Department. \textit{Mechanics Applied to Aerospace Engineering: Laboratory Guidelines}. Version 2026, Universidad Carlos III de Madrid, 2026.
+
+    \bibitem{lab34_slides}
+    A.~Mar\'{\i}n. \textit{Lab Sessions 3 and 4: Compound Double Pendulum}. Lecture slides, Mechanics Applied to Aerospace Engineering, Universidad Carlos III de Madrid, 2026.
+\end{thebibliography}
+
+\end{document}
