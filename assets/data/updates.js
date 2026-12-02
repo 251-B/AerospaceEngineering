@@ -15,6 +15,14 @@
  */
 window.AE_UPDATES = [
   {
+    "id": "2026-12-02-stellar-view-switch",
+    "date": "2026-12-02",
+    "tag": "Portal",
+    "title": "Stellar view no longer opens empty after the classic view",
+    "text": "Opening the home page in the classic view and then switching to the stellar view now shows every constellation instead of an empty sky.",
+    "link": "index.html"
+  },
+  {
     "id": "2026-11-30-maths-ch7-problems",
     "date": "2026-11-30",
     "tag": "Advanced Maths",

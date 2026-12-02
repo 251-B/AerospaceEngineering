@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Constellation view-switch harness</title>
+<!-- Loaded by test_constellations.py: opens the portal in the classic view (as a bookmark does), switches to the
+     stellar view with the toggle and writes the size of the map as JSON. -->
+</head>
+<body>
+<pre id="result">pending</pre>
+<script>
+function wait(ms) { return new Promise(function (r) { setTimeout(r, ms); }); }
+(async function () {
+  try { localStorage.setItem('ae_home_view', 'classic'); } catch (e) { /* the test then fails on view */ }
+  var f = document.createElement('iframe');
+  f.style.width = '1280px'; f.style.height = '800px'; f.style.border = '0';
+  f.src = '../../index.html';
+  document.body.appendChild(f);
+  await new Promise(function (r) { f.onload = r; });
+  var win = f.contentWindow, doc = f.contentDocument;
+  for (var t = 0; t < 50 && !(win.AEConstellations && doc.querySelector('.const')); t++) await wait(100);
+  var before = win.AEConstellations.view();
+  doc.getElementById('homeViewToggle').click();
+  await wait(300);
+  var svg = doc.getElementById('skySvg');
+  document.getElementById('result').textContent = JSON.stringify({
+    before: before, after: win.AEConstellations.view(),
+    height: Math.round(svg.getBoundingClientRect().height), compact: svg.classList.contains('is-compact')
+  });
+  try { localStorage.removeItem('ae_home_view'); } catch (e) { /* nothing to clean */ }
+})();
+</script>
+</body>
+</html>

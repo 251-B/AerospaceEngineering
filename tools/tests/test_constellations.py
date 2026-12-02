@@ -32,7 +32,7 @@ def contrast(a, b):
 class StaticTests(unittest.TestCase):
     def test_index_loads_the_files_and_keeps_the_classic_view(self):
         self.assertIn('href="assets/css/constellations.css?v=20261125c"', INDEX)
-        self.assertIn('src="assets/js/constellations.js?v=20261125a"', INDEX)
+        self.assertIn('src="assets/js/constellations.js?v=20261202a"', INDEX)
         self.assertLess(INDEX.index("theme.js"), INDEX.index("constellations.js"))
         self.assertEqual(INDEX.count('class="subject-card'), 5)
         for slug in SLUGS:
@@ -113,6 +113,24 @@ class BrowserTests(unittest.TestCase):
     def test_defaults_to_the_stellar_view_and_has_no_preparation_label(self):
         self.assertRegex(self.dom, r'<html[^>]*data-home-view="constellations"')
         self.assertNotIn("In Preparation", self.dom)
+
+    def test_switching_from_a_classic_start_shows_the_map(self):
+        # built while hidden, the map once kept a 0 px height and the phone layout after the switch
+        harness = REPO / "tools/tests/constellations_view_harness.html"
+        try:
+            with tempfile.TemporaryDirectory() as profile:
+                proc = subprocess.run(
+                    [BROWSER, "--headless=new", "--no-sandbox", "--disable-gpu", "--no-first-run", "--allow-file-access-from-files",
+                     f"--user-data-dir={profile}", "--window-size=1400,1000", "--virtual-time-budget=20000", "--dump-dom", harness.as_uri()],
+                    capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=60)
+        except subprocess.TimeoutExpired:
+            raise unittest.SkipTest("headless browser did not finish")
+        match = re.search(r'<pre id="result">(.*?)</pre>', proc.stdout, re.S)
+        self.assertTrue(match and match.group(1).startswith("{"), proc.stdout[-500:])
+        result = json.loads(match.group(1))
+        self.assertEqual((result["before"], result["after"]), ("classic", "constellations"))
+        self.assertGreater(result["height"], 400)
+        self.assertFalse(result["compact"])
 
     def test_hud_labels_do_not_overlap_or_clip_on_desktop_and_phone(self):
         harness = REPO / "tools/tests/constellations_harness.html"

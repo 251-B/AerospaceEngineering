@@ -715,7 +715,8 @@
     document.dispatchEvent(new CustomEvent('ae-home-view', { detail: { view: view } }));
     if (view === 'constellations') {
       syncTheme();
-      if (built) moveCamera(true);
+      // built while hidden (page opened in classic view) the layout was measured at 0 x 0: redo it now
+      if (built) { applyLayout(); moveCamera(true); }
     } else if (selected) {
       selected = null;
       if (built) renderState(false);
