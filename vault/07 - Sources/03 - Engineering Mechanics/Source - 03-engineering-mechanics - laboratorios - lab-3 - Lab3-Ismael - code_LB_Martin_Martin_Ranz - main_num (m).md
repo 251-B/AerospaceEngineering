@@ -7,7 +7,7 @@ tags:
 path: "sources/cuatrimestre-1/03-engineering-mechanics/laboratorios/lab-3/Lab3-Ismael/code_LB_Martin_Martin_Ranz/main_num.m"
 kind: laboratorio
 status: referenced
-bytes: 18649
+bytes: 15913
 ---
 
 # Source: main_num.m
@@ -18,7 +18,7 @@ bytes: 18649
 
 - **Path:** `sources/cuatrimestre-1/03-engineering-mechanics/laboratorios/lab-3/Lab3-Ismael/code_LB_Martin_Martin_Ranz/main_num.m`
 - **Kind:** laboratorio
-- **Size:** 18.6 kB
+- **Size:** 15.9 kB
 - **Status:** referenced by 2 note(s) below
 
 ## Referenced by

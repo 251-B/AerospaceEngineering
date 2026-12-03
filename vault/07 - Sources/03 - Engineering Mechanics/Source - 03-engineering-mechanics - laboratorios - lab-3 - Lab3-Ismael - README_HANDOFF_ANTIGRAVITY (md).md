@@ -7,7 +7,7 @@ tags:
 path: "sources/cuatrimestre-1/03-engineering-mechanics/laboratorios/lab-3/Lab3-Ismael/README_HANDOFF_ANTIGRAVITY.md"
 kind: laboratorio
 status: not-referenced
-bytes: 13892
+bytes: 13998
 ---
 
 # Source: README_HANDOFF_ANTIGRAVITY.md
@@ -18,7 +18,7 @@ bytes: 13892
 
 - **Path:** `sources/cuatrimestre-1/03-engineering-mechanics/laboratorios/lab-3/Lab3-Ismael/README_HANDOFF_ANTIGRAVITY.md`
 - **Kind:** laboratorio
-- **Size:** 13.9 kB
+- **Size:** 14.0 kB
 - **Status:** not referenced yet: no vault note mentions this file, so its content still has to be extracted
 
 ## Referenced by

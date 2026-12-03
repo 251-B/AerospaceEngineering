@@ -7,7 +7,7 @@ tags:
 path: "sources/cuatrimestre-1/03-engineering-mechanics/laboratorios/lab-3/Lab3-Ismael/LAB3-4_Master_Plan_and_Blueprint.md"
 kind: laboratorio
 status: not-referenced
-bytes: 46600
+bytes: 46590
 ---
 
 # Source: LAB3-4_Master_Plan_and_Blueprint.md

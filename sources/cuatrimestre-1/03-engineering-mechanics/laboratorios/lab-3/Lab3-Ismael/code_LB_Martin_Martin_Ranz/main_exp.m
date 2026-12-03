@@ -39,8 +39,8 @@ l_tab = [0.350, 0.300, 0.250];  L_tab = [0.297, 0.247, 0.197];  m_tab = [0.560, 
 g  = 9.81;  w = 0.050;
 l1 = l_tab(upper);  L1 = L_tab(upper);  m1 = m_tab(upper);  R1 = L1/2;
 l2 = l_tab(lower);  L2 = L_tab(lower);  m2 = m_tab(lower);  R2 = L2/2;
-I1 = limb_inertia(l1, w, m1);
-I2 = limb_inertia(l2, w, m2);
+I1 = bar_inertia(l1, w, m1);
+I2 = bar_inertia(l2, w, m2);
 
 %% Pixels to metres
 raw = load('tracking_raw_LB.mat', 'P', 'frameRate', 'H');
@@ -157,7 +157,7 @@ d(1)   = (-3*f(1) + 4*f(2) - f(3))/(2*dt);
 d(end) = (3*f(end) - 4*f(end-1) + f(end-2))/(2*dt);
 end
 
-function I = limb_inertia(l, w, m)
+function I = bar_inertia(l, w, m)
 r = w/2;
 A_rect = (l - w)*w;
 A_circ = pi*r^2;

@@ -7,7 +7,7 @@ tags:
 path: "sources/cuatrimestre-1/03-engineering-mechanics/laboratorios/lab-3/Lab3-Ismael/overleaf/main.tex"
 kind: laboratorio
 status: referenced
-bytes: 39168
+bytes: 25320
 ---
 
 # Source: main.tex
@@ -18,7 +18,7 @@ bytes: 39168
 
 - **Path:** `sources/cuatrimestre-1/03-engineering-mechanics/laboratorios/lab-3/Lab3-Ismael/overleaf/main.tex`
 - **Kind:** laboratorio
-- **Size:** 39.2 kB
+- **Size:** 25.3 kB
 - **Status:** referenced by 1 note(s) below
 - **Shared name:** the file name is shared with 4 other copy(ies) under `sources/`; a bare mention is credited to the notes of this subject only.
 

@@ -7,7 +7,7 @@ tags:
 path: "sources/cuatrimestre-1/03-engineering-mechanics/laboratorios/lab-3/Lab3-Ismael/code_LB_Martin_Martin_Ranz/main_exp.m"
 kind: laboratorio
 status: referenced
-bytes: 7468
+bytes: 7465
 ---
 
 # Source: main_exp.m

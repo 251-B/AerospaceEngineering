@@ -7,7 +7,7 @@ tags:
 path: "sources/cuatrimestre-1/03-engineering-mechanics/laboratorios/lab-3/Lab3-Ismael/overleaf/figures/num_kinematics_traj.png"
 kind: laboratorio
 status: not-referenced
-bytes: 157819
+bytes: 157759
 ---
 
 # Source: num_kinematics_traj.png

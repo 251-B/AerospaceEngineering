@@ -7,7 +7,7 @@ tags:
 path: "sources/cuatrimestre-1/03-engineering-mechanics/laboratorios/lab-3/Lab3-Ismael/overleaf/figures/phase_portraits.png"
 kind: laboratorio
 status: not-referenced
-bytes: 150145
+bytes: 150096
 ---
 
 # Source: phase_portraits.png
