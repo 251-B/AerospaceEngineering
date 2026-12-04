@@ -20,11 +20,12 @@ bytes: 47808
 - **Path:** `sources/cuatrimestre-1/03-engineering-mechanics/schedule/weekly-planning-mechanics_G46.pdf`
 - **Kind:** schedule
 - **Size:** 47.8 kB
-- **Status:** referenced by 4 note(s) below
+- **Status:** referenced by 5 note(s) below
 
 ## Referenced by
 
 - [[00 - Map/Map - Engineering Mechanics]]
 - [[00 - Map/Vault Map]]
+- [[03 - Engineering Mechanics/Problem Bank/Rules - EM Midterm 2 Exam Analysis]]
 - [[03 - Engineering Mechanics/Schedule - Engineering Mechanics 2026-27]]
 - [[06 - Repository/Log - EM Mission Progress]]

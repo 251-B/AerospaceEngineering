@@ -20,13 +20,14 @@ bytes: 4812504
 - **Path:** `sources/cuatrimestre-1/03-engineering-mechanics/problemas/Problems.pdf`
 - **Kind:** problemas
 - **Size:** 4.8 MB
-- **Status:** referenced by 119 note(s) below
+- **Status:** referenced by 120 note(s) below
 
 ## Referenced by
 
 - [[00 - Map/Map - Engineering Mechanics]]
 - [[03 - Engineering Mechanics/Engineering Mechanics MOC]]
 - [[03 - Engineering Mechanics/Lab 2 - Particle on Oscillating Loop]]
+- [[03 - Engineering Mechanics/Problem Bank/Rules - EM Midterm 2 Exam Analysis]]
 - [[03 - Engineering Mechanics/Problem Set - Rigid Body Official Key]]
 - [[03 - Engineering Mechanics/Problem Set - Topic 1 Particle Kinematics]]
 - [[03 - Engineering Mechanics/Problem Set - Topic 2 Point Particle Dynamics]]

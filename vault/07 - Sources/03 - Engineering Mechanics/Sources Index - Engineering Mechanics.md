@@ -12,8 +12,8 @@ tags:
 ## Coverage
 
 - Files: 224
-- Referenced by at least one note (a mention counts): 23
-- Published in the portal's PDF library, not cited by a note: 39
+- Referenced by at least one note (a mention counts): 33
+- Published in the portal's PDF library, not cited by a note: 29
 - Not referenced yet: 162
 - Build artifacts: 0
 - Working files: 0
@@ -43,8 +43,8 @@ tags:
 | [[Source - 03-engineering-mechanics - examenes - MECHANICS_FINALEXAM_2020_EXTRA_PAGE1 (jpg)\|MECHANICS_FINALEXAM_2020_EXTRA_PAGE1.jpg]] | examenes | not-referenced |
 | [[Source - 03-engineering-mechanics - examenes - MECHANICS_FINALEXAM_2020_EXTRA_PAGE2 (jpg)\|MECHANICS_FINALEXAM_2020_EXTRA_PAGE2.jpg]] | examenes | not-referenced |
 | [[Source - 03-engineering-mechanics - examenes - MECHANICS_FINALEXAM_2020_EXTRA_PAGE3 (jpg)\|MECHANICS_FINALEXAM_2020_EXTRA_PAGE3.jpg]] | examenes | not-referenced |
-| [[Source - 03-engineering-mechanics - examenes - MECHANICS_FINALEXAM_2021_ORD (pdf)\|MECHANICS_FINALEXAM_2021_ORD.pdf]] | examenes | published |
-| [[Source - 03-engineering-mechanics - examenes - MECHANICS_FINALEXAM_2024_ORD_PROBLEMS (pdf)\|MECHANICS_FINALEXAM_2024_ORD_PROBLEMS.pdf]] | examenes | published |
+| [[Source - 03-engineering-mechanics - examenes - MECHANICS_FINALEXAM_2021_ORD (pdf)\|MECHANICS_FINALEXAM_2021_ORD.pdf]] | examenes | referenced |
+| [[Source - 03-engineering-mechanics - examenes - MECHANICS_FINALEXAM_2024_ORD_PROBLEMS (pdf)\|MECHANICS_FINALEXAM_2024_ORD_PROBLEMS.pdf]] | examenes | referenced |
 | [[Source - 03-engineering-mechanics - examenes - MECHANICS_FIRSTPARTIAL_2011 (pdf)\|MECHANICS_FIRSTPARTIAL_2011.pdf]] | examenes | published |
 | [[Source - 03-engineering-mechanics - examenes - MECHANICS_FIRSTPARTIAL_2013 (pdf)\|MECHANICS_FIRSTPARTIAL_2013.pdf]] | examenes | published |
 | [[Source - 03-engineering-mechanics - examenes - MECHANICS_FIRSTPARTIAL_2015 (pdf)\|MECHANICS_FIRSTPARTIAL_2015.pdf]] | examenes | published |
@@ -56,16 +56,16 @@ tags:
 | [[Source - 03-engineering-mechanics - examenes - MECHANICS_FIRSTPARTIAL_2019_V2 (pdf)\|MECHANICS_FIRSTPARTIAL_2019_V2.pdf]] | examenes | published |
 | [[Source - 03-engineering-mechanics - examenes - MECHANICS_FIRSTPARTIAL_2022 (pdf)\|MECHANICS_FIRSTPARTIAL_2022.pdf]] | examenes | published |
 | [[Source - 03-engineering-mechanics - examenes - MECHANICS_FIRSTPARTIAL_2024 (pdf)\|MECHANICS_FIRSTPARTIAL_2024.pdf]] | examenes | published |
-| [[Source - 03-engineering-mechanics - examenes - MECHANICS_SECONDPARTIAL_2011 (pdf)\|MECHANICS_SECONDPARTIAL_2011.pdf]] | examenes | published |
-| [[Source - 03-engineering-mechanics - examenes - MECHANICS_SECONDPARTIAL_2013 (pdf)\|MECHANICS_SECONDPARTIAL_2013.pdf]] | examenes | published |
-| [[Source - 03-engineering-mechanics - examenes - MECHANICS_SECONDPARTIAL_2014 (pdf)\|MECHANICS_SECONDPARTIAL_2014.pdf]] | examenes | published |
-| [[Source - 03-engineering-mechanics - examenes - MECHANICS_SECONDPARTIAL_2015 (pdf)\|MECHANICS_SECONDPARTIAL_2015.pdf]] | examenes | published |
-| [[Source - 03-engineering-mechanics - examenes - MECHANICS_SECONDPARTIAL_2017 (pdf)\|MECHANICS_SECONDPARTIAL_2017.pdf]] | examenes | published |
-| [[Source - 03-engineering-mechanics - examenes - MECHANICS_SECONDPARTIAL_2018 (pdf)\|MECHANICS_SECONDPARTIAL_2018.pdf]] | examenes | published |
+| [[Source - 03-engineering-mechanics - examenes - MECHANICS_SECONDPARTIAL_2011 (pdf)\|MECHANICS_SECONDPARTIAL_2011.pdf]] | examenes | referenced |
+| [[Source - 03-engineering-mechanics - examenes - MECHANICS_SECONDPARTIAL_2013 (pdf)\|MECHANICS_SECONDPARTIAL_2013.pdf]] | examenes | referenced |
+| [[Source - 03-engineering-mechanics - examenes - MECHANICS_SECONDPARTIAL_2014 (pdf)\|MECHANICS_SECONDPARTIAL_2014.pdf]] | examenes | referenced |
+| [[Source - 03-engineering-mechanics - examenes - MECHANICS_SECONDPARTIAL_2015 (pdf)\|MECHANICS_SECONDPARTIAL_2015.pdf]] | examenes | referenced |
+| [[Source - 03-engineering-mechanics - examenes - MECHANICS_SECONDPARTIAL_2017 (pdf)\|MECHANICS_SECONDPARTIAL_2017.pdf]] | examenes | referenced |
+| [[Source - 03-engineering-mechanics - examenes - MECHANICS_SECONDPARTIAL_2018 (pdf)\|MECHANICS_SECONDPARTIAL_2018.pdf]] | examenes | referenced |
 | [[Source - 03-engineering-mechanics - examenes - MECHANICS_SECONDPARTIAL_2018_V2 (pdf)\|MECHANICS_SECONDPARTIAL_2018_V2.pdf]] | examenes | published |
-| [[Source - 03-engineering-mechanics - examenes - MECHANICS_SECONDPARTIAL_2019 (pdf)\|MECHANICS_SECONDPARTIAL_2019.pdf]] | examenes | published |
+| [[Source - 03-engineering-mechanics - examenes - MECHANICS_SECONDPARTIAL_2019 (pdf)\|MECHANICS_SECONDPARTIAL_2019.pdf]] | examenes | referenced |
 | [[Source - 03-engineering-mechanics - examenes - MECHANICS_SECONDPARTIAL_2019_V2 (pdf)\|MECHANICS_SECONDPARTIAL_2019_V2.pdf]] | examenes | published |
-| [[Source - 03-engineering-mechanics - examenes - MECHANICS_SECONDPARTIAL_2024 (pdf)\|MECHANICS_SECONDPARTIAL_2024.pdf]] | examenes | published |
+| [[Source - 03-engineering-mechanics - examenes - MECHANICS_SECONDPARTIAL_2024 (pdf)\|MECHANICS_SECONDPARTIAL_2024.pdf]] | examenes | referenced |
 
 ## laboratorios/general-instructions
 

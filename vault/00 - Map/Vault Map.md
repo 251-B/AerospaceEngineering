@@ -26,7 +26,7 @@ Start here. This vault is the single source of truth of the repository: official
 | :--- | ---: | ---: | :--- | :--- |
 | Fluid Mechanics | 116 | 223.4k w | [[Map - Fluid Mechanics]] | [[Fluid Mechanics MOC]] |
 | Aerospace Materials I | 328 | 555.3k w | [[Map - Aerospace Materials I]] | [[Aerospace Materials I MOC]] |
-| Engineering Mechanics | 182 | 727.1k w | [[Map - Engineering Mechanics]] | [[Engineering Mechanics MOC]] |
+| Engineering Mechanics | 183 | 729.4k w | [[Map - Engineering Mechanics]] | [[Engineering Mechanics MOC]] |
 | Advanced Maths | 164 | 293.9k w | [[Map - Advanced Maths]] | [[Advanced Maths MOC]] |
 | Business Management | 130 | 152.6k w | [[Map - Business Management]] | [[Business Management MOC]] |
 
@@ -46,9 +46,9 @@ Start here. This vault is the single source of truth of the repository: official
 | moc | 7 | `<Subject> MOC` |
 | rules | 6 | `Rules - <scope> <title>` |
 | agent | 5 | `Agent - <name>` |
+| exam-analysis | 3 | `Exam Analysis - <title>` |
 | practical | 3 | `Practical N - <title>` |
 | schedule | 3 | `Schedule - <Subject> 2026-27` |
-| exam-analysis | 2 | `Exam Analysis - <title>` |
 | log | 2 | `Log - <scope>` |
 | readme | 1 | `README - ...` |
 

@@ -84,6 +84,7 @@ Entries shown as plain text with "(planned)" do not have a note in the vault yet
 * [[Problem Set - Topic 7 Rigid Body Momentum, Energy and Dynamics|Problems: Topic 7 Rigid Body Momentum, Energy and Dynamics (8 Problems)]] • solutions in preparation
 * [[Problem Set - Topic 8 Constraints, Rolling, Multibody and Torque-Free Motion|Problems: Topic 8 Constraints, Rolling, Multibody and Torque-Free Motion (26 Problems)]] • solutions in preparation
 * [[Problem Set - Rigid Body Official Key|Rigid body problems: official key (transcription of Problems.pdf, pp. 77-81)]]
+* [[Rules - EM Midterm 2 Exam Analysis|Midterm 2 (Quiz 2) exam analysis]]: anatomy of the rigid-body quiz, frequency of each block, gaps against the problem sheet and a practice route.
 
 ---
 

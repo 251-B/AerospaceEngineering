@@ -4,10 +4,10 @@ subject: "Engineering Mechanics"
 tags:
   - source
   - examenes
-  - published
+  - referenced
 path: "sources/cuatrimestre-1/03-engineering-mechanics/examenes/MECHANICS_SECONDPARTIAL_2013.pdf"
 kind: examenes
-status: published
+status: referenced
 bytes: 1020944
 ---
 
@@ -20,8 +20,8 @@ bytes: 1020944
 - **Path:** `sources/cuatrimestre-1/03-engineering-mechanics/examenes/MECHANICS_SECONDPARTIAL_2013.pdf`
 - **Kind:** examenes
 - **Size:** 1.0 MB
-- **Status:** published in the portal's PDF library (assets/data/sources.js); no vault note cites it yet
+- **Status:** referenced by 1 note(s) below
 
 ## Referenced by
 
-No vault note mentions this file yet.
+- [[03 - Engineering Mechanics/Problem Bank/Rules - EM Midterm 2 Exam Analysis]]
