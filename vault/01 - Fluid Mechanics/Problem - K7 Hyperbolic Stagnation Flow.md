@@ -1,15 +1,17 @@
 ---
-materia: Fluid Mechanics
-tema: "Tema 2: Flow Kinematics"
+type: problem
+subject: Fluid Mechanics
+unit: 2
+topic: "Tema 2: Flow Kinematics"
 tags:
-  - problema-examen
-  - cinematica
-  - estancamiento
-  - potencial
-  - funcion-de-corriente
-  - elemento-fluido
-dificultad: media
-fuente: "sources/cuatrimestre-1/01-fluid-mechanics/unit-02-flow-kinematics/problemas/K7.pdf"
+  - exam-problem
+  - kinematics
+  - stagnation
+  - potential
+  - stream-function
+  - fluid-element
+difficulty: 2
+sources: "sources/cuatrimestre-1/01-fluid-mechanics/unit-02-flow-kinematics/problemas/K7.pdf"
 ---
 
 # Problem K7: Hyperbolic Stagnation-Point Flow
@@ -31,7 +33,7 @@ Consider the planar motion of velocity components $v_x = ax$ and $v_y = by$, whe
 
 Source: K7.pdf (page 1). The statement of part 8 is cut off in the scan after "sides $dl$,"; the handwritten solution takes the sides parallel to the coordinate axes, which is assumed here. Notes.pdf, Chapter 2: potential Eq. (2.34), incompressibility Eq. (2.38), stream lines Eq. (2.21), acceleration Eqs. (2.25)-(2.27), stream function Eqs. (2.40)-(2.42), rate-of-strain tensor Eqs. (2.47)-(2.48), square element Eqs. (2.56)-(2.61).
 
-## Phase 1: Hypotheses, Degrees of Freedom and Data
+## Hypotheses, Degrees of Freedom and Data
 
 - Steady, planar, linear velocity field $\mathbf{v} = (ax, by)$ on the whole plane. Two spatial degrees of freedom; no time dependence.
 - $a$ and $b$ are constants with units s$^{-1}$. For the sketches and for part 4 we take $a > 0$ (a particle on the $y$-axis moves towards the origin once $b = -a$); for $a < 0$ every velocity reverses.
@@ -43,13 +45,13 @@ Source: K7.pdf (page 1). The statement of part 8 is cut off in the scan after "s
 | $(x_o, y_o) = (0, 1)$ | initial position of the particle of part 4 | m |
 | $dl$ | side of the fluid element | m |
 
-## Phase 2: Coordinates, Frames and Changes of Variable
+## Coordinates, Frames and Changes of Variable
 
 - Inertial frame, Cartesian basis $(\mathbf{e}_x,\mathbf{e}_y)$, origin at the stagnation point. The velocity gradient convention is $(\nabla\mathbf{v})_{ij} = \partial v_j/\partial x_i$.
 - Cartesian acceleration: $a_i = \partial_t v_i + v_j\,\partial_j v_i$ (Eq. 2.27, valid in Cartesian coordinates).
 - No change of coordinates is required; the principal axes of strain coincide with the coordinate axes (part 7), so the change-of-basis matrix is the identity.
 
-## Phase 3: Step-by-Step Derivation
+## Step-by-Step Derivation
 
 ### 3.1 Velocity potential for the irrotational case
 
@@ -111,7 +113,7 @@ $$ d\mathbf{l}_1 = dl\,(1,0) \;\to\; dl\,(1,0) + dl\,(1,0)\begin{pmatrix}a & 0\\
 $$ d\mathbf{l}_2 = dl\,(0,1) \;\to\; dl\,(0,1) + dl\,(0,1)\begin{pmatrix}a & 0\\ 0 & -a\end{pmatrix}dt = dl\,(0,\ 1 - a\,dt). $$
 The square becomes a rectangle: it is stretched along $x$ and compressed along $y$ at the rate $a$, with no rotation ($\bar{\bar{T}}_r = 0$) and no shear (off-diagonal terms zero, the right angle is preserved). Its area is $dl^2(1 + a\,dt)(1 - a\,dt) = dl^2(1 - a^2dt^2) \simeq dl^2$ to first order, as required by $\nabla\cdot\mathbf{v} = 0$. For a finite time the same linear flow gives sides $dl\,e^{at}$ and $dl\,e^{-at}$ (from $dl_x/dt = a\,dl_x$, $dl_y/dt = -a\,dl_y$), whose product is exactly $dl^2$.
 
-## Phase 4: Interpretation, Limits and Dimensional Check
+## Interpretation, Limits and Dimensional Check
 
 - Physical picture: the origin is a saddle-type stagnation point (a stagnation-point flow). The flow compresses material along $y$ and stretches it along $x$, with $T_{d,xx} + T_{d,yy} = 0$; there is no rotation anywhere.
 - Consistency of results: the streamlines $xy = $ const (3.3) are the level curves of $\psi$ (3.6); the velocity is the gradient of $\varphi$ (3.1) and perpendicular to its level curves $x^2 - y^2 = $ const, which are the orthogonal family of hyperbolae; $\bar{\bar{T}}_r = 0$ (3.7) agrees with $\omega_z = 0$ (3.1).

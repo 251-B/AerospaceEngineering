@@ -1,13 +1,15 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 3: Conservation Laws"
+type: formula-sheet
+subject: Fluid Mechanics
+unit: 3
+topic: "Topic 3: Conservation Laws"
 tags:
   - formula-sheet
   - quick-reference
   - key-equations
   - conservation-laws
   - reynolds
-dificultad: medium
+difficulty: 2
 ---
 
 # 📋 Master Formula Sheet: Topic 3 — Conservation Laws (Integral Form)

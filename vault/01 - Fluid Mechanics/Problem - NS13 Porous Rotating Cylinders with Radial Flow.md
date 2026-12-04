@@ -1,14 +1,16 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 4: The Navier-Stokes Equations"
+type: problem
+subject: Fluid Mechanics
+unit: 4
+topic: "Topic 4: The Navier-Stokes Equations"
 tags:
-  - problema-examen
+  - exam-problem
   - navier-stokes
   - cilindros-porosos
-  - rotacion
-  - flujo-radial
-dificultad: alta
-fuente: "sources/cuatrimestre-1/01-fluid-mechanics/unit-04-navier-stokes/problemas/NS13.pdf"
+  - rotation
+  - radial-flow
+difficulty: 3
+sources: "sources/cuatrimestre-1/01-fluid-mechanics/unit-04-navier-stokes/problemas/NS13.pdf"
 id: "ns13"
 pill: "NS13: Porous cylinders"
 tags_html:
@@ -21,7 +23,7 @@ tags_html:
 # Problem NS13: Porous Rotating Cylinders with Radial Flow
 
 > Official UC3M Navier-Stokes problem collection (Introduction to Fluid Mechanics). Part of [[Topic 4 - The Navier-Stokes Equations]]. Related: [[Concept - Navier-Poisson Constitutive Equation|Navier-Poisson law]], [[Concept - Fourier's Law and Heat Conduction|Fourier's law]], [[Formula Sheet - Topic 3 Conservation Laws|Topic 3 formula sheet]].
-> Method: the statement is transcribed word for word; the solution follows the four phases (setup, frames and field form, step-by-step derivation, interpretation), with continuity and each component of the Navier-Stokes equations simplified term by term and every integration constant fixed with its boundary condition.
+> Method: the statement is transcribed word for word; the solution follows the four steps (setup, frames and field form, step-by-step derivation, interpretation), with continuity and each component of the Navier-Stokes equations simplified term by term and every integration constant fixed with its boundary condition.
 
 ## Statement
 
@@ -42,7 +44,7 @@ The sheet is headed "INTRODUCTION TO FLUID MECHANICS, MIDTERM (Nov 11, 2013)".
 
 Source: NS13.pdf (page 1). Notes.pdf, Chapter 4: continuity Eq. 4.40, momentum Eq. 4.41 and energy Eq. 4.42 in cylindrical coordinates, viscous dissipation $\phi_v$ in cylindrical coordinates.
 
-## Phase 1: Hypotheses, Data and Unknowns
+## Hypotheses, Data and Unknowns
 
 - Steady, planar ($\partial/\partial z = 0$, $v_z = 0$), axisymmetric ($\partial/\partial\theta = 0$) flow of a perfect liquid (constant $\rho$, $\mu$, $k$, $c$) between two porous cylinders: $\bar{v} = v_r(r)\,\bar{e}_r + v_\theta(r)\,\bar{e}_\theta$, $p = p(r)$, $T = T(r)$.
 - No mass force enters the plane of motion; no chemical reaction and no radiation.
@@ -59,7 +61,7 @@ Source: NS13.pdf (page 1). Notes.pdf, Chapter 4: continuity Eq. 4.40, momentum E
 | $\mathrm{Re}$, $\mathrm{Pr}$ | injection Reynolds number, Prandtl number | 1 |
 | $C_1$, $C_2$ | integration constants of $v_\theta$ | m$^2$/s, 1/s$\,\cdot\,$m$^{-\mathrm{Re}}$ |
 
-## Phase 2: Frames, Field Form and Boundary Conditions
+## Frames, Field Form and Boundary Conditions
 
 - Cylindrical frame $(r,\theta,z)$ centred on the common axis, with the orthonormal right-handed basis $\{\bar{e}_r,\bar{e}_\theta,\bar{e}_z\}$ fixed to the laboratory (inertial).
 - Field form: $\bar{v} = v_r(r)\,\bar{e}_r + v_\theta(r)\,\bar{e}_\theta$, $p = p(r)$, $T = T(r)$.
@@ -71,7 +73,7 @@ Source: NS13.pdf (page 1). Notes.pdf, Chapter 4: continuity Eq. 4.40, momentum E
 | $r = R_i$ | $p = p_i$, $T = T_i$ | reference pressure, inner temperature |
 | $r = R_o$ | $T = T_o$ | outer temperature |
 
-## Phase 3: Step-by-Step Derivation
+## Step-by-Step Derivation
 
 ### 3.1 Continuity (item 1)
 
@@ -133,7 +135,7 @@ Try $T = r^\beta$: $\beta^2 - \mathrm{Pr}\,\mathrm{Re}\,\beta = 0$, so $\beta = 
 
 $$ \boxed{\,T(r) = T_i + (T_o - T_i)\,\frac{r^{\mathrm{Pr}\,\mathrm{Re}} - R_i^{\mathrm{Pr}\,\mathrm{Re}}}{R_o^{\mathrm{Pr}\,\mathrm{Re}} - R_i^{\mathrm{Pr}\,\mathrm{Re}}}\,} \tag{13} $$
 
-## Phase 4: Interpretation, Limits and Dimensional Check
+## Interpretation, Limits and Dimensional Check
 
 - **Physical meaning.** The radial throughflow convects angular momentum and heat outwards: $C_1/r$ is a free vortex ($rv_\theta$ constant) and $C_2\,r^{\mathrm{Re}+1}$ is the term that the radial convection modifies: it reduces to the rigid rotation $C_2\,r$ for $\mathrm{Re} = 0$ and grows faster with $r$ for $\mathrm{Re} > 0$. For $\mathrm{Re} \to 0$ (no injection) the solution reduces to the Couette profile between rotating cylinders, $v_\theta = C_1/r + C_2\,r$ with $C_1 = R_i^2R_o^2(\Omega_i - \Omega_o)/(R_o^2 - R_i^2)$ and $C_2 = (\Omega_oR_o^2 - \Omega_iR_i^2)/(R_o^2 - R_i^2)$, as in problem NS2 (with the roles of the two constants exchanged).
 - **Limits.** For $\Omega_i = \Omega_o = 0$: $C_1 = C_2 = 0$, $v_\theta = 0$ and the pressure (10) is $\rho(R_iV_i)^2(1/R_i^2 - 1/r^2)/2$, the Bernoulli pressure recovery of the radial flow, $p - p_i = \tfrac{\rho}{2}\left(V_i^2 - v_r^2\right) > 0$: the pressure rises outwards as the liquid slows down. For $\mathrm{Pr}\,\mathrm{Re} \to 0$, $r^{\mathrm{Pr}\,\mathrm{Re}} \simeq 1 + \mathrm{Pr}\,\mathrm{Re}\,\ln r$ and (13) tends to the pure conduction profile $T = T_i + (T_o - T_i)\ln(r/R_i)/\ln(R_o/R_i)$.

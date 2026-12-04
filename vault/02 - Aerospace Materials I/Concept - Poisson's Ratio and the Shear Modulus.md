@@ -1,14 +1,17 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 5: Mechanical Properties"
-fuentes: "Session 11 T5 Mechanical properties I.pdf, Slides 7 and 19"
+type: concept
+subject: Aerospace Materials I
+unit: 5
+topic: "Topic 5: Mechanical Properties"
+sources: "Session 11 T5 Mechanical properties I.pdf, Slides 7 and 19"
 tags:
   - concept
   - poisson-ratio
   - shear-modulus
-dificultad: low
-prerrequisitos:
+difficulty: 1
+prerequisites:
   - "[[Concept - Hooke's Law, Young's Modulus and Non-Linear Elasticity]]"
+summary: "Defines Poisson's ratio and the shear modulus and relates them to Young's modulus for isotropic elastic materials."
 ---
 
 # Concept: Poisson's Ratio and the Shear Modulus
@@ -28,7 +31,7 @@ prerrequisitos:
 - Slide 19: Poisson's ratio and the table of values.
 
 ## Related
-- [[Topic 5 - Mechanical Properties]] (Section 4)
+- [[Topic 5 - Mechanical Properties#4. Poisson's ratio and the shear modulus Session 11 Slides 7, 19|4. Poisson's ratio and the shear modulus]]
 - The shear and torsion tests are described in [[Concept - Compression Impact Bending and Torsion Tests]]
 
 **Back to:** [[Topic 5 - Mechanical Properties]]

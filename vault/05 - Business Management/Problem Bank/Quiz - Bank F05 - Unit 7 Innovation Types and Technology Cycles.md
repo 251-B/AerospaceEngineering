@@ -1,6 +1,7 @@
 ---
-materia: Business Management
-tema: "Unit 7: types of innovation, technology trajectories and the dominant design"
+type: quiz
+subject: Business Management
+topic: "Unit 7: types of innovation, technology trajectories and the dominant design"
 bank_id: F05
 title: "Innovation types, S-curves and the dominant design"
 category: mt2_tf_block
@@ -17,7 +18,7 @@ concepts:
   - u7-adopter-categories
   - u7-dominant-design-selection
 difficulty: 2
-origen: "Statements written for the bank in the style of Exercise 4 of BUSINESS_SECONDPARTIAL_2026_EXAMPLES_SOL.pdf; not official exercises. Content from Topic 7, Slides 5 and 12-19."
+sources: "Statements written for the bank in the style of Exercise 4 of BUSINESS_SECONDPARTIAL_2026_EXAMPLES_SOL.pdf; not official exercises. Content from Topic 7, Slides 5 and 12-19."
 tags:
   - problem-bank
   - midterm-2

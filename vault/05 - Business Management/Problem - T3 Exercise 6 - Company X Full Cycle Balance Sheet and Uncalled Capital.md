@@ -1,8 +1,10 @@
 ---
-materia: Business Management
-tema: "Topic 3: Financial Management (I) - Financial Statements"
-origen: "T3_Financial Statements_EXERCISES.pdf, Exercise 6, p. 3"
-dificultad: medium
+type: problem
+subject: Business Management
+unit: 3
+topic: "Topic 3: Financial Management (I) - Financial Statements"
+sources: "T3_Financial Statements_EXERCISES.pdf, Exercise 6, p. 3"
+difficulty: 2
 tags:
   - problem
   - solved
@@ -23,7 +25,7 @@ The single tax rate on the profits of the company is 30% (paid on 31/12/2017). T
 1. Prepare the balance sheet at 31/12/2017, justifying and explaining the intermediate calculations.
 2. Explain how the accounting statements would change if, instead of 100%, the shareholders had paid only 90% of the 100 m.u. subscribed.
 
-## Phase 1 — Setup: data and hypotheses
+## Setup: data and hypotheses
 
 **Period:** calendar year 2017. **Closing:** 31/12/2017.
 
@@ -33,7 +35,7 @@ The single tax rate on the profits of the company is 30% (paid on 31/12/2017). T
 3. **Strict self-financing** [Slide 23]: the whole net income is retained (pay-out 0%).
 4. The tax is paid on 31/12, so no tax liability remains.
 
-## Phase 2 — Frames: classification of every operation
+## Frames: classification of every operation
 
 | Operation | Income statement 2017 | Cash 2017 | Open at 31/12/2017 |
 | :--- | :--- | :--- | :--- |
@@ -45,7 +47,7 @@ The single tax rate on the profits of the company is 30% (paid on 31/12/2017). T
 | Sales | Revenue 50 | +37.5 | Receivables 12.5 |
 | Tax | 8.4 | −8.4 | — |
 
-## Phase 3 — Derivation (requirement 1)
+## Derivation (requirement 1)
 
 ### Step 1. Depreciation and cost of goods sold
 
@@ -89,7 +91,7 @@ $$\text{Cash} = 100 - 20 - 20 - 20 + 37.5 - 10 - 8.4 = 59.1 \text{ m.u.}$$
 | **Current assets** | **81.6** | | |
 | **Total assets** | **119.6** | **Total liabilities and equity** | **119.6** |
 
-## Phase 3b — Derivation (requirement 2: only 90% paid)
+## Derivation (requirement 2: only 90% paid)
 
 ### Step 6. What changes
 
@@ -110,7 +112,7 @@ The shareholders **subscribed** 100 m.u. but **paid in** only $0.90 \times 100 =
 
 Both totals fall by exactly the 10 m.u. not paid.
 
-## Phase 4 — Interpretation and checks
+## Interpretation and checks
 
 - **Balance:** $38 + 81.6 = 119.6 = 100 + 19.6$ (requirement 1); $38 + 71.6 = 109.6 = 90 + 19.6$ (requirement 2).
 - **Equity bridge:** equity = capital paid + net income retained: $100 + 19.6$ and $90 + 19.6$.

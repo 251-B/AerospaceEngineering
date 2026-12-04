@@ -1,10 +1,12 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 2: First-Order ODEs and Qualitative Dynamics"
-origen: "ProblemsCh2.pdf — Exercise 2.14"
-dificultad: media
+type: problem
+subject: Advanced Maths
+unit: 2
+topic: "Tema 2: First-Order ODEs and Qualitative Dynamics"
+sources: "ProblemsCh2.pdf — Exercise 2.14"
+difficulty: 2
 tags:
-  - problema-resuelto
+  - solved-problem
   - picard-theorem
   - non-uniqueness
   - lipschitz-continuity
@@ -29,7 +31,7 @@ on the rectangle $R = \{(y,t) \in \mathbb{R}^2 : \lvert y\rvert \leq 1,\ \lvert 
 
 ---
 
-## Phase 1: Classification, Hypotheses and Domain
+## Classification, Hypotheses and Domain
 
 Right-hand side $f(y,t) = 3y^{2/3}$, where $y^{2/3} = (y^{1/3})^2 = \lvert y\rvert^{2/3} \geq 0$ is defined for all real $y$ (real cube root). It is continuous on $R$. Its partial derivative is
 
@@ -41,7 +43,7 @@ which is unbounded as $y \to 0$ and not defined at $y = 0$, which is precisely t
 
 ---
 
-## Phase 2: Choice of Method and Change of Variables
+## Choice of Method and Change of Variables
 
 Why this method: to show that a candidate is a solution of an IVP we verify the ODE and the initial condition by direct substitution. To decide whether the non-uniqueness contradicts Picard's theorem, we test the Lipschitz condition $\lvert f(y,t) - f(\tilde{y},t)\rvert \leq L\lvert y - \tilde{y}\rvert$ near $y = 0$; if it fails, the theorem does not apply and no contradiction arises.
 
@@ -49,7 +51,7 @@ Why this method: to show that a candidate is a solution of an IVP we verify the 
 
 ---
 
-## Phase 3: Step-by-Step Derivation
+## Step-by-Step Derivation
 
 ### Verification of $y_1(t) = t^3$
 
@@ -83,7 +85,7 @@ At $t = c$ the one-sided derivatives are both $0$ ($\frac{d}{dt}(t-c)^3 = 3(t-c)
 
 ---
 
-## Phase 4: Verification, Limits and Interpretation
+## Verification, Limits and Interpretation
 
 Answer to the question: no contradiction. Picard's theorem (Robinson, Theorem 6.2) guarantees uniqueness only if $f$ and $\partial f/\partial y$ are continuous (or $f$ is Lipschitz in $y$) near the initial point. Here $f$ is continuous but $\partial f/\partial y = 2y^{-1/3}$ is not defined at $y = 0$ and the Lipschitz quotient is unbounded, so the hypotheses fail exactly at the initial point $(0,0)$. The theorem is silent in that case, and non-uniqueness is possible.
 

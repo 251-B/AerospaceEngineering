@@ -1,4 +1,5 @@
 ---
+type: source
 subject: "Aerospace Materials I"
 tags:
   - source
@@ -29,5 +30,5 @@ bytes: 345073
 - [[02 - Aerospace Materials I/Problem Bank/Quiz - Bank B19 - Unit 5 Youngs Modulus Bonding and Non-Linear Elasticity]]
 - [[02 - Aerospace Materials I/Problem Bank/Quiz - Bank B59 - Unit 7 Domains Hysteresis and the Tables of Magnetic Materials]]
 - [[02 - Aerospace Materials I/Problem Bank/Quiz - Bank B89 - Unit 9 Polymer Processing for Thermoplastics]]
-- [[02 - Aerospace Materials I/Problem Bank/Rules - Midterm 2 Exam Style Analysis]]
-- [[02 - Aerospace Materials I/Problem Bank/Rules - Midterm 3 Exam Style Analysis]]
+- [[02 - Aerospace Materials I/Problem Bank/Rules - MAT Midterm 2 Exam Style Analysis]]
+- [[02 - Aerospace Materials I/Problem Bank/Rules - MAT Midterm 3 Exam Style Analysis]]

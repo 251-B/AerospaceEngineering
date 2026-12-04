@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 4: phase diagrams"
+type: problem
+subject: Aerospace Materials I
+topic: "Unit 4: phase diagrams"
 bank_id: P06
 title: "Building a eutectic diagram from a description and using it"
 category: mt2_problem
@@ -11,7 +12,7 @@ difficulty: 2
 points: 3.0
 time_minutes: 30
 official: false
-origen: "Problem written for the bank in the style of the final of June 2014 (question 3) in MATERIALS_FINALEXAM_COMPILATION_2013-2017.pdf and of Problem 8 of Problems T4_PhaseDiagrams I.pdf, with a new system (900, 700 and 550 °C; 20, 70 and 92 wt% B), a hypereutectic alloy and a solvus question; not an official exercise. Verified with tools/materials_bank/verify_mt2.py"
+sources: "Problem written for the bank in the style of the final of June 2014 (question 3) in MATERIALS_FINALEXAM_COMPILATION_2013-2017.pdf and of Problem 8 of Problems T4_PhaseDiagrams I.pdf, with a new system (900, 700 and 550 °C; 20, 70 and 92 wt% B), a hypereutectic alloy and a solvus question; not an official exercise. Verified with tools/materials_bank/verify_mt2.py"
 tags:
   - problem-bank
   - midterm-2

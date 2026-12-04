@@ -1,12 +1,13 @@
 ---
+type: source
 subject: "Advanced Maths"
 tags:
   - source
   - examenes
-  - not-referenced
+  - published
 path: "sources/cuatrimestre-1/04-advanced-maths/examenes/MATHS_FINALEXAM_2014_EXTRA.pdf"
 kind: examenes
-status: not-referenced
+status: published
 bytes: 74999
 ---
 
@@ -19,7 +20,7 @@ bytes: 74999
 - **Path:** `sources/cuatrimestre-1/04-advanced-maths/examenes/MATHS_FINALEXAM_2014_EXTRA.pdf`
 - **Kind:** examenes
 - **Size:** 75.0 kB
-- **Status:** not referenced yet: no vault note mentions this file, so its content still has to be extracted
+- **Status:** published in the portal's PDF library (assets/data/sources.js); no vault note cites it yet
 
 ## Referenced by
 

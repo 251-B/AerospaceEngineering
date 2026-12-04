@@ -1,13 +1,15 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 7: Viscous Flows"
+type: problem
+subject: Fluid Mechanics
+unit: 7
+topic: "Topic 7: Viscous Flows"
 tags:
-  - problema-examen
-  - flujo-viscoso
-  - flujo-casi-estacionario
-  - columna-de-liquido
-dificultad: alta
-fuente: "sources/cuatrimestre-1/01-fluid-mechanics/unit-07-viscous-flow/problemas/VF18.pdf"
+  - exam-problem
+  - viscous-flow
+  - quasi-steady-flow
+  - liquid-column
+difficulty: 3
+sources: "sources/cuatrimestre-1/01-fluid-mechanics/unit-07-viscous-flow/problemas/VF18.pdf"
 id: "vf18"
 pill: "VF18: Dragged column"
 sheets:

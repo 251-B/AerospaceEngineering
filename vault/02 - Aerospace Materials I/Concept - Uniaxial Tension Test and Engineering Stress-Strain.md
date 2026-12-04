@@ -1,13 +1,16 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 5: Mechanical Properties"
-fuentes: "Session 11 T5 Mechanical properties I.pdf, Slides 4 and 9"
+type: concept
+subject: Aerospace Materials I
+unit: 5
+topic: "Topic 5: Mechanical Properties"
+sources: "Session 11 T5 Mechanical properties I.pdf, Slides 4 and 9"
 tags:
   - concept
   - uniaxial-tension
   - stress-strain
-dificultad: low
-prerrequisitos: []
+difficulty: 1
+prerequisites: []
+summary: "Describes the ASTM E8 uniaxial tension specimen and defines engineering stress and engineering strain."
 ---
 
 # Concept: Uniaxial Tension Test and Engineering Stress-Strain
@@ -26,7 +29,7 @@ prerrequisitos: []
 - Slide 9: the output of the test and the two nominal quantities.
 
 ## Related
-- [[Topic 5 - Mechanical Properties]] (Section 2)
+- [[Topic 5 - Mechanical Properties#2. The uniaxial tension test Session 11 Slides 4, 9|2. The uniaxial tension test]]
 - [[Concept - Hooke's Law, Young's Modulus and Non-Linear Elasticity]]
 - [[Concept - True Stress and True Strain]]
 

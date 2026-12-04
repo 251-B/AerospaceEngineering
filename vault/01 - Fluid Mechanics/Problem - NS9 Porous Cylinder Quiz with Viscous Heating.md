@@ -1,14 +1,16 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 4: The Navier-Stokes Equations"
+type: problem
+subject: Fluid Mechanics
+unit: 4
+topic: "Topic 4: The Navier-Stokes Equations"
 tags:
-  - problema-examen
+  - exam-problem
   - navier-stokes
   - cilindro-poroso
-  - disipacion-viscosa
-  - succion
-dificultad: alta
-fuente: "sources/cuatrimestre-1/01-fluid-mechanics/unit-04-navier-stokes/problemas/NS9.pdf"
+  - viscous-dissipation
+  - suction
+difficulty: 3
+sources: "sources/cuatrimestre-1/01-fluid-mechanics/unit-04-navier-stokes/problemas/NS9.pdf"
 id: "ns9"
 pill: "NS9: Quiz 2012"
 tags_html:
@@ -21,7 +23,7 @@ tags_html:
 # Problem NS9: Porous Cylinder Quiz with Viscous Heating
 
 > Official UC3M Navier-Stokes problem collection (Introduction to Fluid Mechanics). Part of [[Topic 4 - The Navier-Stokes Equations]]. Related: [[Concept - Navier-Poisson Constitutive Equation|Navier-Poisson law]], [[Concept - Fourier's Law and Heat Conduction|Fourier's law]], [[Formula Sheet - Topic 3 Conservation Laws|Topic 3 formula sheet]].
-> Method: the statement is transcribed word for word; the solution follows the four phases (setup, frames and field form, step-by-step derivation, interpretation), with continuity and each component of the Navier-Stokes equations simplified term by term and every integration constant fixed with its boundary condition.
+> Method: the statement is transcribed word for word; the solution follows the four steps (setup, frames and field form, step-by-step derivation, interpretation), with continuity and each component of the Navier-Stokes equations simplified term by term and every integration constant fixed with its boundary condition.
 
 ## Statement
 
@@ -49,7 +51,7 @@ The sheet is headed "INTRODUCTION TO FLUID MECHANICS, QUIZ # 2 (Nov 26, 2012)" a
 
 Source: NS9.pdf (page 1). Notes.pdf, Chapter 4: continuity Eq. 4.40, momentum Eq. 4.41 and energy Eq. 4.42 in cylindrical coordinates, viscous dissipation $\phi_v$ and stress components in cylindrical coordinates.
 
-## Phase 1: Hypotheses, Data and Unknowns
+## Hypotheses, Data and Unknowns
 
 - Steady, buoyancy-free flow of a perfect liquid (constant $\rho$, $\mu$, $k$, $c$) around an infinitely long cylinder: the fields depend only on $r$ ($\partial/\partial\theta = \partial/\partial z = \partial/\partial t = 0$) and $v_\theta = 0$. No chemical reaction and no radiation.
 - The wall is porous: it sucks in the volume flow $q = 2\pi RV_w$ per unit length, uniformly, so $v_r(R) = -V_w$ with $V_w > 0$, and it moves axially with $U_w$.
@@ -66,7 +68,7 @@ Source: NS9.pdf (page 1). Notes.pdf, Chapter 4: continuity Eq. 4.40, momentum Eq
 | $T_w$, $T_\infty$ | wall and ambient temperatures | K |
 | $R_i$, $z_i$ | initial radial and axial position of the particle | m |
 
-## Phase 2: Frames, Field Form and Boundary Conditions
+## Frames, Field Form and Boundary Conditions
 
 - Cylindrical frame $(r,\theta,z)$ with $z$ along the axis of the cylinder; the basis $\{\bar{e}_r,\bar{e}_\theta,\bar{e}_z\}$ is orthonormal and right-handed. The liquid occupies $r > R$.
 - Field form: $\bar{v} = v_r(r)\,\bar{e}_r + v_z(r)\,\bar{e}_z$, $p = p(r,z)$ until determined, $T = T(r)$.
@@ -81,7 +83,7 @@ Source: NS9.pdf (page 1). Notes.pdf, Chapter 4: continuity Eq. 4.40, momentum Eq
 | $r \to \infty$ | $v_z \to 0$, $p \to p_\infty$, $T \to T_\infty$ | fluid at rest far away |
 | $r = R$ | $T = T_w$ | uniform wall temperature |
 
-## Phase 3: Step-by-Step Derivation
+## Step-by-Step Derivation
 
 ### 3.1 Continuity (item 1)
 
@@ -173,7 +175,7 @@ $$ \boxed{\,q_w = 2\pi R\rho V_w\left[c\,(T_\infty - T_w) + \frac{U_w^2}{2}\righ
 
 If the liquid is blown, $V_w < 0$ and $\mathrm{Re} < 0$. Continuity still gives $v_r = -RV_w/r = R\lvert V_w\rvert/r > 0$, and the equation for $v_z$ is (4) with $\mathrm{Re} < 0$: $v_z = C_1 + C_2\,r^{\lvert\mathrm{Re}\rvert}$. The condition $v_z \to 0$ for $r \to \infty$ requires $C_2 = 0$ (the power grows) and then $C_1 = 0$, so $v_z(R) = U_w$ cannot be satisfied unless $U_w = 0$. Likewise $T = B + D\,r^{-\Pi}$ with $\Pi < 0$ is unbounded unless $D = 0$, which cannot satisfy $T(R) = T_w \neq T_\infty$. Therefore there is no steady solution with the fluid at rest and at $T_\infty$ far away: the blown liquid carries momentum and heat outward and they cannot be balanced by diffusion towards the cylinder.
 
-## Phase 4: Interpretation, Limits and Dimensional Check
+## Interpretation, Limits and Dimensional Check
 
 - **Physical meaning.** Suction confines the axial momentum to a layer of thickness of order $R/\mathrm{Re}$ and the thermal layer to $R/\Pi$: the thermal layer is thinner than the momentum layer when $\mathrm{Pr} > 1$. The cylinder pays for the entrained momentum with the force (8), and the wall receives the enthalpy, kinetic-energy and viscous-heating terms of (13).
 - **Limits.** For $U_w = 0$, $a_2 = 0$ and $E$ contains only $a_1$; for negligible dissipation ($a_1 = a_2 = 0$) the solution is $T = T_\infty + (T_w - T_\infty)(R/r)^{\Pi}$ and $q_w = 2\pi R\rho cV_w(T_\infty - T_w)$, the result of NS8. For $V_w \to 0$ the axial profile is uniform and there is no steady solution that vanishes at infinity.

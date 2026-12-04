@@ -1,10 +1,12 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 2: First-Order ODEs and Qualitative Dynamics"
-origen: "ProblemsCh2.pdf — Exercise 2.5"
-dificultad: media
+type: problem
+subject: Advanced Maths
+unit: 2
+topic: "Tema 2: First-Order ODEs and Qualitative Dynamics"
+sources: "ProblemsCh2.pdf — Exercise 2.5"
+difficulty: 2
 tags:
-  - problema-resuelto
+  - solved-problem
   - exact-equations
   - integrating-factor
   - non-exact-equations
@@ -28,7 +30,7 @@ exact, and find its solution.
 
 ---
 
-## Phase 1: Classification, Hypotheses and Domain
+## Classification, Hypotheses and Domain
 
 Write the equation as $M + N\,y' = 0$ with
 
@@ -46,7 +48,7 @@ $M_y - N_x = x + y$, which is not identically zero, so the equation is not exact
 
 ---
 
-## Phase 2: Choice of Method and Change of Variables
+## Choice of Method and Change of Variables
 
 Why this method: multiplying the equation by a nonzero function does not change its solution set (on the region where the factor is nonzero) but can restore exactness. The requirement is $(\mu M)_y = (\mu N)_x$. If $\mu$ depends only on $x$, then $(\mu M)_y = \mu M_y$ and $(\mu N)_x = \mu' N + \mu N_x$, so the condition becomes
 
@@ -60,7 +62,7 @@ This ordinary differential equation for $\mu(x)$ is solvable only if the right-h
 
 ---
 
-## Phase 3: Step-by-Step Derivation
+## Step-by-Step Derivation
 
 ### Step 1: find $\mu(x)$
 
@@ -122,7 +124,7 @@ Remark: on the line $y = -x$ the coefficient $N = x(x+y)$ vanishes. Direct subst
 
 ---
 
-## Phase 4: Verification, Limits and Interpretation
+## Verification, Limits and Interpretation
 
 Check the potential: $F = x^3y + \tfrac12 x^2y^2$ has $F_x = 3x^2y + xy^2 = x(3xy + y^2) = xM$ and $F_y = x^3 + x^2y = x(x^2 + xy) = xN$, as required.
 

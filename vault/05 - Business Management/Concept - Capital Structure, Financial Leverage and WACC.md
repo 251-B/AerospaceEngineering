@@ -1,13 +1,16 @@
 ---
-materia: Business Management
-tema: "Topic 3: Financial Management (I) - Financial Statements"
+type: concept
+subject: Business Management
+unit: 3
+topic: "Topic 3: Financial Management (I) - Financial Statements"
 tags:
-  - teoria
-  - concepto-clave
+  - theory
+  - key-concept
   - business-management
-  - finanzas-corporativas
-dificultad: media
-prerrequisitos: []
+  - corporate-finance
+difficulty: 2
+prerequisites: []
+summary: "Covers the cost of equity and debt, debt-to-equity leverage, WACC, financing instruments, and the investment hurdle rate."
 ---
 
 # 📖 Concept: Capital Structure, Financial Leverage and WACC
@@ -17,54 +20,33 @@ prerrequisitos: []
 ---
 
 ## 🎯 1. Fundamental Rationale: The Cost of Capital
-
-Every financial resource utilized by an enterprise bears a financial cost:
-1. **Explicit Cost of Debt ($K_L$):**
-   * The contractual interest rate that lenders, bondholders, and banks demand to compensate for the time value of money and credit default risk.
-2. **Implicit Cost of Equity ($K_{EQ}$):**
-   * The **opportunity cost** demanded by shareholders. Equity investors do not receive a guaranteed contractual interest payment; instead, they require an expected return equivalent to what they could earn on an alternative investment of comparable financial risk.
-   * Because equity absorbs residual losses first in liquidation, equity risk is strictly higher than debt risk:
-     $$K_{EQ} > K_L$$
+Debt carries an explicit contractual interest cost ($K_L$), whereas equity carries an implicit opportunity cost ($K_{EQ}$) demanded by residual-risk bearers, so normally $\boxed{K_{EQ} > K_L}$. Used to price financing sources and compute WACC; see [[Topic 3 - Financial Management I - Financial Statements#19. The cost of capital Slide 37|19. The cost of capital]].
 
 ---
 
 ## 📐 2. Mathematical Formulations & Leverage Ratios
+For total capital $V = E + L$ with weights $w_e = E/(E+L)$ and $w_d = L/(E+L)$ ($w_e + w_d = 1$), financial leverage is measured by the debt-to-equity ratio:
+$$\boxed{\text{D/E} = \frac{L}{E}}$$
+Used to assess solvency and ROE amplification; see [[Topic 3 - Financial Management I - Financial Statements#18. Measuring the financial structure leverage Slide 36|18. Measuring the financial structure: leverage]] and [[Topic 3 (II) - Financial Management II - Accounting Indicators and Investment Decisions#5. Financial leverage the link between ROA and ROE Slides 8, 17-19|5. Financial leverage: the link between ROA and ROE]].
 
-Let $E$ denote Total Equity and $L$ denote Total Liabilities (Total Debt). Total Financing Capital is given by $V = E + L$.
-
-### Financial Weightings:
-$$\text{Equity Weight } (w_e) = \frac{E}{E + L}, \qquad \text{Debt Weight } (w_d) = \frac{L}{E + L}$$
-$$w_e + w_d = 1$$
-
-### The Debt-to-Equity Ratio (Financial Leverage):
-$$\mathbf{\text{Debt-to-Equity (D/E)}} = \frac{L}{E}$$
-
-* **Economic Interpretation:** Measures the proportion of debt financing per monetary unit of equity.
-* **Low D/E ($< 0.5$):** Highly conservative financial structure, low risk of distress, but leaves potential financial leverage unexploited.
-* **High D/E ($> 1.5$):** High financial leverage. During economic expansions, Return on Equity ($\text{ROE}$) is magnified; during downturns, rigid fixed debt servicing burdens rapidly push the company toward insolvency.
+* **Practical Thresholds:** Low D/E ($< 0.5$) signals a conservative structure leaving leverage unexploited; high D/E ($> 1.5$) magnifies ROE in expansions but raises insolvency risk in downturns.
 
 ---
 
 ## ⚖️ 3. The Weighted Average Cost of Capital (WACC)
-
-The **Weighted Average Cost of Capital ($K_{WACC}$)** represents the composite minimum return a firm must generate on its aggregate asset base to satisfy all capital providers (shareholders and creditors).
-
-### Standard Formula (Course Slide 37):
-$$\mathbf{K_{WACC} = K_{EQ} \cdot \left(\frac{E}{E + L}\right) + K_L \cdot \left(\frac{L}{E + L}\right)}$$
+The composite cost of financing the firm's asset base (Course Slide 37) is:
+$$\boxed{K_{WACC} = K_{EQ} \cdot \left(\frac{E}{E + L}\right) + K_L \cdot \left(\frac{L}{E + L}\right)}$$
+Used as the benchmark financing rate; see [[Topic 3 - Financial Management I - Financial Statements#19. The cost of capital Slide 37|19. The cost of capital]].
 
 ### Extended Corporate Finance Formula (with Tax Shield):
 Because debt interest expenses are tax-deductible in corporate income statements, the effective after-tax cost of debt is $K_L(1 - t)$:
 $$\mathbf{K_{WACC} = K_{EQ} \cdot \left(\frac{E}{E + L}\right) + K_L(1 - t) \cdot \left(\frac{L}{E + L}\right)}$$
-where:
-* $K_{EQ}$: Cost of Equity.
-* $K_L$: Pre-tax Cost of Debt.
-* $E$: Market or Book Value of Total Equity.
-* $L$: Market or Book Value of Total Debt (Liabilities).
-* $t$: Corporate income tax rate (e.g., $30\%$).
+where $t$ is the corporate income tax rate (e.g., $30\%$).
 
 ---
 
 ## 🏢 4. Comprehensive Taxonomy of Financing Instruments
+Corporate funding splits into internal equity, external equity, long-term debt, and short-term debt; full descriptions of bonds, loans vs credit lines, leasing, trade credit, discounting, and factoring are in [[Topic 3 - Financial Management I - Financial Statements#11. The map of the financial structure Slides 21-22|11. The map of the financial structure]], [[Topic 3 - Financial Management I - Financial Statements#14. Bonds Slide 29|14. Bonds]], [[Topic 3 - Financial Management I - Financial Statements#15. Long-term loans and bank credits Slide 31|15. Long-term loans and bank credits]], [[Topic 3 - Financial Management I - Financial Statements#16. Leasing Slide 33|16. Leasing]], and [[Topic 3 - Financial Management I - Financial Statements#17. Short-term external resources Slide 35|17. Short-term external resources]].
 
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐
@@ -87,17 +69,9 @@ where:
 └──────────────────────────────────────┴──────────────────────────────────────┘
 ```
 
-### Critical Instrument Characteristics:
-* **Corporate Bonds:** Marketable debt securities where the firm acts as the borrower and institutional investors act as lenders. The firm pays regular **coupons** (interest) and redeems the face value principal at **maturity**.
-* **Bank Loan vs Credit Line:**
-  * *Loan:* Fixed lump-sum; interest accrued on full loan amount from day one.
-  * *Credit Line:* Flexible credit ceiling; interest accrued only on the actual amount drawn, with a low maintenance fee on the undrawn portion.
-* **Leasing (Finance vs Operating):**
-  * *Finance Lease:* Long-term, non-cancellable, transfers substantial risks and rewards of ownership to lessee; includes a bargain purchase option.
-  * *Operating Lease:* Shorter-term, cancellable rental where lessor provides maintenance.
-* **Commercial Paper Discount:** Endorsing promissory notes to banks before maturity. Bank deducts interest rate and commission in advance:
+* **Commercial Paper Discount Proceeds:**
   $$\text{Cash Received} = \text{Nominal Face Value} - \text{Discount Interest} - \text{Commissions}$$
-* **Factoring:** Selling accounts receivable to a specialized factor. In **non-recourse factoring**, the factor assumes total credit default risk, insulating the firm from customer insolvency.
+* **Non-Recourse Factoring:** The factor assumes total credit default risk, insulating the firm from customer insolvency.
 
 ---
 
@@ -113,5 +87,5 @@ where:
 ## 🔗 Related Notes
 * [[05 - Business Management/Topic 3 - Financial Management I - Financial Statements|Topic 3: Financial Management (I)]]
 * [[05 - Business Management/Concept - Financial Statements (Income Statement and Balance Sheet)|Concept: Financial Statements]]
-* [[05 - Business Management/Formulario - Business Management and Financial Analysis|Formula Sheet: Financial Ratios]]
+* [[05 - Business Management/Formula Sheet - Business Management and Financial Analysis|Formula Sheet: Financial Ratios]]
 * [[05 - Business Management/Business Management MOC|Back to Business Management MOC]]

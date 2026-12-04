@@ -1,24 +1,27 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 4: Phase Diagrams and Solidification"
-fuentes: "Session 9 T4 Phase diagrams III.pdf, Slides 2-23"
+type: concept
+subject: Aerospace Materials I
+unit: 4
+topic: "Topic 4: Phase Diagrams and Solidification"
+sources: "Session 9 T4 Phase diagrams III.pdf, Slides 2-23"
 tags:
   - theory
   - key-concept
   - fe-c-system
   - steels
   - pearlite
-dificultad: medium
-prerrequisitos:
+difficulty: 2
+prerequisites:
   - "[[Concept - Invariant Reactions in Binary Systems]]"
   - "[[Concept - Tie Line and Lever Rule]]"
+summary: "Summarises key invariant points of the Fe-Fe3C diagram, equilibrium steel microconstituent formulas, cooling-rate effects, and alloying stabilisers."
 ---
 
 # 📖 Concept: The Fe-Fe₃C Diagram and Steel Microstructures
 
 > **Key idea in one sentence:** the metastable Fe-Fe₃C diagram, with its eutectoid at 727 °C and 0.76 % C, tells which mixture of ferrite, cementite, pearlite and ledeburite each steel or cast iron has.
 
-Full explanation: [[Topic 4 - Phase Diagrams and Solidification]].
+Full explanation: [[Topic 4 - Phase Diagrams and Solidification#13. The Fe-C system Session 9 Slides 2-11|13. The Fe-C system]], [[Topic 4 - Phase Diagrams and Solidification#14. Equilibrium transformations of steels Session 9 Slides 12-20|14. Equilibrium transformations of steels]], [[Topic 4 - Phase Diagrams and Solidification#15. Pearlitic transformations and cooling rate Session 9 Slide 21|15. Pearlitic transformations and cooling rate]], and [[Topic 4 - Phase Diagrams and Solidification#16. Influence of the alloying elements Session 9 Slides 22-23|16. Influence of the alloying elements]].
 
 ## Key values [Session 9 Slides 4-10]
 | Point | Value |

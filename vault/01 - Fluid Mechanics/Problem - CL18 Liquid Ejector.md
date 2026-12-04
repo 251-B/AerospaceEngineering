@@ -1,14 +1,16 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 3: Conservation Laws"
+type: problem
+subject: Fluid Mechanics
+unit: 3
+topic: "Topic 3: Conservation Laws"
 tags:
-  - problema-examen
-  - leyes-de-conservacion
-  - momento-lineal
-  - energia
+  - exam-problem
+  - conservation-laws
+  - linear-momentum
+  - energy
   - eyector
-dificultad: media
-fuente: "sources/cuatrimestre-1/01-fluid-mechanics/unit-03-conservation-laws/problemas/CL18.pdf"
+difficulty: 2
+sources: "sources/cuatrimestre-1/01-fluid-mechanics/unit-03-conservation-laws/problemas/CL18.pdf"
 id: "cl18"
 pill: "CL18: Ejector"
 tags_html:
@@ -37,7 +39,7 @@ The ejector shown in the figure of CL18.pdf is used to discharge a container fil
 
 Source: CL18.pdf (page 1, midterm of Nov 11, 2013). Notes.pdf: Bernoulli's equation Eq. 4.17, integral mass balance Eq. 3.11, integral momentum balance Eq. 3.36, integral total energy balance Eq. 3.46.
 
-## Phase 1: Hypotheses, Data and Unknowns
+## Hypotheses, Data and Unknowns
 
 - Steady, incompressible liquid, $e = cT$; neglect $\bar{g}$; friction on the pipe wall negligible; adiabatic walls.
 - Entrance section (area $A$): the jet ($A_j$, $U_j$) and the entrained liquid (annulus $A - A_j$, $U_e$) are both at the pressure $p_e$ (parallel streams). Outlet: uniform $U_o$ at $p_a$ (complete mixing).
@@ -50,7 +52,7 @@ Source: CL18.pdf (page 1, midterm of Nov 11, 2013). Notes.pdf: Bernoulli's equat
 | $p_e$ | pressure at the entrance section | Pa |
 | $Q$ | entrained volume flow rate | m$^3$/s |
 
-## Phase 2: Frames, Control Volume and Surfaces
+## Frames, Control Volume and Surfaces
 
 - Frame fixed to the pipe; $\bar{e}_x$ along the pipe axis in the flow direction. Fixed control volume between the entrance and the outlet sections.
 - Surfaces: $\Sigma_e$ (entrance, $\bar{n} = -\bar{e}_x$, split into the jet $A_j$ and the annulus $A - A_j$), $\Sigma_o$ (outlet, $\bar{n} = +\bar{e}_x$), $\Sigma_w$ (straight pipe wall, $\bar{n}\perp\bar{e}_x$).
@@ -58,7 +60,7 @@ Source: CL18.pdf (page 1, midterm of Nov 11, 2013). Notes.pdf: Bernoulli's equat
 ![[attachments/FM-T3/cl18-cv.svg]]
 *Control volume of the solution: $\Sigma_e$ (entrance, $\bar{n} = -\bar{e}_x$, made of the jet $A_j$ and the annulus $A - A_j$), $\Sigma_o$ (outlet, $\bar{n} = +\bar{e}_x$) and the straight wall $\Sigma_w$ ($\bar{n}\perp\bar{e}_x$); $\bar{e}_x$ points along the flow*
 
-## Phase 3: Balances, Surface by Surface
+## Balances, Surface by Surface
 
 ### 1. Bernoulli upstream of the entrance
 
@@ -136,7 +138,7 @@ $$ \boxed{\,\frac{c\,(T_o - T_a)}{U_j^2} = \frac{U_jA_j}{2U_oA}\left[1 - \left(\
 > [!warning] Erratum in the official solution
 > CL18.pdf writes the energy balance as in the table but boxes $\frac{c(T_o - T_a)}{U_j^2} = \frac{U_jA_j}{U_oA}\left[1 - \left(\frac{U_e}{U_j}\right)^2\right] - \left(\frac{U_o}{U_j}\right)^2$, without the two factors $\tfrac{1}{2}$ (all kinetic energies are $U^2/2$), i.e. twice the value of (6). Check: for $A = 1$ m$^2$, $A_j = 0.1$ m$^2$, $U_j = 10$ m/s, $c = 4186$ J/(kg K), the residual of the energy balance (per unit density) is $0$ with (6) and $20.6$ W/(kg/m$^3$) with the boxed expression. The computed value is kept.
 
-## Phase 4: Interpretation, Limits and Dimensional Check
+## Interpretation, Limits and Dimensional Check
 
 - $T_o > T_a$: the mixing of the fast jet with the slow entrained liquid dissipates kinetic energy, which appears as heat. The rise is tiny for a liquid ($c$ is large).
 - Limit $A_j \to 0$: $s \to 0$, $Q \to 0$ and $U_o \to 0$ (no jet, no pumping). Limit $A_j \to A$: $s \to 0$, $Q \to 0$ and $U_o \to U_j$ (the jet fills the pipe).

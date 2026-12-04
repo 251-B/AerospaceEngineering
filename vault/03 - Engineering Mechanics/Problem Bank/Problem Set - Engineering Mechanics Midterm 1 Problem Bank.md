@@ -1,6 +1,7 @@
 ---
-materia: Engineering Mechanics
-tema: "Units 1-5: Problem Bank for the Midterm 1 simulator"
+type: problem-set
+subject: Engineering Mechanics
+topic: "Units 1-5: Problem Bank for the Midterm 1 simulator"
 tags:
   - problem-bank
   - problem-set

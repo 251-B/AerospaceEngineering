@@ -1,8 +1,10 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 3: Diffusion in Solids and Mass Transport"
-origen: "Problems T3_Diffusion.pdf, Problem 5"
-dificultad: high
+type: problem
+subject: Aerospace Materials I
+unit: 3
+topic: "Topic 3: Diffusion in Solids and Mass Transport"
+sources: "Problems T3_Diffusion.pdf, Problem 5"
+difficulty: 3
 tags:
   - official-problem
   - solved
@@ -23,7 +25,7 @@ tags:
 
 ---
 
-## 📊 1. Phase 1: Hypotheses and Degrees of Freedom
+## 📊 1. Hypotheses and Degrees of Freedom
 
 ### Physical Hypotheses:
 1. **Non-Steady Semi-Infinite Model:** The required depth ($x = 1.16\text{ mm}$) is small compared with the thickness of the part, so the semi-infinite solid solution of Fick's second law applies [Session 5 Slide 20].
@@ -42,7 +44,7 @@ tags:
 
 ---
 
-## 🧠 2. Phase 2: Frames and Change of Basis
+## 🧠 2. Frames and Change of Basis
 
 This problem elegantly combines the **solution of Fick's Second Law** with the **Arrhenius thermal equation** [Session 5 Slides 20, 26]:
 
@@ -62,7 +64,7 @@ This problem elegantly combines the **solution of Fick's Second Law** with the *
 
 ---
 
-## 🔢 3. Phase 3: Step-by-Step Derivation
+## 🔢 3. Step-by-Step Derivation
 
 ### 1. Concentration Ratio:
 $$\frac{C_s - C_x}{C_s - C_0} = \frac{1.31 - 0.30}{1.31 - 0.10} = \frac{1.01}{1.21} \approx \mathbf{0.83471074}$$
@@ -118,7 +120,7 @@ $$T = 1175.02 - 273.15 = \mathbf{901.87^\circ\text{C}} \approx \mathbf{902^\circ
 
 ---
 
-## 🔍 4. Phase 4: Units and Limits, with Physical and Dimensional Verification
+## 🔍 4. Units and Limits, with Physical and Dimensional Verification
 
 ### Dimensional Analysis:
 * $[D] = \frac{[x]^2}{[t]} = \frac{\text{m}^2}{\text{s}} \quad \checkmark$

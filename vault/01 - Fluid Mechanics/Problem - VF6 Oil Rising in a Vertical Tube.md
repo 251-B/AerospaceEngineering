@@ -1,13 +1,15 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 7: Viscous Flows"
+type: problem
+subject: Fluid Mechanics
+unit: 7
+topic: "Topic 7: Viscous Flows"
 tags:
-  - problema-examen
-  - flujo-viscoso
-  - flujo-casi-estacionario
+  - exam-problem
+  - viscous-flow
+  - quasi-steady-flow
   - ascenso-capilar
-dificultad: media
-fuente: "sources/cuatrimestre-1/01-fluid-mechanics/unit-07-viscous-flow/problemas/VF6.pdf"
+difficulty: 2
+sources: "sources/cuatrimestre-1/01-fluid-mechanics/unit-07-viscous-flow/problemas/VF6.pdf"
 id: "vf6"
 pill: "VF6: Oil rising in a tube"
 sheets:

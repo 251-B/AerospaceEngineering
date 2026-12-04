@@ -1,12 +1,13 @@
 ---
+type: source
 subject: "Engineering Mechanics"
 tags:
   - source
   - slides
-  - not-referenced
+  - published
 path: "sources/cuatrimestre-1/03-engineering-mechanics/unit-06-kinematics-rigid-bodies-inertia/slides/07-rigid-body-kinematics.pdf"
 kind: slides
-status: not-referenced
+status: published
 bytes: 1905570
 ---
 
@@ -19,7 +20,7 @@ bytes: 1905570
 - **Path:** `sources/cuatrimestre-1/03-engineering-mechanics/unit-06-kinematics-rigid-bodies-inertia/slides/07-rigid-body-kinematics.pdf`
 - **Kind:** slides
 - **Size:** 1.9 MB
-- **Status:** not referenced yet: no vault note mentions this file, so its content still has to be extracted
+- **Status:** published in the portal's PDF library (assets/data/sources.js); no vault note cites it yet
 
 ## Referenced by
 

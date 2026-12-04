@@ -1,15 +1,17 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 3: Second-Order Linear ODEs General Theory and Constant Coefficients"
-origen: "probls_ch3-ii_2627.pdf - Exercise 2"
-dificultad: media
+type: problem
+subject: Advanced Maths
+unit: 3
+topic: "Tema 3: Second-Order Linear ODEs General Theory and Constant Coefficients"
+sources: "probls_ch3-ii_2627.pdf - Exercise 2"
+difficulty: 2
 id: "e2"
 pill: "Superposition • Exponential Forcing"
 tags:
-  - problema-resuelto
-  - superposicion
-  - coeficientes-indeterminados
-  - resonancia
+  - solved-problem
+  - superposition
+  - undetermined-coefficients
+  - resonance
 ---
 
 # Problem 3.II.2: A Particular Integral by Superposition
@@ -20,11 +22,11 @@ tags:
 
 Find a particular solution for $\ddot x + \dot x - 2x = 12e^{-t} - 6e^{t}$. You may find useful parts (iii) and (iv) of the previous exercise.
 
-## Phase 1: Setup
+## Setup
 
 The equation is $L[x] = \ddot x + \dot x - 2x = f$ with $f = 12e^{-t} - 6e^{t}$, the same operator $L$ as items (iii) and (iv) of Exercise 1. $L$ is linear (Robinson Eq. 11.11), so if $L[x_a] = f_a$ and $L[x_b] = f_b$ then $L[\alpha x_a + \beta x_b] = \alpha f_a + \beta f_b$ (Robinson Eq. 14.7). Hypothesis: nothing more is needed, since any single solution of $L[x] = f$ is a particular integral.
 
-## Phase 2: Formulation
+## Formulation
 
 Rewrite the forcing in terms of the two forcings of Exercise 1:
 
@@ -35,7 +37,7 @@ Item (iii) found $x_a$ with $L[x_a] = 3e^{-t}$ and item (iv) found $x_b$ with $L
 > [!info] Method of the class notes [Notes, p. 6]
 > This is the decomposition rule of the educated guess in the notes: if $L[x_a] = f_a$ and $L[x_b] = f_b$, then $L[\lambda x_a + \mu x_b] = \lambda f_a + \mu f_b$ by linearity, so each piece of the forcing is guessed separately and the results are added.
 
-## Phase 3: Derivation
+## Derivation
 
 #### The two particular integrals of Exercise 1
 
@@ -59,7 +61,7 @@ $$ \ddot x_p + \dot x_p - 2x_p = \left(- 2 t e^{t} - 4 e^{t} - 6 e^{-t}\right) +
 
 This is $12e^{-t} - 6e^{t}$, as required.
 
-## Phase 4: Interpretation and checks
+## Interpretation and checks
 
 > [!result] Result
 > A particular solution is $x_p(t) = - 2 t e^{t} - 6 e^{-t}$.

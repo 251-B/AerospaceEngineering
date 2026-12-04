@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 4: the Fe-Fe3C diagram and steels"
+type: problem
+subject: Aerospace Materials I
+topic: "Unit 4: the Fe-Fe3C diagram and steels"
 bank_id: P11
 title: "Carbon content of an unknown steel worked back from its micrograph"
 category: mt2_problem
@@ -11,7 +12,7 @@ difficulty: 3
 points: 3.0
 time_minutes: 30
 official: false
-origen: "Problem written for the bank in the style of the finals of 2016 (extraordinary, question 4: carbon content from the proeutectoid ferrite) in MATERIALS_FINALEXAM_2016_EXTRA_SOL.pdf and 2017 (extraordinary, question 4: carbon content from the phases at 800 °C) in MATERIALS_FINALEXAM_2017_EXTRA.pdf; not an official exercise. Verified with tools/materials_bank/verify_mt2.py"
+sources: "Problem written for the bank in the style of the finals of 2016 (extraordinary, question 4: carbon content from the proeutectoid ferrite) in MATERIALS_FINALEXAM_2016_EXTRA_SOL.pdf and 2017 (extraordinary, question 4: carbon content from the phases at 800 °C) in MATERIALS_FINALEXAM_2017_EXTRA.pdf; not an official exercise. Verified with tools/materials_bank/verify_mt2.py"
 tags:
   - problem-bank
   - midterm-2

@@ -1,6 +1,7 @@
 ---
-materia: Engineering Mechanics
-tema: "Units 3 and 5: smooth curve in a rotating frame, inertia forces and relative equilibrium"
+type: problem
+subject: Engineering Mechanics
+topic: "Units 3 and 5: smooth curve in a rotating frame, inertia forces and relative equilibrium"
 bank_id: P03
 title: "Bead on a parabolic wire spinning about its axis: Coriolis side force, Jacobi integral and the critical rate"
 category: midterm_problem
@@ -11,7 +12,7 @@ difficulty: 3
 points: 10.0
 time_minutes: 60
 official: false
-origen: "Problem written for the bank in the style of the Midterm 1 papers (MECHANICS_FIRSTPARTIAL_2015 to 2019); not an official exercise. Verified with scripts/mechanics/p03.py"
+sources: "Problem written for the bank in the style of the Midterm 1 papers (MECHANICS_FIRSTPARTIAL_2015 to 2019); not an official exercise. Verified with scripts/mechanics/p03.py"
 tags:
   - problem-bank
   - midterm-1

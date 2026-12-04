@@ -1,7 +1,9 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 2: Structure of Materials and Crystalline Defects"
-fuentes: "Session 3 T2 Structure of Materials I_2025.pdf, Slides 16-28"
+type: concept
+subject: Aerospace Materials I
+unit: 2
+topic: "Topic 2: Structure of Materials and Crystalline Defects"
+sources: "Session 3 T2 Structure of Materials I_2025.pdf, Slides 16-28"
 tags:
   - theory
   - key-concept
@@ -9,15 +11,16 @@ tags:
   - fcc
   - hcp
   - packing-factor
-dificultad: medium
-prerrequisitos: []
+difficulty: 2
+prerequisites: []
+summary: "Compares BCC, FCC, and HCP metallic crystal structures by stacking sequence, coordination number, lattice geometry, and atomic packing factor."
 ---
 
 # 📖 Concept: FCC, BCC and HCP Metallic Structures and Packing Factor
 
 > **Key idea in one sentence:** most metals crystallize in BCC, FCC or HCP because their atoms are equal in size and their bond is non-directional, so they pack as densely as possible.
 
-Full explanation: [[Topic 2 - Structure of Materials and Crystalline Defects]].
+Full explanation: [[Topic 2 - Structure of Materials and Crystalline Defects#6. Atomic packing Session 3 Slides 16-22|6. Atomic packing]] and [[Topic 2 - Structure of Materials and Crystalline Defects#7. Main metallic structures Session 3 Slides 24-28|7. Main metallic structures]].
 
 ## 1. Packing of layers [Session 3 Slides 16-22]
 - Close-packed planes stack as **ABAB** (HCP) or **ABCABC** (FCC).

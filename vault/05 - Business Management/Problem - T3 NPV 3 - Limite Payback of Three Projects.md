@@ -1,8 +1,10 @@
 ---
-materia: Business Management
-tema: "Topic 3: Financial Management - Investment Selection"
-origen: "3_II_NPV IRR.pdf, Problem 3, p. 1; solution in 3_II_NPV_NPV IRR_solutions.pdf, p. 2"
-dificultad: easy
+type: problem
+subject: Business Management
+unit: 3
+topic: "Topic 3: Financial Management - Investment Selection"
+sources: "3_II_NPV IRR.pdf, Problem 3, p. 1; solution in 3_II_NPV_NPV IRR_solutions.pdf, p. 2"
+difficulty: 1
 tags:
   - problem
   - solved

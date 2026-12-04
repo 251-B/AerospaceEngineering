@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 4: eutectoid, peritectic, peritectoid and monotectic reactions; intermetallic compounds"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 4: eutectoid, peritectic, peritectoid and monotectic reactions; intermetallic compounds"
 bank_id: B11
 title: "Invariant reactions"
 category: mt2_test_block
@@ -14,7 +15,7 @@ concepts:
   - u4-intermetallic-definition
   - u4-congruent-melting
 difficulty: 2
-origen: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf; not official exercises. Data from Session 8 Slides 6-17 (Cu-Zn eutectoid at 560 °C, Cu-Pb monotectic at 955 °C) and a hypothetical A-B diagram with two compounds."
+sources: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf; not official exercises. Data from Session 8 Slides 6-17 (Cu-Zn eutectoid at 560 °C, Cu-Pb monotectic at 955 °C) and a hypothetical A-B diagram with two compounds."
 tags:
   - problem-bank
   - midterm-2

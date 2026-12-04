@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 4: degrees of freedom, invariant points, tie line and lever rule"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 4: degrees of freedom, invariant points, tie line and lever rule"
 bank_id: B04
 title: "Gibbs phase rule and tie lines"
 category: mt2_test_block
@@ -12,7 +13,7 @@ concepts:
   - u4-tie-line-compositions
   - u4-lever-rule-isomorphous
 difficulty: 2
-origen: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf; not official exercises. Data from Session 7 Slides 13-17, 27 and 32."
+sources: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf; not official exercises. Data from Session 7 Slides 13-17, 27 and 32."
 tags:
   - problem-bank
   - midterm-2

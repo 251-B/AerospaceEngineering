@@ -1,8 +1,11 @@
 ---
+type: topic
+subject: Engineering Mechanics
+unit: 3
 title: "Topic 3: Constraints and Reaction Forces"
-subject: "Mechanics Applied to Aerospace Engineering"
+course_title: "Mechanics Applied to Aerospace Engineering"
 course: "251-14165 (UC3M)"
-ground_truth: "sources/cuatrimestre-1/03-engineering-mechanics/unit-03-constraints-reactions/slides/03_-_Constraints.pdf & teoria/Notes.pdf (Chapter 6)"
+sources: "sources/cuatrimestre-1/03-engineering-mechanics/unit-03-constraints-reactions/slides/03_-_Constraints.pdf & teoria/Notes.pdf (Chapter 6)"
 tier: "Theory Master Guide"
 language: "English"
 tags:

@@ -1,16 +1,19 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 2: First-Order ODEs and Qualitative Dynamics"
+type: concept
+subject: Advanced Maths
+unit: 2
+topic: "Tema 2: First-Order ODEs and Qualitative Dynamics"
 tags:
-  - teoria
-  - concepto-clave
+  - theory
+  - key-concept
   - factor-integrante
-  - edos-lineales
-  - comportamiento-asintotico
-dificultad: media
-prerrequisitos:
+  - linear-odes
+  - asymptotic-behaviour
+difficulty: 2
+prerequisites:
   - "Calculus I (Product rule, Leibniz rule, Integration)"
   - "[[04 - Advanced Maths/Concept - Linearity and Order of Differential Equations|Linearity and Order of Differential Equations]]"
+summary: "Integrating factor method for first-order linear ODEs, closed-form IVP quadrature, and long-term asymptotic behavior."
 ---
 
 # 📖 Factor Integrante y Ecuaciones Lineales de Primer Orden
@@ -46,51 +49,9 @@ flowchart TD
     Apply --> Sol["x(t) = [1/μ(t)] [ ∫ μ(t) q(t) dt + C ]"]
 ```
 
-### Step 1: Multiply by Unknown Function $\mu(t)$
-$$ \mu(t) \frac{dx}{dt} + \mu(t) p(t) x(t) = \mu(t) q(t) \tag{2} $$
-
-### Step 2: Equate to Product Rule Derivative
-By the product rule of differential calculus:
-$$ \frac{d}{dt} \left[ \mu(t) x(t) \right] = \mu(t) \frac{dx}{dt} + \frac{d\mu}{dt} x(t) \tag{3} $$
-
-For the left-hand sides of $(2)$ and $(3)$ to be identically equal:
-$$ \mu(t) \frac{dx}{dt} + \mu(t) p(t) x(t) \equiv \mu(t) \frac{dx}{dt} + \frac{d\mu}{dt} x(t) $$
-
-Canceling the common term $\mu(t) \frac{dx}{dt}$:
-$$ \frac{d\mu}{dt} x(t) = \mu(t) p(t) x(t) $$
-
-Since this identity must hold for all arbitrary trajectories $x(t)$:
-$$ \frac{d\mu}{dt} = p(t) \mu(t) \tag{4} $$
-
-### Step 3: Solve the Auxiliary Equation for $\mu(t)$
-Equation $(4)$ is a first-order separable ODE for $\mu(t)$:
-$$ \frac{1}{\mu} \, d\mu = p(t) \, dt \implies \int \frac{1}{\mu} \, d\mu = \int p(t) \, dt $$
-$$ \ln|\mu(t)| = \int p(t) \, dt + C_0 $$
-Because we only require *any single valid integrating factor*, we set $C_0 = 0$ and choose $\mu > 0$:
-$$ \mathbf{\mu(t) = \exp\left( \int p(t) \, dt \right)} \tag{5} $$
-
----
-
-## 🔢 3. The General Analytical Solution
-
-Substitute $\mu(t)$ back into $(2)$:
-$$ \frac{d}{dt} \left[ \mu(t) x(t) \right] = \mu(t) q(t) \tag{6} $$
-
-Integrate both sides with respect to $t$:
-$$ \mu(t) x(t) = \int \mu(t) q(t) \, dt + C $$
-
-Dividing by $\mu(t) \neq 0$:
-$$ \mathbf{x(t) = \frac{1}{\mu(t)} \left[ \int \mu(t) q(t) \, dt + C \right]} \tag{7} $$
-
-### Definite Initial Value Formulation ($x(t_0) = x_0$):
-Choosing the definite integral representation with base point $t_0$:
-$$ \mu(t) = \exp\left( \int_{t_0}^t p(s) \, ds \right) $$
-Integrating $(6)$ from $t_0$ to $t$:
-$$ \mu(t) x(t) - \mu(t_0) x(t_0) = \int_{t_0}^t \mu(s) q(s) \, ds $$
-Since $\mu(t_0) = \exp(0) = 1$:
-$$ \mathbf{x(t) = x_0 e^{-\int_{t_0}^t p(u) du} + \int_{t_0}^t e^{-\int_s^t p(u) du} q(s) \, ds} \tag{8} $$
-* The first term is the **homogeneous transient solution** $x_h(t)$, decaying or growing depending on $\int p$.
-* The second term is the **particular forced response** $x_p(t)$ driven by the input $q(s)$.
+Multiplying $x' + p(t)x = q(t)$ by $\mu(t)$ chosen so $\mu' = p\mu$ collapses the left-hand side to $(\mu x)' = \mu q(t)$, used to solve any first-order linear ODE (and IVP with $\mu(t_0) = 1$) into a transient homogeneous part plus a forced response:
+$$\boxed{\mu(t) = \exp\!\left(\int_{t_0}^t p(s)\,ds\right), \qquad x(t) = \frac{x_0}{\mu(t)} + \frac{1}{\mu(t)}\int_{t_0}^t \mu(s)q(s)\,ds}$$
+Full derivation, general solution $\frac{1}{\mu}[\int \mu q\,dt + C]$, and worked examples: [[Topic 2 - First-Order ODEs and Qualitative Dynamics#7. Explicit solutions (2) the integrating factor Notes, p. 3; Robinson, Ch. 9|7. Explicit solutions (2): the integrating factor]].
 
 ---
 

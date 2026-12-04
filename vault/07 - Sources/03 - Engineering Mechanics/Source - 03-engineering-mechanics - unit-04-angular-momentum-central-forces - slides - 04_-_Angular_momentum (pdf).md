@@ -1,4 +1,5 @@
 ---
+type: source
 subject: "Engineering Mechanics"
 tags:
   - source
@@ -25,4 +26,4 @@ bytes: 2360165
 
 - [[03 - Engineering Mechanics/Formula Sheet - Topic 4 Angular Momentum]]
 - [[03 - Engineering Mechanics/Topic 4 - Angular Momentum and Central Forces]]
-- [[06 - Repository/Rules - EM Mission Progress]]
+- [[06 - Repository/Log - EM Mission Progress]]

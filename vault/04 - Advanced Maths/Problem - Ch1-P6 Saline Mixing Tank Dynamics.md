@@ -1,12 +1,14 @@
 ---
-materia: "Advanced Mathematics"
-tema: "Tema 1: Introduction, Modeling and Classification of ODEs"
-origen: "ProblemsCh1.pdf — Exercise 1.6"
-dificultad: media
+type: problem
+subject: Advanced Maths
+unit: 1
+topic: "Tema 1: Introduction, Modeling and Classification of ODEs"
+sources: "ProblemsCh1.pdf — Exercise 1.6"
+difficulty: 2
 tags:
-  - problema-resuelto
+  - solved-problem
   - cstr
-  - balance-materia
+  - mass-balance
   - tanque-mezcla
   - factor-integrante
 ---
@@ -23,7 +25,7 @@ A tank contains 100 liters of water with 1 kg of salt dissolved in it (uniformly
 
 ---
 
-## 📊 1. Identificación de Datos e Hipótesis (Phase 1)
+## 📊 1. Identificación de Datos e Hipótesis
 
 ### Known Parameters (Parts i and ii):
 * Tank fluid volume: $V_0 = 100\text{ L}$.
@@ -46,7 +48,7 @@ A tank contains 100 liters of water with 1 kg of salt dissolved in it (uniformly
 
 ---
 
-## 🧠 2. Estrategia y Planteamiento Físico (Phase 2)
+## 🧠 2. Estrategia y Planteamiento Físico
 
 1. Apply the fundamental conservation law of species mass for the dissolved solute:
    $$ \frac{dM}{dt} = \dot{m}_{\text{in}} - \dot{m}_{\text{out}}, \qquad M = V_0\,x $$
@@ -56,7 +58,7 @@ A tank contains 100 liters of water with 1 kg of salt dissolved in it (uniformly
 
 ---
 
-## 🔢 3. Resolución Matemática Paso a Paso (Phase 3)
+## 🔢 3. Resolución Matemática Paso a Paso
 
 ### Part (i): Differential Equation for Pure Water Flushing
 The rate of mass entering the tank is:
@@ -118,7 +120,7 @@ $$ x_\infty = \lim_{t \to \infty} x(t) = \lim_{t \to \infty} \frac{M(t)}{V} = \f
 
 ---
 
-## 🎯 4. Resultado Final y Análisis Físico (Phase 4)
+## 🎯 4. Resultado Final y Análisis Físico
 
 ### Summary of Solutions:
 * **(i) Washout Differential Equation (concentration $x$ in kg/L):**

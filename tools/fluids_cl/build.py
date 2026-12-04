@@ -181,7 +181,7 @@ def fig_md(name):
 
 
 def with_cv(blocks, name, render):
-    """Phase 2 blocks with the control-volume figure after the first list (or at the end)."""
+    """The blocks of the second section with the control-volume figure after the first list (or at the end)."""
     out, done = [], name is None
     for b in blocks:
         out.append(render(b))
@@ -213,12 +213,10 @@ def card_html(P):
           '      <details class="solution-details">',
           '        <summary class="solution-summary"><span>Worked solution</span><span class="summary-hint">expand / collapse</span></summary>',
           '        <div class="solution-content">']
-    for badge, head, blocks in P["phases"]:
+    for pos, (head, blocks) in enumerate(P["sections"], 1):    # the setup figure sits in the 2nd section
         s.append('<div class="phase-block">')
-        if not badge.startswith("Phase"):                      # never "Phase N" on the page
-            s.append(f'<span class="phase-badge">{html.escape(badge)}</span>')
         s.append(f'<h3 class="phase-heading">{inline_html(head)}</h3>')
-        s += with_cv(blocks, fig_name(P, "cv"), block_html) if badge == "Phase 2" else [block_html(b) for b in blocks]
+        s += with_cv(blocks, fig_name(P, "cv"), block_html) if pos == 2 else [block_html(b) for b in blocks]
         s.append('</div>')
     s += ['        </div>', '      </details>', '    </article>', '']
     return "\n".join(s)
@@ -226,9 +224,9 @@ def card_html(P):
 
 def note_md(P):
     num = P["id"].upper()
-    fm = ["---", "materia: Fluid Mechanics", 'tema: "Topic 3: Conservation Laws"', "tags:"]
+    fm = ["---", "type: problem", "subject: Fluid Mechanics", "unit: 3", 'topic: "Topic 3: Conservation Laws"', "tags:"]
     fm += [f"  - {t}" for t in P["tags_md"]]
-    fm += [f"dificultad: {P.get('difficulty', 'media')}", f'fuente: "{BASE}{num}.pdf"',
+    fm += [f"difficulty: {P.get('difficulty', 2)}", f'sources: "{BASE}{num}.pdf"',
            f"id: {json.dumps(P['id'])}", f"pill: {json.dumps(P['pill'])}", "tags_html:"]
     fm += [f"  - {json.dumps(t)}" for t in P["tags_html"]]
     fm += ["---", ""]
@@ -247,10 +245,10 @@ def note_md(P):
         out += [fig_md(fig_name(P, "statement")), ""]
     out.append(P["source_line"])
     out.append("")
-    for badge, head, blocks in P["phases"]:
-        out.append(f"## {badge}: {head}")
+    for pos, (head, blocks) in enumerate(P["sections"], 1):
+        out.append(f"## {head}")
         out.append("")
-        for b in (with_cv(blocks, fig_name(P, "cv"), block_md) if badge == "Phase 2" else map(block_md, blocks)):
+        for b in (with_cv(blocks, fig_name(P, "cv"), block_md) if pos == 2 else map(block_md, blocks)):
             out.append(b)
             out.append("")
     return "\n".join(out).rstrip() + "\n"

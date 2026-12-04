@@ -1,14 +1,16 @@
 ---
-materia: "Advanced Mathematics"
-tema: "Tema 1: Introduction, Modeling and Classification of ODEs"
-origen: "ProblemsCh1.pdf — Exercise 1.1"
-dificultad: media
+type: problem
+subject: Advanced Maths
+unit: 1
+topic: "Tema 1: Introduction, Modeling and Classification of ODEs"
+sources: "ProblemsCh1.pdf — Exercise 1.1"
+difficulty: 2
 tags:
-  - problema-resuelto
-  - clasificacion
+  - solved-problem
+  - classification
   - edo
   - edp
-  - linealidad
+  - linearity
   - orden
 ---
 
@@ -51,7 +53,7 @@ where $\mathbf{x}$ is an $n$-component vector and $A$ is an $n \times n$ matrix.
 
 ---
 
-## 📊 1. Identificación de Datos e Hipótesis (Phase 1)
+## 📊 1. Identificación de Datos e Hipótesis
 
 ### Mathematical Criteria for Classification:
 1. **Type:**
@@ -68,7 +70,7 @@ where $\mathbf{x}$ is an $n$-component vector and $A$ is an $n \times n$ matrix.
 
 ---
 
-## 🧠 2. Estrategia y Planteamiento Físico (Phase 2)
+## 🧠 2. Estrategia y Planteamiento Físico
 
 For each of the 10 equations:
 1. Identify all variables and differentiate parameters (constants) from true variables.
@@ -82,7 +84,7 @@ For each of the 10 equations:
 
 ---
 
-## 🔢 3. Resolución Matemática Paso a Paso (Phase 3)
+## 🔢 3. Resolución Matemática Paso a Paso
 
 ### (i) Bessel's Equation: $x^2 y'' + x y' + (x^2 - \nu^2)y = 0$
 * **Independent variable:** $x$ (single variable $\implies$ **ODE**).
@@ -195,7 +197,7 @@ $$ \dot{x} = x(4 - 2x - y), \quad \dot{y} = y(9 - 3x - 3y) $$
 
 ---
 
-## 🎯 4. Resultado Final y Análisis Físico (Phase 4)
+## 🎯 4. Resultado Final y Análisis Físico
 
 ### Master Classification Summary Table
 

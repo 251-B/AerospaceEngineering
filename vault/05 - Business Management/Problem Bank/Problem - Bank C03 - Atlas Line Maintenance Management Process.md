@@ -1,6 +1,7 @@
 ---
-materia: Business Management
-tema: "Topic 1: The Firm - Types and Objectives"
+type: problem
+subject: Business Management
+topic: "Topic 1: The Firm - Types and Objectives"
 bank_id: C03
 title: "Atlas Line Maintenance: the four stages of the management process in a ramp-up"
 category: short_theory_case
@@ -10,7 +11,7 @@ difficulty: 1
 points: 2.0
 time_minutes: 15
 official: false
-origen: "Practice case written for the problem bank (not an official exercise), based on Topic 1_The Firm_Types  Objectives.pdf, Slide 14"
+sources: "Practice case written for the problem bank (not an official exercise), based on Topic 1_The Firm_Types  Objectives.pdf, Slide 14"
 tags:
   - problem-bank
   - theory-case

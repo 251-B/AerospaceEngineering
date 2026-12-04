@@ -1,14 +1,16 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 4: Systems of First-Order ODEs and the Phase Plane"
-origen: "probls_ch4-ii_2627.pdf - Exercise 8"
-dificultad: media
+type: problem
+subject: Advanced Maths
+unit: 4
+topic: "Tema 4: Systems of First-Order ODEs and the Phase Plane"
+sources: "probls_ch4-ii_2627.pdf - Exercise 8"
+difficulty: 2
 id: "e8"
 pill: "Qualitative Portraits • Classification • Nine Cases"
 tags:
-  - problema-resuelto
-  - retrato-de-fase
-  - clasificacion
+  - solved-problem
+  - phase-portrait
+  - classification
   - analisis-cualitativo
 ---
 
@@ -30,7 +32,7 @@ Draw the phase portrait for the equation $d\mathbf x/dt = A\mathbf x$ when the e
 - (viii) $\lambda_\pm = 5 \pm i$, and $\dot y > 0$ when $y = 0$ and $x > 0$;
 - (ix) a single eigenvalue $\lambda = -7$, with the matrix $A$ being a multiple of the identity.
 
-## Phase 1: Setup: what the data determine
+## Setup: what the data determine
 
 The data fix the **type** of the origin and the position of the eigenlines, which is all that the phase portrait of a linear system needs (Topic 4 Sec. 9, Robinson Ch. 31). A matrix consistent with the data is built in each item, to draw the portrait and to check the sign information numerically; any other matrix with the same data has the same portrait up to a linear distortion of the plane.
 
@@ -43,14 +45,14 @@ The data fix the **type** of the origin and the position of the eigenlines, whic
 | single eigenvalue, one eigenvector | improper node | S-shaped orbits along the eigenline; side/orientation from the sign condition |
 | single eigenvalue, $A = \lambda I$ | star | straight rays |
 
-## Phase 2: Formulation: how the sign conditions are read
+## Formulation: how the sign conditions are read
 
 At the point $(0, 1)$ the vector field is $A(0, 1)^T = (a_{12}, a_{22})^T$, so the sign of $\dot x$ there is the sign of $a_{12}$: positive means motion to the right at the top of the plane, which is clockwise; negative means counter-clockwise. At $(1, 0)$ the field is $(a_{11}, a_{21})^T$, so the sign of $\dot y$ there is the sign of $a_{21}$: negative means downwards on the right-hand side, i.e. clockwise; positive means counter-clockwise (Topic 4 Sec. 7.8).
 
 > [!info] Method of the class notes [Notes, pp. 9–10]
 > The classification of the notes decides each item. Two real eigenvalues (Case 1) give a node or a saddle, read from the sign table of $\lambda_2/\lambda_1$. A complex pair (Case 2) gives a spiral or a centre from the sign of $\rho$, with the sense of rotation read from the sign of $\dot x$ or $\dot y$ on an axis, as in the example of the notes. A repeated eigenvalue (Case 3) gives a star when $A = \lambda I$ and an improper node, with one eigenvector, otherwise.
 
-## Phase 3: Derivation of the nine portraits
+## Derivation of the nine portraits
 
 ### (i) $\lambda_1 = 3$ with $\mathbf v_1 = (1, 1)$ and $\lambda_2 = -2$ with $\mathbf v_2 = (1, -2)$
 
@@ -203,7 +205,7 @@ $A = -7I$: every line through the origin is invariant and every solution moves a
 ![[attachments/AM-PS/ch4b-e8-ix-x.svg]]
 *Stable star: straight rays into the origin.*
 
-## Phase 4: Interpretation and checks
+## Interpretation and checks
 
 | Item | Origin | Stability |
 | :--- | :--- | :--- |

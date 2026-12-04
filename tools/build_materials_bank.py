@@ -5,7 +5,7 @@ The bank lives in vault/02 - Aerospace Materials I/Problem Bank/ and has two kin
 
 * "Quiz - Bank Bnn - <Unit N> <theme>.md": one BLOCK of ten test questions (four options, one right answer) in the style
   of Part I of Assessment Test II. Frontmatter: bank_id, title, category (mt2_test_block), unit, concepts, difficulty,
-  tags, origen. Each question is a "## Qnn.k <short title>" section:
+  tags, sources. Each question is a "## Qnn.k <short title>" section:
 
       ## Q07.3 Lever rule on the eutectic isotherm
 
@@ -155,7 +155,7 @@ ARCH_UNIT = {
 SIM_FAIL, SIM_WARN = 0.80, 0.65
 LETTERS = "abcd"
 ORIGINS = ("practice", "official-exam")
-QUIZ_REQUIRED = ("bank_id", "title", "category", "unit", "concepts", "difficulty", "tags", "origen")
+QUIZ_REQUIRED = ("bank_id", "title", "category", "unit", "concepts", "difficulty", "tags", "sources")
 _QUIZ_NAME = re.compile(r"Quiz - Bank (B\d{2,3}) - .+\.md$")
 _PROB_NAME = re.compile(r"Problem - Bank (P\d{2,3}) - .+\.md$")
 _EMOJI = re.compile("[\U0001F300-\U0001FAFF☀-➿]")
@@ -329,7 +329,7 @@ def parse_quiz_note(path):
                             f"{sorted(listed ^ used)}")
     return {"id": block_id, "unit": unit, "exam": EXAM_FOR_UNIT[unit], "title": meta["title"],
             "difficulty": meta["difficulty"],
-            "tags": [t for t in meta["tags"] if t != "problem-bank"], "source": meta["origen"],
+            "tags": [t for t in meta["tags"] if t != "problem-bank"], "source": meta["sources"],
             "vault_note": path.relative_to(REPO).as_posix() if path.is_relative_to(REPO) else path.name,
             "figures": figs.used, "questions": questions}
 
@@ -488,7 +488,7 @@ def parse_problem_note(path):
         "id": meta["bank_id"], "category": expected_prob_cat, "archetype": meta["archetype"], "theme": meta["archetype"],
         "level": meta["level"], "unit": unit, "title": meta["title"], "difficulty": meta["difficulty"],
         "points": points, "time_minutes": meta["time_minutes"], "tags": [t for t in meta["tags"] if t != "problem-bank"],
-        "official": bool(meta.get("official", False)), "source": meta["origen"],
+        "official": bool(meta.get("official", False)), "source": meta["sources"],
         "vault_note": path.relative_to(REPO).as_posix() if path.is_relative_to(REPO) else path.name,
         "statement_html": None, "setup_html": None, "subquestions": [], "interpretation_html": None,
         "figures": [], "verify": [],

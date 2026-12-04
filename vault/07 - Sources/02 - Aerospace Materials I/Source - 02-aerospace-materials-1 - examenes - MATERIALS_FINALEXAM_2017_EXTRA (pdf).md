@@ -1,4 +1,5 @@
 ---
+type: source
 subject: "Aerospace Materials I"
 tags:
   - source
@@ -36,5 +37,5 @@ bytes: 343857
 - [[02 - Aerospace Materials I/Problem Bank/Quiz - Bank B55 - Unit 6 Extrinsic Semiconductors Dopants and Carrier Data]]
 - [[02 - Aerospace Materials I/Problem Bank/Quiz - Bank B65 - Unit 8 Fluorite Antifluorite Perovskite and Corundum]]
 - [[02 - Aerospace Materials I/Problem Bank/Quiz - Bank B98 - Unit 10 Longitudinal Isostrain Micromechanics]]
-- [[02 - Aerospace Materials I/Problem Bank/Rules - Midterm 2 Exam Style Analysis]]
-- [[02 - Aerospace Materials I/Problem Bank/Rules - Midterm 3 Exam Style Analysis]]
+- [[02 - Aerospace Materials I/Problem Bank/Rules - MAT Midterm 2 Exam Style Analysis]]
+- [[02 - Aerospace Materials I/Problem Bank/Rules - MAT Midterm 3 Exam Style Analysis]]

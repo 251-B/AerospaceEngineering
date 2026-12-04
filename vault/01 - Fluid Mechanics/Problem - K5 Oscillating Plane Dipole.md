@@ -1,15 +1,17 @@
 ---
-materia: Fluid Mechanics
-tema: "Tema 2: Flow Kinematics"
+type: problem
+subject: Fluid Mechanics
+unit: 2
+topic: "Tema 2: Flow Kinematics"
 tags:
-  - problema-examen
-  - cinematica
+  - exam-problem
+  - kinematics
   - dipolo
-  - potencial
+  - potential
   - polares
-  - aceleracion
-dificultad: media
-fuente: "sources/cuatrimestre-1/01-fluid-mechanics/unit-02-flow-kinematics/problemas/K5.pdf"
+  - acceleration
+difficulty: 2
+sources: "sources/cuatrimestre-1/01-fluid-mechanics/unit-02-flow-kinematics/problemas/K5.pdf"
 ---
 
 # Problem K5: Oscillating Planar Dipole
@@ -34,7 +36,7 @@ obtain:
 
 Source: K5.pdf (page 1). Notes.pdf, Chapter 2: gradient, divergence and curl in orthogonal coordinates Eqs. (2.3), (2.5), (2.6); potential Eq. (2.34); material derivative and acceleration Eqs. (2.23)-(2.27); circulation and Stokes theorem Eqs. (2.29)-(2.33); trajectories Eq. (2.12); stream lines Eq. (2.21).
 
-## Phase 1: Hypotheses, Degrees of Freedom and Data
+## Hypotheses, Degrees of Freedom and Data
 
 - Planar, unsteady, potential flow $\mathbf{v} = \nabla\varphi$ in the plane $(r,\theta)$, for $r > 0$. The potential is that of a dipole whose strength $M\cos\Omega t$ oscillates in time.
 - Degrees of freedom: two spatial coordinates $(r,\theta)$ plus time; the only time scale is $\Omega^{-1}$.
@@ -48,14 +50,14 @@ Source: K5.pdf (page 1). Notes.pdf, Chapter 2: gradient, divergence and curl in 
 | $r$, $\theta$ | polar coordinates (the data $r=1$, $R=1/2$ are lengths in m) | m, rad |
 | $\varphi$ | velocity potential | m$^2$/s |
 
-## Phase 2: Coordinates, Frames and Changes of Variable
+## Coordinates, Frames and Changes of Variable
 
 - Inertial frame at rest with the dipole; polar coordinates $(r,\theta)$ with scale factors $(1, r)$, $x = r\cos\theta$, $y = r\sin\theta$, and $\mathbf{e}_z = \mathbf{e}_r\wedge\mathbf{e}_\theta$.
 - Gradient: $\nabla\varphi = \partial_r\varphi\,\mathbf{e}_r + r^{-1}\partial_\theta\varphi\,\mathbf{e}_\theta$; divergence: $\nabla\cdot\mathbf{v} = r^{-1}\left[\partial_r(rv_r) + \partial_\theta v_\theta\right]$; vorticity: $\omega_z = r^{-1}\left[\partial_r(rv_\theta) - \partial_\theta v_r\right]$ (Eqs. 2.3, 2.5, 2.6).
 - Acceleration in curvilinear coordinates: the component form $a_i = Dv_i/Dt$ of Eq. (2.27) holds only in Cartesian coordinates. The coordinate-free form of Eq. (2.26), $\mathbf{a} = \partial_t\mathbf{v} + \nabla\!\left(\lvert\mathbf{v}\rvert^2/2\right) - \mathbf{v}\wedge\left(\nabla\wedge\mathbf{v}\right)$, is used instead.
 - For part 7 the material coordinates are the initial position $(r_0,\theta_0)$ at $t = 0$.
 
-## Phase 3: Step-by-Step Derivation
+## Step-by-Step Derivation
 
 ### 3.1 Velocity components
 
@@ -117,7 +119,7 @@ Integrate with Barrow's rule between $(\theta_0, 0)$ and $(\theta, t)$. For the 
 $$ \boxed{\,\frac{\theta - \theta_0}{2} - \frac{\sin 2\theta - \sin 2\theta_0}{4} = -\frac{M\sin^3\theta_0}{r_0^3\,\Omega}\sin\Omega t.\,} $$
 Together with $r = r_0\sin\theta/\sin\theta_0$ this defines $\mathbf{x}(t)$ implicitly. The right-hand side vanishes whenever $\sin\Omega t = 0$, so the particle returns to its starting point every half period $\pi/\Omega$: it oscillates back and forth along its circular path. (Particles on the axis $\theta_0 = 0$ or $\pi$ stay on it, with $r^3 = r_0^3 \mp 3(M/\Omega)\sin\Omega t$.)
 
-## Phase 4: Interpretation, Limits and Dimensional Check
+## Interpretation, Limits and Dimensional Check
 
 - The flow is the oscillating field of a point dipole: incompressible, irrotational, with streamlines that are circles through the singular point and a velocity that decays as $r^{-2}$.
 - Steady limit $\Omega \to 0$ (with $c \to 1$): the local term vanishes and the acceleration is purely convective, $a_r = -2M^2/r^5$ and $a_\theta = 0$, equal to $\nabla(\lvert\mathbf{v}\rvert^2/2)$; the particle then drifts monotonically along the circle.

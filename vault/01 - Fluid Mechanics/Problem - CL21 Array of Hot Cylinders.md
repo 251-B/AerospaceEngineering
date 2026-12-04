@@ -1,14 +1,16 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 3: Conservation Laws"
+type: problem
+subject: Fluid Mechanics
+unit: 3
+topic: "Topic 3: Conservation Laws"
 tags:
-  - problema-examen
-  - leyes-de-conservacion
-  - momento-lineal
-  - energia
+  - exam-problem
+  - conservation-laws
+  - linear-momentum
+  - energy
   - cilindros
-dificultad: media
-fuente: "sources/cuatrimestre-1/01-fluid-mechanics/unit-03-conservation-laws/problemas/CL21.pdf"
+difficulty: 2
+sources: "sources/cuatrimestre-1/01-fluid-mechanics/unit-03-conservation-laws/problemas/CL21.pdf"
 id: "cl21"
 pill: "CL21: Hot Cylinders"
 tags_html:
@@ -38,7 +40,7 @@ NOTE: Explain clearly the simplifications and assumptions employed in the deriva
 
 Source: CL21.pdf (page 1, retake of Jun 13, 2014). Notes.pdf, Chapter 3: integral mass balance Eq. 3.11, integral momentum balance Eq. 3.36, integral total energy balance Eq. 3.46.
 
-## Phase 1: Hypotheses, Data and Unknowns
+## Hypotheses, Data and Unknowns
 
 - Steady, planar (per unit length of cylinder); neglect $\bar{g}$; perfect gas, $h = \frac{\gamma}{\gamma-1}\frac{p}{\rho}$; uniform states far upstream (1) and far downstream (2), where viscous stresses and conduction vanish.
 - Infinite array: the flow is periodic in $y$ with period $3R$ and symmetric about each cylinder axis, so the downstream velocity stays along $\bar{e}_x$ (no lift).
@@ -52,7 +54,7 @@ Source: CL21.pdf (page 1, retake of Jun 13, 2014). Notes.pdf, Chapter 3: integra
 | $R$ | cylinder radius (spacing $3R$) | m |
 | $\bar{F}$, $\dot{Q}$ | force and heat per unit length | N/m, W/m |
 
-## Phase 2: Frames, Control Volume and Surfaces
+## Frames, Control Volume and Surfaces
 
 - Frame fixed to the array; $\bar{e}_x$ along the stream. Fixed control volume of height $3R$ around one cylinder (as in the official figure).
 - Surfaces: $\Sigma_1$ (far upstream, $\bar{n} = -\bar{e}_x$), $\Sigma_2$ (far downstream, $\bar{n} = +\bar{e}_x$), $\Sigma_{top}$ and $\Sigma_{bot}$ (lines midway between cylinders, $\bar{n} = \pm\bar{e}_y$) and $\Sigma_{cyl}$ (cylinder surface). By periodicity every flux through $\Sigma_{top}$ equals minus the one through $\Sigma_{bot}$: they cancel each other out.
@@ -64,7 +66,7 @@ $$ \boxed{\,\bar{F} = \int_{\Sigma_{cyl}}\left[p\,\bar{n} - \bar{\bar{\tau}}'\cd
 
 $$ \boxed{\,\dot{Q} = -\int_{\Sigma_{cyl}}\bar{q}\cdot\bar{n}\,d\sigma\,} $$
 
-## Phase 3: Balances, Surface by Surface
+## Balances, Surface by Surface
 
 **1. Mass (Notes Eq. 3.11)**
 
@@ -115,7 +117,7 @@ Boxed term: $\dot{Q}$. With $h = \frac{\gamma}{\gamma-1}\frac{p}{\rho}$ and $\fr
 
 $$ \boxed{\,\dot{Q} = \rho_1U_1\,3R\left[\frac{\gamma}{\gamma - 1}\left(\frac{p_2U_2}{\rho_1U_1} - \frac{p_1}{\rho_1}\right) + \frac{1}{2}\left(U_2^2 - U_1^2\right)\right]\,} \tag{3} $$
 
-## Phase 4: Interpretation, Limits and Dimensional Check
+## Interpretation, Limits and Dimensional Check
 
 - Heating expands the gas: $\rho_2 < \rho_1$ requires $U_2 > U_1$ (1). The drag (2) combines the pressure drop across the array with the momentum change.
 - Without heat ($\dot{Q} = 0$) and without drag, (1) to (3) are satisfied by state 2 = state 1.

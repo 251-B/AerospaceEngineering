@@ -1,6 +1,7 @@
 ---
-materia: Advanced Maths
-tema: "Unit 5: Sturm-Liouville eigenvalue problems"
+type: problem
+subject: Advanced Maths
+topic: "Unit 5: Sturm-Liouville eigenvalue problems"
 bank_id: P19
 title: "Sturm-Liouville problem with a Dirichlet end and a Robin end: positivity, the transcendental eigenvalue equation, large eigenvalues, orthogonality and norms"
 category: final_problem
@@ -11,7 +12,7 @@ difficulty: 3
 points: 2.5
 time_minutes: 50
 official: false
-origen: "Problem written for the bank in the style of MATHS_FINALEXAM_2014_EXTRA, MATHS_FINALEXAM_2018_ORD_SOL and MATHS_FINALEXAM_2021_ORD_SOL; not an official exercise. Verified with scripts/am_bank/p19.py"
+sources: "Problem written for the bank in the style of MATHS_FINALEXAM_2014_EXTRA, MATHS_FINALEXAM_2018_ORD_SOL and MATHS_FINALEXAM_2021_ORD_SOL; not an official exercise. Verified with scripts/am_bank/p19.py"
 tags:
   - problem-bank
   - final-exam
@@ -43,13 +44,13 @@ $$
 
 ## Setup
 
-#### Phase 1. Hypotheses and setup
+#### Hypotheses and setup
 
 - Unknowns: the eigenvalue $\lambda\in\mathbb R$ and the eigenfunction $X(x)\not\equiv0$ on $[0,1]$, of class $C^2$.
 - Linear, homogeneous, second-order ODE with constant coefficients; homogeneous boundary conditions: Dirichlet at $x=0$, Robin (third kind) at $x=1$ with $h>0$.
 - Data: $h>0$ (general); $h=1$ in the numerical questions.
 
-#### Phase 2. Canonical formulation
+#### Canonical formulation
 
 Sturm-Liouville form (Haberman Sec. 5.3): $\dfrac{d}{dx}\Big(p\dfrac{dX}{dx}\Big)+qX+\lambda\sigma X=0$ with $p=1$, $q=0$, $\sigma=1$, and boundary conditions $\beta_1X(0)+\beta_2X'(0)=0$ with $(\beta_1,\beta_2)=(1,0)$, $\beta_3X(1)+\beta_4X'(1)=0$ with $(\beta_3,\beta_4)=(h,1)$. It is a regular Sturm-Liouville problem ($p,\sigma>0$ on $[0,1]$), so it has real eigenvalues, one eigenfunction per eigenvalue, and orthogonal eigenfunctions with weight $\sigma=1$.
 
@@ -221,7 +222,7 @@ $$
 
 ## Interpretation
 
-#### Phase 4. Asymptotic and physical checks
+#### Asymptotic and physical checks
 
 - **Limits:** $h\to0^+$ (insulated end): $\tan\mu=0^-$ pushes $\mu_n\to(n-\frac12)\pi$, the eigenvalues of $X(0)=0$, $X'(1)=0$, and the norm $\to\frac12$. $h\to\infty$ (end held at zero): the line becomes horizontal, $\tan\mu\to0^-$ from the left of $n\pi$, so $\mu_n\to n\pi$, the Dirichlet eigenvalues $n^2\pi^2$, and the norm $\to\frac12$. For every $h>0$, $\lambda_n$ lies between these two Dirichlet-Neumann bounds.
 - **Checks:** $\sin(\mu_nx)$ satisfies the ODE and both boundary conditions (script); the numerical roots lie in the predicted intervals; $\int_0^1\sin(\mu_1x)\sin(\mu_2x)dx=0$ numerically to 20 digits; the norm formula agrees with direct quadrature. In the heat problem the mode $n$ decays as $e^{-k\lambda_nt}$, so $\lambda_1=4.116$ (for $h=1$) sets the slowest decay rate.

@@ -1,6 +1,7 @@
 ---
-materia: Business Management
-tema: "Unit 3: investment selection (three-year NPV, two-year IRR, Fisher's rate, WACC, decision intervals)"
+type: quiz
+subject: Business Management
+topic: "Unit 3: investment selection (three-year NPV, two-year IRR, Fisher's rate, WACC, decision intervals)"
 bank_id: B06
 title: "Two-year IRR, Fisher's rate and decision intervals"
 category: mt2_mcq_block
@@ -17,7 +18,7 @@ concepts:
   - u3-no-project-rate
   - u3-conflict-cause
 difficulty: 2
-origen: "Questions written for the bank as a practice format of the portal (the examples PDF has no multiple-choice part); not official exercises. Content from 3_II_NPV IRR.pdf and its solutions (Exercises 2, 3, 5, 7, 8 and 9), Exercises 5 and 6 of BUSINESS_SECONDPARTIAL_2026_EXAMPLES_SOL.pdf and Topic 3, Slide 37."
+sources: "Questions written for the bank as a practice format of the portal (the examples PDF has no multiple-choice part); not official exercises. Content from 3_II_NPV IRR.pdf and its solutions (Exercises 2, 3, 5, 7, 8 and 9), Exercises 5 and 6 of BUSINESS_SECONDPARTIAL_2026_EXAMPLES_SOL.pdf and Topic 3, Slide 37."
 tags:
   - problem-bank
   - midterm-2

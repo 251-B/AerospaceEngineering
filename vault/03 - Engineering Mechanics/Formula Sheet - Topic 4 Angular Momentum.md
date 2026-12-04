@@ -1,8 +1,10 @@
 ---
+type: formula-sheet
+subject: Engineering Mechanics
 title: "Formula Sheet - Topic 4: Angular Momentum and Central Forces"
-subject: "Mechanics Applied to Aerospace Engineering"
+course_title: "Mechanics Applied to Aerospace Engineering"
 course: "251-14165 (UC3M)"
-ground_truth: "slides/04_-_Angular_momentum.pdf & teoria/Notes.pdf (Ch. 4.8 & 8)"
+sources: "slides/04_-_Angular_momentum.pdf & teoria/Notes.pdf (Ch. 4.8 & 8)"
 tier: "Formula Cheat Sheet"
 language: "English"
 tags:

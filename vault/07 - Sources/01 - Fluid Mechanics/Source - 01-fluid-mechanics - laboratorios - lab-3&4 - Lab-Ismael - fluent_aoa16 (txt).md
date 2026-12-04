@@ -1,4 +1,5 @@
 ---
+type: source
 subject: "Fluid Mechanics"
 tags:
   - source
@@ -23,4 +24,4 @@ bytes: 29920
 
 ## Referenced by
 
-- [[01 - Fluid Mechanics/Laboratorio 3-4 - Flow over an Airfoil (ANSYS Fluent)]]
+- [[01 - Fluid Mechanics/Lab 3 and 4 - Flow over an Airfoil (ANSYS Fluent)]]

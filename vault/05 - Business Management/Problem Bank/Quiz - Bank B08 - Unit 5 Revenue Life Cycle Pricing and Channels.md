@@ -1,6 +1,7 @@
 ---
-materia: Business Management
-tema: "Unit 5: price elasticity and revenue, point elasticity, product life cycle, pricing, positioning, intermediaries and channel selection"
+type: quiz
+subject: Business Management
+topic: "Unit 5: price elasticity and revenue, point elasticity, product life cycle, pricing, positioning, intermediaries and channel selection"
 bank_id: B08
 title: "Revenue, life cycle, pricing and channels"
 category: mt2_mcq_block
@@ -17,7 +18,7 @@ concepts:
   - u5-positioning-bases
   - u5-elasticity-other-factor
 difficulty: 2
-origen: "Questions written for the bank (practice format of the portal: the examples PDF has no multiple-choice part); not official exercises. Content from Topic 5, Slides 14, 17, 25-28 and 36-37, topic 5.2.2.pdf, pp. 2-3, and PED Exercises SOL.pdf, Exercises 2-3."
+sources: "Questions written for the bank (practice format of the portal: the examples PDF has no multiple-choice part); not official exercises. Content from Topic 5, Slides 14, 17, 25-28 and 36-37, topic 5.2.2.pdf, pp. 2-3, and PED Exercises SOL.pdf, Exercises 2-3."
 tags:
   - problem-bank
   - midterm-2

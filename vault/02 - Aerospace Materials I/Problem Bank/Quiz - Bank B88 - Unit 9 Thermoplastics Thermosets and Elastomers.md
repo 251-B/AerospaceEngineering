@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 9: thermoplastics, thermosets, elastomers, fibres, bonding, thermal response, recyclability, vulcanization and polymer families"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 9: thermoplastics, thermosets, elastomers, fibres, bonding, thermal response, recyclability, vulcanization and polymer families"
 bank_id: B88
 title: "Thermoplastics, thermosets and elastomers"
 category: mt3_test_block
@@ -17,7 +18,7 @@ concepts:
   - u9-elastomer-cis-trans-types
   - u9-fibres-structure-properties
 difficulty: 2
-origen: "Questions written for the bank in the style of Part I of MATERIALS_THIRDPARTIAL_2020.pdf, including 2020 Paper B Q1 and adaptations of 2015 ORD Q3b. Content from Session 20 Slides 1-16 and 36."
+sources: "Questions written for the bank in the style of Part I of MATERIALS_THIRDPARTIAL_2020.pdf, including 2020 Paper B Q1 and adaptations of 2015 ORD Q3b. Content from Session 20 Slides 1-16 and 36."
 tags:
   - problem-bank
   - midterm-3

@@ -1,8 +1,10 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 2: Structure of Materials and Crystalline Defects"
-origen: "Problems T2 defects.pdf, Problem 12"
-dificultad: medium
+type: problem
+subject: Aerospace Materials I
+unit: 2
+topic: "Topic 2: Structure of Materials and Crystalline Defects"
+sources: "Problems T2 defects.pdf, Problem 12"
+difficulty: 2
 tags:
   - official-problem
   - solved
@@ -22,7 +24,7 @@ tags:
 
 ---
 
-## 📊 1. Phase 1: Hypotheses and Degrees of Freedom
+## 📊 1. Hypotheses and Degrees of Freedom
 
 ### Input Data:
 * Material: Metallic palladium ($\text{Pd}$).
@@ -34,7 +36,7 @@ tags:
 
 ---
 
-## 🧠 2. Phase 2: Frames and Change of Basis
+## 🧠 2. Frames and Change of Basis
 
 1. **Ideal Theoretical Density of the Perfect Crystal ($\rho_{\text{ideal}}$) [Session 4 Slides 7, 16]:**
    If all lattice points were occupied by palladium atoms with no vacancies at all:
@@ -50,7 +52,7 @@ tags:
 
 ---
 
-## 🔢 3. Phase 3: Step-by-Step Derivation
+## 🔢 3. Step-by-Step Derivation
 
 ### 1. Ideal Theoretical Density ($\rho_{\text{ideal}}$):
 * Unit cell volume:
@@ -77,7 +79,7 @@ $$f_v = \mathbf{0.00204} \quad (\approx 0.204\%)$$
 
 ---
 
-## 🎯 4. Phase 4: Units and Limits
+## 🎯 4. Units and Limits
 
 * **Pycnometric and Dilatometric Detection:** This problem reflects the classic Simmons and Balluffi method: by comparing the lattice-parameter variation obtained by X-ray diffraction ($\Delta a / a$) with the macroscopic dimensional variation from dilatometry ($\Delta L / L$), or by contrasting the hydrostatic density with the X-ray theoretical one, the absolute concentration of thermal vacancies in noble metals such as palladium, platinum and gold is measured non-destructively.
 

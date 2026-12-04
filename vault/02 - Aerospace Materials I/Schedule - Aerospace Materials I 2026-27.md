@@ -1,8 +1,8 @@
 ---
-subject: Aerospace Materials I
 type: schedule
+subject: Aerospace Materials I
 calendar: aerospace-materials-1
-source: sources/cuatrimestre-1/02-aerospace-materials-1/schedule/Schedule_MAT AERO I 2026 - 27.pdf
+sources: sources/cuatrimestre-1/02-aerospace-materials-1/schedule/Schedule_MAT AERO I 2026 - 27.pdf
 basis: plan
 term_end: 2026-12-11
 tags:

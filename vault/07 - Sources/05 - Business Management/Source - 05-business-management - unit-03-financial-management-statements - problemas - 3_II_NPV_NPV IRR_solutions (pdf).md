@@ -1,4 +1,5 @@
 ---
+type: source
 subject: "Business Management"
 tags:
   - source
@@ -40,5 +41,5 @@ bytes: 216977
 - [[05 - Business Management/Problem Bank/Quiz - Bank F01 - Unit 3 Investment Selection Criteria]]
 - [[05 - Business Management/Problem Bank/Quiz - Bank F06 - Unit 3 Cash-Flow Profiles Timing and Payback]]
 - [[05 - Business Management/Problem Bank/Quiz - Bank F07 - Unit 3 Ranking Conflicts Fisher Rate and WACC]]
-- [[05 - Business Management/Problem Bank/Rules - Midterm 2 Exam Style Analysis]]
+- [[05 - Business Management/Problem Bank/Rules - BM Midterm 2 Exam Style Analysis]]
 - [[05 - Business Management/Problem Set - T3 Investment Selection NPV and IRR]]

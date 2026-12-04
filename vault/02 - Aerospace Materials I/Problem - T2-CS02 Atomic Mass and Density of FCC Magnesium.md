@@ -1,8 +1,10 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 2: Structure of Materials and Crystalline Defects"
-origen: "Problems T2_CrystStruct.pdf, Problem 2"
-dificultad: low
+type: problem
+subject: Aerospace Materials I
+unit: 2
+topic: "Topic 2: Structure of Materials and Crystalline Defects"
+sources: "Problems T2_CrystStruct.pdf, Problem 2"
+difficulty: 1
 tags:
   - official-problem
   - solved
@@ -20,7 +22,7 @@ tags:
 
 ---
 
-## 📊 1. Phase 1: Hypotheses and Degrees of Freedom
+## 📊 1. Hypotheses and Degrees of Freedom
 
 ### Input Data:
 * Crystal structure: Face-Centred Cubic (FCC) $\implies n = 4\text{ átomos/celda}$.
@@ -34,7 +36,7 @@ tags:
 
 ---
 
-## 🧠 2. Phase 2: Frames and Change of Basis
+## 🧠 2. Frames and Change of Basis
 
 Citing the theoretical foundations of the course [Session 4 Slide 7]:
 * The theoretical volumetric density of a crystalline solid is defined by the ratio of the cell mass to its volume:
@@ -44,7 +46,7 @@ Citing the theoretical foundations of the course [Session 4 Slide 7]:
 
 ---
 
-## 🔢 3. Phase 3: Step-by-Step Derivation
+## 🔢 3. Step-by-Step Derivation
 
 1. **Unit cell volume ($V_C$):**
    $$a = 4.527 \times 10^{-8}\text{ cm}$$
@@ -64,7 +66,7 @@ Citing the theoretical foundations of the course [Session 4 Slide 7]:
 
 ---
 
-## 🎯 4. Phase 4: Units and Limits
+## 🎯 4. Units and Limits
 
 * **Crystallographic Analysis:** At ambient temperature and pressure, pure magnesium usually crystallises in the **HCP** structure ($c/a \approx 1.624$) with density $1.738\text{ g/cm}^3$. However, in thin films, epitaxial metastable states or as a theoretical polymorphic phase, it can adopt the FCC cubic configuration while keeping the same bulk atomic density.
 * **Dimensional Consistency:**

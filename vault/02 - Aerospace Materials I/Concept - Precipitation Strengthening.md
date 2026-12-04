@@ -1,15 +1,18 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 5: Mechanical Properties"
-fuentes: "Session 12 T5 Mechanical properties II.pdf, Slides 9 and 12-13"
+type: concept
+subject: Aerospace Materials I
+unit: 5
+topic: "Topic 5: Mechanical Properties"
+sources: "Session 12 T5 Mechanical properties II.pdf, Slides 9 and 12-13"
 tags:
   - concept
   - precipitation
   - secondary-phase
   - aluminium-alloys
-dificultad: medium
-prerrequisitos:
+difficulty: 2
+prerequisites:
   - "[[Concept - Solid Solution Strengthening]]"
+summary: "Explains how dispersed secondary-phase precipitates impede dislocation motion and strengthen aerospace aluminium alloys."
 ---
 
 # Concept: Precipitation Strengthening
@@ -28,7 +31,7 @@ prerrequisitos:
 - Slides 12-13: the mechanism, the stages and the aluminium application.
 
 ## Related
-- [[Topic 5 - Mechanical Properties]] (Section 14)
+- [[Topic 5 - Mechanical Properties#14. Precipitation strengthening Session 12 Slides 12-13|14. Precipitation strengthening]]
 - [[Concept - Solid Solution Strengthening]]
 - [[Concept - Strain Hardening and Percent Cold Work]]
 

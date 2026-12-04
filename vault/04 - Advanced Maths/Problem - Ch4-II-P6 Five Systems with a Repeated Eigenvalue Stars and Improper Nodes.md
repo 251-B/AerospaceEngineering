@@ -1,15 +1,17 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 4: Systems of First-Order ODEs and the Phase Plane"
-origen: "probls_ch4-ii_2627.pdf - Exercise 6"
-dificultad: media
+type: problem
+subject: Advanced Maths
+unit: 4
+topic: "Tema 4: Systems of First-Order ODEs and the Phase Plane"
+sources: "probls_ch4-ii_2627.pdf - Exercise 6"
+difficulty: 2
 id: "e6"
 pill: "Repeated Eigenvalue • Jordan Chain • Stars and Improper Nodes"
 tags:
-  - problema-resuelto
+  - solved-problem
   - autovalor-repetido
   - nodo-impropio
-  - cadena-de-jordan
+  - jordan-chain
 ---
 
 # Problem 4.II.6: Five Systems with a Repeated Eigenvalue: Stars and Improper Nodes
@@ -26,11 +28,11 @@ Find the eigenvalues and eigenvectors of the matrices occurring in the following
 - (iv) $\dfrac{d\mathbf x}{dt} = \begin{pmatrix} 13 & 0 \\ 0 & 13 \end{pmatrix}\mathbf x$;
 - (v) $\dfrac{d\mathbf x}{dt} = \begin{pmatrix} 7 & -4 \\ 1 & 3 \end{pmatrix}\mathbf x$.
 
-## Phase 1: Setup
+## Setup
 
 For every matrix the discriminant $\Delta = (\operatorname{tr}A)^2 - 4\det A$ is zero (checked in each item), so there is one repeated eigenvalue $\lambda = \tfrac12\operatorname{tr}A$ with algebraic multiplicity $m_a = 2$. The geometric multiplicity $m_g = \dim\ker(A - \lambda I)$ is $2$ iff $A = \lambda I$ (a **star**) and $1$ otherwise (an **improper node** with a Jordan chain), Topic 4 Sec. 8.2 to 8.4. The canonical form is $J = \begin{pmatrix} \lambda & 1 \\ 0 & \lambda \end{pmatrix}$ with $Q = [\mathbf v_1 \mid \mathbf v_2]$, $(A - \lambda I)\mathbf v_2 = \mathbf v_1$; for a star there is nothing to transform.
 
-## Phase 2: Formulation
+## Formulation
 
 Algorithm (Topic 4 Sec. 8.10): $\lambda = \tfrac12\operatorname{tr}A$; $N = A - \lambda I$; if $N = O$ star, $\mathbf x = e^{\lambda t}\mathbf x_0$; otherwise $\mathbf v_1 \in \ker N$, solve $N\mathbf v_2 = \mathbf v_1$, $Q = [\mathbf v_1 \mid \mathbf v_2]$, $\mathbf z = Q^{-1}\mathbf x$, $z_1 = (c_1 + c_2t)e^{\lambda t}$, $z_2 = c_2e^{\lambda t}$, $\mathbf x = Q\mathbf z$.
 
@@ -39,7 +41,7 @@ Algorithm (Topic 4 Sec. 8.10): $\lambda = \tfrac12\operatorname{tr}A$; $N = A - 
 >
 > The algorithm above uses the same relation $N\mathbf v_2 = \mathbf v_1$ the other way round: it fixes the eigenvector $\mathbf v_1$ first and solves for $\mathbf v_2$ ($c_1 = D$, $c_2 = C$).
 
-## Phase 3: Derivation
+## Derivation
 
 ### (i) $A = \begin{pmatrix} 5 & -4 \\ 1 & 1 \end{pmatrix}$
 
@@ -456,7 +458,7 @@ Orientation in the $\mathbf x$-plane, from $N\mathbf x = (A - \lambda I)\mathbf 
 ![[attachments/AM-PS/ch4b-e6-v-x.svg]]
 *Original $(x, y)$-plane (unstable improper node); dashed: the eigenline with $\mathbf v_1 = (2, 1)$.*
 
-## Phase 4: Interpretation and checks
+## Interpretation and checks
 
 | Item | $\lambda$ | Type |
 | :--- | :--- | :--- |

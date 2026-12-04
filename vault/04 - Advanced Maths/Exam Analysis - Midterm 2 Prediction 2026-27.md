@@ -1,7 +1,8 @@
 ---
-materia: "Advanced Maths"
-tema: "Lecturer style of the 2026-27 first midterm and predicted structure of the second midterm"
-origen: "M1_46.pdf (first midterm, 29/10/2026, Group 46); sources/cuatrimestre-1/04-advanced-maths/examenes/; problem sheets probls_ch5, probls_ch6; lecture_schedule_2026-27"
+type: exam-analysis
+subject: Advanced Maths
+topic: "Lecturer style of the 2026-27 first midterm and predicted structure of the second midterm"
+sources: "M1_46.pdf (first midterm, 29/10/2026, Group 46); sources/cuatrimestre-1/04-advanced-maths/examenes/; problem sheets probls_ch5, probls_ch6; lecture_schedule_2026-27"
 tags:
   - exam-analysis
   - midterm-2

@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 6: exhaustion, saturation and intrinsic ranges; p-n junction, LED, photoconductivity and thermistors"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 6: exhaustion, saturation and intrinsic ranges; p-n junction, LED, photoconductivity and thermistors"
 bank_id: B41
 title: "Temperature ranges and semiconductor devices"
 category: mt2_test_block
@@ -12,7 +13,7 @@ concepts:
   - u6-pn-junction-led
   - u6-photoconductivity-thermistor
 difficulty: 2
-origen: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf; not official exercises. Content and data from Session 13 Slides 33 and 43-48; the chart of question 9 is the official figure of Slide 48."
+sources: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf; not official exercises. Content and data from Session 13 Slides 33 and 43-48; the chart of question 9 is the official figure of Slide 48."
 tags:
   - problem-bank
   - midterm-2

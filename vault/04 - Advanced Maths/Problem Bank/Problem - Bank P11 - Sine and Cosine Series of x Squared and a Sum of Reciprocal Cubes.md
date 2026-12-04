@@ -1,6 +1,7 @@
 ---
-materia: Advanced Maths
-tema: "Unit 5: Fourier series and their convergence"
+type: problem
+subject: Advanced Maths
+topic: "Unit 5: Fourier series and their convergence"
 bank_id: P11
 title: "Half-range sine and cosine series of f(x) = x^2 on (0, pi): continuity of the extensions, decay of the coefficients, values of the series and three numerical sums"
 category: midterm_2_problem
@@ -11,7 +12,7 @@ difficulty: 2
 points: 5.0
 time_minutes: 45
 official: false
-origen: "Problem written for the bank in the style of MATHS_SECONDPARTIAL_2020_G45_SOL, MATHS_SECONDPARTIAL_2025_G47_SOL; not an official exercise. Verified with scripts/am_bank/p11.py"
+sources: "Problem written for the bank in the style of MATHS_SECONDPARTIAL_2020_G45_SOL, MATHS_SECONDPARTIAL_2025_G47_SOL; not an official exercise. Verified with scripts/am_bank/p11.py"
 tags:
   - problem-bank
   - midterm-2
@@ -43,13 +44,13 @@ You may use the Leibniz sum $\displaystyle\sum_{k=0}^{\infty}\frac{(-1)^k}{2k+1}
 
 ## Setup
 
-#### Phase 1. Hypotheses and setup
+#### Hypotheses and setup
 
 - Data: $f(x)=x^2$ on the half-period $(0,L)$ with $L=\pi$. $f$ is smooth on $[0,\pi]$ with $f(0)=0$, $f(\pi)=\pi^2$, $f'(x)=2x$, so $f'(0)=0$, $f'(\pi)=2\pi$.
 - Unknowns: the coefficients $b_n$ (sine series) and $a_0,a_n$ (cosine series), and the pointwise sums of both series on all of $\mathbb R$.
 - Regularity: $f$ and $f'$ are continuous on $[0,\pi]$, so both extensions are piecewise smooth and the convergence theorem (Haberman Sec. 3.2) applies: each series converges to the extension where it is continuous and to the average of the side limits at a jump.
 
-#### Phase 2. Canonical formulation
+#### Canonical formulation
 
 With $L=\pi$ (Haberman Sec. 3.3):
 $$f(x)\sim\sum_{n=1}^{\infty}b_n\sin nx,\qquad b_n=\frac{2}{\pi}\int_0^{\pi}x^2\sin nx\,dx$$
@@ -197,7 +198,7 @@ $$\frac8\pi S_3=\frac{\pi^2}{2}-\frac{\pi^2}{4}=\frac{\pi^2}{4}\ \Rightarrow\ S_
 
 ## Interpretation
 
-#### Phase 4. Asymptotic and physical checks
+#### Asymptotic and physical checks
 
 - **Limits:** the sine series converges to $0$ at $x=\pi$ although $f(\pi)=\pi^2$; near $x=\pi$ the partial sums overshoot (Gibbs phenomenon, extension: the overshoot of the partial sums near a jump does not vanish as more terms are added, it only moves closer to the jump). The cosine series converges uniformly, since $\sum 4/n^2<\infty$.
 - **Checks:** $S_3=1-0.037037+0.008+\dots$: the first three terms give $0.970963$, already within $0.0021$ of $\pi^3/32$. Differentiating the cosine series term by term gives $2x=\sum\frac{4(-1)^{n+1}}{n}\sin nx$, the sine series of $2x$ (as Haberman Sec. 3.4 allows for a continuous even extension).

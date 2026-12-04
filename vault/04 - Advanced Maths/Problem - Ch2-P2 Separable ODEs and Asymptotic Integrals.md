@@ -1,10 +1,12 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 2: First-Order ODEs and Qualitative Dynamics"
-origen: "ProblemsCh2.pdf — Exercise 2.2"
-dificultad: media
+type: problem
+subject: Advanced Maths
+unit: 2
+topic: "Tema 2: First-Order ODEs and Qualitative Dynamics"
+sources: "ProblemsCh2.pdf — Exercise 2.2"
+difficulty: 2
 tags:
-  - problema-resuelto
+  - solved-problem
   - separable-equations
   - initial-value-problem
   - finite-time-blow-up
@@ -29,7 +31,7 @@ Solve the following equations:
 
 ---
 
-## Phase 1: Classification, Hypotheses and Domain
+## Classification, Hypotheses and Domain
 
 All five equations have the separable form $\dot{x} = g(t)\,h(x)$ (the letters $x(t)$, $y(x)$ or $y(t)$ are used as in the statement).
 
@@ -41,7 +43,7 @@ All five equations have the separable form $\dot{x} = g(t)\,h(x)$ (the letters $
 
 ---
 
-## Phase 2: Choice of Method and Change of Variables
+## Choice of Method and Change of Variables
 
 Why this method: if $\dot{x} = g(t)h(x)$ and $h(x_0) \neq 0$, then near the initial point $\frac{1}{h(x)}\dot{x} = g(t)$, and integrating both sides in $t$ (the left side by the substitution $x = x(t)$, $dx = \dot{x}\,dt$) gives $H(x(t)) - H(x_0) = G(t) - G(t_0)$, with $H' = 1/h$ and $G' = g$. This requires $h \neq 0$ along the solution (equilibria $h(x^*) = 0$ are treated separately and are excluded from the division) and $g$, $1/h$ continuous (Robinson, Section 8.4).
 
@@ -60,7 +62,7 @@ $$ \int_{t_0}^{t}\frac{x'(\tau)}{f(x(\tau))}\,d\tau = \int_{x_0}^{x(t)}\frac{du}
 
 ---
 
-## Phase 3: Step-by-Step Derivation
+## Step-by-Step Derivation
 
 ### Part (i): $\dot{x} = t^3(1-x)$, $x(0)=3$
 
@@ -170,7 +172,7 @@ Case $y_0 > 2/\sqrt{\pi}$: $D(0) = 1$ and $D$ decreases continuously to $1 - y_0
 
 ---
 
-## Phase 4: Verification, Limits and Interpretation
+## Verification, Limits and Interpretation
 
 Substitution checks:
 

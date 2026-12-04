@@ -1,4 +1,5 @@
 ---
+type: source
 subject: "Business Management"
 tags:
   - source
@@ -19,10 +20,11 @@ bytes: 137376
 - **Path:** `sources/cuatrimestre-1/05-business-management/unit-03-financial-management-statements/problemas/3_II_NPV IRR.pdf`
 - **Kind:** problemas
 - **Size:** 137.4 kB
-- **Status:** referenced by 19 note(s) below
+- **Status:** referenced by 20 note(s) below
 
 ## Referenced by
 
+- [[00 - Map/Map - Business Management]]
 - [[05 - Business Management/Problem - T3 NPV 1 - Capitalization of a Deferred Debt]]
 - [[05 - Business Management/Problem - T3 NPV 2 - Alfa New Debt with a Constant Financial Structure]]
 - [[05 - Business Management/Problem - T3 NPV 3 - Limite Payback of Three Projects]]
@@ -40,5 +42,5 @@ bytes: 137376
 - [[05 - Business Management/Problem Bank/Quiz - Bank F01 - Unit 3 Investment Selection Criteria]]
 - [[05 - Business Management/Problem Bank/Quiz - Bank F06 - Unit 3 Cash-Flow Profiles Timing and Payback]]
 - [[05 - Business Management/Problem Bank/Quiz - Bank F07 - Unit 3 Ranking Conflicts Fisher Rate and WACC]]
-- [[05 - Business Management/Problem Bank/Rules - Midterm 2 Exam Style Analysis]]
+- [[05 - Business Management/Problem Bank/Rules - BM Midterm 2 Exam Style Analysis]]
 - [[05 - Business Management/Problem Set - T3 Investment Selection NPV and IRR]]

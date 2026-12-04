@@ -1,15 +1,17 @@
 ---
-materia: "Advanced Mathematics"
-tema: "Tema 1: Introduction, Modeling and Classification of ODEs"
-origen: "ProblemsCh1.pdf — Exercise 1.10"
-dificultad: alta
+type: problem
+subject: Advanced Maths
+unit: 1
+topic: "Tema 1: Introduction, Modeling and Classification of ODEs"
+sources: "ProblemsCh1.pdf — Exercise 1.10"
+difficulty: 3
 tags:
-  - problema-resuelto
+  - solved-problem
   - poiseuille
   - navier-stokes
-  - mecanica-fluidos
-  - condiciones-frontera
-  - perfil-parabolico
+  - fluid-mechanics
+  - boundary-conditions
+  - parabolic-profile
 ---
 
 # ✏️ Problem 1.10: Laminar Viscous Poiseuille Flow
@@ -33,7 +35,7 @@ $$ V(r) = \frac{P}{4}\left( a^2 - r^2 \right) $$
 
 ---
 
-## 📊 1. Identificación de Datos e Hipótesis (Phase 1)
+## 📊 1. Identificación de Datos e Hipótesis
 
 ### Geometric & Physical Data:
 * **Geometry:** Circular cross-section pipe of radius $a$ $[m]$, with radial coordinate $r \in [0, a]$.
@@ -56,7 +58,7 @@ $$ V(r) = \frac{P}{4}\left( a^2 - r^2 \right) $$
 
 ---
 
-## 🧠 2. Estrategia y Planteamiento Físico (Phase 2)
+## 🧠 2. Estrategia y Planteamiento Físico
 
 ```mermaid
 flowchart TD
@@ -80,7 +82,7 @@ flowchart TD
 
 ---
 
-## 🔢 3. Resolución Matemática Paso a Paso (Phase 3)
+## 🔢 3. Resolución Matemática Paso a Paso
 
 ### Step 1: First Integration (Velocity Gradient)
 The governing differential equation is:
@@ -147,7 +149,7 @@ This completes the rigorous mathematical proof.
 
 ---
 
-## 🎯 4. Resultado Final y Análisis Físico (Phase 4)
+## 🎯 4. Resultado Final y Análisis Físico
 
 ### Final Analytical Velocity Profile:
 $$ \mathbf{V(r) = \frac{P}{4}\left( a^2 - r^2 \right)} $$

@@ -1,6 +1,7 @@
 ---
-materia: Business Management
-tema: "Unit 4: cost classification, break-even point, operating leverage, production systems and productivity"
+type: quiz
+subject: Business Management
+topic: "Unit 4: cost classification, break-even point, operating leverage, production systems and productivity"
 bank_id: B02
 title: "Break-even point, operating leverage and production"
 category: mt2_mcq_block
@@ -17,7 +18,7 @@ concepts:
   - u4-total-productivity
   - u4-fixed-costs-economic-risk
 difficulty: 2
-origen: "Questions written for the bank for the multiple-choice part of the simulated Midterm 2 (a practice format of the portal; the examples PDF has no multiple-choice part); not official exercises. Content from Topic 4, Slides 7-9, 21-23, 34, 37, 40-42, and Exercise 1 of BUSINESS_SECONDPARTIAL_2026_EXAMPLES_SOL.pdf."
+sources: "Questions written for the bank for the multiple-choice part of the simulated Midterm 2 (a practice format of the portal; the examples PDF has no multiple-choice part); not official exercises. Content from Topic 4, Slides 7-9, 21-23, 34, 37, 40-42, and Exercise 1 of BUSINESS_SECONDPARTIAL_2026_EXAMPLES_SOL.pdf."
 tags:
   - problem-bank
   - midterm-2

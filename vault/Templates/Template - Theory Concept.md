@@ -1,11 +1,15 @@
 ---
-materia: ""
-tema: ""
+type: concept
+subject: ""        # Fluid Mechanics | Aerospace Materials I | Engineering Mechanics | Advanced Maths | Business Management
+unit:              # unit number
+topic: ""
+sources: ""        # official files (document and page or slide)
+difficulty: 2      # 1, 2 or 3
+prerequisites: []
+summary: ""        # one line, shown in the vault map
 tags:
   - theory
   - key-concept
-dificultad: medium # low | medium | high | critical
-prerrequisitos: []
 ---
 
 # 📖 {{title}}

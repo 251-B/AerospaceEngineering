@@ -1,13 +1,15 @@
 ---
-materia: "Advanced Mathematics"
-tema: "Tema 1: Introduction, Modeling and Classification of ODEs"
-origen: "ProblemsCh1.pdf — Exercise 1.4"
-dificultad: baja
+type: problem
+subject: Advanced Maths
+unit: 1
+topic: "Tema 1: Introduction, Modeling and Classification of ODEs"
+sources: "ProblemsCh1.pdf — Exercise 1.4"
+difficulty: 1
 tags:
-  - problema-resuelto
-  - ley-enfriamiento-newton
-  - modelado-termico
-  - clasificacion-variables
+  - solved-problem
+  - newton-cooling-law
+  - thermal-modelling
+  - variable-classification
 ---
 
 # ✏️ Problem 1.4: Newton's Law of Cooling Modeling
@@ -21,7 +23,7 @@ A cup of hot chocolate is initially at temperature $T(0)$ and is left in the roo
 
 ---
 
-## 📊 1. Identificación de Datos e Hipótesis (Phase 1)
+## 📊 1. Identificación de Datos e Hipótesis
 
 ### Physical Setup:
 * System: Liquid hot chocolate contained in a mug placed within a room.
@@ -35,7 +37,7 @@ A cup of hot chocolate is initially at temperature $T(0)$ and is left in the roo
 
 ---
 
-## 🧠 2. Estrategia y Planteamiento Físico (Phase 2)
+## 🧠 2. Estrategia y Planteamiento Físico
 
 1. **Variables and Parameters Classification:**
    * Distinguish between the dynamical state that changes over time (dependent variable), the axis of evolution (independent variable), and the geometric/physical constants (parameters).
@@ -53,7 +55,7 @@ Problem 1.5 applies it with constant $T_A$.
 
 ---
 
-## 🔢 3. Resolución Matemática Paso a Paso (Phase 3)
+## 🔢 3. Resolución Matemática Paso a Paso
 
 ### Part (i): Identification of Variables and Parameters
 
@@ -101,7 +103,7 @@ Since $a_1(t), a_0(t), b(t)$ do not depend on the dependent variable $T$, and $T
 
 ---
 
-## 🎯 4. Resultado Final y Análisis Físico (Phase 4)
+## 🎯 4. Resultado Final y Análisis Físico
 
 ### Final Answers:
 * **(i) Variables & Parameters:**

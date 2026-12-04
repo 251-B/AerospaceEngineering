@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 5: solid solution and grain boundaries, precipitation strengthening, aircraft aluminium alloys and the definition of hardness"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 5: solid solution and grain boundaries, precipitation strengthening, aircraft aluminium alloys and the definition of hardness"
 bank_id: B31
 title: "Solid solution, grain boundaries, precipitation and aircraft aluminium alloys"
 category: mt2_test_block
@@ -12,7 +13,7 @@ concepts:
   - u5-strengthening-aircraft-alloys
   - u5-hardness-definition-methods
 difficulty: 2
-origen: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf; not official exercises. Data from Session 12, Slides 9-16."
+sources: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf; not official exercises. Data from Session 12, Slides 9-16."
 tags:
   - problem-bank
   - midterm-2

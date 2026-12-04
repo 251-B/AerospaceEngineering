@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 7: thermal conductivity, Wiedemann-Franz law, thermocouples, thermal stresses and thermal shock resistance"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 7: thermal conductivity, Wiedemann-Franz law, thermocouples, thermal stresses and thermal shock resistance"
 bank_id: B62
 title: "Thermal conduction, thermocouples, thermal stresses and thermal shock"
 category: mt2_test_block
@@ -17,7 +18,7 @@ concepts:
   - u7-thermal-shock-heating-surface
   - u7-tsr-ceramic-ordering
 difficulty: 2
-origen: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf; not official exercises. Content from Session 15 Slides 38 and 40-48."
+sources: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf; not official exercises. Content from Session 15 Slides 38 and 40-48."
 tags:
   - problem-bank
   - midterm-2

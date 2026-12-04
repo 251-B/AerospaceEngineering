@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 8: AX2, ABO3 and A2O3 crystal structures (fluorite CaF2/UO2/CeO2, anti-fluorite Li2O, perovskite CaTiO3/BaTiO3, corundum Al2O3)"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 8: AX2, ABO3 and A2O3 crystal structures (fluorite CaF2/UO2/CeO2, anti-fluorite Li2O, perovskite CaTiO3/BaTiO3, corundum Al2O3)"
 bank_id: B65
 title: "Fluorite antifluorite perovskite and corundum"
 category: mt3_test_block
@@ -15,7 +16,7 @@ concepts:
   - u8-corundum-structure
   - u8-ceramic-structures-ci-ordering
 difficulty: 2
-origen: "Includes Question 7.1 of MATERIALS_FINALEXAM_2017_ORD.pdf (p. 4) and Question 7a of MATERIALS_FINALEXAM_2017_EXTRA.pdf (pp. 4-5) alongside practice items. Content from Session 16 Slides 10-14 and 22, and Problems T8_CeramicMaterials.pdf Problem 2."
+sources: "Includes Question 7.1 of MATERIALS_FINALEXAM_2017_ORD.pdf (p. 4) and Question 7a of MATERIALS_FINALEXAM_2017_EXTRA.pdf (pp. 4-5) alongside practice items. Content from Session 16 Slides 10-14 and 22, and Problems T8_CeramicMaterials.pdf Problem 2."
 tags:
   - problem-bank
   - midterm-3

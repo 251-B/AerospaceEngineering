@@ -1,5 +1,10 @@
 {
   "attachmentFolderPath": "attachments",
   "newFileLocation": "current",
-  "alwaysUpdateLinks": true
+  "alwaysUpdateLinks": true,
+  "userIgnoreFilters": [
+    "07 - Sources/",
+    "06 - Repository/",
+    "Templates/"
+  ]
 }

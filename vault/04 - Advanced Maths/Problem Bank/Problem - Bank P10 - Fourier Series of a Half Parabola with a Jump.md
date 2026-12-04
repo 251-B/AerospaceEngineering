@@ -1,6 +1,7 @@
 ---
-materia: Advanced Maths
-tema: "Unit 5: Fourier series and pointwise convergence"
+type: problem
+subject: Advanced Maths
+topic: "Unit 5: Fourier series and pointwise convergence"
 bank_id: P10
 title: "Full Fourier series on (-pi, pi) of the function equal to 0 on the left half and x^2 on the right half: coefficients, Dirichlet values and two numerical series"
 category: midterm_2_problem
@@ -11,7 +12,7 @@ difficulty: 2
 points: 5.0
 time_minutes: 45
 official: false
-origen: "Problem written for the bank in the style of MATHS_SECONDPARTIAL_2019_MT3_SOL and MATHS_SECONDPARTIAL_2021_G45_SOL; not an official exercise. Verified with scripts/am_bank/p10.py"
+sources: "Problem written for the bank in the style of MATHS_SECONDPARTIAL_2019_MT3_SOL and MATHS_SECONDPARTIAL_2021_G45_SOL; not an official exercise. Verified with scripts/am_bank/p10.py"
 tags:
   - problem-bank
   - midterm-2
@@ -44,13 +45,13 @@ and extended to $\mathbb R$ as a $2\pi$-periodic function.
 
 ## Setup
 
-#### Phase 1. Hypotheses and setup
+#### Hypotheses and setup
 
 - Unknowns: the coefficients $a_0$, $a_n$, $b_n$ ($n\ge1$). Independent variable $x\in\mathbb R$, period $2\pi$ ($L=\pi$).
 - $f$ is bounded, and on each of $(-\pi,0)$ and $(0,\pi)$ it is a polynomial: $f$ and $f'$ are piecewise continuous, so $f$ is piecewise smooth and the Dirichlet theorem applies.
 - No symmetry: $f$ is neither even nor odd, so both $a_n$ and $b_n$ are needed. Since $f=0$ on $(-\pi,0)$, every integral reduces to $(0,\pi)$.
 
-#### Phase 2. Canonical formulation
+#### Canonical formulation
 
 Euler formulas on $(-\pi,\pi)$:
 
@@ -199,7 +200,7 @@ Subtracting the two series, the odd terms cancel and the even ones double: $\sum
 
 ## Interpretation
 
-#### Phase 4. Asymptotic and physical checks
+#### Asymptotic and physical checks
 
 - **Limits:** $a_n=O(1/n^2)$ because $f$ is continuous at $0$, while $b_n\sim(-1)^{n+1}\pi/n$ decays only like $1/n$: that slow part is produced by the jump of size $\pi^2$ at $x=\pm\pi$ (a jump of size $J$ at $x=\pi$ always gives a contribution $\frac{J}{\pi}\frac{(-1)^{n}}{n}$ with $J=-\pi^2$ here). Near the jump the partial sums overshoot by about 9% of the jump (Gibbs phenomenon, **extension**: the overshoot of partial sums near a jump, which does not vanish as $N\to\infty$).
 - **Checks:** the antiderivatives of Steps 3 and 4 give back $x^2\cos nx$ and $x^2\sin nx$ when differentiated; partial sums with 4000 terms reproduce $0$ at $x=0$, $\pi^2/2$ at $x=\pi$ and $\pi^2/4$ at $x=\pi/2$ to $10^{-3}$; the mean value $a_0/2=\pi^2/6$ equals $\frac{1}{2\pi}\int_{-\pi}^{\pi}f\,dx$.

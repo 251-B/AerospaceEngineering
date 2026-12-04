@@ -1,14 +1,16 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 4: The Navier-Stokes Equations"
+type: problem
+subject: Fluid Mechanics
+unit: 4
+topic: "Topic 4: The Navier-Stokes Equations"
 tags:
-  - problema-examen
+  - exam-problem
   - navier-stokes
-  - esferas-concentricas
-  - analisis-dimensional
-  - flujo-viscoso
-dificultad: alta
-fuente: "sources/cuatrimestre-1/01-fluid-mechanics/unit-04-navier-stokes/problemas/NS12.pdf"
+  - concentric-spheres
+  - dimensional-analysis
+  - viscous-flow
+difficulty: 3
+sources: "sources/cuatrimestre-1/01-fluid-mechanics/unit-04-navier-stokes/problemas/NS12.pdf"
 id: "ns12"
 pill: "NS12: Spheres"
 tags_html:
@@ -21,7 +23,7 @@ tags_html:
 # Problem NS12: Flow between Concentric Spheres
 
 > Official UC3M Navier-Stokes problem collection (Introduction to Fluid Mechanics). Part of [[Topic 4 - The Navier-Stokes Equations]]. Related: [[Concept - Navier-Poisson Constitutive Equation|Navier-Poisson law]], [[Concept - Fourier's Law and Heat Conduction|Fourier's law]], [[Formula Sheet - Topic 3 Conservation Laws|Topic 3 formula sheet]].
-> Method: the statement is transcribed word for word; the solution follows the four phases (setup, frames and field form, step-by-step derivation, interpretation), with continuity and each component of the Navier-Stokes equations simplified term by term and every integration constant fixed with its boundary condition.
+> Method: the statement is transcribed word for word; the solution follows the four steps (setup, frames and field form, step-by-step derivation, interpretation), with continuity and each component of the Navier-Stokes equations simplified term by term and every integration constant fixed with its boundary condition.
 
 ## Statement
 
@@ -57,7 +59,7 @@ Transcribed as printed (exam of June 27, 2013, "PROBLEM 1 (90 minutes)"), includ
 
 Source: NS12.pdf (page 1 of 4: statement; pages 2 to 4: handwritten solution). Notes.pdf, Chapter 4: continuity Eq. 4.40 and momentum Eq. 4.41 in spherical coordinates; dimensional analysis of Unit 6 is used for item 1.
 
-## Phase 1: Hypotheses, Data and Unknowns
+## Hypotheses, Data and Unknowns
 
 - Steady flow of a very viscous incompressible liquid (constant $\rho$, $\mu$), gravity neglected. The liquid flows through the gap $\kappa R \leq r \leq R$ between two concentric spheres, from an entrance section (polar angle $0 \leq \theta \leq \epsilon$ of the outer sphere, pressure $p_i$) to an exit section ($\pi - \epsilon \leq \theta \leq \pi$, pressure $p_o$).
 - Away from the end regions the flow is unidirectional and symmetric: $\bar{v} = v_\theta(r,\theta)\,\bar{e}_\theta$, $v_r = v_\phi = 0$, $\partial/\partial\phi = 0$; the model domain is $\kappa R \leq r \leq R$, $\epsilon \leq \theta \leq \pi - \epsilon$.
@@ -73,7 +75,7 @@ Source: NS12.pdf (page 1 of 4: statement; pages 2 to 4: handwritten solution). N
 | $V_\theta$ | velocity scale, defined in item 5 | m/s |
 | $\rho$, $\mu$ | density and viscosity | kg/m$^3$, Pa s |
 
-## Phase 2: Frames, Field Form and Boundary Conditions
+## Frames, Field Form and Boundary Conditions
 
 - Spherical frame $(r,\theta,\phi)$ centred on the common centre of the spheres, with the axis through the entrance and exit; the basis $\{\bar{e}_r,\bar{e}_\theta,\bar{e}_\phi\}$ is orthonormal and right-handed.
 - Field form: $\bar{v} = v_\theta(r,\theta)\,\bar{e}_\theta$, $p = p(r,\theta)$ (reduced to $p(\theta)$ in item 4).
@@ -85,7 +87,7 @@ Source: NS12.pdf (page 1 of 4: statement; pages 2 to 4: handwritten solution). N
 | $\theta = \epsilon$ | $p = p_i$ | entrance section |
 | $\theta = \pi - \epsilon$ | $p = p_o$ | exit section |
 
-## Phase 3: Step-by-Step Derivation
+## Step-by-Step Derivation
 
 ### 3.1 Dimensional analysis (items 1 and 2)
 
@@ -197,7 +199,7 @@ The integrand is $-\tilde{r}^2 + (1 + \kappa)\tilde{r} - \kappa$, with antideriv
 
 $$ \boxed{\,\tilde{Q} = \frac{\pi\,(1 - \kappa)^3}{6\,E(\epsilon)}, \qquad Q = \frac{\pi\,\Delta p\,R^3\,(1 - \kappa)^3}{6\,\mu\,E(\epsilon)}\,}, \qquad E(\epsilon) = \ln\frac{1 + \cos\epsilon}{1 - \cos\epsilon} \tag{20} $$
 
-## Phase 4: Interpretation, Limits and Dimensional Check
+## Interpretation, Limits and Dimensional Check
 
 - **Physical meaning.** The flow in the gap is a Poiseuille-like flow along the meridians: the pressure drop $\Delta p$ is distributed as $\ln\tan(\theta/2)$ along $\theta$, and across the gap the velocity has the parabola-like shape (17) that vanishes at both spheres. The flux is proportional to $\Delta p/\mu$, as every Stokes flow, and to the cube of the gap, $(1 - \kappa)^3R^3$.
 - **Limits.** For $\kappa \to 1$ the gap closes and $Q \to 0$ as $(1 - \kappa)^3$. For $\epsilon \to 0$ the end sections shrink and $E(\epsilon) \simeq 2\ln(2/\epsilon) \to \infty$, so $Q$ vanishes only logarithmically. For $\epsilon \to \pi/2$ the sections cover the whole hemispheres and $E \to 0$ makes $Q \to \infty$, which is the breakdown of the unidirectional model (the end effects it neglects then control the flow).

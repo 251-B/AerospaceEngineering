@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 10: longitudinal isostrain micromechanics, load sharing, critical fibre volume fraction, fibre stress-strain curves and specific properties"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 10: longitudinal isostrain micromechanics, load sharing, critical fibre volume fraction, fibre stress-strain curves and specific properties"
 bank_id: B98
 title: "Longitudinal isostrain micromechanics"
 category: mt3_test_block
@@ -17,7 +18,7 @@ concepts:
   - u10-isostrain-ud-vs-woven
   - u10-isostrain-specific-ordering
 difficulty: 2
-origen: "Questions written for the bank in the style of Part I of MATERIALS_THIRDPARTIAL_2020.pdf, including Q9b of MATERIALS_FINALEXAM_2017_EXTRA.pdf. Content from Session 21 Slides 37, 40-43, Session 22 Slides 19-22, 26, and Problems T10."
+sources: "Questions written for the bank in the style of Part I of MATERIALS_THIRDPARTIAL_2020.pdf, including Q9b of MATERIALS_FINALEXAM_2017_EXTRA.pdf. Content from Session 21 Slides 37, 40-43, Session 22 Slides 19-22, 26, and Problems T10."
 tags:
   - problem-bank
   - midterm-3

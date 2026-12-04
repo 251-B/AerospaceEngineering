@@ -1,6 +1,7 @@
 ---
-materia: Business Management
-tema: "Unit 6: organizing, structures and configurations, human resources and controlling"
+type: quiz
+subject: Business Management
+topic: "Unit 6: organizing, structures and configurations, human resources and controlling"
 bank_id: F13
 title: "Organizing, people and control"
 category: mt2_tf_block
@@ -17,7 +18,7 @@ concepts:
   - u6-hr-staffing
   - u6-control-types
 difficulty: 2
-origen: "Statements written for the bank in the style of Exercise 4 of BUSINESS_SECONDPARTIAL_2026_EXAMPLES_SOL.pdf; not official exercises. Content from Topic 6, Slides 11-14, 16, 18, 22-23 and 25."
+sources: "Statements written for the bank in the style of Exercise 4 of BUSINESS_SECONDPARTIAL_2026_EXAMPLES_SOL.pdf; not official exercises. Content from Topic 6, Slides 11-14, 16, 18, 22-23 and 25."
 tags:
   - problem-bank
   - midterm-2

@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 7: linear coefficient of thermal expansion, bonding, melting temperature, allotropy and bimetals"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 7: linear coefficient of thermal expansion, bonding, melting temperature, allotropy and bimetals"
 bank_id: B50
 title: "Thermal expansion"
 category: mt2_test_block
@@ -12,7 +13,7 @@ concepts:
   - u7-expansion-melting-allotropy
   - u7-bimetal-strip
 difficulty: 2
-origen: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf, including Q10 of that paper (linear coefficient of thermal expansion). Content and data from Session 15, Slides 36-39."
+sources: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf, including Q10 of that paper (linear coefficient of thermal expansion). Content and data from Session 15, Slides 36-39."
 tags:
   - problem-bank
   - midterm-2

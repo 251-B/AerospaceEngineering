@@ -1,13 +1,16 @@
 ---
-materia: Business Management
-tema: "Topic 2: Value Creation - Environment and Competitive Advantage"
+type: concept
+subject: Business Management
+unit: 2
+topic: "Topic 2: Value Creation - Environment and Competitive Advantage"
 tags:
-  - teoria
-  - concepto-clave
+  - theory
+  - key-concept
   - business-management
-  - cadena-de-valor
-dificultad: media
-prerrequisitos: []
+  - value-chain
+difficulty: 2
+prerequisites: []
+summary: "Decomposes the firm into primary and support activities using Porter's Value Chain and highlights strategic linkages."
 ---
 
 # 📖 Concept: Porter's Value Chain Analysis
@@ -23,15 +26,14 @@ In classical accounting, costs are aggregated by departmental expense categories
 > *"Organizations are more than the random compilation of resources; they are an organized arrangement of activities and systems that produce goods and services for which customers are willing to pay. The strategic management of these discrete activities and their internal linkages is what produces a sustainable competitive advantage."*
 
 ### The Value Equation:
-$$\text{Margin} = \text{Total Value (Willingness to Pay)} - \sum \text{Cost of All Value Activities}$$
+$$\boxed{\text{Margin} = \text{Total Value (Willingness to Pay)} - \sum \text{Cost of All Value Activities}}$$
 * **Value:** The total monetary amount buyers are willing to pay for what a firm provides them.
 * **Margin:** The economic surplus remaining after covering the collective expenses incurred across all underlying value activities.
 
 ---
 
 ## 🏗️ 2. Structural Decomposition of the Value Chain
-
-Porter categorizes organizational activities into two foundational classes: **Primary Activities** (direct physical creation, sale, transfer, and maintenance of the product) and **Support Activities** (underpinning the primary activities across the enterprise).
+Porter separates a firm's activities into five **primary activities** (creation, delivery, sale, and post-sale service) and four cross-cutting **support activities** to pinpoint cost drivers and differentiation sources. See [[Topic 2 - Value Creation - Environment and Competitive Advantage#20. Porter's value chain Slides 28-31|20. Porter's value chain]].
 
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┬────────┐
@@ -53,37 +55,14 @@ Porter categorizes organizational activities into two foundational classes: **Pr
 
 ---
 
-## ⚙️ 3. Primary Activities Explained
-
-1. **Inbound Logistics:**
-   * All activities required to receive, warehouse, control inventory, and disseminate raw material inputs internally.
-   * *Aerospace Context:* Receiving advanced titanium ingots, inspecting carbon fiber prepreg rolls, automated warehousing of certified avionics fasteners.
-2. **Operations:**
-   * Direct transformation of physical inputs into the final engineered product.
-   * *Aerospace Context:* Precision 5-axis CNC machining, composite layup, autoclave curing, wing assembly, fuselage joining, system integration testing.
-3. **Outbound Logistics:**
-   * Collecting, storing, scheduling, and physically transferring finished products to the customer.
-   * *Aerospace Context:* Acceptance flight testing, ferrying newly assembled airliners to customer airline hubs, global dispatch of spare flight parts.
-4. **Marketing & Sales:**
-   * Informing prospective buyers about product performance, inducing purchase decisions, and structuring sales contracts.
-   * *Aerospace Context:* Airshow demonstration flights (Paris/Farnborough), airline route profitability modeling, fleet financing structuring.
-5. **Service:**
-   * Activities dedicated to preserving or enhancing product reliability and performance post-delivery.
-   * *Aerospace Context:* Maintenance, Repair, and Overhaul (MRO), technical field engineering support, airworthiness directive bulletins, pilot flight simulator training.
-
----
-
-## 🛠️ 4. Support Activities Explained
-
-Support activities reinforce primary activities across four cross-cutting functional planes:
-1. **Procurement:**
-   * The function of purchasing inputs utilized in the firm's value chain, including raw materials, consumables, lab instruments, and heavy factory equipment.
-2. **Human Resource Management:**
-   * Recruiting specialized aerospace stress engineers, certifying composite technicians, managing flight test pilot rosters, designing retention packages.
-3. **Technological Development:**
-   * Engineering R&D, computational fluid dynamics (CFD) codes, patent portfolios, process automation software, materials science testing.
-4. **Firm Infrastructure:**
-   * General corporate executive management, corporate legal counsel, financial planning, government regulatory relations, and Quality Assurance (QA).
+## ⚙️ 3. Primary & Support Activities — Aerospace Context
+Full definitions of the five primary activities and four support activities are in [[Topic 2 - Value Creation - Environment and Competitive Advantage#20. Porter's value chain Slides 28-31|20. Porter's value chain]]. In aerospace manufacturing they map to:
+* **Inbound Logistics:** Receiving advanced titanium ingots, inspecting carbon fiber prepreg rolls, automated warehousing of certified avionics fasteners.
+* **Operations:** Precision 5-axis CNC machining, composite layup, autoclave curing, wing assembly, fuselage joining, system integration testing.
+* **Outbound Logistics:** Acceptance flight testing, ferrying newly assembled airliners to customer airline hubs, global dispatch of spare flight parts.
+* **Marketing & Sales:** Airshow demonstration flights (Paris/Farnborough), airline route profitability modeling, fleet financing structuring.
+* **Service:** Maintenance, Repair, and Overhaul (MRO), technical field engineering support, airworthiness directive bulletins, pilot flight simulator training.
+* **Support Activities:** *Procurement* of raw materials, consumables, lab instruments, and heavy factory equipment; *HRM* recruiting aerospace stress engineers, certifying composite technicians, and managing flight test pilot rosters; *Technological Development* (engineering R&D, CFD codes, patent portfolios, process automation, materials testing); and *Firm Infrastructure* (executive management, legal counsel, financial planning, regulatory relations, and Quality Assurance).
 
 ---
 

@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 4: the Fe-Fe3C diagram and steels"
+type: problem
+subject: Aerospace Materials I
+topic: "Unit 4: the Fe-Fe3C diagram and steels"
 bank_id: P12
 title: "Three steels compared: microconstituents, hardness and alloying elements"
 category: mt2_problem
@@ -11,7 +12,7 @@ difficulty: 2
 points: 3.0
 time_minutes: 30
 official: false
-origen: "Problem written for the bank in the style of the finals of June 2015 (question 2 d, effect of 8 % Mn) in MATERIALS_FINALEXAM_COMPILATION_2013-2017.pdf and 2017 (extraordinary, question 4, effect of alloying on the eutectoid point) in MATERIALS_FINALEXAM_2017_EXTRA.pdf; not an official exercise. Verified with tools/materials_bank/verify_mt2.py"
+sources: "Problem written for the bank in the style of the finals of June 2015 (question 2 d, effect of 8 % Mn) in MATERIALS_FINALEXAM_COMPILATION_2013-2017.pdf and 2017 (extraordinary, question 4, effect of alloying on the eutectoid point) in MATERIALS_FINALEXAM_2017_EXTRA.pdf; not an official exercise. Verified with tools/materials_bank/verify_mt2.py"
 tags:
   - problem-bank
   - midterm-2

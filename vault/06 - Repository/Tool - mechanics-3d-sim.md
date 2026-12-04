@@ -1,18 +1,19 @@
 ---
-subject: "Repository"
+type: tool
+subject: Repository
 tags:
   - repository
   - tool
   - web
   - engineering-mechanics
-source: "assets/js/mechanics-3d-sim.js"
+sources: "assets/js/mechanics-3d-sim.js"
 ---
 
 # Tool - mechanics-3d-sim
 
 ## Purpose
 
-Geometry simulator of the Engineering Mechanics problem cards: `assets/js/mechanics-3d-sim.js` and `assets/css/mechanics-3d-sim.css`. It follows the rule "Exercise simulators (SVG only)" of [[Rules - AGENTS.md]]: inline SVG inside the problem card, no canvas, no WebGL, no storage, controls hidden in print (the PDF shows the default view), every text in the page's own text colour. Related: [[Tool - build_mech_problems]], [[Rules - EM Mission Progress]].
+Geometry simulator of the Engineering Mechanics problem cards: `assets/js/mechanics-3d-sim.js` and `assets/css/mechanics-3d-sim.css`. It follows the rule "Exercise simulators (SVG only)" of [[Rules - AGENTS]]: inline SVG inside the problem card, no canvas, no WebGL, no storage, controls hidden in print (the PDF shows the default view), every text in the page's own text colour. Related: [[Tool - build_mech_problems]], [[Log - EM Mission Progress]].
 
 One figure with the view box 760 by 360:
 

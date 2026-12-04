@@ -1,8 +1,10 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 2: Structure of Materials and Crystalline Defects"
-origen: "Problems T2_CrystStruct.pdf, Problem 5"
-dificultad: medium
+type: problem
+subject: Aerospace Materials I
+unit: 2
+topic: "Topic 2: Structure of Materials and Crystalline Defects"
+sources: "Problems T2_CrystStruct.pdf, Problem 5"
+difficulty: 2
 tags:
   - official-problem
   - solved
@@ -24,7 +26,7 @@ tags:
 
 ---
 
-## 📊 1. Phase 1: Hypotheses and Degrees of Freedom
+## 📊 1. Hypotheses and Degrees of Freedom
 
 ### Input Data:
 * Structure: Face-Centred Cubic (FCC) $\implies n = 4\text{ átomos/celda}$.
@@ -37,7 +39,7 @@ tags:
 
 ---
 
-## 🧠 2. Phase 2: Frames and Change of Basis
+## 🧠 2. Frames and Change of Basis
 
 1. **Lattice Parameter in FCC [Session 3 Slide 27]:**
    The atoms touch along the face diagonal:
@@ -57,7 +59,7 @@ tags:
 
 ---
 
-## 🔢 3. Phase 3: Step-by-Step Derivation
+## 🔢 3. Step-by-Step Derivation
 
 ### 1. Lattice Parameter ($a$):
 $$a = 2\sqrt{2} R = 2 \times \sqrt{2} \times (1.43 \times 10^{-8}\text{ cm}) = 4.04465 \times 10^{-8}\text{ cm} = 4.045\text{ \AA}$$
@@ -89,7 +91,7 @@ $$\rho_{[110]} = \frac{1}{2R} = \frac{1}{2 \times (1.43 \times 10^{-8}\text{ cm}
 
 ---
 
-## 🎯 4. Phase 4: Units and Limits
+## 🎯 4. Units and Limits
 
 * **Consistency with Aeronautical Aluminium:** The calculated theoretical density of $2.708\text{ g/cm}^3$ reproduces the reference value for light aerospace aluminium alloys (such as the 2024-T3 and 7075-T6 series, with $\rho \approx 2.7\text{--}2.8\text{ g/cm}^3$), whose low specific weight is the backbone of pressurised fuselage and wing-skin airframe structures.
 

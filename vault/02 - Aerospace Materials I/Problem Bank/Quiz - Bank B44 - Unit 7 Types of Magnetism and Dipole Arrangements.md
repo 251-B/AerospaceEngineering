@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 7: types of magnetism and the arrangement of the magnetic dipoles"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 7: types of magnetism and the arrangement of the magnetic dipoles"
 bank_id: B44
 title: "Types of magnetism and dipole arrangements"
 category: mt2_test_block
@@ -13,7 +14,7 @@ concepts:
   - u7-ferrimagnetism
   - u7-magnetism-classification
 difficulty: 1
-origen: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf, including Q9 of that paper (paramagnetic dipoles before an external field). Content from Session 15, Slides 5-13."
+sources: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf, including Q9 of that paper (paramagnetic dipoles before an external field). Content from Session 15, Slides 5-13."
 tags:
   - problem-bank
   - midterm-2

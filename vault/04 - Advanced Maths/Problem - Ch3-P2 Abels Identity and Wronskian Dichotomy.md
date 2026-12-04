@@ -1,14 +1,16 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 3: Second-Order Linear ODEs General Theory and Constant Coefficients"
-origen: "ProblemsCh3.pdf — Exercise 2"
-dificultad: media
+type: problem
+subject: Advanced Maths
+unit: 3
+topic: "Tema 3: Second-Order Linear ODEs General Theory and Constant Coefficients"
+sources: "ProblemsCh3.pdf — Exercise 2"
+difficulty: 2
 tags:
-  - problema-resuelto
-  - identidad-de-abel
-  - dicotomia-wronskiano
-  - edos-segundo-orden
-  - teoria-fundamental
+  - solved-problem
+  - abel-identity
+  - wronskian-dichotomy
+  - second-order-odes
+  - fundamental-theory
 ---
 
 # ✏️ Problem 3.2: Abel's Identity and Wronskian Dichotomy
@@ -23,7 +25,7 @@ Deduce either that $W(t) = 0$ for all $t$, or that $W(t) \neq 0$ for all $t$.
 
 ---
 
-## 📊 1. Identificación de Datos e Hipótesis (Phase 1)
+## 📊 1. Identificación de Datos e Hipótesis
 
 ### Mathematical Hypotheses:
 1. Let $I \subseteq \mathbb{R}$ be an open interval.
@@ -35,7 +37,7 @@ Deduce either that $W(t) = 0$ for all $t$, or that $W(t) \neq 0$ for all $t$.
 
 ---
 
-## 🧠 2. Estrategia y Planteamiento Físico-Matemático (Phase 2)
+## 🧠 2. Estrategia y Planteamiento Físico-Matemático
 
 ### Plan:
 1. **Differentiate the Wronskian:** Apply the Leibniz product rule to compute $\frac{dW}{dt}$. Notice the natural cancellation of symmetric terms $\dot{x}_1 \dot{x}_2$.
@@ -50,7 +52,7 @@ Discrepancy with the notes: their boxed result reads $W' = p\,W$, but their own 
 
 ---
 
-## 🔢 3. Resolución Matemática Paso a Paso (Phase 3)
+## 🔢 3. Resolución Matemática Paso a Paso
 
 ### Step 1: Derivative of the Wronskian Determinant
 Starting from the definition:
@@ -124,7 +126,7 @@ Now, examine the factor $W(t_0)$ in equation (4):
 
 ---
 
-## 🎯 4. Resultado Final y Análisis Físico (Phase 4)
+## 🎯 4. Resultado Final y Análisis Físico
 
 ### Master Formulas:
 $$ \boxed{\frac{dW(t)}{dt} = -p_1(t)W(t)} $$

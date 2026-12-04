@@ -1,6 +1,7 @@
 ---
-materia: Engineering Mechanics
-tema: "Unit 4: Kepler's problem, vis-viva equation and impulsive manoeuvres"
+type: problem
+subject: Engineering Mechanics
+topic: "Unit 4: Kepler's problem, vis-viva equation and impulsive manoeuvres"
 bank_id: P07
 title: "Insertion orbit and circularisation impulse: conic from the energy, apsides, apogee burn and time of flight"
 category: midterm_problem
@@ -11,7 +12,7 @@ difficulty: 2
 points: 10.0
 time_minutes: 60
 official: false
-origen: "Problem written for the bank in the style of the Midterm 1 papers; not an official exercise. Verified with scripts/mechanics/p07.py"
+sources: "Problem written for the bank in the style of the Midterm 1 papers; not an official exercise. Verified with scripts/mechanics/p07.py"
 tags:
   - problem-bank
   - midterm-1

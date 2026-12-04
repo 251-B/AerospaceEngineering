@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 4: steels, pearlite and cooling rate, alloying elements, ceramic and ternary diagrams"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 4: steels, pearlite and cooling rate, alloying elements, ceramic and ternary diagrams"
 bank_id: B15
 title: "Steels, cooling rate, alloying elements and ceramic diagrams"
 category: mt2_test_block
@@ -13,7 +14,7 @@ concepts:
   - u4-ceramic-diagrams
   - u4-ternary-reading
 difficulty: 2
-origen: "Includes official exam adaptations of Q4(d) from MATERIALS_FINALEXAM_2017_EXTRA.pdf (pp. 2-3), Q2(d) from MATERIALS_FINALEXAM_2015_EXTRA.pdf (p. 3), and Q5(e) from MATERIALS_FINALEXAM_2013_EXTRA.pdf (p. 2); other questions written for the bank in the style of Part I of Assessment Test II. Data from Session 9 Slides 4-23 and Session 10 Slides 3 and 5."
+sources: "Includes official exam adaptations of Q4(d) from MATERIALS_FINALEXAM_2017_EXTRA.pdf (pp. 2-3), Q2(d) from MATERIALS_FINALEXAM_2015_EXTRA.pdf (p. 3), and Q5(e) from MATERIALS_FINALEXAM_2013_EXTRA.pdf (p. 2); other questions written for the bank in the style of Part I of Assessment Test II. Data from Session 9 Slides 4-23 and Session 10 Slides 3 and 5."
 tags:
   - problem-bank
   - midterm-2

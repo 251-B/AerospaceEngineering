@@ -1,14 +1,16 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 4: The Navier-Stokes Equations"
+type: problem
+subject: Fluid Mechanics
+unit: 4
+topic: "Topic 4: The Navier-Stokes Equations"
 tags:
-  - problema-examen
+  - exam-problem
   - navier-stokes
-  - flujo-anular
-  - movimiento-helicoidal
-  - disipacion-viscosa
-dificultad: alta
-fuente: "sources/cuatrimestre-1/01-fluid-mechanics/unit-04-navier-stokes/problemas/NS14.pdf"
+  - annular-flow
+  - helical-motion
+  - viscous-dissipation
+difficulty: 3
+sources: "sources/cuatrimestre-1/01-fluid-mechanics/unit-04-navier-stokes/problemas/NS14.pdf"
 id: "ns14"
 pill: "NS14: Annulus"
 tags_html:
@@ -21,7 +23,7 @@ tags_html:
 # Problem NS14: Annular Flow with Axial and Rotational Motion
 
 > Official UC3M Navier-Stokes problem collection (Introduction to Fluid Mechanics). Part of [[Topic 4 - The Navier-Stokes Equations]]. Related: [[Concept - Navier-Poisson Constitutive Equation|Navier-Poisson law]], [[Concept - Fourier's Law and Heat Conduction|Fourier's law]], [[Formula Sheet - Topic 3 Conservation Laws|Topic 3 formula sheet]].
-> Method: the statement is transcribed word for word; the solution follows the four phases (setup, frames and field form, step-by-step derivation, interpretation), with continuity and each component of the Navier-Stokes equations simplified term by term and every integration constant fixed with its boundary condition.
+> Method: the statement is transcribed word for word; the solution follows the four steps (setup, frames and field form, step-by-step derivation, interpretation), with continuity and each component of the Navier-Stokes equations simplified term by term and every integration constant fixed with its boundary condition.
 
 ## Statement
 
@@ -46,7 +48,7 @@ The sheet is headed "INTRODUCTION TO FLUID MECHANICS, PREFINAL (Dic 16, 2013)".
 
 Source: NS14.pdf (page 1). Notes.pdf, Chapter 4: continuity Eq. 4.40, momentum Eq. 4.41 and energy Eq. 4.42 in cylindrical coordinates, viscous dissipation $\phi_v$ in cylindrical coordinates.
 
-## Phase 1: Hypotheses, Data and Unknowns
+## Hypotheses, Data and Unknowns
 
 - Steady, axisymmetric flow of a perfect liquid (constant $\rho$, $\mu$, $k$, $c$) in the annulus, with the fields depending only on $r$: $\partial/\partial t = \partial/\partial\theta = \partial/\partial z = 0$.
 - The walls are impermeable. The inner cylinder ($r = R_i$) moves axially with $U$ and does not rotate; the outer cylinder ($r = R_o$) is at rest axially and rotates with $\Omega$. Mass forces are neglected (gravity would shift the pressure by a hydrostatic term); no chemical reaction and no radiation.
@@ -62,7 +64,7 @@ Source: NS14.pdf (page 1). Notes.pdf, Chapter 4: continuity Eq. 4.40, momentum E
 | $T_i$, $T_o$ | temperatures of the inner and outer cylinders | K |
 | $r_o$, $\theta_o$, $z_o$ | initial position of the fluid particle | m, rad, m |
 
-## Phase 2: Frames, Field Form and Boundary Conditions
+## Frames, Field Form and Boundary Conditions
 
 - Cylindrical frame $(r,\theta,z)$ with $z$ along the axis in the direction of $U$; the basis $\{\bar{e}_r,\bar{e}_\theta,\bar{e}_z\}$ is orthonormal and right-handed.
 - Field form: $\bar{v} = v_r(r)\,\bar{e}_r + v_\theta(r)\,\bar{e}_\theta + v_z(r)\,\bar{e}_z$, $p = p(r)$, $T = T(r)$.
@@ -74,7 +76,7 @@ Source: NS14.pdf (page 1). Notes.pdf, Chapter 4: continuity Eq. 4.40, momentum E
 | $r = R_i$ | $p = p_i$, $T = T_i$ | known pressure, inner temperature |
 | $r = R_o$ | $T = T_o$ | outer temperature |
 
-## Phase 3: Step-by-Step Derivation
+## Step-by-Step Derivation
 
 ### 3.1 Radial velocity (item 1)
 
@@ -150,7 +152,7 @@ $$ \boxed{\,T(r) = T_i + (T_o - T_i)\frac{x}{L} + \frac{\mu}{k}\left\{\frac{U^2}
 
 Each viscous-heating term vanishes at both walls ($x = 0$ and $x = L$), so the boundary temperatures are $T_i$ and $T_o$; for $r = R_o$, $1 - R_i^2/R_o^2 - (1 - R_i^2/R_o^2) = 0$.
 
-## Phase 4: Interpretation, Limits and Dimensional Check
+## Interpretation, Limits and Dimensional Check
 
 - **Physical meaning.** Two independent shear flows are superposed: an axial one (logarithmic, from the inner cylinder's motion) and an azimuthal one (rigid rotation plus an irrotational vortex, from the outer cylinder's rotation). They do not interact in the velocity field because there is no radial velocity; they interact only through the pressure (centrifugal force of the azimuthal flow, (8)) and through the heating (sum of two dissipations in (11)).
 - **Limits.** For $\Omega = 0$ ($a = 0$): axial flow only, pressure uniform, helix reduced to a straight line. For $U = 0$: pure rotation, and the pathlines are circles. For $R_i \to 0$ the azimuthal flow becomes rigid rotation, $v_\theta = \Omega r$. With the viscous heating neglected, (14) reduces to the logarithmic conduction profile $T_i + (T_o - T_i)\,x/L$.

@@ -1,8 +1,10 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 10: Composite Materials"
-origen: "Problems T10_CompositeMaterials.pdf, Problem 9"
-dificultad: medium
+type: problem
+subject: Aerospace Materials I
+unit: 10
+topic: "Topic 10: Composite Materials"
+sources: "Problems T10_CompositeMaterials.pdf, Problem 9"
+difficulty: 2
 badge: "Design for a modulus · volume to mass"
 tags:
   - official-problem

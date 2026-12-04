@@ -1,12 +1,13 @@
 ---
+type: source
 subject: "Advanced Maths"
 tags:
   - source
   - examenes
-  - not-referenced
+  - published
 path: "sources/cuatrimestre-1/04-advanced-maths/examenes/MATHS_FINALEXAM_2024_ORD.pdf"
 kind: examenes
-status: not-referenced
+status: published
 bytes: 99075
 ---
 
@@ -19,7 +20,7 @@ bytes: 99075
 - **Path:** `sources/cuatrimestre-1/04-advanced-maths/examenes/MATHS_FINALEXAM_2024_ORD.pdf`
 - **Kind:** examenes
 - **Size:** 99.1 kB
-- **Status:** not referenced yet: no vault note mentions this file, so its content still has to be extracted
+- **Status:** published in the portal's PDF library (assets/data/sources.js); no vault note cites it yet
 
 ## Referenced by
 

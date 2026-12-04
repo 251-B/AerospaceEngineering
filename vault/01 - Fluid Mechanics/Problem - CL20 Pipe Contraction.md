@@ -1,14 +1,16 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 3: Conservation Laws"
+type: problem
+subject: Fluid Mechanics
+unit: 3
+topic: "Topic 3: Conservation Laws"
 tags:
-  - problema-examen
-  - leyes-de-conservacion
-  - momento-lineal
-  - energia
-  - contraccion
-dificultad: media
-fuente: "sources/cuatrimestre-1/01-fluid-mechanics/unit-03-conservation-laws/problemas/CL20.pdf"
+  - exam-problem
+  - conservation-laws
+  - linear-momentum
+  - energy
+  - contraction
+difficulty: 2
+sources: "sources/cuatrimestre-1/01-fluid-mechanics/unit-03-conservation-laws/problemas/CL20.pdf"
 id: "cl20"
 pill: "CL20: Contraction"
 tags_html:
@@ -38,7 +40,7 @@ Simplify these last two results by further assuming that the effect of viscosity
 
 Source: CL20.pdf (page 1, final of Jan 21, 2014). Notes.pdf: integral mass balance Eq. 3.11, integral momentum balance Eq. 3.36, integral total energy balance Eq. 3.46, Bernoulli's equation Eq. 4.17.
 
-## Phase 1: Hypotheses, Data and Unknowns
+## Hypotheses, Data and Unknowns
 
 - Steady, incompressible liquid, $e = cT$; neglect $\bar{g}$; uniform properties at the upstream section $u$ and at the orifice $d$; adiabatic contraction; free jet at $p_a$.
 - Data: $[\rho,\ c,\ D,\ d,\ p_a,\ v_u,\ p_u,\ T_u]$. Unknowns: $[v_d,\ \bar{F},\ T_d - T_u]$, first in general and then in the inviscid (Bernoulli) limit.
@@ -50,7 +52,7 @@ Source: CL20.pdf (page 1, final of Jan 21, 2014). Notes.pdf: integral mass balan
 | $v_d$, $T_d$ | discharge velocity and temperature | m/s, K |
 | $\bar{F}$ | force on the contraction | N |
 
-## Phase 2: Frames, Control Volume and Surfaces
+## Frames, Control Volume and Surfaces
 
 - Frame fixed to the contraction, $\bar{e}_x$ along the axis. Fixed control volume: the liquid inside the contraction.
 - Surfaces: $\Sigma_u$ (upstream section, $\bar{n} = -\bar{e}_x$, area $\pi D^2/4$), $\Sigma_d$ (orifice, $\bar{n} = +\bar{e}_x$, area $\pi d^2/4$), $\Sigma_w$ (contraction wall, outer face at $p_a$).
@@ -60,7 +62,7 @@ Source: CL20.pdf (page 1, final of Jan 21, 2014). Notes.pdf: integral mass balan
 
 $$ \boxed{\,\bar{F} = \int_{\Sigma_w}\left[(p - p_a)\,\bar{n} - \bar{\bar{\tau}}'\cdot\bar{n}\right]d\sigma\,} $$
 
-## Phase 3: Balances, Surface by Surface
+## Balances, Surface by Surface
 
 **1. Mass (Notes Eq. 3.11)**
 
@@ -114,7 +116,7 @@ Without viscosity, Bernoulli (Notes Eq. 4.17) along a streamline from $u$ to $d$
 
 $$ \boxed{\,\bar{F} = \frac{\pi D^2}{8}\,\rho v_u^2\left[\left(\frac{D}{d}\right)^2 - 1\right]^2\bar{e}_x,\qquad T_d - T_u = 0\,} \tag{4} $$
 
-## Phase 4: Interpretation, Limits and Dimensional Check
+## Interpretation, Limits and Dimensional Check
 
 - (3): the temperature rise measures the loss of mechanical energy (total pressure) by viscous dissipation; without viscosity it is zero, (4).
 - In the inviscid limit $\bar{F}$ points downstream and is always positive: the contraction is pulled along the flow. For $d \to D$, $\bar{F} \to 0$.

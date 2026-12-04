@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 5: tensile test"
+type: problem
+subject: Aerospace Materials I
+topic: "Unit 5: tensile test"
 bank_id: P16
 title: "Rebuilding the raw measurements of a magnesium alloy tensile test from its report"
 category: mt2_problem
@@ -11,7 +12,7 @@ difficulty: 3
 points: 2.0
 time_minutes: 15
 official: false
-origen: "Problem written for the bank in the style of the finals of January 2013 (question 7) and January 2014 (question 2) in MATERIALS_FINALEXAM_COMPILATION_2013-2017.pdf, worked backwards from the results to the measurements; not an official exercise. Verified with tools/materials_bank/verify_mt2.py"
+sources: "Problem written for the bank in the style of the finals of January 2013 (question 7) and January 2014 (question 2) in MATERIALS_FINALEXAM_COMPILATION_2013-2017.pdf, worked backwards from the results to the measurements; not an official exercise. Verified with tools/materials_bank/verify_mt2.py"
 tags:
   - problem-bank
   - midterm-2

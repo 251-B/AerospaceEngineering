@@ -1,13 +1,15 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 5: Hydrostatics"
+type: problem
+subject: Fluid Mechanics
+unit: 5
+topic: "Topic 5: Hydrostatics"
 tags:
-  - problema-examen
-  - hidrostatica
+  - exam-problem
+  - hydrostatics
   - superficie-plana
-  - centro-de-presiones
-dificultad: media
-fuente: "sources/cuatrimestre-1/01-fluid-mechanics/unit-05-hydrostatics/problemas/fluid_statics_4.pdf"
+  - centre-of-pressure
+difficulty: 2
+sources: "sources/cuatrimestre-1/01-fluid-mechanics/unit-05-hydrostatics/problemas/fluid_statics_4.pdf"
 id: "fs4"
 pill: "FS4: Square valve"
 sheets:

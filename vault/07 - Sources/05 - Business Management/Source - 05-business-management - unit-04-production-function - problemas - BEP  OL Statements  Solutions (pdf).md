@@ -1,4 +1,5 @@
 ---
+type: source
 subject: "Business Management"
 tags:
   - source
@@ -33,5 +34,5 @@ bytes: 332605
 - [[05 - Business Management/Problem - T4 Exercise 8 - ENIR Break-Even Point Beyond Capacity]]
 - [[05 - Business Management/Problem Bank/Problem - Bank M08 - Orbis Sensors Cost Structure from Two Months]]
 - [[05 - Business Management/Problem Bank/Problem - Bank M09 - Tessera Brackets Robotic or Manual Cell]]
-- [[05 - Business Management/Problem Bank/Rules - Midterm 2 Exam Style Analysis]]
+- [[05 - Business Management/Problem Bank/Rules - BM Midterm 2 Exam Style Analysis]]
 - [[05 - Business Management/Problem Set - T4 Break-Even Point and Operating Leverage]]

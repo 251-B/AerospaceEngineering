@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 10: transverse isostress loading, transverse modulus E2C, particle modulus bounds and longitudinal fracture stress-strain curves"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 10: transverse isostress loading, transverse modulus E2C, particle modulus bounds and longitudinal fracture stress-strain curves"
 bank_id: B99
 title: "Transverse isostress and fracture curves"
 category: mt3_test_block
@@ -17,7 +18,7 @@ concepts:
   - u10-curves-residual-fracture
   - u10-isostress-direction-anisotropy
 difficulty: 2
-origen: "Questions written for the bank in the style of Part I of MATERIALS_THIRDPARTIAL_2020_V2.pdf, including Q9 of Paper B (2020) and Q9 of MATERIALS_FINALEXAM_2016_EXTRA_SOL.pdf. Content from Session 22 Slides 22-28 and Final Exam 2013 ORD Q3b."
+sources: "Questions written for the bank in the style of Part I of MATERIALS_THIRDPARTIAL_2020_V2.pdf, including Q9 of Paper B (2020) and Q9 of MATERIALS_FINALEXAM_2016_EXTRA_SOL.pdf. Content from Session 22 Slides 22-28 and Final Exam 2013 ORD Q3b."
 tags:
   - problem-bank
   - midterm-3

@@ -1,16 +1,18 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 4: Systems of First-Order ODEs and the Phase Plane"
-origen: "probls_ch4-ii_2627.pdf - Exercise 1"
-dificultad: media
+type: problem
+subject: Advanced Maths
+unit: 4
+topic: "Tema 4: Systems of First-Order ODEs and the Phase Plane"
+sources: "probls_ch4-ii_2627.pdf - Exercise 1"
+difficulty: 2
 id: "e1"
 pill: "Complex Eigenvalues • Spirals and Centres • Eight Portraits"
 tags:
-  - problema-resuelto
-  - autovalores-complejos
-  - espirales
+  - solved-problem
+  - complex-eigenvalues
+  - spirals
   - centros
-  - retrato-de-fase
+  - phase-portrait
 ---
 
 # Problem 4.II.1: Eight Spiral and Centre Portraits from Complex Eigen-data
@@ -30,7 +32,7 @@ Draw the phase portrait for the equation $d\mathbf x/dt = A\mathbf x$, when the 
 - (vii) $\lambda_\pm = \pm 7i \text{ with } \boldsymbol\eta_\pm = (1 \pm i,\ -1 \pm 2i),\ \dot x > 0$;
 - (viii) $\lambda_\pm = -13 \pm 17i \text{ with } \boldsymbol\eta_\pm = (\pm 6i - 8,\ 4 \mp 5i),\ \dot x > 0$.
 
-## Phase 1: Setup and classification
+## Setup and classification
 
 In each item $\lambda_\pm = \rho \pm i\omega$ with $\omega > 0$ and $\boldsymbol\eta_+ = \mathbf u + i\mathbf w$ is the eigenvector of $\lambda_+ = \rho + i\omega$ (the second eigenvector $\boldsymbol\eta_- = \bar{\boldsymbol\eta}_+$ carries no new information). The type is fixed by $\rho$: $\rho < 0$ stable spiral, $\rho > 0$ unstable spiral, $\rho = 0$ centre (Topic 4 Sec. 7.6). The sense of rotation follows from the vector field at $(0, 1)^T$: $\dot{\mathbf x} = A(0, 1)^T = (a_{12}, a_{22})^T$, and $\dot x = a_{12} > 0$ means clockwise, $\dot x < 0$ counter-clockwise (Topic 4 Sec. 7.8). The sign of $\dot x$ given in the statement is therefore the sense of rotation:
 
@@ -45,14 +47,14 @@ In each item $\lambda_\pm = \rho \pm i\omega$ with $\omega > 0$ and $\boldsymbol
 | (vii) | $0$ | $7$ | centre | $>\ 0$ | clockwise |
 | (viii) | $-13$ | $17$ | stable spiral | $>\ 0$ | clockwise |
 
-## Phase 2: Formulation
+## Formulation
 
 For each item the eigenvector gives $\mathbf u = \operatorname{Re}\boldsymbol\eta_+$ and $\mathbf w = \operatorname{Im}\boldsymbol\eta_+$, hence $Q = [\mathbf u \mid \mathbf w]$ and the canonical form $J = \begin{pmatrix} \rho & \omega \\ -\omega & \rho \end{pmatrix}$ (rotation clockwise in the $\mathbf z$-plane). The matrix $A = QJQ^{-1}$ is rebuilt, the given sign of $\dot x$ is checked against $a_{12}$, and the portrait is drawn in the $\mathbf z$-plane and in the $(x, y)$-plane ($\mathbf x = Q\mathbf z$).
 
 > [!info] Method of the class notes [Notes, p. 10]
 > Case 2 of the notes: with $\mathbf v_\pm = \mathbf v_1 \pm i\mathbf v_2$ (here $\mathbf u = \mathbf v_1$, $\mathbf w = \mathbf v_2$) and $Q = (\mathbf v_1 \mid \mathbf v_2)$, $\mathbf z = Q^{-1}\mathbf x$ satisfies $\dot{\mathbf z} = \begin{pmatrix} \rho & \omega \\ -\omega & \rho \end{pmatrix}\mathbf z$. In polar form $r = r(0)e^{\rho t}$ and $\theta = \theta(0) - \omega t$: clockwise in the $\mathbf z$-plane, a stable spiral for $\rho < 0$, an unstable spiral for $\rho > 0$ and a centre for $\rho = 0$. The sense of rotation in the $(x, y)$-plane is read, as in the example of the notes, from the sign of $\dot x$ on the positive $y$-axis.
 
-## Phase 3: Derivation of the eight portraits
+## Derivation of the eight portraits
 
 ### (i) $\lambda_\pm = 1 \pm 3i \text{ with } \boldsymbol\eta_\pm = (1,\ 2 \mp i),\ \dot x < 0$
 
@@ -758,7 +760,7 @@ Sense of rotation in the $\mathbf x$-plane, tested directly on the vector field 
 ![[attachments/AM-PS/ch4b-e1-viii-x.svg]]
 *Original $(x, y)$-plane (stable spiral), clockwise.*
 
-## Phase 4: Interpretation and checks
+## Interpretation and checks
 
 | Item | $A$ | Type | Sense of rotation |
 | :--- | :--- | :--- | :--- |

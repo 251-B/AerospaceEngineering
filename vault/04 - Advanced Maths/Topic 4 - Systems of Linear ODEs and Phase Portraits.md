@@ -1,15 +1,17 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 4: Systems of First-Order ODEs and the Phase Plane"
+type: topic
+subject: Advanced Maths
+unit: 4
+topic: "Tema 4: Systems of First-Order ODEs and the Phase Plane"
 tags:
-  - moc-tema
+  - moc-topic
   - advanced-maths
-  - segundo-curso
-  - sistemas-lineales
-  - retrato-de-fase
+  - second-year
+  - linear-systems
+  - phase-portrait
   - autovalores
-dificultad: alta
-fuentes:
+difficulty: 3
+sources:
   - "Notes.pdf (class notes 'Diff Eq', pp. 9-10), sources/cuatrimestre-1/04-advanced-maths/teoria/Notes.pdf"
   - "Robinson (2004), An Introduction to Ordinary Differential Equations, Ch. 25-31, Appendix B"
   - "Lecture schedule: Oct 6 - Oct 15"
@@ -100,4 +102,4 @@ Real distinct: node or saddle; complex: spiral or centre; repeated: star or impr
 
 - [[04 - Advanced Maths/Advanced Maths MOC|Advanced Mathematics MOC]]
 - Previous: [[04 - Advanced Maths/Topic 3 - Second-Order Linear ODEs General Theory and Constant Coefficients|Topic 3]]
-- [[00 - Indice Central/Master Index|Central Master Index]]
+- [[00 - Map/Master Index|Central Master Index]]

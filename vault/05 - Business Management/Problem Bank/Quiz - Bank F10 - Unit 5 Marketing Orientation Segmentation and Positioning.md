@@ -1,6 +1,7 @@
 ---
-materia: Business Management
-tema: "Unit 5: evolution of the marketing concept, strategic and operative marketing, segmentation, positioning and demand analysis"
+type: quiz
+subject: Business Management
+topic: "Unit 5: evolution of the marketing concept, strategic and operative marketing, segmentation, positioning and demand analysis"
 bank_id: F10
 title: "Marketing orientation, segmentation and positioning"
 category: mt2_tf_block
@@ -17,7 +18,7 @@ concepts:
   - u5-positioning-competitive-advantage
   - u5-market-share
 difficulty: 2
-origen: "Statements written for the bank in the style of Exercise 4 of BUSINESS_SECONDPARTIAL_2026_EXAMPLES_SOL.pdf; not official exercises. Content from Topic 5, Slides 4-11 and 13-15, and Examples PDF, Exercises 2 and 4."
+sources: "Statements written for the bank in the style of Exercise 4 of BUSINESS_SECONDPARTIAL_2026_EXAMPLES_SOL.pdf; not official exercises. Content from Topic 5, Slides 4-11 and 13-15, and Examples PDF, Exercises 2 and 4."
 tags:
   - problem-bank
   - midterm-2

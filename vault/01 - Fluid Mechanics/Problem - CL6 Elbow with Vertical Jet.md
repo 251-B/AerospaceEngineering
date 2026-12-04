@@ -1,14 +1,16 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 3: Conservation Laws"
+type: problem
+subject: Fluid Mechanics
+unit: 3
+topic: "Topic 3: Conservation Laws"
 tags:
-  - problema-examen
-  - leyes-de-conservacion
-  - momento-lineal
-  - energia
+  - exam-problem
+  - conservation-laws
+  - linear-momentum
+  - energy
   - codo
-dificultad: media
-fuente: "sources/cuatrimestre-1/01-fluid-mechanics/unit-03-conservation-laws/problemas/CL6.pdf"
+difficulty: 2
+sources: "sources/cuatrimestre-1/01-fluid-mechanics/unit-03-conservation-laws/problemas/CL6.pdf"
 id: "cl6"
 pill: "CL6: Elbow"
 tags_html:
@@ -36,7 +38,7 @@ A liquid of density $\rho$ and specific heat $c$ flows through the elbow-shaped 
 
 Source: CL6.pdf (page 1), also solved in class (class notes, CL6). Notes.pdf, Chapter 3: integral mass balance Eq. 3.11, integral momentum balance Eq. 3.36, integral total energy balance Eq. 3.46.
 
-## Phase 1: Hypotheses, Data and Unknowns
+## Hypotheses, Data and Unknowns
 
 - Steady, incompressible liquid, $e = cT$; neglect $\bar{g}$; uniform properties at inlet and outlet (no viscous stresses or conduction across them).
 - Free jet: $p = p_a$ over the outlet section. The outer face of the pipe is in contact with the ambient air at $p_a$, so the force on the pipe is computed with gauge pressure $p - p_a$.
@@ -53,7 +55,7 @@ Source: CL6.pdf (page 1), also solved in class (class notes, CL6). Notes.pdf, Ch
 | $\dot{Q}$ | heat per unit time into the liquid | W |
 | $\rho$ | liquid density | kg/m$^3$ |
 
-## Phase 2: Frames, Control Volume and Surfaces
+## Frames, Control Volume and Surfaces
 
 - Frame fixed to the pipe, $\bar{e}_x$ horizontal (inlet flow direction), $\bar{e}_z$ vertical upwards. Fixed control volume: the liquid inside the pipe, $\bar{v}_c = 0$.
 - Surfaces: $\Sigma_i$ (inlet, $\bar{n} = -\bar{e}_x$, $\bar{v} = v_i\bar{e}_x$), $\Sigma_o$ (outlet, $\bar{n} = -\bar{e}_z$, $\bar{v} = -v_o\bar{e}_z$), $\Sigma_w$ (pipe wall, $\bar{v} = 0$).
@@ -67,7 +69,7 @@ $$ \boxed{\,\bar{F} = F_x\bar{e}_x + F_z\bar{e}_z = \int_{\Sigma_w}(p - p_a)\,\b
 
 $$ \boxed{\,\dot{Q} = -\int_{\Sigma_w}\bar{q}\cdot\bar{n}\,d\sigma\,} $$
 
-## Phase 3: Balances, Surface by Surface
+## Balances, Surface by Surface
 
 **Mass (Notes Eq. 3.11)**
 
@@ -115,7 +117,7 @@ Boxed $\Sigma_w$ term: $\dot{Q}$. Using (1), $p_iv_iA_i - p_av_oA_o = (p_i - p_a
 
 $$ \dot{m}\left[c(T_o - T_i) + \frac{v_o^2 - v_i^2}{2}\right] = (p_i - p_a)\,v_oA_o + \dot{Q} \;\Longrightarrow\; \boxed{\,\dot{Q} = \rho v_oA_o\left[c(T_o - T_i) + \frac{v_o^2 - v_i^2}{2}\right] + (p_a - p_i)\,v_oA_o\,} \tag{3} $$
 
-## Phase 4: Interpretation, Limits and Dimensional Check
+## Interpretation, Limits and Dimensional Check
 
 - $F_x > 0$: the pipe is pushed along the incoming flow by the momentum flux and the gauge pressure at the inlet. $F_z > 0$: the jet leaves downwards, so the pipe is pushed upwards.
 - (3) splits the heat into the rise of internal energy, the change of kinetic energy and the flow work. If no heat were exchanged and there were no losses, (3) with $\dot{Q} = 0$ and $T_o = T_i$ would reduce to Bernoulli's equation $p_i + \tfrac{1}{2}\rho v_i^2 = p_a + \tfrac{1}{2}\rho v_o^2$.

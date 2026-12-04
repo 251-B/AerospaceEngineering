@@ -1,4 +1,5 @@
 ---
+type: source
 subject: "Engineering Mechanics"
 tags:
   - source
@@ -19,9 +20,11 @@ bytes: 47808
 - **Path:** `sources/cuatrimestre-1/03-engineering-mechanics/schedule/weekly-planning-mechanics_G46.pdf`
 - **Kind:** schedule
 - **Size:** 47.8 kB
-- **Status:** referenced by 2 note(s) below
+- **Status:** referenced by 4 note(s) below
 
 ## Referenced by
 
+- [[00 - Map/Map - Engineering Mechanics]]
+- [[00 - Map/Vault Map]]
 - [[03 - Engineering Mechanics/Schedule - Engineering Mechanics 2026-27]]
-- [[06 - Repository/Rules - EM Mission Progress]]
+- [[06 - Repository/Log - EM Mission Progress]]

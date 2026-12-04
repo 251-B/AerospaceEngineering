@@ -1,13 +1,15 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 7: Viscous Flows"
+type: problem
+subject: Fluid Mechanics
+unit: 7
+topic: "Topic 7: Viscous Flows"
 tags:
-  - problema-examen
-  - flujo-viscoso
-  - flujo-periodico
+  - exam-problem
+  - viscous-flow
+  - periodic-flow
   - stokes
-dificultad: alta
-fuente: "sources/cuatrimestre-1/01-fluid-mechanics/unit-07-viscous-flow/problemas/VF2_w_solution.pdf"
+difficulty: 3
+sources: "sources/cuatrimestre-1/01-fluid-mechanics/unit-07-viscous-flow/problemas/VF2_w_solution.pdf"
 id: "vf2"
 pill: "VF2: Oscillating wall"
 sheets:

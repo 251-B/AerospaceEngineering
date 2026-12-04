@@ -1,4 +1,5 @@
 ---
+type: source
 subject: "Advanced Maths"
 tags:
   - source
@@ -19,10 +20,11 @@ bytes: 35139
 - **Path:** `sources/cuatrimestre-1/04-advanced-maths/unit-03-second-order-linear-odes/problemas/probls_ch3-ii_2627.pdf`
 - **Kind:** problemas
 - **Size:** 35.1 kB
-- **Status:** referenced by 10 note(s) below
+- **Status:** referenced by 11 note(s) below
 
 ## Referenced by
 
+- [[00 - Map/Map - Advanced Maths]]
 - [[04 - Advanced Maths/Problem - Ch3-II-P1 Constant-Coefficient Equations with Forcing (Eleven IVPs)]]
 - [[04 - Advanced Maths/Problem - Ch3-II-P2 A Particular Integral by Superposition]]
 - [[04 - Advanced Maths/Problem - Ch3-II-P3 Harmonic Oscillator under Periodic Forcing Beats and Resonance]]

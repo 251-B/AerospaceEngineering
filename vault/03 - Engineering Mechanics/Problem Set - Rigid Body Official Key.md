@@ -1,9 +1,11 @@
 ---
+type: problem-set
+subject: Engineering Mechanics
 title: "Problem Set - Rigid Body Official Key"
-subject: "Mechanics Applied to Aerospace Engineering"
+course_title: "Mechanics Applied to Aerospace Engineering"
 course: "251-14165 (UC3M)"
-source: "sources/cuatrimestre-1/03-engineering-mechanics/problemas/Problems.pdf"
-type: "Official answers (transcription)"
+sources: "sources/cuatrimestre-1/03-engineering-mechanics/problemas/Problems.pdf"
+description: "Official answers (transcription)"
 language: "English"
 tags:
   - problems

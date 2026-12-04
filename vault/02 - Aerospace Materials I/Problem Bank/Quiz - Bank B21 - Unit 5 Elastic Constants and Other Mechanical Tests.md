@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 5: elastic constants from the lateral contraction and the other mechanical tests"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 5: elastic constants from the lateral contraction and the other mechanical tests"
 bank_id: B21
 title: "Elastic constants from contraction, and the compression, impact, bend, shear and torsion tests"
 category: mt2_test_block
@@ -14,7 +15,7 @@ concepts:
   - u5-bend-test
   - u5-shear-torsion-test
 difficulty: 2
-origen: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf; not official exercises. Data from Session 11, Slides 5-7 and 19."
+sources: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf; not official exercises. Data from Session 11, Slides 5-7 and 19."
 tags:
   - problem-bank
   - midterm-2

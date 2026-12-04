@@ -1,8 +1,10 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 3: Diffusion in Solids and Mass Transport"
-origen: "Problems T3_Diffusion.pdf, Problem 3"
-dificultad: medium
+type: problem
+subject: Aerospace Materials I
+unit: 3
+topic: "Topic 3: Diffusion in Solids and Mass Transport"
+sources: "Problems T3_Diffusion.pdf, Problem 3"
+difficulty: 2
 tags:
   - official-problem
   - solved
@@ -29,7 +31,7 @@ tags:
 
 ---
 
-## 📊 1. Phase 1: Hypotheses and Degrees of Freedom
+## 📊 1. Hypotheses and Degrees of Freedom
 
 ### Physical Hypotheses:
 1. **Arrhenius behaviour:** The diffusivity of carbon in mild steel follows a single Arrhenius law over the whole interval $850\text{--}1000^\circ\text{C}$ (assumption, as the statement asks in part b) [Session 5 Slide 26].
@@ -44,7 +46,7 @@ tags:
 
 ---
 
-## 🧠 2. Phase 2: Frames and Change of Basis
+## 🧠 2. Frames and Change of Basis
 
 The diffusivity at two given temperatures obeys the Arrhenius law in two-point form [Session 5 Slide 26]:
 
@@ -64,7 +66,7 @@ $$D_3 = D_2 \cdot \exp\left[\frac{E_D}{R}\left(\frac{1}{T_2} - \frac{1}{T_3}\rig
 
 ---
 
-## 🔢 3. Phase 3: Step-by-Step Derivation
+## 🔢 3. Step-by-Step Derivation
 
 ### Part (a): Activation Energy ($E_D$)
 
@@ -106,7 +108,7 @@ $$D_3 = D_2 \cdot \exp\left[\frac{E_D}{R}\left(\frac{1}{T_2} - \frac{1}{T_3}\rig
 
 ---
 
-## 🔍 4. Phase 4: Units and Limits, with Physical and Dimensional Verification
+## 🔍 4. Units and Limits, with Physical and Dimensional Verification
 
 ### Physical and Dimensional Coherence:
 1. **Dimensional Analysis:**

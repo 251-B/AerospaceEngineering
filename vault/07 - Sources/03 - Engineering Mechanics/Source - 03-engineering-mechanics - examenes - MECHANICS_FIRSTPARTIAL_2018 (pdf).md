@@ -1,12 +1,13 @@
 ---
+type: source
 subject: "Engineering Mechanics"
 tags:
   - source
   - examenes
-  - not-referenced
+  - published
 path: "sources/cuatrimestre-1/03-engineering-mechanics/examenes/MECHANICS_FIRSTPARTIAL_2018.pdf"
 kind: examenes
-status: not-referenced
+status: published
 bytes: 487082
 ---
 
@@ -19,7 +20,7 @@ bytes: 487082
 - **Path:** `sources/cuatrimestre-1/03-engineering-mechanics/examenes/MECHANICS_FIRSTPARTIAL_2018.pdf`
 - **Kind:** examenes
 - **Size:** 487.1 kB
-- **Status:** not referenced yet: no vault note mentions this file, so its content still has to be extracted
+- **Status:** published in the portal's PDF library (assets/data/sources.js); no vault note cites it yet
 
 ## Referenced by
 

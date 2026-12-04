@@ -1,7 +1,9 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 7: Magnetic and Thermal Properties"
-fuentes: "Session 15 T7 Magnetic and thermal properties.pdf, Slides 1-48"
+type: topic
+subject: Aerospace Materials I
+unit: 7
+topic: "Topic 7: Magnetic and Thermal Properties"
+sources: "Session 15 T7 Magnetic and thermal properties.pdf, Slides 1-48"
 tags:
   - theory
   - topic-moc
@@ -13,8 +15,8 @@ tags:
   - thermal-expansion
   - thermal-conductivity
   - thermal-shock
-dificultad: medium
-prerrequisitos:
+difficulty: 2
+prerequisites:
   - "[[Topic 1 - Bonding in Solids and Material Properties]]"
   - "[[Topic 5 - Mechanical Properties]]"
   - "[[Topic 6 - Electrical Properties]]"

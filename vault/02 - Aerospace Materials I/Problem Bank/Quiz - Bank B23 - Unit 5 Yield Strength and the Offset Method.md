@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 5: yield strength, the 0.2 % offset criterion and discontinuous yield points"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 5: yield strength, the 0.2 % offset criterion and discontinuous yield points"
 bank_id: B23
 title: "Yield strength, the 0.2 % offset and discontinuous yielding"
 category: mt2_test_block
@@ -10,7 +11,7 @@ concepts:
   - u5-offset-method
   - u5-discontinuous-yield
 difficulty: 2
-origen: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf; not official exercises. Data from Session 11, Slides 10, 21 and 28."
+sources: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf; not official exercises. Data from Session 11, Slides 10, 21 and 28."
 tags:
   - problem-bank
   - midterm-2

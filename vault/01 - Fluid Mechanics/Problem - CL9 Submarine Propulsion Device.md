@@ -1,14 +1,16 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 3: Conservation Laws"
+type: problem
+subject: Fluid Mechanics
+unit: 3
+topic: "Topic 3: Conservation Laws"
 tags:
-  - problema-examen
-  - leyes-de-conservacion
-  - momento-lineal
-  - energia
+  - exam-problem
+  - conservation-laws
+  - linear-momentum
+  - energy
   - propulsion
-dificultad: media
-fuente: "sources/cuatrimestre-1/01-fluid-mechanics/unit-03-conservation-laws/problemas/CL9.pdf"
+difficulty: 2
+sources: "sources/cuatrimestre-1/01-fluid-mechanics/unit-03-conservation-laws/problemas/CL9.pdf"
 id: "cl9"
 pill: "CL9: Submarine Thruster"
 tags_html:
@@ -38,7 +40,7 @@ The submarine propulsion device schematically represented in the figure of CL9.p
 
 Source: CL9.pdf (page 1). Notes.pdf: integral mass balance Eq. 3.11, integral momentum balance Eq. 3.35, integral total energy balance Eq. 3.46, Bernoulli's equation Eq. 4.17.
 
-## Phase 1: Hypotheses, Data and Unknowns
+## Hypotheses, Data and Unknowns
 
 - Steady (on average), incompressible water; gravity negligible at depth (it is absorbed in the reduced pressure $p + \rho gz$, as the official solution notes); uniform properties at $e$ and $s$.
 - Viscous stresses negligible on the sections ($\rho UD/\mu \gg 1$); the exit jet discharges at the ambient pressure, $p_s = p_\infty$; walls and propeller insulated; $e_e = e_s$.
@@ -53,7 +55,7 @@ Source: CL9.pdf (page 1). Notes.pdf: integral mass balance Eq. 3.11, integral mo
 | $T$ | thrust | N |
 | $\rho$ | water density | kg/m$^3$ |
 
-## Phase 2: Frames, Control Volume and Surfaces
+## Frames, Control Volume and Surfaces
 
 - Frame fixed to the submarine (at rest), $\bar{e}_x$ along the axis in the direction of the exit jet. The thrust pushes the device towards $-\bar{e}_x$: $\bar{F} = -T\bar{e}_x$ is the force of the water (inside and outside, at $p_\infty$) on the device.
 - Surfaces: $\Sigma_e$ (inlet, $\bar{n} = -\bar{e}_x$), $\Sigma_s$ (outlet, $\bar{n} = +\bar{e}_x$), $\Sigma_w$ (nozzle walls, fixed) and $\Sigma_p$ (propeller, moving).
@@ -63,7 +65,7 @@ Source: CL9.pdf (page 1). Notes.pdf: integral mass balance Eq. 3.11, integral mo
 
 $$ \boxed{\,\bar{F} = -T\,\bar{e}_x = \int_{\Sigma_w,\Sigma_p}\left[(p - p_\infty)\,\bar{n} - \bar{\bar{\tau}}'\cdot\bar{n}\right]d\sigma\,} $$
 
-## Phase 3: Balances, Surface by Surface
+## Balances, Surface by Surface
 
 **(1) Mass (Notes Eq. 3.11)**
 
@@ -128,7 +130,7 @@ With (4), $\rho A_sU_s^2 = \rho A_s\left(\frac{2\dot{W}}{\rho A_s}\right)^{2/3} 
 
 $$ \boxed{\,\frac{T}{\rho^{1/3}\dot{W}^{2/3}A_s^{1/3}} = f\!\left(\frac{A_e}{A_s}\right) = 2^{2/3}\left(1 - \frac{1}{2\,A_e/A_s}\right)\,} \tag{5} $$
 
-## Phase 4: Interpretation, Limits and Dimensional Check
+## Interpretation, Limits and Dimensional Check
 
 - $f$ grows with $A_e/A_s$: a large intake (slow inflow, small suction depression at the inlet) gives the most thrust for a given power, tending to $f \to 2^{2/3} \approx 1.587$ as $A_e/A_s \to \infty$. For $A_e = A_s$, $f = 2^{2/3}/2 \approx 0.794$.
 - Thrust grows only as $\dot{W}^{2/3}$: doubling the power gives $2^{2/3} \approx 1.59$ times the thrust, because the extra power goes into a faster jet whose kinetic energy is wasted.

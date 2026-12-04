@@ -1,6 +1,7 @@
 ---
-materia: Business Management
-tema: "Unit 3: investment selection (NPV against IRR, Fisher's rate, exclusive and independent projects, cost of capital)"
+type: quiz
+subject: Business Management
+topic: "Unit 3: investment selection (NPV against IRR, Fisher's rate, exclusive and independent projects, cost of capital)"
 bank_id: F07
 title: "Ranking conflicts, Fisher's rate and the cut-off rate"
 category: mt2_tf_block
@@ -17,7 +18,7 @@ concepts:
   - u3-fisher-rate-zero
   - u3-irr-two-year-quadratic
 difficulty: 2
-origen: "Statements written for the bank in the style of Exercise 4 of BUSINESS_SECONDPARTIAL_2026_EXAMPLES_SOL.pdf; not official exercises. Content from 3_II_NPV IRR.pdf and its solutions (Exercises 7, 8 and 9), Exercises 5 and 6 of the examples PDF and Topic 3, Slide 37."
+sources: "Statements written for the bank in the style of Exercise 4 of BUSINESS_SECONDPARTIAL_2026_EXAMPLES_SOL.pdf; not official exercises. Content from 3_II_NPV IRR.pdf and its solutions (Exercises 7, 8 and 9), Exercises 5 and 6 of the examples PDF and Topic 3, Slide 37."
 tags:
   - problem-bank
   - midterm-2

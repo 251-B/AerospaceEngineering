@@ -1,23 +1,24 @@
 ---
-subject: "Repository"
+type: tool
+subject: Repository
 tags:
   - repository
   - tool
   - generator
-source: "tools/build_mech_problems.py"
+sources: "tools/build_mech_problems.py"
 ---
 
 # Tool - build_mech_problems
 
 ## Purpose
 
-Generates the Engineering Mechanics official problem pages (`subjects/engineering-mechanics/problemas/topic-1.html` to `topic-5.html`, the 51 particle problems, and `topic-6.html` to `topic-8.html`, the 42 rigid body problems `rb-01` to `rb-42`) from the notes `Problem Set - Topic N ...` (verbatim statements) and `Solution Set - Topic N ...` (worked solutions) in `vault/03 - Engineering Mechanics/`. What the notes do not hold (card title, badge, source note, structure version of each solution) lives in `tools/mech_problems.json`.
+Generates the Engineering Mechanics official problem pages (`subjects/engineering-mechanics/problemas/topic-1.html` to `topic-5.html`, the 51 particle problems, and `topic-6.html` to `topic-8.html`, the 42 rigid body problems `rb-01` to `rb-42`) from the per-problem notes `Problem - EM-NN <title>` (ids `prob-NN`) and `Problem - EM-RBNN <title>` (ids `rb-NN`) in `vault/03 - Engineering Mechanics/Problems/`. Each note has frontmatter (`type: problem`, `subject`, `unit` = topic number, `id`, `title`, `sources`, `heading_statement` and `heading_solution`, the exact heading lines of the old Set notes, `tags`), then `## Statement` (verbatim from `Problems.pdf`) and `## Solution` (the `###` sections). `Problem Set - Topic N ...` and `Solution Set - Topic N ...` are index notes: preamble plus the wikilinks of the problem notes in page order (the order of the Problem Set note is the card order inside a group); a note no index lists, or a link to a missing note, is an error. What the notes do not hold (card title, badge, source note, structure version of each solution) lives in `tools/mech_problems.json`.
 
 A solution with `"structure": 3` in the JSON follows the lecturer's order: `### Reference Frames, Bases and Coordinates`, `### Change of Basis and Position Vector` (with its deduction figures from `tools/figures/em_solutions.py`, embedded with an Obsidian embed of `attachments/EM-SOL/<name>.svg`), `### Kinematics`, `### Forces and Equations of Motion` (optional) and `### Answers and Checks`, which must contain "Check against the official key". `"structure": 2` is the legacy `### Phase 1..4` layout, accepted only until a topic is migrated. The page never shows the word "Phase": the sections carry their own headings and no badge.
 
 ## Structure 4 and topics 6-8 (rigid body)
 
-`"structure": 4` requires six `###` sections in this order: `Reference Frames, Bases and Degrees of Freedom`, `Change of Basis, Position Vectors and Constraint Kinematics`, `Center of Mass and Inertia Tensor`, `Linear Momentum, Angular Momentum and Kinetic Energy`, `Free-Body Diagram and Equations of Motion`, `Answers and Checks` (with "Check against the official key" or "Limiting cases"). A section may be one sentence saying it does not apply. The rigid body problems are keyed `rb-NN` in `tools/mech_problems.json` (`topic` 6-8, `title`, `badge`, `source_note`, `structure`, `group` A-G); the notes use `## Problem RB-NN: title` (statement notes `## 📌 Problem RB-NN: title`), the card id is `rb-NN` and the visible number `RB NN`. Statements may carry several figures (`T6-RB04-figure.png`, `T8-RB20-figure-b.png`). Pages 6-8 group the cards under `<h2 id="group-a">` ... `group-g` headings (titles in `GROUPS` of the tool), keeping the order of the Problem Set note inside a group. A topic whose notes do not exist yet is skipped with a notice; when its notes exist and its page does not, the page is created from the head, header, banner and footer of `topic-5.html`. `EXPECTED` counts: 6, 10, 12, 3, 20, 8, 8, 26.
+`"structure": 4` requires six `###` sections in this order: `Reference Frames, Bases and Degrees of Freedom`, `Change of Basis, Position Vectors and Constraint Kinematics`, `Center of Mass and Inertia Tensor`, `Linear Momentum, Angular Momentum and Kinetic Energy`, `Free-Body Diagram and Equations of Motion`, `Answers and Checks` (with "Check against the official key" or "Limiting cases"). A section may be one sentence saying it does not apply. The rigid body problems are keyed `rb-NN` in `tools/mech_problems.json` (`topic` 6-8, `title`, `badge`, `source_note`, `structure`, `group` A-G); the headings are `Problem RB-NN: title` (solution) and `📌 Problem RB-NN: title` (statement), the card id is `rb-NN` and the visible number `RB NN`. Statements may carry several figures (`T6-RB04-figure.png`, `T8-RB20-figure-b.png`). Pages 6-8 group the cards under `<h2 id="group-a">` ... `group-g` headings (titles in `GROUPS` of the tool), keeping the order of the Problem Set index note inside a group. A topic whose index note or problem notes do not exist yet is skipped with a notice; when its notes exist and its page does not, the page is created from the head, header, banner and footer of `topic-5.html`. `EXPECTED` counts: 6, 10, 12, 3, 20, 8, 8, 26.
 
 ## Derivation boxes, the gate and the simulator
 
@@ -36,7 +37,7 @@ It reads the notes and the JSON and rewrites only the cards of each page (from t
 
 ## When to run
 
-- After editing a Problem Set or Solution Set note of Engineering Mechanics. The note is edited, never the page.
+- After editing a problem note (`Problems/Problem - EM-*`) or an index note of Engineering Mechanics. The note is edited, never the page.
 - Order: this tool, then `python tools/source_links.py`, then `python tools/build_pdfs.py`.
 
 ## Related

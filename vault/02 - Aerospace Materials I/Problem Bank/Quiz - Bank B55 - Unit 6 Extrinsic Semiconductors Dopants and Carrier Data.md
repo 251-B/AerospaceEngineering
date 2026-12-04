@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 6: extrinsic semiconductors, donor and acceptor energies, solubility limits and mobility data"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 6: extrinsic semiconductors, donor and acceptor energies, solubility limits and mobility data"
 bank_id: B55
 title: "Extrinsic semiconductors, dopants and carrier data"
 category: mt2_test_block
@@ -17,7 +18,7 @@ concepts:
   - u6-extrinsic-intrinsic-comparison
   - u6-minority-carrier-term
 difficulty: 2
-origen: "Includes Questions adapted from MATERIALS_FINALEXAM_2014_ORD.pdf (Q8a), MATERIALS_FINALEXAM_2013_ORD.pdf (Q4A) and MATERIALS_FINALEXAM_2017_EXTRA.pdf (Q6a) alongside practice items. Content and data from Session 13 Slides 35-42."
+sources: "Includes Questions adapted from MATERIALS_FINALEXAM_2014_ORD.pdf (Q8a), MATERIALS_FINALEXAM_2013_ORD.pdf (Q4A) and MATERIALS_FINALEXAM_2017_EXTRA.pdf (Q6a) alongside practice items. Content and data from Session 13 Slides 35-42."
 tags:
   - problem-bank
   - midterm-2

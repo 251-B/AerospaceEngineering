@@ -1,5 +1,8 @@
 ---
-subject: Mechanics Applied to Aerospace Engineering
+type: concept
+subject: Engineering Mechanics
+unit: 2
+course_title: "Mechanics Applied to Aerospace Engineering"
 topic: 2 - Point Particle Dynamics
 concept: Work, Power, and the Kinetic Energy Theorem
 tags:
@@ -8,37 +11,12 @@ tags:
   - power
   - kinetic-energy
   - work-energy-theorem
+summary: "States instantaneous power, kinetic energy, and the work-energy theorem showing only tangential forces change speed."
 ---
 
 # Concept: Work, Power, and the Kinetic Energy Theorem
 
-## 1. Context and Physical Significance
-Forces alter both the speed and the direction of moving bodies. The Work-Energy Theorem states that only the tangential component of a force alters the particle's speed (and thus its kinetic energy).
-
----
-
-## 2. Mathematical Definitions
-
-### 2.1 Instantaneous Power
-$$ P = \mathbf{F} \cdot \mathbf{v}_0^P \quad [\text{W} = \text{J/s}] $$
-where $\mathbf{F}$ is the applied force and $\mathbf{v}_0^P$ is the particle's absolute velocity vector.
-
-### 2.2 Kinetic Energy
-$$ T_0 = \frac{1}{2}m_P\,\|\mathbf{v}_0^P\|^2 = \frac{1}{2}m_P\,v_0^2 \ge 0 \quad [\text{J}] $$
-
-### 2.3 The Kinetic Energy Theorem
-Taking the time derivative of kinetic energy:
-$$ \frac{dT_0}{dt} = m_P\,\mathbf{v}_0^P \cdot \mathbf{a}_0^P = \mathbf{F} \cdot \mathbf{v}_0^P = P $$
-The time rate of change of kinetic energy equals the instantaneous power exerted by all applied forces.
-
-### 2.4 Work of a Force
-Integrating over time from $t_1$ to $t_2$:
-$$ W_{12} = \int_{t_1}^{t_2} P\,dt = \int_{t_1}^{t_2} (\mathbf{F}\cdot\mathbf{v}_0^P)\,dt = \int_{\mathbf{r}_1}^{\mathbf{r}_2} \mathbf{F} \cdot d\mathbf{r} = \Delta T_0 = T_{0,2} - T_{0,1} $$
-
----
-
-## 3. Geometric Rationale: Tangential vs. Normal Forces
-Because $\mathbf{v}_0^P = v_0\,\mathbf{e}_t$ in the intrinsic Frenet-Serret frame:
-$$ P = \mathbf{F} \cdot (v_0\,\mathbf{e}_t) = F_t\,v_0 $$
-* Forces with non-zero tangential component ($F_t \neq 0$) perform non-zero work and change particle speed.
-* Forces orthogonal to velocity ($F_t = 0$, such as normal reactions on frictionless constraints, string tension, or magnetic Lorentz forces) do **zero work** ($W \equiv 0$).
+## 1. Power, Kinetic Energy, and Work-Energy Theorem
+With kinetic energy $T_0 = \frac{1}{2}m_P\|\mathbf{v}_0^P\|^2 \ge 0$ and instantaneous power $P = \mathbf{F}\cdot\mathbf{v}_0^P = F_t v_0$, differentiating $T_0$ along a trajectory relates net work directly to the change in kinetic energy:
+$$\boxed{\frac{dT_0}{dt} = P = \mathbf{F}\cdot\mathbf{v}_0^P, \qquad W_{12} = \int_{\mathbf{r}_1}^{\mathbf{r}_2} \mathbf{F}\cdot d\mathbf{r} = \Delta T_0}$$
+Used to link speed changes to applied forces without integrating time; forces purely orthogonal to velocity ($F_t = 0$, such as smooth normal reactions, inextensible string tension, or magnetic Lorentz forces) do identically zero work. Full derivation in [[Topic 2 - Dynamics of a Point Particle, Equilibrium and Oscillations#🧭 1. Introduction Mechanical Quantities in Dynamics|1. Introduction: Mechanical Quantities in Dynamics]] and [[Topic 2 - Dynamics of a Point Particle, Equilibrium and Oscillations#⚡ 5. Power, Work, and the Kinetic Energy Theorem (Slide 13)|5. Power, Work, and the Kinetic Energy Theorem]].

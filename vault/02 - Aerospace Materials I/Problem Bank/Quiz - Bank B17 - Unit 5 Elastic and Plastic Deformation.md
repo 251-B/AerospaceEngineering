@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 5: elastic and plastic deformation, atomic mechanisms and unloading"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 5: elastic and plastic deformation, atomic mechanisms and unloading"
 bank_id: B17
 title: "Elastic and plastic deformation at the atomic level"
 category: mt2_test_block
@@ -10,7 +11,7 @@ concepts:
   - u5-plastic-atomic-mechanism
   - u5-elastic-vs-plastic-unloading
 difficulty: 2
-origen: "Includes official exam questions (MATERIALS_SECONDPARTIAL_2019.pdf, Q1; MATERIALS_FINALEXAM_2015_ORD.pdf, Q8b) and practice items in the style of Part I of Assessment Test II. Data from Session 11, Slides 10, 12-13, 21, 23 and 32."
+sources: "Includes official exam questions (MATERIALS_SECONDPARTIAL_2019.pdf, Q1; MATERIALS_FINALEXAM_2015_ORD.pdf, Q8b) and practice items in the style of Part I of Assessment Test II. Data from Session 11, Slides 10, 12-13, 21, 23 and 32."
 tags:
   - problem-bank
   - midterm-2

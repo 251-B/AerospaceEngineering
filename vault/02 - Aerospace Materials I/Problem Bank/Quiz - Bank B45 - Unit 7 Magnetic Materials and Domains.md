@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 7: diamagnetic, paramagnetic, ferro-, antiferro- and ferrimagnetic materials, magnetic domains and Bloch walls"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 7: diamagnetic, paramagnetic, ferro-, antiferro- and ferrimagnetic materials, magnetic domains and Bloch walls"
 bank_id: B45
 title: "Magnetic materials, domains and Bloch walls"
 category: mt2_test_block
@@ -14,7 +15,7 @@ concepts:
   - u7-magnetism-classification
   - u7-domains-bloch-walls
 difficulty: 2
-origen: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf; not official exercises. Content from Session 15, Slides 3-15."
+sources: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf; not official exercises. Content from Session 15, Slides 3-15."
 tags:
   - problem-bank
   - midterm-2

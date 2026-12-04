@@ -1,6 +1,7 @@
 ---
-materia: Business Management
-tema: "Unit 5: marketing-mix decisions on product, price, distribution and promotion"
+type: quiz
+subject: Business Management
+topic: "Unit 5: marketing-mix decisions on product, price, distribution and promotion"
 bank_id: F11
 title: "Product, price, place and promotion decisions"
 category: mt2_tf_block
@@ -17,7 +18,7 @@ concepts:
   - u5-direct-channel
   - u5-direct-marketing
 difficulty: 2
-origen: "Statements written for the bank in the style of Exercise 4 of BUSINESS_SECONDPARTIAL_2026_EXAMPLES_SOL.pdf; not official exercises. Content from Topic 5, Slides 19, 22, 25, 28, 30, 32 and 34-35, and Examples PDF, Exercise 2."
+sources: "Statements written for the bank in the style of Exercise 4 of BUSINESS_SECONDPARTIAL_2026_EXAMPLES_SOL.pdf; not official exercises. Content from Topic 5, Slides 19, 22, 25, 28, 30, 32 and 34-35, and Examples PDF, Exercise 2."
 tags:
   - problem-bank
   - midterm-2

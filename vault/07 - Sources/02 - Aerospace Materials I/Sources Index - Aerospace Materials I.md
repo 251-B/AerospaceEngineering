@@ -1,4 +1,5 @@
 ---
+type: sources-index
 subject: "Aerospace Materials I"
 tags:
   - source-index
@@ -12,7 +13,8 @@ tags:
 
 - Files: 77
 - Referenced by at least one note (a mention counts): 59
-- Not referenced yet: 18
+- Published in the portal's PDF library, not cited by a note: 12
+- Not referenced yet: 6
 - Build artifacts: 0
 - Working files: 0
 
@@ -28,31 +30,31 @@ tags:
 | File | Kind | Status |
 | :--- | :--- | :--- |
 | [[Source - 02-aerospace-materials-1 - examenes - MATERIALS_FINALEXAM_2012_EXTRA (pdf)\|MATERIALS_FINALEXAM_2012_EXTRA.pdf]] | examenes | referenced |
-| [[Source - 02-aerospace-materials-1 - examenes - MATERIALS_FINALEXAM_2012_EXTRA_SOL (pdf)\|MATERIALS_FINALEXAM_2012_EXTRA_SOL.pdf]] | examenes | not-referenced |
+| [[Source - 02-aerospace-materials-1 - examenes - MATERIALS_FINALEXAM_2012_EXTRA_SOL (pdf)\|MATERIALS_FINALEXAM_2012_EXTRA_SOL.pdf]] | examenes | published |
 | [[Source - 02-aerospace-materials-1 - examenes - MATERIALS_FINALEXAM_2012_ORD (pdf)\|MATERIALS_FINALEXAM_2012_ORD.pdf]] | examenes | referenced |
-| [[Source - 02-aerospace-materials-1 - examenes - MATERIALS_FINALEXAM_2012_ORD_SOL (pdf)\|MATERIALS_FINALEXAM_2012_ORD_SOL.pdf]] | examenes | not-referenced |
+| [[Source - 02-aerospace-materials-1 - examenes - MATERIALS_FINALEXAM_2012_ORD_SOL (pdf)\|MATERIALS_FINALEXAM_2012_ORD_SOL.pdf]] | examenes | published |
 | [[Source - 02-aerospace-materials-1 - examenes - MATERIALS_FINALEXAM_2013_EXTRA (pdf)\|MATERIALS_FINALEXAM_2013_EXTRA.pdf]] | examenes | referenced |
-| [[Source - 02-aerospace-materials-1 - examenes - MATERIALS_FINALEXAM_2013_EXTRA_SOL (pdf)\|MATERIALS_FINALEXAM_2013_EXTRA_SOL.pdf]] | examenes | not-referenced |
+| [[Source - 02-aerospace-materials-1 - examenes - MATERIALS_FINALEXAM_2013_EXTRA_SOL (pdf)\|MATERIALS_FINALEXAM_2013_EXTRA_SOL.pdf]] | examenes | published |
 | [[Source - 02-aerospace-materials-1 - examenes - MATERIALS_FINALEXAM_2013_ORD (pdf)\|MATERIALS_FINALEXAM_2013_ORD.pdf]] | examenes | referenced |
-| [[Source - 02-aerospace-materials-1 - examenes - MATERIALS_FINALEXAM_2013_ORD_SOL (pdf)\|MATERIALS_FINALEXAM_2013_ORD_SOL.pdf]] | examenes | not-referenced |
+| [[Source - 02-aerospace-materials-1 - examenes - MATERIALS_FINALEXAM_2013_ORD_SOL (pdf)\|MATERIALS_FINALEXAM_2013_ORD_SOL.pdf]] | examenes | published |
 | [[Source - 02-aerospace-materials-1 - examenes - MATERIALS_FINALEXAM_2014_EXTRA (pdf)\|MATERIALS_FINALEXAM_2014_EXTRA.pdf]] | examenes | referenced |
-| [[Source - 02-aerospace-materials-1 - examenes - MATERIALS_FINALEXAM_2014_EXTRA_SOL (pdf)\|MATERIALS_FINALEXAM_2014_EXTRA_SOL.pdf]] | examenes | not-referenced |
+| [[Source - 02-aerospace-materials-1 - examenes - MATERIALS_FINALEXAM_2014_EXTRA_SOL (pdf)\|MATERIALS_FINALEXAM_2014_EXTRA_SOL.pdf]] | examenes | published |
 | [[Source - 02-aerospace-materials-1 - examenes - MATERIALS_FINALEXAM_2014_ORD (pdf)\|MATERIALS_FINALEXAM_2014_ORD.pdf]] | examenes | referenced |
-| [[Source - 02-aerospace-materials-1 - examenes - MATERIALS_FINALEXAM_2014_ORD_SOL (pdf)\|MATERIALS_FINALEXAM_2014_ORD_SOL.pdf]] | examenes | not-referenced |
+| [[Source - 02-aerospace-materials-1 - examenes - MATERIALS_FINALEXAM_2014_ORD_SOL (pdf)\|MATERIALS_FINALEXAM_2014_ORD_SOL.pdf]] | examenes | published |
 | [[Source - 02-aerospace-materials-1 - examenes - MATERIALS_FINALEXAM_2015_EXTRA (pdf)\|MATERIALS_FINALEXAM_2015_EXTRA.pdf]] | examenes | referenced |
-| [[Source - 02-aerospace-materials-1 - examenes - MATERIALS_FINALEXAM_2015_EXTRA_SOL (pdf)\|MATERIALS_FINALEXAM_2015_EXTRA_SOL.pdf]] | examenes | not-referenced |
+| [[Source - 02-aerospace-materials-1 - examenes - MATERIALS_FINALEXAM_2015_EXTRA_SOL (pdf)\|MATERIALS_FINALEXAM_2015_EXTRA_SOL.pdf]] | examenes | published |
 | [[Source - 02-aerospace-materials-1 - examenes - MATERIALS_FINALEXAM_2015_ORD (pdf)\|MATERIALS_FINALEXAM_2015_ORD.pdf]] | examenes | referenced |
-| [[Source - 02-aerospace-materials-1 - examenes - MATERIALS_FINALEXAM_2015_ORD_SOL (pdf)\|MATERIALS_FINALEXAM_2015_ORD_SOL.pdf]] | examenes | not-referenced |
+| [[Source - 02-aerospace-materials-1 - examenes - MATERIALS_FINALEXAM_2015_ORD_SOL (pdf)\|MATERIALS_FINALEXAM_2015_ORD_SOL.pdf]] | examenes | published |
 | [[Source - 02-aerospace-materials-1 - examenes - MATERIALS_FINALEXAM_2016_EXTRA_SOL (pdf)\|MATERIALS_FINALEXAM_2016_EXTRA_SOL.pdf]] | examenes | referenced |
 | [[Source - 02-aerospace-materials-1 - examenes - MATERIALS_FINALEXAM_2016_ORD_SOL (pdf)\|MATERIALS_FINALEXAM_2016_ORD_SOL.pdf]] | examenes | referenced |
-| [[Source - 02-aerospace-materials-1 - examenes - MATERIALS_FINALEXAM_2016_ORD_SOL_HANDWRITTEN (pdf)\|MATERIALS_FINALEXAM_2016_ORD_SOL_HANDWRITTEN.pdf]] | examenes | not-referenced |
+| [[Source - 02-aerospace-materials-1 - examenes - MATERIALS_FINALEXAM_2016_ORD_SOL_HANDWRITTEN (pdf)\|MATERIALS_FINALEXAM_2016_ORD_SOL_HANDWRITTEN.pdf]] | examenes | published |
 | [[Source - 02-aerospace-materials-1 - examenes - MATERIALS_FINALEXAM_2017_EXTRA (pdf)\|MATERIALS_FINALEXAM_2017_EXTRA.pdf]] | examenes | referenced |
 | [[Source - 02-aerospace-materials-1 - examenes - MATERIALS_FINALEXAM_2017_ORD (pdf)\|MATERIALS_FINALEXAM_2017_ORD.pdf]] | examenes | referenced |
 | [[Source - 02-aerospace-materials-1 - examenes - MATERIALS_FINALEXAM_COMPILATION_2013-2017 (pdf)\|MATERIALS_FINALEXAM_COMPILATION_2013-2017.pdf]] | examenes | referenced |
-| [[Source - 02-aerospace-materials-1 - examenes - MATERIALS_FIRSTPARTIAL_COMPILATION_QUIZ (pdf)\|MATERIALS_FIRSTPARTIAL_COMPILATION_QUIZ.pdf]] | examenes | not-referenced |
-| [[Source - 02-aerospace-materials-1 - examenes - MATERIALS_FIRSTPARTIAL_UNDATED (pdf)\|MATERIALS_FIRSTPARTIAL_UNDATED.pdf]] | examenes | not-referenced |
+| [[Source - 02-aerospace-materials-1 - examenes - MATERIALS_FIRSTPARTIAL_COMPILATION_QUIZ (pdf)\|MATERIALS_FIRSTPARTIAL_COMPILATION_QUIZ.pdf]] | examenes | published |
+| [[Source - 02-aerospace-materials-1 - examenes - MATERIALS_FIRSTPARTIAL_UNDATED (pdf)\|MATERIALS_FIRSTPARTIAL_UNDATED.pdf]] | examenes | published |
 | [[Source - 02-aerospace-materials-1 - examenes - MATERIALS_FIRSTPARTIAL_UNDATED_QUIZ_BONDING (docx)\|MATERIALS_FIRSTPARTIAL_UNDATED_QUIZ_BONDING.docx]] | examenes | not-referenced |
-| [[Source - 02-aerospace-materials-1 - examenes - MATERIALS_FIRSTPARTIAL_UNDATED_V2 (pdf)\|MATERIALS_FIRSTPARTIAL_UNDATED_V2.pdf]] | examenes | not-referenced |
+| [[Source - 02-aerospace-materials-1 - examenes - MATERIALS_FIRSTPARTIAL_UNDATED_V2 (pdf)\|MATERIALS_FIRSTPARTIAL_UNDATED_V2.pdf]] | examenes | published |
 | [[Source - 02-aerospace-materials-1 - examenes - MATERIALS_SECONDPARTIAL_2018 (docx)\|MATERIALS_SECONDPARTIAL_2018.docx]] | examenes | referenced |
 | [[Source - 02-aerospace-materials-1 - examenes - MATERIALS_SECONDPARTIAL_2019 (pdf)\|MATERIALS_SECONDPARTIAL_2019.pdf]] | examenes | referenced |
 | [[Source - 02-aerospace-materials-1 - examenes - MATERIALS_THIRDPARTIAL_2020 (pdf)\|MATERIALS_THIRDPARTIAL_2020.pdf]] | examenes | referenced |

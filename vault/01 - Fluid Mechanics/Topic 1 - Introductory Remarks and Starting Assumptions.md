@@ -1,14 +1,16 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 1: Introductory Remarks and Starting Assumptions"
-fuentes:
+type: topic
+subject: Fluid Mechanics
+unit: 1
+topic: "Topic 1: Introductory Remarks and Starting Assumptions"
+sources:
   - "Notes.pdf (Sánchez & Rodríguez-Rodríguez, UC3M), Chapter 1, pp. 1-8"
   - "slides_Chapters1-2.pdf, Slides 1.0 to 1.8"
 tags:
   - moc-topic
   - fluid-mechanics
   - second-year
-dificultad: low
+difficulty: 1
 ---
 
 # 🌊 Topic 1: Introductory Remarks and Starting Assumptions

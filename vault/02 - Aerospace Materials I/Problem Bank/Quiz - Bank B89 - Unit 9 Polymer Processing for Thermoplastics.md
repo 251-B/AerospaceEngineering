@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 9: thermoplastic polymer processing — extrusion, injection molding, blow molding, thermoforming and rotational molding"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 9: thermoplastic polymer processing — extrusion, injection molding, blow molding, thermoforming and rotational molding"
 bank_id: B89
 title: "Polymer processing for thermoplastics"
 category: mt3_test_block
@@ -17,7 +18,7 @@ concepts:
   - u9-process-rotational-molding
   - u9-process-blow-vs-rotational
 difficulty: 2
-origen: "Questions written for the bank in the style of Part I of MATERIALS_THIRDPARTIAL_2020.pdf, including 2020 Paper B Q3, 2016 ORD Q9b, and adaptations of Session 20 review questions. Content from Session 20 Slides 17-27, 29-30, 34 and 38."
+sources: "Questions written for the bank in the style of Part I of MATERIALS_THIRDPARTIAL_2020.pdf, including 2020 Paper B Q3, 2016 ORD Q9b, and adaptations of Session 20 review questions. Content from Session 20 Slides 17-27, 29-30, 34 and 38."
 tags:
   - problem-bank
   - midterm-3

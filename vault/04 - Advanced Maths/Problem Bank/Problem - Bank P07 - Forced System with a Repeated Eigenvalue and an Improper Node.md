@@ -1,6 +1,7 @@
 ---
-materia: Advanced Maths
-tema: "Unit 4: linear systems with a repeated eigenvalue and constant forcing"
+type: problem
+subject: Advanced Maths
+topic: "Unit 4: linear systems with a repeated eigenvalue and constant forcing"
 bank_id: P07
 title: "Non-homogeneous planar system with a defective matrix: Jordan form, equilibrium shift, IVP and the improper node"
 category: midterm_1_problem
@@ -11,7 +12,7 @@ difficulty: 2
 points: 5.0
 time_minutes: 30
 official: false
-origen: "Problem written for the bank in the format of MATHS_FIRSTPARTIAL_2019_MT2 (problem 1: a planar system with the repeated eigenvalue -2; its matrix has the same trace and determinant as this one, and this item adds a constant forcing, the equilibrium shift and the Jordan-form solution) and of the systems problems of MATHS_FIRSTPARTIAL_2020_G46_SOL; not an official exercise. Verified with scripts/am_bank/p07.py"
+sources: "Problem written for the bank in the format of MATHS_FIRSTPARTIAL_2019_MT2 (problem 1: a planar system with the repeated eigenvalue -2; its matrix has the same trace and determinant as this one, and this item adds a constant forcing, the equilibrium shift and the Jordan-form solution) and of the systems problems of MATHS_FIRSTPARTIAL_2020_G46_SOL; not an official exercise. Verified with scripts/am_bank/p07.py"
 tags:
   - problem-bank
   - midterm-1
@@ -43,13 +44,13 @@ $$x'=-x+y,\qquad y'=-x-3y+4.$$
 
 ## Setup
 
-#### Phase 1. Hypotheses and setup
+#### Hypotheses and setup
 
 - Unknowns $x(t)$, $y(t)$, $t\in\mathbb R$. First-order, linear, constant coefficients, **non-homogeneous** with a constant forcing; solutions exist for all $t$ and are unique given $\mathbf x(0)$.
 - Structure of the general solution (superposition): $\mathbf x=\mathbf x_p+\mathbf x_h$, with $\mathbf x_h$ the general solution of $\mathbf x'=A\mathbf x$.
 - Since $\mathbf f$ is constant and $0$ will not be an eigenvalue ($\det A\neq0$), a constant $\mathbf x_p$ exists: it is the equilibrium, and $\mathbf u=\mathbf x-\mathbf x_p$ obeys the homogeneous system.
 
-#### Phase 2. Canonical formulation
+#### Canonical formulation
 
 $$\mathbf x'=A\mathbf x+\mathbf f,\qquad A=\begin{pmatrix}-1&1\\-1&-3\end{pmatrix},\qquad \mathbf f=\begin{pmatrix}0\\4\end{pmatrix}.$$
 
@@ -202,7 +203,7 @@ $u_1+u_2=(2+t)e^{-2t}-(1+t)e^{-2t}=e^{-2t}>0$: the orbit never meets the invaria
 
 ## Interpretation
 
-#### Phase 4. Asymptotic and physical checks
+#### Asymptotic and physical checks
 
 - **Limits:** $t\to+\infty$: $\mathbf x\to(1,1)$ like $te^{-2t}$, slower than a pure $e^{-2t}$ because of the secular factor $t$. $t\to-\infty$: $\lvert\mathbf x\rvert\to\infty$. If $\mathbf f=\mathbf 0$ the portrait is the same, centred at the origin.
 - **Checks:** $P^{-1}AP=J$ with $\det P=1$; $A\mathbf x^*+\mathbf f=\mathbf 0$; the IVP solution satisfies both equations and the initial data; $\det\Phi=e^{-4t}$ matches Abel's formula for systems (extension).

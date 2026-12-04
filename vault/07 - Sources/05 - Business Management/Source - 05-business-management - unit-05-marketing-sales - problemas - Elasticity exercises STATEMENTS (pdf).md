@@ -1,4 +1,5 @@
 ---
+type: source
 subject: "Business Management"
 tags:
   - source
@@ -19,10 +20,11 @@ bytes: 155479
 - **Path:** `sources/cuatrimestre-1/05-business-management/unit-05-marketing-sales/problemas/Elasticity exercises STATEMENTS.pdf`
 - **Kind:** problemas
 - **Size:** 155.5 kB
-- **Status:** referenced by 7 note(s) below
+- **Status:** referenced by 8 note(s) below
 
 ## Referenced by
 
+- [[00 - Map/Map - Business Management]]
 - [[05 - Business Management/Problem - T5 Exercise 1 - Demand Curve and Midpoint Elasticities]]
 - [[05 - Business Management/Problem - T5 Exercise 2 - Quantity Sold After a Price Rise]]
 - [[05 - Business Management/Problem - T5 Exercise 3 - Mini Laptop Elasticity and Revenue]]

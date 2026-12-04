@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 6: capacitors and dielectric constant, requirements of insulators, loss factor, dielectric strength, ferroelectrics and piezoelectrics"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 6: capacitors and dielectric constant, requirements of insulators, loss factor, dielectric strength, ferroelectrics and piezoelectrics"
 bank_id: B42
 title: "Dielectrics, ferroelectrics and piezoelectrics"
 category: mt2_test_block
@@ -11,7 +12,7 @@ concepts:
   - u6-ferroelectric-polarisation
   - u6-piezoelectric
 difficulty: 2
-origen: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf; not official exercises. Content and data from Session 13 Slides 51-60."
+sources: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf; not official exercises. Content and data from Session 13 Slides 51-60."
 tags:
   - problem-bank
   - midterm-2

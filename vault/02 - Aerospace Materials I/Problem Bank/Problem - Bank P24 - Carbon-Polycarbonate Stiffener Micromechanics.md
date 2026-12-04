@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 10: composite materials"
+type: problem
+subject: Aerospace Materials I
+topic: "Unit 10: composite materials"
 bank_id: P24
 title: "Carbon-polycarbonate stiffener micromechanics"
 category: mt3_problem
@@ -11,7 +12,7 @@ difficulty: 2
 points: 5.0
 time_minutes: 25
 official: false
-origen: "Problem written for the bank in the style of the final of June 2017 (question 9) in MATERIALS_FINALEXAM_2017_EXTRA.pdf, the final of June 2014 (question 2) in MATERIALS_FINALEXAM_COMPILATION_2013-2017.pdf, and the final of June 2016 (question 9) in MATERIALS_FINALEXAM_2016_EXTRA_SOL.pdf; not an official exercise. Verified with tools/materials_bank/verify_mt3.py"
+sources: "Problem written for the bank in the style of the final of June 2017 (question 9) in MATERIALS_FINALEXAM_2017_EXTRA.pdf, the final of June 2014 (question 2) in MATERIALS_FINALEXAM_COMPILATION_2013-2017.pdf, and the final of June 2016 (question 9) in MATERIALS_FINALEXAM_2016_EXTRA_SOL.pdf; not an official exercise. Verified with tools/materials_bank/verify_mt3.py"
 tags:
   - problem-bank
   - midterm-3

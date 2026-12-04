@@ -1,4 +1,5 @@
 ---
+type: source
 subject: "Advanced Maths"
 tags:
   - source
@@ -19,10 +20,11 @@ bytes: 44385
 - **Path:** `sources/cuatrimestre-1/04-advanced-maths/unit-02-first-order-odes/problemas/ProblemsCh2.pdf`
 - **Kind:** problemas
 - **Size:** 44.4 kB
-- **Status:** referenced by 18 note(s) below
+- **Status:** referenced by 19 note(s) below
 
 ## Referenced by
 
+- [[00 - Map/Map - Advanced Maths]]
 - [[04 - Advanced Maths/Problem - Ch2-P1 Direct Integration General Solutions]]
 - [[04 - Advanced Maths/Problem - Ch2-P10 Uniqueness via Integrating Transformation]]
 - [[04 - Advanced Maths/Problem - Ch2-P11 Invariance of Solution Ratios in Linear ODEs]]

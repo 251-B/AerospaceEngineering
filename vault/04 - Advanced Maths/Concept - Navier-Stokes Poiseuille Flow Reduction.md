@@ -1,15 +1,17 @@
 ---
-materia: "Advanced Mathematics"
-tema: "Tema 1: Introduction, Modeling and Classification of ODEs"
+type: concept
+subject: Advanced Maths
+unit: 1
+topic: "Tema 1: Introduction, Modeling and Classification of ODEs"
 tags:
-  - teoria
-  - concepto-clave
+  - theory
+  - key-concept
   - navier-stokes
   - poiseuille
-  - mecanica-fluidos
-  - reduccion-edo
-dificultad: alta
-prerrequisitos:
+  - fluid-mechanics
+  - ode-reduction
+difficulty: 3
+prerequisites:
   - "Calculus II (Cylindrical coordinates, Laplacian operator)"
   - "Fluid Mechanics (Navier-Stokes momentum equations)"
 ---

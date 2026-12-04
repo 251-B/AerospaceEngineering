@@ -1,12 +1,13 @@
 ---
+type: source
 subject: "Engineering Mechanics"
 tags:
   - source
   - examenes
-  - not-referenced
+  - published
 path: "sources/cuatrimestre-1/03-engineering-mechanics/examenes/MECHANICS_SECONDPARTIAL_2014.pdf"
 kind: examenes
-status: not-referenced
+status: published
 bytes: 1326334
 ---
 
@@ -19,7 +20,7 @@ bytes: 1326334
 - **Path:** `sources/cuatrimestre-1/03-engineering-mechanics/examenes/MECHANICS_SECONDPARTIAL_2014.pdf`
 - **Kind:** examenes
 - **Size:** 1.3 MB
-- **Status:** not referenced yet: no vault note mentions this file, so its content still has to be extracted
+- **Status:** published in the portal's PDF library (assets/data/sources.js); no vault note cites it yet
 
 ## Referenced by
 

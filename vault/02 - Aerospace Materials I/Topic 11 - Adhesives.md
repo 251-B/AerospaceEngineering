@@ -1,7 +1,9 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 11: Adhesives"
-fuentes: "Session 24 T11 Adhesives.pdf, Slides 1-38"
+type: topic
+subject: Aerospace Materials I
+unit: 11
+topic: "Topic 11: Adhesives"
+sources: "Session 24 T11 Adhesives.pdf, Slides 1-38"
 tags:
   - theory
   - topic-moc
@@ -11,8 +13,8 @@ tags:
   - surface-preparation
   - failure-modes
   - degradation
-dificultad: medium
-prerrequisitos:
+difficulty: 2
+prerequisites:
   - "[[Topic 1 - Bonding in Solids and Material Properties]]"
   - "[[Topic 5 - Mechanical Properties]]"
   - "[[Topic 7 - Magnetic and Thermal Properties]]"

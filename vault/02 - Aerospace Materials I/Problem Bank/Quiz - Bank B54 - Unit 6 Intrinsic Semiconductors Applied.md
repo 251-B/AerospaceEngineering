@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 6: intrinsic semiconductors applied: conductivity against temperature, carrier concentration, band gap from data, bonding and mobility"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 6: intrinsic semiconductors applied: conductivity against temperature, carrier concentration, band gap from data, bonding and mobility"
 bank_id: B54
 title: "Intrinsic semiconductors applied"
 category: mt2_test_block
@@ -17,7 +18,7 @@ concepts:
   - u6-intrinsic-mobility-purity
   - u6-photon-gap-excitation
 difficulty: 2
-origen: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf; not official exercises. Content and data from Session 13 Slides 25-34 and 46."
+sources: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf; not official exercises. Content and data from Session 13 Slides 25-34 and 46."
 tags:
   - problem-bank
   - midterm-2

@@ -1,6 +1,7 @@
 ---
-materia: Business Management
-tema: "Unit 4: production systems, planning, productivity, break-even point and operating leverage"
+type: quiz
+subject: Business Management
+topic: "Unit 4: production systems, planning, productivity, break-even point and operating leverage"
 bank_id: F02
 title: "Production systems, costs and operating leverage"
 category: mt2_tf_block
@@ -17,7 +18,7 @@ concepts:
   - u4-operating-leverage-meaning
   - u4-margin-of-safety
 difficulty: 2
-origen: "Statements written for the bank in the style of Exercise 4 of BUSINESS_SECONDPARTIAL_2026_EXAMPLES_SOL.pdf; not official exercises. Content from Topic 4, Slides 6, 10, 14, 17, 18, 25, 31, 34, 37, 40, 42 and 43."
+sources: "Statements written for the bank in the style of Exercise 4 of BUSINESS_SECONDPARTIAL_2026_EXAMPLES_SOL.pdf; not official exercises. Content from Topic 4, Slides 6, 10, 14, 17, 18, 25, 31, 34, 37, 40, 42 and 43."
 tags:
   - problem-bank
   - midterm-2

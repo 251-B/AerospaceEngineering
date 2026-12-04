@@ -1,13 +1,15 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 7: Viscous Flows"
+type: problem
+subject: Fluid Mechanics
+unit: 7
+topic: "Topic 7: Viscous Flows"
 tags:
-  - problema-examen
-  - flujo-viscoso
-  - flujo-lento
-  - tuberia
-dificultad: alta
-fuente: "sources/cuatrimestre-1/01-fluid-mechanics/unit-07-viscous-flow/problemas/VF4.pdf"
+  - exam-problem
+  - viscous-flow
+  - creeping-flow
+  - pipe
+difficulty: 3
+sources: "sources/cuatrimestre-1/01-fluid-mechanics/unit-07-viscous-flow/problemas/VF4.pdf"
 id: "vf4"
 pill: "VF4: Pipe and bar"
 sheets:

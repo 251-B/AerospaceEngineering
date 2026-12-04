@@ -1,8 +1,10 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 4: Phase Diagrams and Solidification"
-origen: "Problems T4_PhaseDiagrams II.pdf, Problem 10"
-dificultad: medium
+type: problem
+subject: Aerospace Materials I
+unit: 4
+topic: "Topic 4: Phase Diagrams and Solidification"
+sources: "Problems T4_PhaseDiagrams II.pdf, Problem 10"
+difficulty: 2
 tags:
   - official-problem
   - solved
@@ -20,7 +22,7 @@ tags:
 
 ---
 
-## 📊 1. Phase 1: Hypotheses and Degrees of Freedom
+## 📊 1. Hypotheses and Degrees of Freedom
 
 1. Equilibrium, Fe-Fe₃C diagram [Session 9 Slides 4, 10].
 2. Below 727 °C every alloy is α (0.022) + Fe₃C (6.67); one ferrite fraction gives one composition.
@@ -28,7 +30,7 @@ tags:
 
 ---
 
-## 🧠 2. Phase 2: Frames and Change of Basis
+## 🧠 2. Frames and Change of Basis
 
 Frame: the Fe-Fe₃C diagram (wt% C, °C). The lever rule on the α-Fe₃C tie line (a), the short tie line through the eutectoid point (b), the invariant lines (c) and the tie lines at 1148 °C (the statement's temperature, just above the eutectic: 1147 + ΔT) and 727 + ΔT (d) [Session 7 Slides 16, 32].
 
@@ -36,7 +38,7 @@ Frame: the Fe-Fe₃C diagram (wt% C, °C). The lever rule on the α-Fe₃C tie l
 
 ---
 
-## 🔢 3. Phase 3: Step-by-Step Derivation
+## 🔢 3. Step-by-Step Derivation
 
 ### a) Alloy with $W_\alpha$ = 0.267
 $$W_\alpha = \frac{C_{\text{Fe}_3\text{C}} - C_0}{C_{\text{Fe}_3\text{C}} - C_\alpha} \;\Rightarrow\; C_0 = C_{\text{Fe}_3\text{C}} - W_\alpha\,(C_{\text{Fe}_3\text{C}} - C_\alpha)$$
@@ -65,7 +67,7 @@ The microconstituents (primary austenite and ledeburite) **change** too: the aus
 
 ---
 
-## 🔍 4. Phase 4: Units and Limits, with Physical and Dimensional Verification
+## 🔍 4. Units and Limits, with Physical and Dimensional Verification
 
 - (a): $(6.67 - 4.895)/6.648 = 0.267$ ✓.
 - (d): 1.5 %: $0.875 \times 0.76 + 0.125 \times 6.67 = 0.665 + 0.834 = 1.50$ % C ✓; 3 %: $0.621 \times 0.76 + 0.379 \times 6.67 = 0.47 + 2.53 = 3.0$ % C ✓.

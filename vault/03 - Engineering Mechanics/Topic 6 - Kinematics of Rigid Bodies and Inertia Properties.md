@@ -1,9 +1,12 @@
 ---
+type: topic
+subject: Engineering Mechanics
+unit: 6
 title: "Topic 6 - Kinematics of Rigid Bodies and Inertia Properties"
-subject: "Mechanics Applied to Aerospace Engineering"
+course_title: "Mechanics Applied to Aerospace Engineering"
 course: "251-14165 (UC3M)"
-source: "sources/cuatrimestre-1/03-engineering-mechanics/teoria/Notes.pdf"
-type: "Theory"
+sources: "sources/cuatrimestre-1/03-engineering-mechanics/teoria/Notes.pdf"
+description: "Theory"
 language: "English"
 tags:
   - theory

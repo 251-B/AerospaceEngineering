@@ -1,4 +1,5 @@
 ---
+type: source
 subject: "Engineering Mechanics"
 tags:
   - source
@@ -23,4 +24,4 @@ bytes: 3069336
 
 ## Referenced by
 
-- [[06 - Repository/Rules - EM Mission Progress]]
+- [[06 - Repository/Log - EM Mission Progress]]

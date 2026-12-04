@@ -1,14 +1,16 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 3: Conservation Laws"
+type: problem
+subject: Fluid Mechanics
+unit: 3
+topic: "Topic 3: Conservation Laws"
 tags:
-  - problema-examen
-  - leyes-de-conservacion
-  - momento-lineal
-  - momento-angular
+  - exam-problem
+  - conservation-laws
+  - linear-momentum
+  - angular-momentum
   - gas
-dificultad: media
-fuente: "sources/cuatrimestre-1/01-fluid-mechanics/unit-03-conservation-laws/problemas/CL12.pdf"
+difficulty: 2
+sources: "sources/cuatrimestre-1/01-fluid-mechanics/unit-03-conservation-laws/problemas/CL12.pdf"
 id: "cl12"
 pill: "CL12: Gas in a U-Pipe"
 tags_html:
@@ -36,7 +38,7 @@ The gas circulating along the pipe of cross section $A$ depicted in the figure o
 
 Source: CL12.pdf (page 1, exam of Dec 16, 2011). Notes.pdf, Chapter 3: integral mass balance Eq. 3.11, integral momentum balance Eq. 3.36, integral angular momentum balance Eq. 3.38, integral total energy balance Eq. 3.46.
 
-## Phase 1: Hypotheses, Data and Unknowns
+## Hypotheses, Data and Unknowns
 
 - Steady compressible flow of a perfect gas ($p = \rho R_gT$, $h = c_pT = \frac{\gamma}{\gamma-1}R_gT$); neglect $\bar{g}$; pipe insulated and at rest (no heat, no work); uniform properties at both sections.
 - Geometry (figure): inverted U of constant section $A$; the gas goes up the left leg ($\bar{v} = V_u\bar{e}_y$ at the measuring section) and down the right leg, discharging as a free jet ($p = p_a$, $\bar{v} = -V_o\bar{e}_y$) at a horizontal distance $L$ from the left leg; the origin $O$ is on the axis of the left leg.
@@ -49,7 +51,7 @@ Source: CL12.pdf (page 1, exam of Dec 16, 2011). Notes.pdf, Chapter 3: integral 
 | $A$, $L$ | pipe section, distance between legs | m$^2$, m |
 | $\bar{F}$, $\bar{M}$ | force and moment on the pipe | N, N$\cdot$m |
 
-## Phase 2: Frames, Control Volume and Surfaces
+## Frames, Control Volume and Surfaces
 
 - Frame fixed to the pipe; $\bar{e}_x$ horizontal (from the left leg to the right leg), $\bar{e}_y$ vertical upwards, $\bar{e}_z = \bar{e}_x\wedge\bar{e}_y$ towards the reader. Fixed control volume.
 - Surfaces: $\Sigma_u$ (measuring section, $\bar{n} = -\bar{e}_y$), $\Sigma_o$ (outlet, $\bar{n} = -\bar{e}_y$), $\Sigma_w$ (inner wall). Positions: $\bar{x} = y\bar{e}_y + \bar{\eta}$ on $\Sigma_u$ and $\bar{x} = L\bar{e}_x + y\bar{e}_y + \bar{\eta}$ on $\Sigma_o$, with $\int\bar{\eta}\,d\sigma = 0$.
@@ -61,7 +63,7 @@ $$ \boxed{\,\bar{F} = \int_{\Sigma_w}\left[(p - p_a)\,\bar{n} - \bar{\bar{\tau}}
 
 $$ \boxed{\,\bar{M} = \int_{\Sigma_w}\bar{x}\wedge\left[(p - p_a)\,\bar{n} - \bar{\bar{\tau}}'\cdot\bar{n}\right]d\sigma\,} $$
 
-## Phase 3: Balances, Surface by Surface
+## Balances, Surface by Surface
 
 **Mass (Notes Eq. 3.11)**
 
@@ -129,7 +131,7 @@ Boxed $\Sigma_w$ terms: $-\bar{M}$.
 
 $$ -\rho_uV_uA\,LV_o\,\bar{e}_z = -\bar{M} \;\Longrightarrow\; \boxed{\,\bar{M} = \rho_uV_uA\,L\,V_o\,\bar{e}_z = \frac{p_u}{R_gT_u}V_uA\,L\,V_o\,\bar{e}_z\,} \tag{5} $$
 
-## Phase 4: Interpretation, Limits and Dimensional Check
+## Interpretation, Limits and Dimensional Check
 
 - Adiabatic, workless flow keeps the stagnation enthalpy (2); the pressure drop to $p_a$ lowers the density, so the gas accelerates ($V_o > V_u$) and cools slightly ($T_o < T_u$).
 - Both legs push the pipe upwards: the gas turning down in the right leg and the gauge pressure at the measuring section. The moment comes only from the outlet jet, offset by $L$ from $O$.

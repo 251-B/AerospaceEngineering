@@ -1,5 +1,8 @@
 ---
-subject: Mechanics Applied to Aerospace Engineering
+type: concept
+subject: Engineering Mechanics
+unit: 5
+course_title: "Mechanics Applied to Aerospace Engineering"
 topic: 5 - Relative Motion
 concept: Angular Velocity, Angular Acceleration and Coriolis Theorem
 tags:
@@ -7,11 +10,12 @@ tags:
   - topic-5
   - angular-velocity
   - coriolis-theorem
+summary: "Summarises frame angular velocity and acceleration, the Coriolis differentiation theorem, and composition of angular motions."
 ---
 
 # Concept: Angular Velocity, Angular Acceleration and the Coriolis Theorem
 
-Part of [[Topic 5 - Relative Motion]] (Sections 5–8).
+Part of [[Topic 5 - Relative Motion#🌀 5. Angular Motion of a Reference Frame (Slides 14–16, Notes Secs. 1.7 and 3.1)|5. Angular Motion of a Reference Frame]], [[Topic 5 - Relative Motion#⚙️ 6. The Coriolis Theorem (Slides 17–18, Notes Sec. 3.1)|6. The Coriolis Theorem]], [[Topic 5 - Relative Motion#➕ 7. Composition of Angular Motions (Slide 19, Notes Eqs. 3.10–3.15)|7. Composition of Angular Motions]], and [[Topic 5 - Relative Motion#🎯 8. Angular Velocity from Simple Rotations (Slides 20–21)|8. Angular Velocity from Simple Rotations]].
 
 ## 1. Angular velocity and acceleration
 $\boldsymbol{\omega}_{10}$ points along the instantaneous axis of rotation of $\mathcal{B}_1$ relative to $\mathcal{B}_0$ (right-hand rule) and its magnitude is the angular rate (Slide 14). It is unrelated to the motion of the origin. The basis vectors of $S_1$ change, seen from $S_0$, as $\left.d\mathbf{i}_1/dt\right|_0 = \boldsymbol{\omega}_{10}\times\mathbf{i}_1$ (Notes Eqs. 3.3–3.5). The angular acceleration is $\boldsymbol{\alpha}_{10} = \left.d\boldsymbol{\omega}_{10}/dt\right|_0$; its component along $\boldsymbol{\omega}_{10}$ changes the rate, its perpendicular component changes the axis (Slide 15).

@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 5: working stress and safety factor, tensile strength, necking and fracture stress"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 5: working stress and safety factor, tensile strength, necking and fracture stress"
 bank_id: B24
 title: "Working stress, tensile strength and necking"
 category: mt2_test_block
@@ -10,7 +11,7 @@ concepts:
   - u5-tensile-strength-definition
   - u5-necking-fracture-stress
 difficulty: 2
-origen: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf; not official exercises. Data from Session 11, Slides 9 and 29-31."
+sources: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf; not official exercises. Data from Session 11, Slides 9 and 29-31."
 tags:
   - problem-bank
   - midterm-2

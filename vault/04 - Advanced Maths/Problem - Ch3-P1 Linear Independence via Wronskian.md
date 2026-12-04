@@ -1,13 +1,15 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 3: Second-Order Linear ODEs General Theory and Constant Coefficients"
-origen: "ProblemsCh3.pdf — Exercise 1"
-dificultad: media
+type: problem
+subject: Advanced Maths
+unit: 3
+topic: "Tema 3: Second-Order Linear ODEs General Theory and Constant Coefficients"
+sources: "ProblemsCh3.pdf — Exercise 1"
+difficulty: 2
 tags:
-  - problema-resuelto
-  - wronskiano
-  - independencia-lineal
-  - edos-segundo-orden
+  - solved-problem
+  - wronskian
+  - linear-independence
+  - second-order-odes
   - aerospace-maths
 ---
 
@@ -23,7 +25,7 @@ By finding the Wronskian of the following pairs of functions, show that they are
 
 ---
 
-## 📊 1. Identificación de Datos e Hipótesis (Phase 1)
+## 📊 1. Identificación de Datos e Hipótesis
 
 ### Mathematical Setting:
 We are given three pairs of smooth real functions $\{x_1(t), x_2(t)\} \subset C^\infty(\mathbb{R})$.
@@ -39,7 +41,7 @@ Compute the Wronskian determinant $W[x_1, x_2](t)$ for each pair and prove that 
 
 ---
 
-## 🧠 2. Estrategia y Planteamiento Matemático (Phase 2)
+## 🧠 2. Estrategia y Planteamiento Matemático
 
 ### Wronskian Definition:
 For two differentiable functions $x_1, x_2 \in C^1(I)$, the Wronskian determinant is defined as:
@@ -56,7 +58,7 @@ For solutions of $x'' + px' + qx = 0$ the notes also show that $W \equiv 0$ or $
 
 ---
 
-## 🔢 3. Resolución Matemática Paso a Paso (Phase 3)
+## 🔢 3. Resolución Matemática Paso a Paso
 
 ### Part (i): Distinct Exponential Modes $x_1(t) = e^{k_1 t}$, $x_2(t) = e^{k_2 t}$ ($k_1 \neq k_2$)
 
@@ -120,7 +122,7 @@ For solutions of $x'' + px' + qx = 0$ the notes also show that $W \equiv 0$ or $
 
 ---
 
-## 🎯 4. Resultado Final y Análisis Físico (Phase 4)
+## 🎯 4. Resultado Final y Análisis Físico
 
 ### Master Summary of Wronskian Determinants:
 

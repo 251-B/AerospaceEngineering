@@ -1,16 +1,20 @@
 ---
-subject: Mechanics Applied to Aerospace Engineering
+type: concept
+subject: Engineering Mechanics
+unit: 5
+course_title: "Mechanics Applied to Aerospace Engineering"
 topic: 5 - Relative Motion
 concept: Relative Kinematics of the Point Particle
 tags:
   - concept
   - topic-5
   - relative-kinematics
+summary: "States the relative position, velocity, and acceleration composition formulas for a point particle observed from a moving frame."
 ---
 
 # Concept: Relative Kinematics of the Point Particle
 
-Part of [[Topic 5 - Relative Motion]] (Sections 9–10).
+Part of [[Topic 5 - Relative Motion#🛰️ 9. Configuration and Motion of a Reference Frame (Slide 22, Notes Sec. 3.2)|9. Configuration and Motion of a Reference Frame]] and [[Topic 5 - Relative Motion#🚀 10. Relative Kinematics of the Point Particle (Slides 23–26, Notes Sec. 3.2)|10. Relative Kinematics of the Point Particle]].
 
 ## 1. Data of the moving frame (Slide 22)
 $S_1 = \{A; \mathcal{B}_1\}$ is fully described by $\mathbf{r}_0^A(t)$ and its attitude $[{}_0R_1](t)$; from them come $\mathbf{v}_0^A, \mathbf{a}_0^A, \boldsymbol{\omega}_{10}, \boldsymbol{\alpha}_{10}$. If they are known a priori, they are not unknowns of the problem.

@@ -1,8 +1,8 @@
 ---
-subject: Advanced Maths
 type: schedule
+subject: Advanced Maths
 calendar: advanced-maths
-source: sources/cuatrimestre-1/04-advanced-maths/schedule/lecture_schedule_2026-27.txt
+sources: sources/cuatrimestre-1/04-advanced-maths/schedule/lecture_schedule_2026-27.txt
 basis: log
 term_end: 2026-12-18
 tags:

@@ -1,8 +1,10 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 5: Mechanical Properties"
-origen: "Problems T5_MechanicalProperties.pdf, Problem 3"
-dificultad: hard
+type: problem
+subject: Aerospace Materials I
+unit: 5
+topic: "Topic 5: Mechanical Properties"
+sources: "Problems T5_MechanicalProperties.pdf, Problem 3"
+difficulty: 3
 badge: "Tensile test · true stress and strain · design"
 tags:
   - official-problem

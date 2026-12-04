@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 8: ceramic crystal structures"
+type: problem
+subject: Aerospace Materials I
+topic: "Unit 8: ceramic crystal structures"
 bank_id: P33
 title: "Zinc blende semiconductor ceramic structure and density"
 category: mt3_problem
@@ -11,7 +12,7 @@ difficulty: 2
 points: 5.0
 time_minutes: 30
 official: false
-origen: "Problem written for the bank in the style of Problems T8 (problem 1) and the final of June 2014 (question 1); not an official exercise. Verified with tools/materials_bank/verify_mt3.py"
+sources: "Problem written for the bank in the style of Problems T8 (problem 1) and the final of June 2014 (question 1); not an official exercise. Verified with tools/materials_bank/verify_mt3.py"
 tags:
   - problem-bank
   - midterm-3

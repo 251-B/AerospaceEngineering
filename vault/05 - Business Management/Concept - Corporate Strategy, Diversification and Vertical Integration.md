@@ -1,13 +1,16 @@
 ---
-materia: Business Management
-tema: "Topic 2: Value Creation - Environment and Competitive Advantage"
+type: concept
+subject: Business Management
+unit: 2
+topic: "Topic 2: Value Creation - Environment and Competitive Advantage"
 tags:
-  - teoria
-  - concepto-clave
+  - theory
+  - key-concept
   - business-management
-  - estrategia
-dificultad: media
-prerrequisitos: []
+  - strategy
+difficulty: 2
+prerequisites: []
+summary: "Covers corporate scope decisions, related and unrelated diversification, and the trade-offs of vertical integration."
 ---
 
 # 📖 Concept: Corporate Strategy, Diversification and Vertical Integration
@@ -17,8 +20,7 @@ prerrequisitos: []
 ---
 
 ## 🎯 1. Fundamental Rationale: Where to Compete?
-
-While business-level strategy addresses *how* to compete within an existing competitive space, **Corporate Strategy** determines the overarching portfolio of industries, markets, and stages of production in which the firm allocates its capital:
+Corporate strategy sets the firm's boundaries across **product**, **geographical**, and **vertical** scope (where to compete), complementing business strategy (how to compete). See [[Topic 2 - Value Creation - Environment and Competitive Advantage#12. Corporate strategy and business strategy Slides 17-18|12. Corporate strategy and business strategy]] and [[Topic 2 - Value Creation - Environment and Competitive Advantage#13. The three dimensions of scope Slide 19|13. The three dimensions of scope]].
 
 ```
                                   CORPORATE STRATEGY
@@ -41,32 +43,17 @@ Strategic decisions are distinguished from tactical and operational decisions by
 ---
 
 ## 🔍 2. Corporate Diversification
-
-Diversification occurs when a firm expands into new product categories or enters distinct customer markets outside its core industry.
+Diversification expands the firm into new products or markets—either **related** (sharing technological, operational, or commercial links for economies of scope) or **unrelated** (conglomerate risk spreading)—motivated by growth, risk reduction, or profitability. See [[Topic 2 - Value Creation - Environment and Competitive Advantage#17. Corporate strategy diversification Slide 25|17. Corporate strategy: diversification]] and [[Topic 2 - Value Creation - Environment and Competitive Advantage#18. Types of diversification Slide 26|18. Types of diversification]].
 
 ### Decision Criteria for Diversification (Grant, 2002):
 1. **Industry Attractiveness Test:** Is the target industry structurally profitable (favorable Porter 5 Forces)?
 2. **Cost-of-Entry Test:** Does entry expenditure dissipate expected capitalized future profits?
 3. **Better-Off Test:** Does combining the two business units yield a competitive advantage that neither possessed independently ($1 + 1 > 2$)?
 
-### Types of Diversification:
-* **Related Diversification (Concentric):**
-  * Expanding into product markets that share strategic, technological, manufacturing, or commercial linkages with the existing core business.
-  * *Economic Driver:* Exploiting **economies of scope** (using existing R&D labs, engineering talent, brand reputation, or distribution logistics to produce multiple goods at a lower aggregate cost than independent single-product firms).
-* **Unrelated Diversification (Conglomerate):**
-  * Entering completely disconnected industries with zero technological or operational synergies (e.g., an aerospace company buying a food distribution chain).
-  * *Economic Driver:* Pure financial portfolio risk diversification, smoothing corporate earnings volatility, or allocating internal corporate capital to undervalued assets.
-
-### Strategic Motivations:
-* **Growth:** Escaping mature, declining, or stagnant legacy industries.
-* **Risk Reduction:** Diversifying cash flows across counter-cyclical business sectors.
-* **Profitability:** Synergistic sharing of intangible assets, intellectual property, and managerial competencies.
-
 ---
 
 ## ⛓️ 3. Vertical Integration (Vertical Scope)
-
-Vertical integration defines the extent to which a firm performs sequential stages of the value chain internally rather than buying intermediate goods and services from external vendors.
+Vertical integration determines which sequential value-chain stages the firm performs internally—**backward** (upstream toward inputs) or **forward** (downstream toward end-users)—balancing coordination control against capital rigidity. See [[Topic 2 - Value Creation - Environment and Competitive Advantage#19. Vertical integration Slide 27|19. Vertical integration]].
 
 ```
                            RAW MATERIAL EXTRACTION
@@ -85,24 +72,10 @@ Vertical integration defines the extent to which a firm performs sequential stag
                            AFTER-SALES MRO SERVICE
 ```
 
-### Modes of Integration:
-* **Backward / Upstream Integration:** Moving closer to the initial inputs and raw materials (e.g., an airframe manufacturer developing its own internal composite materials synthesis plant).
-* **Forward / Downstream Integration:** Moving closer to the ultimate end-user (e.g., an engine manufacturer operating its own global Maintenance, Repair, and Overhaul — MRO service network).
-
-### Comprehensive Trade-Off Analysis:
-
-#### Strategic Advantages:
-1. **Direct Quality and Operational Control:** Complete oversight of manufacturing standards, metallurgical tolerances, and delivery schedules.
-2. **Mitigation of Market Transaction Costs:** Elimination of search, contracting, and bargaining costs.
-3. **Protection against the "Hold-Up" Problem:** When production requires specialized, highly specific assets, external suppliers might opportunistically renegotiate contracts; integration eliminates this vulnerability.
-4. **Reduction of Information Asymmetries:** Proprietary design data remains protected inside firm walls, preventing leakage to competitors.
-5. **Elimination of Double Marginalization:** Removing successive intermediate profit markups levied by independent upstream and downstream monopolists.
-
-#### Strategic Disadvantages:
-1. **Capital Intensity and High Fixed Costs:** Immense capital outlay required to build and maintain specialized production facilities, elevating financial operating leverage.
-2. **Loss of Flexibility and Technological Lock-In:** Inability to rapidly switch to emerging, superior technological solutions developed by external third-party specialists.
-3. **Loss of Supplier Economies of Scale:** An internal production unit serving only internal demand may fail to reach minimum efficient scale, producing components at higher unit cost than open-market suppliers.
-4. **Administrative Bureaucracy and Inefficiency:** Large internal hierarchies suffer from administrative coordination friction, internal transfer pricing disputes, and organizational slack.
+* **Aerospace Examples:** Backward integration = an airframe manufacturer operating its own composite synthesis plant; forward integration = an engine manufacturer running a global Maintenance, Repair, and Overhaul (MRO) network.
+* **Additional Economic Mechanisms:**
+  * *Advantages:* Protection against the **"Hold-Up" Problem** (opportunistic renegotiation around specialized assets), **reduction of information asymmetries** (protecting proprietary design data), and **elimination of double marginalization** (removing successive upstream/downstream monopolist markups).
+  * *Disadvantages:* **Loss of supplier economies of scale** (internal units failing to reach minimum efficient scale), **technological lock-in**, and **internal transfer pricing disputes**.
 
 ---
 

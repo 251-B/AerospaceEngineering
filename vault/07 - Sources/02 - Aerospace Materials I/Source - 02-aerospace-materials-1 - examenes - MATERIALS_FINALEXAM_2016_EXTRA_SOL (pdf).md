@@ -1,4 +1,5 @@
 ---
+type: source
 subject: "Aerospace Materials I"
 tags:
   - source
@@ -32,5 +33,5 @@ bytes: 357215
 - [[02 - Aerospace Materials I/Problem Bank/Quiz - Bank B81 - Unit 9 Semicrystalline Structure Spherulites and Lamellae]]
 - [[02 - Aerospace Materials I/Problem Bank/Quiz - Bank B85 - Unit 9 Structural Factors Controlling Tg and Tm]]
 - [[02 - Aerospace Materials I/Problem Bank/Quiz - Bank B99 - Unit 10 Transverse Isostress and Fracture Curves]]
-- [[02 - Aerospace Materials I/Problem Bank/Rules - Midterm 2 Exam Style Analysis]]
-- [[02 - Aerospace Materials I/Problem Bank/Rules - Midterm 3 Exam Style Analysis]]
+- [[02 - Aerospace Materials I/Problem Bank/Rules - MAT Midterm 2 Exam Style Analysis]]
+- [[02 - Aerospace Materials I/Problem Bank/Rules - MAT Midterm 3 Exam Style Analysis]]

@@ -1,10 +1,11 @@
 ---
-subject: "Repository"
+type: tool
+subject: Repository
 tags:
   - repository
   - tool
   - generator
-source: "tools/sources_manifest.py"
+sources: "tools/sources_manifest.py"
 ---
 
 # Tool - sources_manifest
@@ -29,4 +30,4 @@ It reads `sources/cuatrimestre-1/`. Without `--check`, it writes `assets/data/so
 
 ## Related
 
-[[Repository MOC]] · [[Tool - build_sources_pages]] · [[Tool - Test suite]] · [[Rules - AGENTS.md]]
+[[Repository MOC]] · [[Tool - build_sources_pages]] · [[Tool - Test suite]] · [[Rules - AGENTS]]

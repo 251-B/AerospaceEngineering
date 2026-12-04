@@ -1,10 +1,12 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 2: First-Order ODEs and Qualitative Dynamics"
-origen: "ProblemsCh2.pdf — Exercise 2.10"
-dificultad: media
+type: problem
+subject: Advanced Maths
+unit: 2
+topic: "Tema 2: First-Order ODEs and Qualitative Dynamics"
+sources: "ProblemsCh2.pdf — Exercise 2.10"
+difficulty: 2
 tags:
-  - problema-resuelto
+  - solved-problem
   - uniqueness
   - linear-odes
   - integrating-factor
@@ -29,7 +31,7 @@ with $p(t)$ a continuous function has a unique solution, and calculate it. What 
 
 ---
 
-## Phase 1: Classification, Hypotheses and Domain
+## Classification, Hypotheses and Domain
 
 Data: $p$ continuous on an open interval $I \ni t_0$; $y_0 \in \mathbb{R}$ arbitrary. A solution is a differentiable function $y: J \to \mathbb{R}$ on an interval $J \subseteq I$ containing $t_0$ with $y' = -p(t)\,y$ and $y(t_0) = y_0$. Linearity of the equation means that no non-linear terms can cause finite-time blow-up, so we may expect solutions on all of $I$.
 
@@ -37,7 +39,7 @@ We must prove two statements: (a) any solution is given by one explicit formula 
 
 ---
 
-## Phase 2: Choice of Method and Change of Variables
+## Choice of Method and Change of Variables
 
 Why this method (the hint): the function $P(t) = \int_{t_0}^{t}p(s)\,ds$ is differentiable with $P' = p$ because $p$ is continuous (Fundamental Theorem of Calculus). The function $e^{P(t)}$ is exactly an integrating factor $\mu$ for $y' + p y = 0$. For any solution $y$, the product $z = y\,e^{P}$ should have zero derivative, which forces $z$ to be constant.
 
@@ -47,7 +49,7 @@ Change of unknown, written explicitly: $z(t) = y(t)\,e^{P(t)}$, $P(t) = \int_{t_
 
 ---
 
-## Phase 3: Step-by-Step Derivation
+## Step-by-Step Derivation
 
 ### Uniqueness
 
@@ -75,7 +77,7 @@ The formula gives $y(t) = 0\cdot e^{-P(t)} \equiv 0$, the trivial solution. By t
 
 ---
 
-## Phase 4: Verification, Limits and Interpretation
+## Verification, Limits and Interpretation
 
 Check with $p(t) = 2t$, $t_0 = 0$, $y_0 = 3$: $P = t^2$, $y = 3e^{-t^2}$, $y' = -6t\,e^{-t^2} = -2t\,y$. Correct.
 

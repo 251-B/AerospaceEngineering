@@ -1,8 +1,10 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 2: Structure of Materials and Crystalline Defects"
-origen: "Problems T2 defects.pdf, Problem 6"
-dificultad: low
+type: problem
+subject: Aerospace Materials I
+unit: 2
+topic: "Topic 2: Structure of Materials and Crystalline Defects"
+sources: "Problems T2 defects.pdf, Problem 6"
+difficulty: 1
 tags:
   - official-problem
   - solved
@@ -21,7 +23,7 @@ tags:
 
 ---
 
-## 📊 1. Phase 1: Hypotheses and Degrees of Freedom
+## 📊 1. Hypotheses and Degrees of Freedom
 
 ### Lattice Models:
 1. **Ferritic Iron ($\alpha\text{-Fe}$):** Body-Centred Cubic (BCC) lattice, lattice parameter $a$.
@@ -32,7 +34,7 @@ tags:
 
 ---
 
-## 🧠 2. Phase 2: Frames and Change of Basis
+## 🧠 2. Frames and Change of Basis
 
 Citing the theory of dislocations and slip systems [Session 4 Slides 35–37]:
 * **In the BCC lattice:**
@@ -46,7 +48,7 @@ Citing the theory of dislocations and slip systems [Session 4 Slides 35–37]:
 
 ---
 
-## 🔢 3. Phase 3: Step-by-Step Derivation
+## 🔢 3. Step-by-Step Derivation
 
 ### 1. Magnitude in $\alpha\text{-Fe}$ (BCC):
 * Burgers vector in Cartesian components:
@@ -69,7 +71,7 @@ Citing the theory of dislocations and slip systems [Session 4 Slides 35–37]:
 
 ---
 
-## 🎯 4. Phase 4: Units and Limits
+## 🎯 4. Units and Limits
 
 * **Universality of the Atomic Diameter:** In both metallic crystal structures, the magnitude of the Burgers vector of the elementary perfect dislocation is identical to the atomic diameter:
   $$|\vec{b}| = 2R$$

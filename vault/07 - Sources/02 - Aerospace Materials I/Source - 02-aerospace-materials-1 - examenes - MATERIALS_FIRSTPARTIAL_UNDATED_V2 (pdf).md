@@ -1,12 +1,13 @@
 ---
+type: source
 subject: "Aerospace Materials I"
 tags:
   - source
   - examenes
-  - not-referenced
+  - published
 path: "sources/cuatrimestre-1/02-aerospace-materials-1/examenes/MATERIALS_FIRSTPARTIAL_UNDATED_V2.pdf"
 kind: examenes
-status: not-referenced
+status: published
 bytes: 22936302
 ---
 
@@ -19,7 +20,7 @@ bytes: 22936302
 - **Path:** `sources/cuatrimestre-1/02-aerospace-materials-1/examenes/MATERIALS_FIRSTPARTIAL_UNDATED_V2.pdf`
 - **Kind:** examenes
 - **Size:** 22.9 MB
-- **Status:** not referenced yet: no vault note mentions this file, so its content still has to be extracted
+- **Status:** published in the portal's PDF library (assets/data/sources.js); no vault note cites it yet
 
 ## Referenced by
 

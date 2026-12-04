@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 6: resistance of a wire, conductivity from carriers and mobility, ionic and electronic conduction, resistivity of metals and temperature"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 6: resistance of a wire, conductivity from carriers and mobility, ionic and electronic conduction, resistivity of metals and temperature"
 bank_id: B35
 title: "Conductivity, carriers and resistivity of metals"
 category: mt2_test_block
@@ -13,7 +14,7 @@ concepts:
   - u6-residual-resistivity
   - u6-thermal-resistivity-linear
 difficulty: 2
-origen: "Includes Question 4 of MATERIALS_SECONDPARTIAL_2019.pdf (and 2018) alongside practice questions in the style of Part I. Content and data from Session 13 Slides 10-17 and 22."
+sources: "Includes Question 4 of MATERIALS_SECONDPARTIAL_2019.pdf (and 2018) alongside practice questions in the style of Part I. Content and data from Session 13 Slides 10-17 and 22."
 tags:
   - problem-bank
   - midterm-2

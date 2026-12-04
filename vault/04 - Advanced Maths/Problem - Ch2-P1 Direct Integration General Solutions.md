@@ -1,10 +1,12 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 2: First-Order ODEs and Qualitative Dynamics"
-origen: "ProblemsCh2.pdf — Exercise 2.1"
-dificultad: baja
+type: problem
+subject: Advanced Maths
+unit: 2
+topic: "Tema 2: First-Order ODEs and Qualitative Dynamics"
+sources: "ProblemsCh2.pdf — Exercise 2.1"
+difficulty: 1
 tags:
-  - problema-resuelto
+  - solved-problem
   - direct-integration
   - antiderivatives
   - integral-calculus
@@ -28,7 +30,7 @@ Find the general solution to the following equations:
 
 ---
 
-## Phase 1: Classification, Hypotheses and Domain
+## Classification, Hypotheses and Domain
 
 Each equation is first order, explicit once the coefficient of $y'$ is divided out, and the unknown $y$ does not appear on the right-hand side:
 
@@ -46,7 +48,7 @@ Unknown: a function $y$ differentiable on an interval $I$ on which $f$ is contin
 
 ---
 
-## Phase 2: Choice of Method and Change of Variables
+## Choice of Method and Change of Variables
 
 Why this method: when $y' = f(x)$ with $f$ continuous on an interval, the Fundamental Theorem of Calculus gives an antiderivative $F$, and two antiderivatives on an interval differ by a constant (a function with zero derivative on an interval is constant, by the Mean Value Theorem). So direct integration produces all solutions.
 
@@ -64,7 +66,7 @@ so the free value $y(x_0)$ is the constant $C$ of the general solution, one for 
 
 ---
 
-## Phase 3: Step-by-Step Derivation
+## Step-by-Step Derivation
 
 ### Part (i): $y' = e^{3x} - x$
 
@@ -140,7 +142,7 @@ No absolute value is needed because $u = 1+x^2 > 0$.
 
 ---
 
-## Phase 4: Verification, Limits and Interpretation
+## Verification, Limits and Interpretation
 
 Check each result by differentiating (chain rule written out):
 

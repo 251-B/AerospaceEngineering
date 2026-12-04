@@ -1,10 +1,11 @@
 ---
-subject: "Repository"
+type: tool
+subject: Repository
 tags:
   - repository
   - tool
   - vault
-source: "tools/vault_lint.py"
+sources: "tools/vault_lint.py"
 ---
 
 # Tool - vault_lint
@@ -37,7 +38,7 @@ Read-only unless `--fix` is given. Without it, the tool reads the notes and chec
 ## When to run
 
 - After any edit to a note in `vault/`, including the notes in this folder.
-- Closing gate: 0 errors are required (see [[Rules - AGENTS.md]]).
+- Closing gate: 0 errors are required (see [[Rules - AGENTS]]).
 
 ## Related
 

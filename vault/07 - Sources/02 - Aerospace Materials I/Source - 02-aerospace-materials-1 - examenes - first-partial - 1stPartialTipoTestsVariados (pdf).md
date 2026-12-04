@@ -1,4 +1,5 @@
 ---
+type: source
 subject: "Aerospace Materials I"
 tags:
   - source
@@ -24,4 +25,4 @@ bytes: 1292659
 ## Referenced by
 
 - [[02 - Aerospace Materials I/Aerospace Materials I MOC]]
-- [[02 - Aerospace Materials I/Problem Bank/Rules - Midterm 2 Exam Style Analysis]]
+- [[02 - Aerospace Materials I/Problem Bank/Rules - MAT Midterm 2 Exam Style Analysis]]

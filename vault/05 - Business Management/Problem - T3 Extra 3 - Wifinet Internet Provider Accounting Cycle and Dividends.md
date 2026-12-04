@@ -1,8 +1,10 @@
 ---
-materia: Business Management
-tema: "Topic 3: Financial Management (I) - Financial Statements"
-origen: "T3_Additional_EXERCISES.pdf, Exercise 3, p. 4"
-dificultad: high
+type: problem
+subject: Business Management
+unit: 3
+topic: "Topic 3: Financial Management (I) - Financial Statements"
+sources: "T3_Additional_EXERCISES.pdf, Exercise 3, p. 4"
+difficulty: 3
 tags:
   - exam-problem
   - solved
@@ -31,7 +33,7 @@ In 2017 the results were positive, but the company decided not to distribute div
 
 **Required:** (1) the income statement for 2017; (2) the balance sheet at 31/12/2017; (3) which balance-sheet items change, and by how much, if a dividend of 20% of net profit is paid at 24:00 on 31/12/2017; (4) the same if the dividend of 20% is decided before the end of 2017 and paid on 30/06/2018.
 
-## Phase 1 — Setup: data, timeline and hypotheses
+## Setup: data, timeline and hypotheses
 
 **Period:** calendar year 2017. **Closing:** 31/12/2017. The 2016 data serve only to build the **opening balance** of 2017.
 
@@ -41,7 +43,7 @@ In 2017 the results were positive, but the company decided not to distribute div
 3. Interest is paid at the end of each year, so no interest payable remains; the loan is due in 2019, more than one year after 31/12/2017: **long-term** [Slide 16].
 4. The financial shares are a long-term investment (non-current asset) [Slide 15]; they produce no revenue in the data.
 
-## Phase 2 — Frames: opening balance and classification of every operation
+## Frames: opening balance and classification of every operation
 
 ### Opening balance at 31/12/2016 (rebuilt from the data)
 
@@ -69,7 +71,7 @@ It balances ($7{,}663 = 5{,}663 + 2{,}000$), which confirms that no other 2016 i
 | Interest | 100 | −100 | — |
 | Tax | 13.575 | 0 | Taxes payable 13.575 |
 
-## Phase 3 — Derivation
+## Derivation
 
 ### Step 1. Revenues and receivables
 
@@ -162,7 +164,7 @@ The dividend is already owed to the shareholders at 31/12/2017 but no cash has l
 | Current liabilities | 313.575 | +6.335 | 319.910 |
 | Cash and total assets | unchanged | 0 | 8,008.250 |
 
-## Phase 4 — Interpretation and checks
+## Interpretation and checks
 
 - **Balance:** $5{,}877.25 + 2{,}131 = 8{,}008.25 = 5{,}694.675 + 2{,}000 + 313.575$; requirement 3: $8{,}001.915 = 5{,}688.340 + 2{,}313.575$; requirement 4: $8{,}008.25 = 5{,}688.34 + 2{,}000 + 319.91$.
 - **Requirement 3 vs 4:** both reduce equity by the same 6.335; the difference is only on the other side: in 3 an **asset** (cash) falls, in 4 a **liability** rises. A dividend is never an expense, so net income is 31.675 in all three cases.

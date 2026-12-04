@@ -1,16 +1,18 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 3: Second-Order Linear ODEs General Theory and Constant Coefficients"
-origen: "probls_ch3-ii_2627.pdf - Exercise 1"
-dificultad: media
+type: problem
+subject: Advanced Maths
+unit: 3
+topic: "Tema 3: Second-Order Linear ODEs General Theory and Constant Coefficients"
+sources: "probls_ch3-ii_2627.pdf - Exercise 1"
+difficulty: 2
 id: "e1"
 pill: "Undetermined Coefficients • 11 IVPs • Resonance"
 tags:
-  - problema-resuelto
-  - coeficientes-indeterminados
-  - resonancia
+  - solved-problem
+  - undetermined-coefficients
+  - resonance
   - pvi-segundo-orden
-  - oscilaciones
+  - oscillations
 ---
 
 # Problem 3.II.1: Constant-Coefficient Equations with Forcing (Eleven IVPs)
@@ -33,7 +35,7 @@ Find the general solution of the following differential equations. You will find
 - (x) $\ddot x + 6\dot x + 10x = e^{-3t}\cos t$,
 - (xi) $\ddot x + 4\dot x + 4x = e^{2t}$;
 
-## Phase 1: Setup, classification and data
+## Setup, classification and data
 
 All eleven equations are **linear, second-order, inhomogeneous equations with constant coefficients**, $L[x] = \ddot x + b\dot x + cx = f(t)$ (the coefficient of $\ddot x$ is $1$). The forcing $f$ is built from polynomials, exponentials and sinusoids, so the method of undetermined coefficients applies (Robinson Ch. 14). Hypotheses: for (vi) and (vii) the parameters $\omega > 0$ and $\alpha$ are real, with $\alpha \neq \omega$ in (vi) and $\alpha = \omega$ in (vii).
 
@@ -55,7 +57,7 @@ The coefficients are continuous on all of $\mathbb R$, so for every pair of init
 
 Strategy (Robinson Sec. 14.1, Lemma): the general solution of $L[x] = f$ is $x = x_h + x_p$, with $x_h$ the general solution of $L[x] = 0$ (two arbitrary constants $c_1, c_2$) and $x_p$ any one particular solution. The constants are then fixed by the two initial conditions.
 
-## Phase 2: Method, notation and the guess for each item
+## Method, notation and the guess for each item
 
 Write $P(k) = k^2 + bk + c$ for the characteristic polynomial. A forcing $c_0\,t^m e^{\sigma t}\{\cos\omega t, \sin\omega t\}$ is, for the purpose of the guess, the exponent $s = \sigma + i\omega$ (and $s = \sigma$ when there is no sinusoid; $s = 0$ for a polynomial). Rule of thumb (Robinson Sec. 14.5, p. 139): take the standard guess of the same form as $f$ with undetermined coefficients, and multiply it by $t^{m_s}$ where $m_s$ is the multiplicity of $s$ as a root of $P$ ($m_s = 0$ when $P(s) \neq 0$).
 
@@ -87,7 +89,7 @@ Items with $m_s \geq 1$ (resonant forcing, marked by a non-zero last column) nee
 > [!info] Method of the class notes [Notes, p. 6]
 > The notes split the solution as $x = x_H + x_N$ (if $x_N$ is one solution, $\Phi = x - x_N$ solves the homogeneous equation) and choose $x_N$ by an educated guess: a polynomial of order $n$ gives a full polynomial; $Ce^{\alpha t}$ gives $Ae^{\alpha t}$ when $\alpha$ is not a root (Case 1) and $Ate^{\alpha t}$ when it is (Case 2); $\alpha\cos\omega t + \beta\sin\omega t$ gives $A\cos\omega t + B\sin\omega t$, times $t$ if it is already in $x_H$; sums are decomposed. The factor $t^{m_s}$ of the table above is the same rule, with $t^2$ for a double root (a complement: the notes treat the simple root).
 
-## Phase 3: Step-by-step derivation of the eleven solutions
+## Step-by-step derivation of the eleven solutions
 
 ### (i) $\ddot{x} - 4x = t^{2}$, with $x(0) = 1$, $\dot x(0) = 0$
 
@@ -961,7 +963,7 @@ Substituting the constants into the general solution,
 
 $$ \boxed{x(t) = \frac{87 t e^{-2 t}}{4} + \frac{e^{2 t}}{16} + \frac{175 e^{-2 t}}{16}} $$
 
-## Phase 4: Interpretation, long-time behaviour and checks
+## Interpretation, long-time behaviour and checks
 
 Summary of the eleven solutions of the IVPs (item $(n)$ has $x(0) = n$, $\dot x(0) = 0$):
 
@@ -997,5 +999,5 @@ Summary of the eleven solutions of the IVPs (item $(n)$ has $x(0) = n$, $\dot x(
 
 - Every solution was substituted back into its equation and into both initial conditions symbolically (script `scripts/verify_topic3_topic4.py`): the residual $L[x] - f$ is identically zero and $x(0) = n$, $\dot x(0) = 0$.
 - Dimensions: if $x$ is a length and $t$ a time, every term of $\ddot x + b\dot x + cx = f$ has units of length/time$^2$, so $b$ has units s$^{-1}$, $c$ and $\omega^2$ units s$^{-2}$ and $f$ units m/s$^2$ if the equation is read dimensionally. The sheet itself uses dimensionless variables (forcings such as $t^2$ or $e^{-t}$ carry no units), so these units only serve to check the structure of the formulas. In (vi) the combination $\alpha/\omega$ is dimensionless and $1/(\omega^2 - \alpha^2)$ has units s$^2$, so $x$ comes out in metres.
-- Resonance diagnostic: the items with a factor $t$ in the particular integral are exactly those where the exponent of $f$ is a root of $P$ (listed in Phase 2).
+- Resonance diagnostic: the items with a factor $t$ in the particular integral are exactly those where the exponent of $f$ is a root of $P$ (listed in the method section).
 - Beats versus resonance: as $\alpha \to \omega$, (vi) tends to (vii) (L'Hopital check above); the beat amplitude $\propto 1/(\omega^2 - \alpha^2)$ blows up exactly where the resonant solution replaces it.

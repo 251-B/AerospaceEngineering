@@ -1,6 +1,7 @@
 ---
-materia: Engineering Mechanics
-tema: "Units 2, 4 and 5: relative motion in a uniformly rotating frame, linearised gravity (Clohessy-Wiltshire)"
+type: problem
+subject: Engineering Mechanics
+topic: "Units 2, 4 and 5: relative motion in a uniformly rotating frame, linearised gravity (Clohessy-Wiltshire)"
 bank_id: P15
 title: "Relative orbital motion near a target on a circular orbit: Clohessy-Wiltshire equations, drift and a counter-intuitive rendezvous"
 category: midterm_problem
@@ -11,7 +12,7 @@ difficulty: 3
 points: 10.0
 time_minutes: 60
 official: false
-origen: "Problem written for the bank in the style of the Midterm 1 papers (MECHANICS_FIRSTPARTIAL_2015 to 2019); not an official exercise. Verified with scripts/mechanics/p15.py"
+sources: "Problem written for the bank in the style of the Midterm 1 papers (MECHANICS_FIRSTPARTIAL_2015 to 2019); not an official exercise. Verified with scripts/mechanics/p15.py"
 tags:
   - problem-bank
   - midterm-1

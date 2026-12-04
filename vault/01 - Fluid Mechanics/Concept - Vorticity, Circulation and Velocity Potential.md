@@ -1,14 +1,16 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 2: Flow Kinematics"
+type: concept
+subject: Fluid Mechanics
+unit: 2
+topic: "Topic 2: Flow Kinematics"
 tags:
   - theory
   - key-concept
   - vorticity
   - circulation
   - velocity-potential
-dificultad: medium
-prerrequisitos: []
+difficulty: 2
+prerequisites: []
 ---
 
 # 🌪️ Concept: Vorticity, Circulation and Velocity Potential

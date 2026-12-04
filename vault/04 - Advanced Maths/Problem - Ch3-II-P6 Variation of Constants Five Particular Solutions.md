@@ -1,15 +1,17 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 3: Second-Order Linear ODEs General Theory and Constant Coefficients"
-origen: "probls_ch3-ii_2627.pdf - Exercise 6"
-dificultad: media
+type: problem
+subject: Advanced Maths
+unit: 3
+topic: "Tema 3: Second-Order Linear ODEs General Theory and Constant Coefficients"
+sources: "probls_ch3-ii_2627.pdf - Exercise 6"
+difficulty: 2
 id: "e6"
 pill: "Variation of Parameters • Euler Equation • Integral Answers"
 tags:
-  - problema-resuelto
-  - variacion-de-constantes
-  - wronskiano
-  - ecuacion-de-euler
+  - solved-problem
+  - variation-of-parameters
+  - wronskian
+  - euler-equation
 ---
 
 # Problem 3.II.6: Variation of Constants: Five Particular Solutions
@@ -26,7 +28,7 @@ Use the method of variation of constants to find a particular solution for the f
 - (iv) $t^2\ddot x - 2x = t^3$ (to find the solutions of the homogeneous equation, try solutions of the form $x = t^k$ with $k$ a parameter);
 - (v) $\ddot x - 4\dot x = \tan t$ (leave your answer as an integral).
 
-## Phase 1: Setup and hypotheses
+## Setup and hypotheses
 
 Each equation is linear, second-order, inhomogeneous. Variation of constants (Lagrange; Robinson Ch. 18, Topic 3 Sec. 8) needs: (a) the equation in **standard form** $\ddot x + p\dot x + qx = g$ with the coefficient of the highest derivative equal to $1$; (b) two linearly independent solutions $x_1, x_2$ of the homogeneous equation; (c) $g$ continuous on an interval $I$ where the coefficients are continuous. Then, on $I$,
 
@@ -40,7 +42,7 @@ $$ x_p = -x_1\int\frac{x_2\,g}{W}\,dt + x_2\int\frac{x_1\,g}{W}\,dt, \qquad W = 
 | (iv) | $\ddot x - \dfrac{2}{t^2}x = t$ (divide by $t^2$) | $t > 0$ (or $t < 0$) |
 | (v) | $\ddot x - 4\dot x = \tan t$ | $-\pi/2 < t < \pi/2$ |
 
-## Phase 2: Formulation: the derivation of the formula, recalled
+## Formulation: the derivation of the formula, recalled
 
 Replace the constants of $x_h = c_1x_1 + c_2x_2$ by functions: $x = u_1x_1 + u_2x_2$. Choose $\dot u_1x_1 + \dot u_2x_2 = 0$ (18.7), so that $\dot x = u_1\dot x_1 + u_2\dot x_2$; substituting in the equation and using $L[x_1] = L[x_2] = 0$ leaves $\dot u_1\dot x_1 + \dot u_2\dot x_2 = g$. Cramer's rule on the system with determinant $W$ gives
 
@@ -53,7 +55,7 @@ Constants of integration only add multiples of $x_1, x_2$, so they may be droppe
 >
 > Discrepancy with the notes: they print $u_1' = f\,x_2/W$ without the minus sign, but $(\ast)$ gives $-f\,x_2/W$. Check with $x'' + x' - 6x = 12$: the minus sign gives $x_N = -2$, which satisfies the equation; without it $x_N = -\frac25$ and $L[x_N] = \frac{12}{5} \neq 12$.
 
-## Phase 3: Derivation
+## Derivation
 
 ### (i) $y'' - y' - 6y = e^x$
 
@@ -175,7 +177,7 @@ $$ \boxed{x_p(t) = \frac14\ln\cos t + \frac{e^{4t}}{4}\int_{t_0}^{t}e^{-4s}\tan 
 
 With $I(t) = \int_{t_0}^{t}e^{-4s}\tan s\,ds$, $I' = e^{-4t}\tan t$. Product rule: $\dot x_p = -\frac14\tan t + e^{4t}I + \frac{e^{4t}}{4}e^{-4t}\tan t = e^{4t}I$ (the two tangent terms cancel). Again, $\ddot x_p = 4e^{4t}I + e^{4t}e^{-4t}\tan t = 4\dot x_p + \tan t$, i.e. $\ddot x_p - 4\dot x_p = \tan t$.
 
-## Phase 4: Interpretation and checks
+## Interpretation and checks
 
 | Item | Particular solution $x_p$ | Domain |
 | :--- | :--- | :--- |

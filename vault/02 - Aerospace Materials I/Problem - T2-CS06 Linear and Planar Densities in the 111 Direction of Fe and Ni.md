@@ -1,8 +1,10 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 2: Structure of Materials and Crystalline Defects"
-origen: "Problems T2_CrystStruct.pdf, Problem 6"
-dificultad: medium
+type: problem
+subject: Aerospace Materials I
+unit: 2
+topic: "Topic 2: Structure of Materials and Crystalline Defects"
+sources: "Problems T2_CrystStruct.pdf, Problem 6"
+difficulty: 2
 tags:
   - official-problem
   - solved
@@ -22,7 +24,7 @@ tags:
 
 ---
 
-## 📊 1. Phase 1: Hypotheses and Degrees of Freedom
+## 📊 1. Hypotheses and Degrees of Freedom
 
 ### Structural Models:
 1. **Ferritic Iron ($\alpha\text{-Fe}$):** Body-Centred Cubic (BCC) lattice, parameter $a_{\text{Fe}}$, $n = 2$ atoms/cell.
@@ -34,7 +36,7 @@ tags:
 
 ---
 
-## 🧠 2. Phase 2: Frames and Change of Basis
+## 🧠 2. Frames and Change of Basis
 
 Citing the lattice packing theory [Session 4 Slides 7-9]:
 * **Linear Density:**
@@ -46,7 +48,7 @@ Citing the lattice packing theory [Session 4 Slides 7-9]:
 
 ---
 
-## 🔢 3. Phase 3: Step-by-Step Derivation
+## 🔢 3. Step-by-Step Derivation
 
 ### Part a: BCC Iron ($\alpha\text{-Fe}$)
 
@@ -84,7 +86,7 @@ Citing the lattice packing theory [Session 4 Slides 7-9]:
 
 ---
 
-## 🎯 4. Phase 4: Interpretation and Verification
+## 🎯 4. Interpretation and Verification
 
 ### 1. Summary and mechanical consequences
 | Quantity | BCC iron ($\alpha\text{-Fe}$) | FCC nickel ($\text{Ni}$) | Physical conclusion |

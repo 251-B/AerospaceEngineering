@@ -1,8 +1,11 @@
 ---
-materia: ""
-tema: ""
-origen: "Final Exam January 2024" # Midterm / Problem sheet / Final Exam
-dificultad: high # low | medium | high | challenge
+type: problem
+subject: ""        # Fluid Mechanics | Aerospace Materials I | Engineering Mechanics | Advanced Maths | Business Management
+unit:              # unit number
+topic: ""
+sources: "Final Exam January 2024"   # Midterm / Problem sheet / Final Exam, with page
+difficulty: 3      # 1 easy, 2 medium, 3 hard
+summary: ""        # one line, shown in the vault map
 tags:
   - exam-problem
   - solved

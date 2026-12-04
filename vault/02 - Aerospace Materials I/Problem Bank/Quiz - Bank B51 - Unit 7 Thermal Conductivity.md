@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 7: thermal expansion of constrained gaps, bonding and expansion, Fourier's law, heat carriers and the Lorenz relation"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 7: thermal expansion of constrained gaps, bonding and expansion, Fourier's law, heat carriers and the Lorenz relation"
 bank_id: B51
 title: "Thermal conductivity and expansion"
 category: mt2_test_block
@@ -13,7 +14,7 @@ concepts:
   - u7-conductivity-defects-temperature
   - u7-wiedemann-franz
 difficulty: 2
-origen: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf, including an adaptation of Q1a from the June 2016 final exam. Content and data from Session 15, Slides 36, 38 and 40-43."
+sources: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf, including an adaptation of Q1a from the June 2016 final exam. Content and data from Session 15, Slides 36, 38 and 40-43."
 tags:
   - problem-bank
   - midterm-2

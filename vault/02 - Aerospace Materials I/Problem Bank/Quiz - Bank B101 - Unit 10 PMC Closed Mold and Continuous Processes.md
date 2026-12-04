@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 10: filament winding and patterns, pultrusion, resin transfer molding (RTM), resin film infusion (RFI), compression molding with SMC/BMC, and spray lay-up"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 10: filament winding and patterns, pultrusion, resin transfer molding (RTM), resin film infusion (RFI), compression molding with SMC/BMC, and spray lay-up"
 bank_id: B101
 title: "PMC closed mold and continuous processes"
 category: mt3_test_block
@@ -17,7 +18,7 @@ concepts:
   - u10-molding-spray-layup
   - u10-molding-process-selection
 difficulty: 2
-origen: "Questions written for the bank in the style of Part I of MATERIALS_THIRDPARTIAL_2020.pdf; not official exercises. Content from Session 23 Slides 7, 9-18, 23 and 54."
+sources: "Questions written for the bank in the style of Part I of MATERIALS_THIRDPARTIAL_2020.pdf; not official exercises. Content from Session 23 Slides 7, 9-18, 23 and 54."
 tags:
   - problem-bank
   - midterm-3

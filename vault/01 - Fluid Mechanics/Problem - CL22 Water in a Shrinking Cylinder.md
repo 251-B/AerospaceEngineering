@@ -1,14 +1,16 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 3: Conservation Laws"
+type: problem
+subject: Fluid Mechanics
+unit: 3
+topic: "Topic 3: Conservation Laws"
 tags:
-  - problema-examen
-  - leyes-de-conservacion
-  - volumen-de-control-movil
-  - energia-cinetica
-  - no-estacionario
-dificultad: alta
-fuente: "sources/cuatrimestre-1/01-fluid-mechanics/unit-03-conservation-laws/problemas/CL22.pdf"
+  - exam-problem
+  - conservation-laws
+  - moving-control-volume
+  - kinetic-energy
+  - unsteady
+difficulty: 3
+sources: "sources/cuatrimestre-1/01-fluid-mechanics/unit-03-conservation-laws/problemas/CL22.pdf"
 id: "cl22"
 pill: "CL22: Shrinking Cylinder"
 tags_html:
@@ -39,7 +41,7 @@ Note: Neglect viscous dissipation within the liquid, viscous stresses at the fre
 
 Source: CL22.pdf (pages 1-3, exam of 28-10-2018, with handwritten solution). Notes.pdf, Chapter 3: Reynolds transport theorem for a moving control volume Eqs. 3.7-3.8, integral mass balance Eq. 3.10, integral momentum balance Eq. 3.35, kinetic-energy balance Eq. 4.24 (with Eq. 3.8).
 
-## Phase 1: Hypotheses, Data and Unknowns
+## Hypotheses, Data and Unknowns
 
 - Unsteady flow of an incompressible liquid (water, $\rho$ constant) with gravity $\bar{g} = -g\bar{e}_z$ (here gravity is kept); viscous dissipation and stresses at the free surface neglected; air at constant $p_a$.
 - The radius $a(t)$ is a known function with $a(0) = a_0$, $\dot{a} < 0$; the bottom is fixed at $z = 0$; the free surface stays flat at $z = h(t)$.
@@ -54,7 +56,7 @@ Source: CL22.pdf (pages 1-3, exam of 28-10-2018, with handwritten solution). Not
 | $F$ | axial force on the cylinder | N |
 | $\dot{W}$ | mechanical power on the walls | W |
 
-## Phase 2: Frames, Control Volumes and Surfaces
+## Frames, Control Volumes and Surfaces
 
 - Inertial frame fixed to the bottom; cylindrical coordinates $(r, \theta, z)$, $\bar{e}_z$ upwards.
 - Control volume 1 (the water itself, a material volume): $\Sigma_s$ (free surface, $\bar{v}_c = \dot{h}\bar{e}_z$, $\bar{n} = \bar{e}_z$), $\Sigma_L$ (lateral wall, $\bar{v}_c = \dot{a}\bar{e}_r$, $\bar{n} = \bar{e}_r$) and $\Sigma_b$ (bottom, $\bar{v}_c = 0$, $\bar{n} = -\bar{e}_z$). Each surface follows the liquid in the normal direction, $(\bar{v} - \bar{v}_c)\cdot\bar{n} = 0$ ($v_z(h) = \dot{h}$, $v_r(a) = \dot{a}$, $v_z(0) = 0$), so no flux crosses $\Sigma_c$; the tangential velocity may differ from that of the surface (ideal liquid).
@@ -64,7 +66,7 @@ Source: CL22.pdf (pages 1-3, exam of 28-10-2018, with handwritten solution). Not
 ![[attachments/FM-T3/cl22-cv.svg]]
 *Control volumes of the solution: (1) the water, with $\Sigma_s$, $\Sigma_L$, $\Sigma_b$ and their outward normals, used for mass, momentum and kinetic energy; (2) $V_2$, with the fixed section $\Sigma_z$, the moving wall $\Sigma_{L2}$ and $\Sigma_b$, used for $v_z(z,t)$ (after the official solution, CL22.pdf, p. 2)*
 
-## Phase 3: Balances, Surface by Surface
+## Balances, Surface by Surface
 
 **1. Mass on control volume 1 (Notes Eq. 3.10)**
 
@@ -150,7 +152,7 @@ $$ \boxed{\,\dot{W}_{A\to W} = -2p_a\pi\frac{a_0^2}{a}h_0\,\dot{a}\,} $$
 
 $$ \boxed{\,\dot{W} = \dot{W}_{L\to W} + \dot{W}_{A\to W} = -\frac{4}{3}\rho\pi\left(\frac{a_0}{a}\right)^6h_0^3\,\dot{a}\left(\ddot{a} - \frac{3\dot{a}^2}{a}\right) + \rho g\pi a\dot{a}h^2\,} \tag{9} $$
 
-## Phase 4: Interpretation, Limits and Dimensional Check
+## Interpretation, Limits and Dimensional Check
 
 - At rest ($\dot{a} = \ddot{a} = 0$): $F_{L\to W} = -p_a\pi a^2 - \rho g\pi a_0^2h_0$ (the water and the air above it push the bottom down with $p_a$ and the weight), the atmosphere pushes the bottom up with $p_a\pi a^2$, and the net force is the weight. The ambient pressure cancels in the net force (6) and in the net power (9).
 - The term $\rho\pi\frac{a_0^4h_0^2}{a^4}(a\ddot{a} - 3\dot{a}^2)$ is minus the rate of change of the momentum of the water: the walls must accelerate the rising column.

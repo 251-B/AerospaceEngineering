@@ -1,8 +1,10 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 2: Structure of Materials and Crystalline Defects"
-origen: "Problems T2 defects.pdf, Problem 8"
-dificultad: medium
+type: problem
+subject: Aerospace Materials I
+unit: 2
+topic: "Topic 2: Structure of Materials and Crystalline Defects"
+sources: "Problems T2 defects.pdf, Problem 8"
+difficulty: 2
 tags:
   - official-problem
   - solved
@@ -20,7 +22,7 @@ tags:
 
 ---
 
-## 📊 1. Phase 1: Hypotheses and Degrees of Freedom
+## 📊 1. Hypotheses and Degrees of Freedom
 
 ### Input Data:
 * Structure: Face-Centred Cubic (FCC) (typical of Copper, $a \approx 3.61\text{ \AA}$).
@@ -30,7 +32,7 @@ tags:
 
 ---
 
-## 🧠 2. Phase 2: Frames and Change of Basis
+## 🧠 2. Frames and Change of Basis
 
 1. **Kinematic Condition of the Edge Dislocation [Session 4 Slides 30, 35]:**
    In an edge dislocation:
@@ -48,7 +50,7 @@ tags:
 
 ---
 
-## 🔢 3. Phase 3: Step-by-Step Derivation
+## 🔢 3. Step-by-Step Derivation
 
 ### 1. Determination of the Direction of $\vec{b}$:
 * The slip plane is $(110)$, whose normal vector is:
@@ -75,7 +77,7 @@ tags:
 
 ---
 
-## 🎯 4. Phase 4: Units and Limits
+## 🎯 4. Units and Limits
 
 * **Geometry of Plastic Deformation:** The edge dislocation in this copper crystal represents an extra half-plane that terminates along a line normal to the $(110)$ plane. When the crystal is subjected to shear stresses on the $(110)$ plane, the dislocation advances parallel to its Burgers vector $[\bar{1}10]$, producing a discrete atomic translation of $2.546\text{ \AA}$ with the given data (equal to the hard-sphere atomic diameter, $b = a/\sqrt{2} = 2R$ in FCC).
 

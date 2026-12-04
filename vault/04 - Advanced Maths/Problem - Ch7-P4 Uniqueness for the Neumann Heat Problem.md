@@ -1,12 +1,14 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 7: Heat, Wave and Laplace Equations"
-origen: "probls_ch7_2627.pdf - Exercise 4"
-dificultad: baja
+type: problem
+subject: Advanced Maths
+unit: 7
+topic: "Tema 7: Heat, Wave and Laplace Equations"
+sources: "probls_ch7_2627.pdf - Exercise 4"
+difficulty: 1
 id: "e4"
 pill: "Neumann uniqueness"
 tags:
-  - problema-resuelto
+  - solved-problem
   - heat-equation
   - uniqueness
   - neumann

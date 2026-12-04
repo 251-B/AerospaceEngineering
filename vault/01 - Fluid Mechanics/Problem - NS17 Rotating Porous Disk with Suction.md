@@ -1,14 +1,16 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 4: The Navier-Stokes Equations"
+type: problem
+subject: Fluid Mechanics
+unit: 4
+topic: "Topic 4: The Navier-Stokes Equations"
 tags:
-  - problema-examen
+  - exam-problem
   - navier-stokes
   - disco-rotatorio
-  - solucion-de-semejanza
-  - succion
-dificultad: alta
-fuente: "sources/cuatrimestre-1/01-fluid-mechanics/unit-04-navier-stokes/problemas/NS17.pdf"
+  - similarity-solution
+  - suction
+difficulty: 3
+sources: "sources/cuatrimestre-1/01-fluid-mechanics/unit-04-navier-stokes/problemas/NS17.pdf"
 id: "ns17"
 pill: "NS17: Rotating disk"
 tags_html:
@@ -21,7 +23,7 @@ tags_html:
 # Problem NS17: Rotating Porous Disk with Suction
 
 > Official UC3M Navier-Stokes problem collection (Introduction to Fluid Mechanics). Part of [[Topic 4 - The Navier-Stokes Equations]]. Related: [[Concept - Navier-Poisson Constitutive Equation|Navier-Poisson law]], [[Concept - Fourier's Law and Heat Conduction|Fourier's law]], [[Formula Sheet - Topic 3 Conservation Laws|Topic 3 formula sheet]].
-> Method: the statement is transcribed word for word; the solution follows the four phases (setup, frames and field form, step-by-step derivation, interpretation), with continuity and each component of the Navier-Stokes equations simplified term by term and every integration constant fixed with its boundary condition.
+> Method: the statement is transcribed word for word; the solution follows the four steps (setup, frames and field form, step-by-step derivation, interpretation), with continuity and each component of the Navier-Stokes equations simplified term by term and every integration constant fixed with its boundary condition.
 
 ## Statement
 
@@ -48,7 +50,7 @@ The sheet is headed "ESCUELA POLITECNICA SUPERIOR, INTRODUCTION TO FLUID MECHANI
 
 Source: NS17.pdf (page 1 of 2: statement; page 2: handwritten solution). Notes.pdf, Chapter 4: continuity Eq. 4.40 and momentum Eq. 4.41 in cylindrical coordinates.
 
-## Phase 1: Hypotheses, Data and Unknowns
+## Hypotheses, Data and Unknowns
 
 - Steady, axisymmetric ($\partial/\partial\theta = 0$, $\partial/\partial t = 0$) flow of an incompressible liquid with constant $\rho$ and $\nu$ above an infinitely large rotating porous disk, without mass forces. Equations (4.40) and (4.41) in cylindrical coordinates.
 - The disk (plane $z = 0$, the liquid occupies $z > 0$) rotates with the angular velocity $\Omega$ and sucks the liquid with the known axial velocity $v_z(0) = -2(\nu\Omega)^{1/2}\lambda_1$, with $\lambda_1$ a given constant.
@@ -66,7 +68,7 @@ Source: NS17.pdf (page 1 of 2: statement; page 2: handwritten solution). Notes.p
 | $\lambda_1$ | dimensionless suction parameter | 1 |
 | $p_\infty$ | pressure far from the disk | Pa |
 
-## Phase 2: Frames, Field Form and Boundary Conditions
+## Frames, Field Form and Boundary Conditions
 
 - Cylindrical frame $(r,\theta,z)$ with $z$ along the axis of rotation, normal to the disk and pointing into the liquid; the basis $\{\bar{e}_r,\bar{e}_\theta,\bar{e}_z\}$ is orthonormal and right-handed (see the sketch of the statement).
 - Field form: $v_r = v_r(r,z)$, $v_\theta = r\Omega\,g(\eta)$, $v_z = -2(\nu\Omega)^{1/2}f(\eta)$, $p = p(r,z)$.
@@ -78,7 +80,7 @@ Source: NS17.pdf (page 1 of 2: statement; page 2: handwritten solution). Notes.p
 | $z \to \infty$ | $v_r \to 0$, $v_\theta \to 0$ | liquid at rest far from the disk |
 | $z \to \infty$ | $p \to p_\infty$ | pressure far from the disk |
 
-## Phase 3: Step-by-Step Derivation
+## Step-by-Step Derivation
 
 ### 3.1 Radial velocity from continuity (item 1)
 
@@ -149,7 +151,7 @@ and the pressure distribution is
 
 $$ \boxed{\,p(\eta) = p_\infty - 2\mu\Omega\left[f^2(\eta) - f^2(\infty) + f'(\eta)\right]\,} \tag{13} $$
 
-## Phase 4: Interpretation, Limits and Dimensional Check
+## Interpretation, Limits and Dimensional Check
 
 - **Physical meaning.** The disk drags the liquid into rotation and the centrifugal force throws it outwards (the term $+g^2$ of (11)); continuity then draws liquid towards the disk (continuity, $\partial v_z/\partial z = -2\Omega f'$, and the axial velocity $v_z \propto -f$). With suction the axial flow is imposed at the disk ($f(0) = \lambda_1$). The velocity profile has the same form at every radius because $v_r$ and $v_\theta$ scale with $r$: that is the self-similarity.
 - **Limits.** For $\lambda_1 = 0$ (impermeable disk) the equations (4) and (11) with the conditions (5) are those of the rotating disk of the classical similarity solution; for $\Omega \to 0$ the whole flow vanishes. The pressure (13) is independent of $r$: the pressure of the problem varies only across the layer.

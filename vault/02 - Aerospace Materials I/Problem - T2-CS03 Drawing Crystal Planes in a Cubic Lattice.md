@@ -1,8 +1,10 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 2: Structure of Materials and Crystalline Defects"
-origen: "Problems T2_CrystStruct.pdf, Problem 3"
-dificultad: medium
+type: problem
+subject: Aerospace Materials I
+unit: 2
+topic: "Topic 2: Structure of Materials and Crystalline Defects"
+sources: "Problems T2_CrystStruct.pdf, Problem 3"
+difficulty: 2
 tags:
   - official-problem
   - solved
@@ -32,7 +34,7 @@ tags:
 
 ---
 
-## 📊 1. Phase 1: Hypotheses and Degrees of Freedom
+## 📊 1. Hypotheses and Degrees of Freedom
 
 ### Geometric Context:
 Ten families of crystallographic planes are analysed in a cubic lattice with orthogonal edges of length $a$.
@@ -55,7 +57,7 @@ Hypotheses: ideal cubic cell ($a = b = c$, $\alpha = \beta = \gamma = 90^\circ$)
 
 ---
 
-## 🧠 2. Phase 2: Frames and Change of Basis
+## 🧠 2. Frames and Change of Basis
 
 According to Miller's systematic inverse procedure [Session 3 Slides 44, 48]:
 1. Take the **reciprocals of the Miller indices** to find the relative axial intercepts:
@@ -66,7 +68,7 @@ According to Miller's systematic inverse procedure [Session 3 Slides 44, 48]:
 
 ---
 
-## 🔢 3. Phase 3: Step-by-Step Construction of the 10 Planes
+## 🔢 3. Step-by-Step Construction of the 10 Planes
 
 Summary of the construction (coordinates in units of $a$):
 
@@ -278,7 +280,7 @@ In every drawing the shaded polygon is the plane, the dots are the cut points (l
 
 ---
 
-## 🎯 4. Phase 4: Interpretation and Verification
+## 🎯 4. Interpretation and Verification
 
 ### 1. The normal $[h\,k\,l]$ is perpendicular to every drawn plane
 In cubic lattices the direction $[h\,k\,l]$ is perpendicular to the plane $(h\,k\,l)$ [Session 3 Slide 45]. Two edges of each section, taken from its first vertex, must therefore give a zero dot product with $(h, k, l)$:

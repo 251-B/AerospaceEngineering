@@ -1,6 +1,7 @@
 ---
-materia: Business Management
-tema: "Unit 4: objectives, flexible production, plant layouts, planning and control, Just in Time and cost analysis"
+type: quiz
+subject: Business Management
+topic: "Unit 4: objectives, flexible production, plant layouts, planning and control, Just in Time and cost analysis"
 bank_id: B07
 title: "Objectives, layouts, planning and cost analysis"
 category: mt2_mcq_block
@@ -17,7 +18,7 @@ concepts:
   - u4-layout-comparison
   - u4-planning-vs-control
 difficulty: 2
-origen: "Questions written for the bank for the multiple-choice part of the simulated Midterm 2 (a practice format of the portal; the examples PDF has no multiple-choice part); not official exercises. Content from Topic 4, Slides 6, 12, 14, 15, 17, 20, 21, 24, 25, 27, 31, 37, 39, 40, 42 and 43, and Exercise 1 of BUSINESS_SECONDPARTIAL_2026_EXAMPLES_SOL.pdf."
+sources: "Questions written for the bank for the multiple-choice part of the simulated Midterm 2 (a practice format of the portal; the examples PDF has no multiple-choice part); not official exercises. Content from Topic 4, Slides 6, 12, 14, 15, 17, 20, 21, 24, 25, 27, 31, 37, 39, 40, 42 and 43, and Exercise 1 of BUSINESS_SECONDPARTIAL_2026_EXAMPLES_SOL.pdf."
 tags:
   - problem-bank
   - midterm-2

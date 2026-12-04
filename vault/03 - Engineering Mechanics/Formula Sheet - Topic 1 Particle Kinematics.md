@@ -1,5 +1,8 @@
 ---
-subject: Mechanics Applied to Aerospace Engineering
+type: formula-sheet
+subject: Engineering Mechanics
+unit: 1
+course_title: "Mechanics Applied to Aerospace Engineering"
 topic: 1 - Fundamentals and Particle Kinematics
 tags:
   - formula-sheet

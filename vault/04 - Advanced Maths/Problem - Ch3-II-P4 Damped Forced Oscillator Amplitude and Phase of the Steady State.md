@@ -1,15 +1,17 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 3: Second-Order Linear ODEs General Theory and Constant Coefficients"
-origen: "probls_ch3-ii_2627.pdf - Exercise 4"
-dificultad: media
+type: problem
+subject: Advanced Maths
+unit: 3
+topic: "Tema 3: Second-Order Linear ODEs General Theory and Constant Coefficients"
+sources: "probls_ch3-ii_2627.pdf - Exercise 4"
+difficulty: 2
 id: "e4"
 pill: "Frequency Response • Amplitude M • Phase φ"
 tags:
-  - problema-resuelto
-  - oscilaciones-forzadas
-  - amortiguamiento
-  - respuesta-en-frecuencia
+  - solved-problem
+  - forced-oscillations
+  - damping
+  - frequency-response
 ---
 
 # Problem 3.II.4: Damped Forced Oscillator: Amplitude and Phase of the Steady State
@@ -24,18 +26,18 @@ $$ \ddot x + \lambda\dot x + \omega^2 x = a\cos\alpha t, $$
 
 in the underdamped case in which $\lambda^2 < 4\omega^2$. Show that $x_p(t) = M\cos(\alpha t - \phi)$ is a particular solution, finding its amplitude $M$ and phase $\phi$ in terms of the system parameters. Discuss how the relative ratio between the system response and the external forcing, $M/a$, behaves with the external frequency $\alpha$ and compare with the zero-drag ($\lambda = 0$) case.
 
-## Phase 1: Setup and hypotheses
+## Setup and hypotheses
 
 Parameters: $\lambda > 0$ (damping rate, s$^{-1}$), $\omega > 0$ (natural frequency), $\alpha > 0$ (forcing frequency), $a > 0$ (forcing amplitude per unit mass). Underdamped: $\lambda^2 < 4\omega^2$, so the characteristic roots are $-\frac{\lambda}{2} \pm i\sigma$ with $\sigma = \frac12\sqrt{4\omega^2 - \lambda^2} > 0$ (Topic 3, Sec. 4.3) and the complementary function is $x_h = e^{-\lambda t/2}(c_1\cos\sigma t + c_2\sin\sigma t)$, which decays. Only $x_p$ survives at long times.
 
-## Phase 2: Formulation: what has to be shown
+## Formulation: what has to be shown
 
 We must find constants $M$ and $\phi$ such that $x_p = M\cos(\alpha t - \phi)$ satisfies $L[x_p] = a\cos\alpha t$. Because $\cos(\alpha t - \phi)$ is a shifted cosine, the cosine and sine terms of the guess of Topic 3, Sec. 6.1 are packed in one amplitude and one phase. The subtraction formulas $\cos(\alpha t - \phi) = \cos\alpha t\cos\phi + \sin\alpha t\sin\phi$ and $\sin(\alpha t - \phi) = \sin\alpha t\cos\phi - \cos\alpha t\sin\phi$ will be used.
 
 > [!info] Class notes and complement [Notes, p. 6]
 > The guess of the notes for $a\cos\alpha t$ is $A\cos\alpha t + B\sin\alpha t$ ($\pm i\alpha$ is not a root because $\lambda > 0$), and $x = x_H + x_N$ with $x_H \to 0$ (Case 03 with $\rho = -\lambda/2 < 0$). Packing $A$ and $B$ into one amplitude and one phase, $M\cos(\alpha t - \phi)$, is a complement (not in the class notes).
 
-## Phase 3: Derivation
+## Derivation
 
 #### Substitution
 
@@ -95,7 +97,7 @@ For $\lambda = 0$, $M/a = \frac{1}{|\omega^2 - \alpha^2|}$, which tends to $+\in
 ![[attachments/AM-PS/ch3b-e4-response.svg]]
 *Amplitude ratio $\omega^2M/a$ against $\alpha/\omega$ for $\lambda/\omega = 0.2, 0.5, 1, 1.5$ (blue to pink) and the undamped limit (dashed, $\lambda = 0$).*
 
-## Phase 4: Interpretation and checks
+## Interpretation and checks
 
 > [!result] Result
 > $x_p(t) = M\cos(\alpha t - \phi)$ with $M = \dfrac{a}{\sqrt{(\omega^2 - \alpha^2)^2 + \lambda^2\alpha^2}}$ and $\phi = \operatorname{atan2}(\lambda\alpha, \omega^2 - \alpha^2) \in (0, \pi)$.

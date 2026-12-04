@@ -1,22 +1,25 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 4: Phase Diagrams and Solidification"
-fuentes: "Session 7 T4 Phase diagrams I_2025.pdf, Slide 13"
+type: concept
+subject: Aerospace Materials I
+unit: 4
+topic: "Topic 4: Phase Diagrams and Solidification"
+sources: "Session 7 T4 Phase diagrams I_2025.pdf, Slide 13"
 tags:
   - theory
   - key-concept
   - gibbs-phase-rule
   - degrees-of-freedom
-dificultad: medium
-prerrequisitos:
+difficulty: 2
+prerequisites:
   - "[[Concept - Phases, Components and Microconstituents]]"
+summary: "States the Gibbs phase rule and lists typical degrees of freedom in unary and constant-pressure binary phase diagrams."
 ---
 
 # 📖 Concept: Gibbs Phase Rule
 
 > **Key idea in one sentence:** the number of variables you can change freely without changing the phases in equilibrium is the number of components minus the number of phases plus the number of non-compositional variables.
 
-Full explanation: [[Topic 4 - Phase Diagrams and Solidification]].
+Full explanation: [[Topic 4 - Phase Diagrams and Solidification#5. Gibbs phase rule Session 7 Slide 13|5. Gibbs phase rule]].
 
 ## Rule [Session 7 Slide 13]
 $$F = C - P + N$$

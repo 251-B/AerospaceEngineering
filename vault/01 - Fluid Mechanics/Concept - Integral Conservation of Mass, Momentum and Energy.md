@@ -1,18 +1,21 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 3: Conservation Laws"
+type: concept
+subject: Fluid Mechanics
+unit: 3
+topic: "Topic 3: Conservation Laws"
 tags:
   - theory
   - key-concept
   - integral-conservation
   - mass-momentum-energy
   - aerospace-thrust
-dificultad: very high
-prerrequisitos:
+difficulty: 3
+prerequisites:
   - "[[01 - Fluid Mechanics/Concept - Reynolds Transport Theorem|Concept: Reynolds Transport Theorem]]"
   - "[[01 - Fluid Mechanics/Concept - Stress Tensor and Cauchy Principle|Concept: Cauchy Stress Tensor]]"
   - "[[01 - Fluid Mechanics/Concept - Navier-Poisson Constitutive Equation|Concept: Navier-Poisson Equation]]"
   - "[[01 - Fluid Mechanics/Concept - Fourier's Law and Heat Conduction|Concept: Fourier's Law and Heat Conduction]]"
+summary: "Integral control-volume balances of mass, linear and angular momentum, and total energy for fluid systems and submerged bodies."
 ---
 
 # 🔬 Concept: Integral Conservation of Mass, Momentum and Energy
@@ -80,29 +83,11 @@ It is positive at outlets, negative at inlets and zero on impermeable walls, whe
 
 ### Step 4: Differential form (Eqs. 4.4-4.7 of Notes.pdf, Chapter 4)
 
-The following steps belong to Chapter 4 of the Notes and are reproduced here to close the logical chain between the integral and the local statement. Apply Eq. 3.6 with $\phi=\rho$ to Eq. 3.9:
+Applying Eq. 3.6 and Gauss's theorem to an arbitrary material volume converts integral mass conservation into the local continuity equation, used whenever pointwise density or velocity fields must be solved:
+$$\boxed{\frac{\partial\rho}{\partial t} + \nabla\cdot(\rho\vec{v}) = 0 \quad\Longleftrightarrow\quad \frac{1}{\rho}\frac{D\rho}{Dt} = -\nabla\cdot\vec{v}}$$
+Full derivation (Eqs. 4.4–4.8, including incompressible $\nabla\cdot\vec{v}=0$ and steady gas $\nabla\cdot(\rho\vec{v})=0$): [[Topic 4 - The Navier-Stokes Equations#2. The Continuity Equation]].
 
-$$ \int_{V_f(t)}\frac{\partial\rho}{\partial t}\,dV+\int_{\Sigma_f(t)}\rho\,\vec{v}\cdot\vec{n}\,d\sigma=0 $$
-
-Gauss' theorem (Eq. 2.9), $\int_\Sigma\vec{A}\cdot\vec{n}\,d\sigma=\int_V\nabla\cdot\vec{A}\,dV$ with $\vec{A}=\rho\vec{v}$, turns the surface integral into a volume integral over the same domain:
-
-$$ \int_{V_f(t)}\left[\frac{\partial\rho}{\partial t}+\nabla\cdot(\rho\vec{v})\right]dV=0 $$
-
-*Eq. 4.4*
-
-**Arbitrary-volume argument.** Let $g(\vec{x},t)=\partial\rho/\partial t+\nabla\cdot(\rho\vec{v})$, a continuous function. Eq. 4.4 holds for every fluid volume. Suppose $g(\vec{x}^{*},t)\neq0$ at some point, say $g(\vec{x}^{*},t)\gt0$. By continuity $g\gt0$ in a ball $B_\varepsilon(\vec{x}^{*})$. The fluid volume that occupies this ball at time $t$ then gives $\int_{B_\varepsilon}g\,dV\gt0$, which contradicts Eq. 4.4. The case $g\lt0$ is identical. Hence $g\equiv0$ at every point:
-
-$$ \frac{\partial\rho}{\partial t}+\nabla\cdot(\rho\vec{v})=0 $$
-
-*Eq. 4.5*
-
-Expand the divergence, $\nabla\cdot(\rho\vec{v})=\vec{v}\cdot\nabla\rho+\rho\,\nabla\cdot\vec{v}$, and use the material derivative $D\rho/Dt=\partial\rho/\partial t+\vec{v}\cdot\nabla\rho$:
-
-$$ \frac{1}{\rho}\frac{D\rho}{Dt}=-\nabla\cdot\vec{v} $$
-
-*Eq. 4.6*
-
-For a constant-density fluid $D\rho/Dt=0$, so $\nabla\cdot\vec{v}=0$ (Eq. 4.7). For a steady flow of a gas, $\partial\rho/\partial t=0$ and Eq. 4.5 gives $\nabla\cdot(\rho\vec{v})=0$ (Eq. 4.8).
+**Arbitrary-volume argument.** Let $g(\vec{x},t)=\partial\rho/\partial t+\nabla\cdot(\rho\vec{v})$, a continuous function. Eq. 4.4 holds for every fluid volume. Suppose $g(\vec{x}^{*},t)\neq0$ at some point, say $g(\vec{x}^{*},t)\gt0$. By continuity $g\gt0$ in a ball $B_\varepsilon(\vec{x}^{*})$. The fluid volume that occupies this ball at time $t$ then gives $\int_{B_\varepsilon}g\,dV\gt0$, which contradicts Eq. 4.4. The case $g\lt0$ is identical. Hence $g\equiv0$ at every point.
 
 ### Step 5: Control volume bounded by a moving free surface (extension)
 
@@ -205,17 +190,9 @@ This is the "outgoing minus incoming momentum flux equals the sum of forces" sta
 
 ### Step 5: Differential momentum equation (Eq. 4.9) and consistency with Eq. 3.25
 
-Apply Eq. 3.6 to Eq. 4.2 (Eq. 3.34 with Eq. 3.28 inserted) with $\phi=\rho v_i$, and use Gauss' theorem for every surface integral: $\int_\Sigma p\,n_i\,d\sigma=\int_V\partial p/\partial x_i\,dV$, $\int_\Sigma\rho v_iv_jn_j\,d\sigma=\int_V\partial(\rho v_iv_j)/\partial x_j\,dV$ and $\int_\Sigma\tau'_{ij}n_j\,d\sigma=\int_V\partial\tau'_{ij}/\partial x_j\,dV$. The volume is arbitrary, so the arbitrary-volume argument of the mass section gives
-
-$$ \frac{\partial(\rho\vec{v})}{\partial t}+\nabla\cdot(\rho\vec{v}\vec{v})=-\nabla p+\nabla\cdot\bar{\bar{\tau}}'+\rho\vec{f}_m $$
-
-*Eq. 4.9*
-
-Expand component $i$ of the left-hand side with the product rule:
-
-$$ \frac{\partial(\rho v_i)}{\partial t}+\frac{\partial(\rho v_iv_j)}{\partial x_j}=v_i\left[\frac{\partial\rho}{\partial t}+\frac{\partial(\rho v_j)}{\partial x_j}\right]+\rho\left[\frac{\partial v_i}{\partial t}+v_j\frac{\partial v_i}{\partial x_j}\right]=0+\rho\frac{Dv_i}{Dt} $$
-
-The first bracket vanishes by the continuity equation (Eq. 4.5). Hence $\rho\,D\vec{v}/Dt=-\nabla p+\nabla\cdot\bar{\bar{\tau}}'+\rho\vec{f}_m$ (Eq. 4.10), which is Eq. 3.25 with $\nabla\cdot(-p\bar{\bar{I}})=-\nabla p$. The integral law (Eq. 3.35) and Cauchy's local law (Eq. 3.25) are therefore the same statement.
+Converting the surface integrals of Eq. 4.2 with Gauss's theorem and eliminating the continuity bracket yields the local differential momentum balance (matching Cauchy's Eq. 3.25), used for solving local velocity and pressure fields:
+$$\boxed{\rho\frac{D\vec{v}}{Dt} = -\nabla p + \nabla\cdot\bar{\bar{\tau}}' + \rho\vec{f}_m}$$
+Full derivation (Eqs. 4.9–4.10): [[Topic 4 - The Navier-Stokes Equations#3.1 Derivation]].
 
 
 ## Wake Momentum Integral: Every Step of the Drag Formula

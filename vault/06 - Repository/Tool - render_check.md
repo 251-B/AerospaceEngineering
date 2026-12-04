@@ -1,10 +1,11 @@
 ---
-subject: "Repository"
+type: tool
+subject: Repository
 tags:
   - repository
   - tool
   - web
-source: "tools/render_check.py"
+sources: "tools/render_check.py"
 ---
 
 # Tool - render_check
@@ -31,7 +32,7 @@ Read-only with respect to the repository. Each page is dumped with `--dump-dom` 
 
 ## When to run
 
-- On every page edited in a task (closing gate, see [[Rules - AGENTS.md]]).
+- On every page edited in a task (closing gate, see [[Rules - AGENTS]]).
 - Use `--all` for a chapter-level or full audit.
 
 ## Related

@@ -1,10 +1,11 @@
 ---
-subject: "Repository"
+type: tool
+subject: Repository
 tags:
   - repository
   - tool
   - generator
-source: "tools/source_links.py"
+sources: "tools/source_links.py"
 ---
 
 # Tool - source_links

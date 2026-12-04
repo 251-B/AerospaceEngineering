@@ -1,8 +1,10 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 2: Structure of Materials and Crystalline Defects"
-origen: "Problems T2_CrystStruct.pdf, Problem 11"
-dificultad: medium
+type: problem
+subject: Aerospace Materials I
+unit: 2
+topic: "Topic 2: Structure of Materials and Crystalline Defects"
+sources: "Problems T2_CrystStruct.pdf, Problem 11"
+difficulty: 2
 tags:
   - official-problem
   - solved
@@ -22,7 +24,7 @@ tags:
 
 ---
 
-## 📊 1. Phase 1: Hypotheses and Degrees of Freedom
+## 📊 1. Hypotheses and Degrees of Freedom
 
 ### Input Data:
 * Element: Pure aluminium ($\text{Al}$).
@@ -33,7 +35,7 @@ tags:
 
 ---
 
-## 🧠 2. Phase 2: Frames and Change of Basis
+## 🧠 2. Frames and Change of Basis
 
 1. **Linear Density on $[111]$ for FCC [Session 4 Slide 8]:**
    In an FCC cell, the main diagonal $[111]$ has length $L_{[111]} = a\sqrt{3}$. It passes through only two atoms located at the opposite end vertices, each contributing $\frac{1}{2}$ centred atom:
@@ -52,7 +54,7 @@ tags:
 
 ---
 
-## 🔢 3. Phase 3: Step-by-Step Derivation
+## 🔢 3. Step-by-Step Derivation
 
 ### 1. Part a: Lattice Parameter and Atomic Radius
 * **Calculation of $a$:**
@@ -74,7 +76,7 @@ tags:
 
 ---
 
-## 🎯 4. Phase 4: Units and Limits
+## 🎯 4. Units and Limits
 
 * **Cross-Validation of Methods:** In problem T2-CS05 the planar density was obtained from the known atomic radius $R = 1.43\text{ \AA}$. Here, the procedure is reversed: by measuring the linear density $\rho_{[111]}$ (accessible through high-resolution transmission electron microscopy or diffraction), the lattice parameter ($4.04\text{ \AA}$), the atomic radius ($1.43\text{ \AA}$), the density of the solid ($2.71\text{ g/cm}^3$) and the planar density of the shear planes are derived with identical accuracy.
 

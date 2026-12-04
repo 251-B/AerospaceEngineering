@@ -1,8 +1,9 @@
 ---
-materia: "Advanced Maths"
-tema: "Second midterm model exam C: predator-prey system, Fourier series of x, Neumann Sturm-Liouville problem with an integrating factor"
-origen: "Practice paper written for the portal (not an official exam); structure predicted in Exam Analysis - Midterm 2 Prediction 2026-27"
-dificultad: media-alta
+type: problem-set
+subject: Advanced Maths
+topic: "Second midterm model exam C: predator-prey system, Fourier series of x, Neumann Sturm-Liouville problem with an integrating factor"
+sources: "Practice paper written for the portal (not an official exam); structure predicted in Exam Analysis - Midterm 2 Prediction 2026-27"
+difficulty: 3
 tags:
   - model-exam
   - midterm-2

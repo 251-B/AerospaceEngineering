@@ -1,6 +1,7 @@
 ---
-materia: Advanced Maths
-tema: "Unit 3: second-order linear ODEs with variable coefficients"
+type: problem
+subject: Advanced Maths
+topic: "Unit 3: second-order linear ODEs with variable coefficients"
 bank_id: P03
 title: "A variable-coefficient equation with the solution x: reduction of order to x e^x, Abel's identity against the direct Wronskian, variation of parameters for the forcing x^4 and an IVP"
 category: midterm_1_problem
@@ -11,7 +12,7 @@ difficulty: 2
 points: 5.0
 time_minutes: 30
 official: false
-origen: "Problem written for the bank in the style of MATHS_FIRSTPARTIAL_2019_MT1_SOL (problem 2: known solutions, variation of constants), MATHS_FIRSTPARTIAL_2020_G45_SOL, MATHS_FIRSTPARTIAL_2024_SOL; not an official exercise. Verified with scripts/am_bank/p03.py"
+sources: "Problem written for the bank in the style of MATHS_FIRSTPARTIAL_2019_MT1_SOL (problem 2: known solutions, variation of constants), MATHS_FIRSTPARTIAL_2020_G45_SOL, MATHS_FIRSTPARTIAL_2024_SOL; not an official exercise. Verified with scripts/am_bank/p03.py"
 tags:
   - problem-bank
   - midterm-1
@@ -38,13 +39,13 @@ $$y(1)=\frac12,\qquad y'(1)=-\frac12.$$
 
 ## Setup
 
-#### Phase 1. Hypotheses and setup
+#### Hypotheses and setup
 
 - Unknown $y(x)$, independent variable $x$ on the interval $(0,\infty)$.
 - Operator: second order, **linear**, with **variable** coefficients; homogeneous in (a) and (b), inhomogeneous in (c) and (d).
 - The leading coefficient $x^2$ vanishes at $x=0$: $x=0$ is a singular point, so all statements are made on $x>0$, where the coefficients of the standard form are continuous and the existence and uniqueness theorem holds (Topic 3, [[Concept - Existence and Uniqueness Theorem for Second-Order ODEs]]).
 
-#### Phase 2. Canonical formulation
+#### Canonical formulation
 
 Dividing by $x^2\neq0$, with $\frac{x+2}{x^2}=\frac1x+\frac2{x^2}$, the standard form $y''+p(x)y'+q(x)y=g(x)$ is
 
@@ -203,7 +204,7 @@ $p$, $q$ and $g$ of the standard form are continuous on $(0,\infty)$, which cont
 
 ## Interpretation
 
-#### Phase 4. Asymptotic and physical checks
+#### Asymptotic and physical checks
 
 - **Limits:** as $x\to\infty$ the term $x\,e^{x-1}$ dominates and $y\to+\infty$; as $x\to0^+$, $y\to0$ and $y'(0^+)=1+e^{-1}$ (finite, though the theorem does not cover $x=0$).
 - **Checks:** $y_1$, $y_2$ and $y_p$ were substituted back; Abel's $W$ and the determinant agree; $y(1)=1+1-\frac12-1=\frac12$ and $y'(1)=1+2-\frac32-2=-\frac12$.

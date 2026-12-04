@@ -1,22 +1,25 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 2: Structure of Materials and Crystalline Defects"
-fuentes: "Session 4 T2 Structure of Materials II_2025.pdf, Slides 39-46"
+type: concept
+subject: Aerospace Materials I
+unit: 2
+topic: "Topic 2: Structure of Materials and Crystalline Defects"
+sources: "Session 4 T2 Structure of Materials II_2025.pdf, Slides 39-46"
 tags:
   - theory
   - key-concept
   - planar-defects
   - grain-boundaries
   - twins
-dificultad: medium
-prerrequisitos: []
+difficulty: 2
+prerequisites: []
+summary: "Summarises grain boundaries, twin boundaries, stacking faults, and external surfaces and their effect on strength."
 ---
 
 # 📖 Concept: Planar Defects, Grain Boundaries, Twins and Stacking Faults
 
 > **Key idea in one sentence:** planar defects separate regions with the same crystal structure but different orientation: grain boundaries, twin boundaries, stacking faults and external surfaces.
 
-Full explanation: [[Topic 2 - Structure of Materials and Crystalline Defects]].
+Full explanation: [[Topic 2 - Structure of Materials and Crystalline Defects#20. Planar defects Session 4 Slides 39-46|20. Planar defects]].
 
 ## Kinds [Session 4 Slides 39-46]
 - **Grain boundaries:** where grains that nucleated and grew at the same time meet; 2-5 atomic distances wide, high energy, they block dislocations: grain size ↓ → strength ↑.

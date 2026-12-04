@@ -1,8 +1,10 @@
 ---
-materia: Business Management
-tema: "Topic 3: Financial Management (I) - Financial Statements"
-origen: "T3_Additional_EXERCISES.pdf, Exercise 1, pp. 1-2"
-dificultad: high
+type: problem
+subject: Business Management
+unit: 3
+topic: "Topic 3: Financial Management (I) - Financial Statements"
+sources: "T3_Additional_EXERCISES.pdf, Exercise 1, pp. 1-2"
+difficulty: 3
 tags:
   - exam-problem
   - solved
@@ -34,7 +36,7 @@ The financial director of CIRCONSA is working on its financial statements (balan
 
 **Question:** calculate the balance sheet and the profit and loss account of CIRCONSA at 30 June 2015.
 
-## Phase 1 — Setup: data, timeline and hypotheses
+## Setup: data, timeline and hypotheses
 
 **Period:** 1/01/2015 to 30/06/2015, **6 months**. **Closing instant:** 30/06/2015. Every monthly figure is multiplied by the months it applies inside this window.
 
@@ -55,7 +57,7 @@ The financial director of CIRCONSA is working on its financial statements (balan
 5. Simple interest, prorated by months. Tax: 20% of income before taxes, left unpaid.
 6. Machine 1: its useful life is not given; it is deduced from the opening balance (Phase 3, Step 5).
 
-## Phase 2 — Frames: classification of every operation
+## Frames: classification of every operation
 
 The three questions of the method (income statement? cash? open balance item at 30/06?) applied to each operation:
 
@@ -77,7 +79,7 @@ The three questions of the method (income statement? cash? open balance item at 
 
 Each figure is derived in Phase 3.
 
-## Phase 3 — Derivation
+## Derivation
 
 ### Step 1. Sales and receivables (op. i)
 
@@ -187,7 +189,7 @@ $$\text{Cash}_{30/06} = 34{,}100 - 17{,}800 = 16{,}300 \text{ m.u.}$$
 
 There are no long-term liabilities: every debt is due before 30/06/2016.
 
-## Phase 4 — Interpretation and checks
+## Interpretation and checks
 
 - **Balance:** $13{,}700 + 20{,}180 = 33{,}880 = 16{,}114 + 17{,}766$.
 - **Equity bridge:** equity grows from 5,050 to 16,114, that is $+11{,}064 = 10{,}000$ (capital increase) $+ 1{,}064$ (net income).

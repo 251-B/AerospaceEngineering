@@ -1,6 +1,7 @@
 ---
-materia: Engineering Mechanics
-tema: "Units 2 and 3: motion on a smooth curve, potential energy, equilibria and their stability"
+type: problem
+subject: Engineering Mechanics
+topic: "Units 2 and 3: motion on a smooth curve, potential energy, equilibria and their stability"
 bank_id: P09
 title: "Bead on a vertical hoop held by a spring: reaction, equilibria and a pitchfork bifurcation"
 category: midterm_problem
@@ -11,7 +12,7 @@ difficulty: 3
 points: 10.0
 time_minutes: 60
 official: false
-origen: "Problem written for the bank in the style of the Midterm 1 papers; not an official exercise. Verified with scripts/mechanics/p09.py"
+sources: "Problem written for the bank in the style of the Midterm 1 papers; not an official exercise. Verified with scripts/mechanics/p09.py"
 tags:
   - problem-bank
   - midterm-1

@@ -1,14 +1,16 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 4: Systems of First-Order ODEs and the Phase Plane"
-origen: "probls_ch4-i_2627_v2.pdf - Exercise 2"
-dificultad: media
+type: problem
+subject: Advanced Maths
+unit: 4
+topic: "Tema 4: Systems of First-Order ODEs and the Phase Plane"
+sources: "probls_ch4-i_2627_v2.pdf - Exercise 2"
+difficulty: 2
 id: "e2"
 pill: "Superposition • Linear Combination of Solutions"
 tags:
-  - problema-resuelto
-  - sistemas-lineales
-  - superposicion
+  - solved-problem
+  - linear-systems
+  - superposition
 ---
 
 # Problem 4.I.2: Superposition for Homogeneous Linear Systems
@@ -31,20 +33,20 @@ $$ \begin{cases} x = c_1x_1(t) + c_2x_2(t) \\ y = c_1y_1(t) + c_2y_2(t) \end{cas
 
 with constants $c_1, c_2 \in \mathbb R$ is a solution as well.
 
-## Phase 1: Setup
+## Setup
 
 Hypotheses: $a_i, b_i$ are functions of $t$ (not necessarily constant) defined on an interval $I$, and $(x_1, y_1)$, $(x_2, y_2)$ are differentiable on $I$ with
 
 $$ \dot x_j = a_1x_j + b_1y_j, \qquad \dot y_j = a_2x_j + b_2y_j \qquad (j = 1, 2) \tag{H} $$
 
-## Phase 2: Formulation
+## Formulation
 
 To show: with $x = c_1x_1 + c_2x_2$ and $y = c_1y_1 + c_2y_2$ the two equations of (1) hold. Tool: differentiation is linear, $\frac{d}{dt}(c_1f + c_2g) = c_1\dot f + c_2\dot g$ for constants $c_1, c_2$. In vector notation: $\mathbf x = c_1\mathbf x_1 + c_2\mathbf x_2$ solves $\dot{\mathbf x} = A(t)\mathbf x$ because the right-hand side is linear in $\mathbf x$ (Robinson Eq. 27.3).
 
 > [!info] Method of the class notes [Notes, p. 9]
 > The notes state superposition for $\dot{\mathbf x} = A(t)\mathbf x$: combinations of solutions are solutions. This exercise is that statement written out in components, with $A(t) = \begin{pmatrix} a_1 & b_1 \\ a_2 & b_2 \end{pmatrix}$.
 
-## Phase 3: Derivation
+## Derivation
 
 First equation. Differentiate $x = c_1x_1 + c_2x_2$ and use (H):
 
@@ -64,7 +66,7 @@ Both equations of (1) are satisfied by (3). $\blacksquare$
 
 $$ \dot{\mathbf x} = c_1\dot{\mathbf x}_1 + c_2\dot{\mathbf x}_2 = c_1A\mathbf x_1 + c_2A\mathbf x_2 = A(c_1\mathbf x_1 + c_2\mathbf x_2) = A\mathbf x, \qquad A(t) = \begin{pmatrix} a_1 & b_1 \\ a_2 & b_2 \end{pmatrix} $$
 
-## Phase 4: Interpretation and checks
+## Interpretation and checks
 
 - Linearity and homogeneity are both used: homogeneity guarantees that the right-hand side of (1) vanishes when $x = y = 0$ (a forcing term $f(t)$ would be multiplied by $c_1 + c_2$ instead of by $1$, and the combination would not be a solution unless $c_1 + c_2 = 1$ and so on).
 - Constant coefficients were not needed: only linearity of the derivative and of $(x, y) \mapsto (a_1x + b_1y, a_2x + b_2y)$.

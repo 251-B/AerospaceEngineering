@@ -1,6 +1,7 @@
 ---
-materia: Business Management
-tema: "Topic 3: Financial Management (I) - Financial Statements"
+type: problem
+subject: Business Management
+topic: "Topic 3: Financial Management (I) - Financial Statements"
 bank_id: P16
 title: "HESECA: the statements from a summary of ledger accounts, with prepaid insurance and a credit line"
 category: extra_practice_problem
@@ -11,7 +12,7 @@ points: 4.0
 time_minutes: 55
 official: false
 number_format: eu
-origen: "Exam-style practice exercise written for the problem bank (not an official exercise), in the style of T3_Additional_EXERCISES.pdf; prepaids and current assets from Topic 3_Financial Management (I).pdf, Slide 14"
+sources: "Exam-style practice exercise written for the problem bank (not an official exercise), in the style of T3_Additional_EXERCISES.pdf; prepaids and current assets from Topic 3_Financial Management (I).pdf, Slide 14"
 tags:
   - problem-bank
   - extra-practice

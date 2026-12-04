@@ -1,15 +1,18 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 5: Mechanical Properties"
-fuentes: "Session 11 T5 Mechanical properties I.pdf, Slides 10 and 28-29"
+type: concept
+subject: Aerospace Materials I
+unit: 5
+topic: "Topic 5: Mechanical Properties"
+sources: "Session 11 T5 Mechanical properties I.pdf, Slides 10 and 28-29"
 tags:
   - concept
   - yield-strength
   - offset-method
   - working-stress
-dificultad: medium
-prerrequisitos:
+difficulty: 2
+prerequisites:
   - "[[Concept - Uniaxial Tension Test and Engineering Stress-Strain]]"
+summary: "Defines yield strength via the 0.2 percent offset and discontinuous-yield criteria together with working stress."
 ---
 
 # Concept: Yield Strength and the 0.2 Percent Offset
@@ -29,7 +32,7 @@ prerrequisitos:
 - Slide 29: the working stress and the safety factor.
 
 ## Related
-- [[Topic 5 - Mechanical Properties]] (Section 7.1)
+- [[Topic 5 - Mechanical Properties#7.1 Yield strength Session 11 Slide 28|7.1 Yield strength]]
 - [[Concept - Working Stress and the Safety Factor]]
 - [[Concept - Toughness and Modulus of Resilience]]
 

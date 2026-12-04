@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 8: amorphous glasses, glass transition Tg vs Tm, formers/modifiers/intermediates, silicate glass types and LAS glass-ceramics"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 8: amorphous glasses, glass transition Tg vs Tm, formers/modifiers/intermediates, silicate glass types and LAS glass-ceramics"
 bank_id: B72
 title: "Glasses, formers, modifiers and glass-ceramics"
 category: mt3_test_block
@@ -16,7 +17,7 @@ concepts:
   - u8-glass-optical-electrical
   - u8-glass-ceramics-las
 difficulty: 2
-origen: "Includes official exam items from MATERIALS_THIRDPARTIAL_2020.pdf (Model B, Q4) and MATERIALS_FINALEXAM_2012_ORD.pdf (Q8); remaining items written for the bank in the style of Part I of Assessment Test III. Content from Session 16, Slides 27-32."
+sources: "Includes official exam items from MATERIALS_THIRDPARTIAL_2020.pdf (Model B, Q4) and MATERIALS_FINALEXAM_2012_ORD.pdf (Q8); remaining items written for the bank in the style of Part I of Assessment Test III. Content from Session 16, Slides 27-32."
 tags:
   - problem-bank
   - midterm-3

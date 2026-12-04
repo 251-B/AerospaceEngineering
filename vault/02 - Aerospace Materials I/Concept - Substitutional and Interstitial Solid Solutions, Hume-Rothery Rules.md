@@ -1,21 +1,24 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 2: Structure of Materials and Crystalline Defects"
-fuentes: "Session 4 T2 Structure of Materials II_2025.pdf, Slides 19-24"
+type: concept
+subject: Aerospace Materials I
+unit: 2
+topic: "Topic 2: Structure of Materials and Crystalline Defects"
+sources: "Session 4 T2 Structure of Materials II_2025.pdf, Slides 19-24"
 tags:
   - theory
   - key-concept
   - solid-solutions
   - hume-rothery
-dificultad: medium
-prerrequisitos: []
+difficulty: 2
+prerequisites: []
+summary: "Summarises substitutional and interstitial solid solutions, ionic charge-neutrality vacancies, Hume-Rothery rules, and order-disorder transitions."
 ---
 
 # 📖 Concept: Substitutional and Interstitial Solid Solutions, Hume-Rothery Rules
 
 > **Key idea in one sentence:** a solid solution is a single-phase crystal with two or more elements mixed at the atomic scale, either replacing host atoms or sitting in its interstitial sites.
 
-Full explanation: [[Topic 2 - Structure of Materials and Crystalline Defects]].
+Full explanation: [[Topic 2 - Structure of Materials and Crystalline Defects#18. Solid solutions Session 4 Slides 19, 21-24|18. Solid solutions]].
 
 ## 1. Types [Session 4 Slide 21]
 - **Substitutional:** solute replaces host atoms. **Interstitial:** solute in interstitial sites (small atoms: H, C, N, B).

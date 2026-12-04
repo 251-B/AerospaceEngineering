@@ -1,8 +1,10 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 5: Mechanical Properties"
-origen: "Problems T5_MechanicalProperties.pdf, Problem 9"
-dificultad: easy
+type: problem
+subject: Aerospace Materials I
+unit: 5
+topic: "Topic 5: Mechanical Properties"
+sources: "Problems T5_MechanicalProperties.pdf, Problem 9"
+difficulty: 1
 badge: "Hooke's law · Poisson's ratio"
 tags:
   - official-problem

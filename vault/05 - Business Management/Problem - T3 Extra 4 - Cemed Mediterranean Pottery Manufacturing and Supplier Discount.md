@@ -1,8 +1,10 @@
 ---
-materia: Business Management
-tema: "Topic 3: Financial Management (I) - Financial Statements"
-origen: "T3_Additional_EXERCISES.pdf, Exercise 4, pp. 5-6"
-dificultad: high
+type: problem
+subject: Business Management
+unit: 3
+topic: "Topic 3: Financial Management (I) - Financial Statements"
+sources: "T3_Additional_EXERCISES.pdf, Exercise 4, pp. 5-6"
+difficulty: 3
 tags:
   - exam-problem
   - solved
@@ -30,7 +32,7 @@ CERÁMICAS DEL MEDITERRÁNEO (CEMED) manufactures and distributes ceramic tiles 
 
 **Required:** (1) the income statement and the balance sheet at 24:00 on 31/12/2016, explaining the intermediate calculations; (2) the changes in the income statement and the balance sheet if the company had negotiated a 5% discount on the total price of the raw materials in exchange for paying in cash the 60% agreed at 90 days. In which case is the profit higher, and why?
 
-## Phase 1 — Setup: data, timeline and hypotheses
+## Setup: data, timeline and hypotheses
 
 | Date | Event | Cash |
 | :--- | :--- | ---: |
@@ -52,7 +54,7 @@ CERÁMICAS DEL MEDITERRÁNEO (CEMED) manufactures and distributes ceramic tiles 
 3. Loan semesters: 1/04-30/09 (principal 5) and 1/10-31/03 (principal 4). The interest of the second semester is paid on 1/04/2017, so the part from 1/10 to 31/12 is an **accrued, unpaid** expense of 2016.
 4. Results to four decimals; exact fractions were used and the last digit is rounded.
 
-## Phase 2 — Frames: classification of every operation
+## Frames: classification of every operation
 
 | Operation | Income statement 2016 | Cash 2016 | Open at 31/12/2016 |
 | :--- | :--- | :--- | :--- |
@@ -67,7 +69,7 @@ CERÁMICAS DEL MEDITERRÁNEO (CEMED) manufactures and distributes ceramic tiles 
 | Tax | 13.7895 | 0 | Taxes payable 13.7895 |
 | Dividends | — (distribution) | −19.3053 | Reserves 12.8702 |
 
-## Phase 3 — Derivation (requirement 1)
+## Derivation (requirement 1)
 
 ### Step 1. Depreciation
 
@@ -156,7 +158,7 @@ $$\text{Cash} = 67 - 38.8303 = 28.1697 \text{ m.u.}$$
 | | | **Current liabilities** | **23.2495** |
 | **Total assets** | **63.9197** | **Total liabilities and equity** | **63.9197** |
 
-## Phase 3b — Derivation (requirement 2: 5% discount, 60% paid in cash)
+## Derivation (requirement 2: 5% discount, 60% paid in cash)
 
 ### Step 9. New purchase price and payments
 
@@ -195,7 +197,7 @@ The net change is the after-tax saving: $0.1125 \times (1 - 0.30) = 0.07875$.
 
 New totals: $63.9197 - 0.0248 = 63.8950$ on both sides (cash 28.2575).
 
-## Phase 4 — Interpretation and checks
+## Interpretation and checks
 
 - **Balance:** $18.5 + 45.4197 = 63.9197 = 33.8702 + 6.8 + 23.2495$; requirement 2: both sides fall by 0.02475.
 - **In which case is the profit higher?** With the **discount**. The discount lowers the cost of the material; the price paid for it is giving up 90 days of **trade credit** [Slide 35], and trade credit has no explicit interest in this problem, so losing it costs nothing in the income statement: it only advances a payment that in both cases falls inside 2016.

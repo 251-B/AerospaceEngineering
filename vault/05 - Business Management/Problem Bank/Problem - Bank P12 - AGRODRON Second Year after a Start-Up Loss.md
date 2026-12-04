@@ -1,6 +1,7 @@
 ---
-materia: Business Management
-tema: "Topic 3: Financial Management (I) - Financial Statements"
+type: problem
+subject: Business Management
+topic: "Topic 3: Financial Management (I) - Financial Statements"
 bank_id: P12
 title: "AGRODRON: the second year of a drone start-up that closed its first year with a loss"
 category: extra_practice_problem
@@ -11,7 +12,7 @@ points: 4.0
 time_minutes: 50
 official: false
 number_format: eu
-origen: "Exam-style practice exercise supplied by the student and solved for the problem bank (not an official exercise), in the style of T3_Additional_EXERCISES.pdf, Exercise 2"
+sources: "Exam-style practice exercise supplied by the student and solved for the problem bank (not an official exercise), in the style of T3_Additional_EXERCISES.pdf, Exercise 2"
 tags:
   - problem-bank
   - extra-practice

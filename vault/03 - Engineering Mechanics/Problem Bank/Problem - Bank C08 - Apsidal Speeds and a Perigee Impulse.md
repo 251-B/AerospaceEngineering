@@ -1,6 +1,7 @@
 ---
-materia: Engineering Mechanics
-tema: "Unit 4: Kepler problem, areal velocity, vis-viva and a tangential impulse"
+type: problem
+subject: Engineering Mechanics
+topic: "Unit 4: Kepler problem, areal velocity, vis-viva and a tangential impulse"
 bank_id: C08
 title: "Apsidal speeds and a perigee impulse: areal velocity, vis-viva and which apse moves"
 category: conceptual_question
@@ -11,7 +12,7 @@ difficulty: 1
 points: 2.0
 time_minutes: 15
 official: false
-origen: "Question written for the bank in the style of the true/false questions of the final exams (MECHANICS_FINALEXAM_2013, 2015 and 2016); not an official exercise. Verified with scripts/mechanics/c08.py"
+sources: "Question written for the bank in the style of the true/false questions of the final exams (MECHANICS_FINALEXAM_2013, 2015 and 2016); not an official exercise. Verified with scripts/mechanics/c08.py"
 tags:
   - problem-bank
   - midterm-1

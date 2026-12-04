@@ -1,13 +1,15 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 7: Viscous Flows"
+type: problem
+subject: Fluid Mechanics
+unit: 7
+topic: "Topic 7: Viscous Flows"
 tags:
-  - problema-examen
-  - flujo-viscoso
-  - lubricacion
-  - fuerza-de-adhesion
-dificultad: media
-fuente: "sources/cuatrimestre-1/01-fluid-mechanics/unit-07-viscous-flow/problemas/VF8.pdf"
+  - exam-problem
+  - viscous-flow
+  - lubrication
+  - adhesion-force
+difficulty: 2
+sources: "sources/cuatrimestre-1/01-fluid-mechanics/unit-07-viscous-flow/problemas/VF8.pdf"
 id: "vf8"
 pill: "VF8: Lifting from an oil film"
 sheets:

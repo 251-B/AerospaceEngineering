@@ -1,8 +1,10 @@
 ---
-materia: Business Management
-tema: "Topic 3: Financial Management (I) - Financial Statements"
-origen: "T3_Additional_EXERCISES.pdf, Exercise 2, p. 3"
-dificultad: high
+type: problem
+subject: Business Management
+unit: 3
+topic: "Topic 3: Financial Management (I) - Financial Statements"
+sources: "T3_Additional_EXERCISES.pdf, Exercise 2, p. 3"
+difficulty: 3
 tags:
   - exam-problem
   - solved
@@ -26,7 +28,7 @@ Three entrepreneurs established INFOPYMES on 1/01/2016 to provide on-line inform
 
 **Required:** (1) the income statement for 2016; (2) assuming the tax has been paid and the dividends distributed, the balance sheet at 24:00 on 31/12/2016; (3) the balance sheet at 24:00 on 31/12/2017, assuming no new investments in 2017 and that the retained earnings and the cash balance at the end of 2017 remained unchanged with respect to 2016; (4) the ROA and ROE ratios in 2017.
 
-## Phase 1 — Setup: data, timeline and hypotheses
+## Setup: data, timeline and hypotheses
 
 | Item | Value |
 | :--- | :--- |
@@ -44,7 +46,7 @@ Three entrepreneurs established INFOPYMES on 1/01/2016 to provide on-line inform
 2. The balance is drawn at 24:00, **after** paying tax, interest, the 20,000 € instalment and dividends: none of them remains as a liability.
 3. For 2017 the statement gives no operating data; we assume the **same revenues and operating costs as in 2016**, which is the only reading that lets requirement 4 be computed. With retained earnings unchanged, the whole 2017 profit must have been paid out as dividends (shown in Phase 3).
 
-## Phase 2 — Frames: classification of every operation (2016)
+## Frames: classification of every operation (2016)
 
 | Operation | Income statement 2016 | Cash 2016 | Open at 24:00 on 31/12/2016 |
 | :--- | :--- | :--- | :--- |
@@ -60,7 +62,7 @@ Three entrepreneurs established INFOPYMES on 1/01/2016 to provide on-line inform
 
 The equipment is bought on credit on 1/01 and paid on 1/04: between those dates it is a debt to the supplier, but at 31/12 that debt no longer exists.
 
-## Phase 3 — Derivation
+## Derivation
 
 ### Step 1. Depreciation and interest 2016
 
@@ -146,7 +148,7 @@ $$\text{ROA}_{2017} = \frac{28{,}000}{167{,}560} = 0.1671 = 16.71\%$$
 
 $$\text{ROE}_{2017} = \frac{14{,}000}{107{,}560} = 0.1302 = 13.02\%$$
 
-## Phase 4 — Interpretation and checks
+## Interpretation and checks
 
 - **Balances:** $80{,}000 + 107{,}560 = 187{,}560 = 107{,}560 + 60{,}000 + 20{,}000$ (2016) and $60{,}000 + 107{,}560 = 167{,}560 = 107{,}560 + 40{,}000 + 20{,}000$ (2017).
 - **What changes between the two years:** both sides shrink by 20,000 €: the asset loses 20,000 € of value through depreciation, and the loan falls by the 20,000 € instalment, which in cash terms was financed by the cash generated (depreciation is an expense that is not a payment).

@@ -1,13 +1,15 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 7: Viscous Flows"
+type: problem
+subject: Fluid Mechanics
+unit: 7
+topic: "Topic 7: Viscous Flows"
 tags:
-  - problema-examen
-  - flujo-viscoso
-  - lubricacion
-  - cuña-giratoria
-dificultad: media
-fuente: "sources/cuatrimestre-1/01-fluid-mechanics/unit-07-viscous-flow/problemas/VF13.pdf"
+  - exam-problem
+  - viscous-flow
+  - lubrication
+  - rotating-wedge
+difficulty: 2
+sources: "sources/cuatrimestre-1/01-fluid-mechanics/unit-07-viscous-flow/problemas/VF13.pdf"
 id: "vf13"
 pill: "VF13: Rotating plate"
 sheets:

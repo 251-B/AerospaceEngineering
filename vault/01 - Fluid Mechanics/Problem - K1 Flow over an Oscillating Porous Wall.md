@@ -1,13 +1,15 @@
 ---
-materia: Fluid Mechanics
-tema: "Tema 2: Flow Kinematics"
+type: problem
+subject: Fluid Mechanics
+unit: 2
+topic: "Tema 2: Flow Kinematics"
 tags:
-  - problema-examen
-  - cinematica
+  - exam-problem
+  - kinematics
   - pared-porosa
   - stokes
-dificultad: alta
-fuente: "sources/cuatrimestre-1/01-fluid-mechanics/unit-02-flow-kinematics/problemas/K1.pdf"
+difficulty: 3
+sources: "sources/cuatrimestre-1/01-fluid-mechanics/unit-02-flow-kinematics/problemas/K1.pdf"
 ---
 
 # Problem K1: Flow over an Oscillating Porous Wall with Transverse Blowing
@@ -33,7 +35,7 @@ where the characteristic thickness $\delta = (2\nu/\Omega)^{1/2}$ depends on the
 
 Source: K1.pdf (page 1). Notes.pdf, Chapter 2: trajectories and path lines Eqs. (2.10)-(2.15), fluid lines Eqs. (2.16)-(2.17), stream lines Eq. (2.21), circulation and Stokes theorem Eqs. (2.29)-(2.33), potential Eq. (2.34), convective flux Eqs. (2.35)-(2.38), stream function Eqs. (2.40)-(2.45).
 
-## Phase 1: Hypotheses, Degrees of Freedom and Data
+## Hypotheses, Degrees of Freedom and Data
 
 - The motion is planar: the velocity has components $(v_x, v_y)$ that depend only on $y$ and $t$. The only spatial degree of freedom of the field is $y$; the flow is unsteady with the single time scale $\Omega^{-1}$.
 - The field is given as an approximation to a viscous (Stokes-layer) solution; here it is treated as a prescribed kinematic field and no dynamics are used.
@@ -54,7 +56,7 @@ Source: K1.pdf (page 1). Notes.pdf, Chapter 2: trajectories and path lines Eqs. 
 
 Dimensional check of $\delta$: $[\nu/\Omega] = (\text{m}^2/\text{s})/(1/\text{s}) = \text{m}^2$, so $\delta$ is a length.
 
-## Phase 2: Coordinates, Frames and Changes of Variable
+## Coordinates, Frames and Changes of Variable
 
 - Frame of observation: inertial laboratory frame, Cartesian basis $(\mathbf{e}_x, \mathbf{e}_y, \mathbf{e}_z)$, with $x$ along the wall, $y$ normal to it and $\mathbf{e}_z = \mathbf{e}_x \wedge \mathbf{e}_y$. The wall oscillates in this frame; the velocity field given in the statement is the laboratory-frame field.
 - Eulerian variables: $(x, y, t)$. Lagrangian label of a particle: its position $(x_0, y_0)$ at $t = 0$.
@@ -67,7 +69,7 @@ Dimensional check of $\delta$: $[\nu/\Omega] = (\text{m}^2/\text{s})/(1/\text{s}
 > $$ \int e^{as}\cos(\beta s + c)\,ds = \frac{e^{as}}{a^2 + \beta^2}\left[a\cos(\beta s+c) + \beta\sin(\beta s+c)\right] + C. \tag{L} $$
 > Proof by differentiation: $\dfrac{d}{ds}\left\{e^{as}\left[a\cos(\beta s+c) + \beta\sin(\beta s+c)\right]\right\} = e^{as}\left[a^2\cos + a\beta\sin - a\beta\sin + \beta^2\cos\right] = (a^2+\beta^2)\,e^{as}\cos(\beta s+c)$.
 
-## Phase 3: Step-by-Step Derivation
+## Step-by-Step Derivation
 
 ### 3.1 Trajectory and path line of the particle starting at the origin
 
@@ -158,7 +160,7 @@ Stokes theorem:
 $$ \Gamma = \int_{x_1}^{x_1+L}\int_{L/2}^{3L/2}\omega_z\,dy\,dx = L\int_{L/2}^{3L/2}\left(-\frac{\partial v_x}{\partial y}\right)dy = -L\left[v_x\right]_{y=L/2}^{y=3L/2} = L\left[v_x\!\left(\tfrac{L}{2}\right) - v_x\!\left(\tfrac{3L}{2}\right)\right], $$
 which is the same expression.
 
-## Phase 4: Interpretation, Limits and Dimensional Check
+## Interpretation, Limits and Dimensional Check
 
 - Wall limit: at $y = 0$, $v_x = U\cos\Omega t$ (the wall velocity) and the oscillation decays as $e^{-y/\delta}$, with a phase lag $y/\delta$. For $y \gg \delta$ the fluid has no motion in $x$ and only the uniform blowing $V$ remains.
 - Limit $V \to 0$ in 3.1: $D \to \Omega^2$, $b \to \Omega$ and $x(t) \to (U/\Omega)\sin\Omega t$, the displacement of the wall itself, as expected for a particle that stays on the wall.

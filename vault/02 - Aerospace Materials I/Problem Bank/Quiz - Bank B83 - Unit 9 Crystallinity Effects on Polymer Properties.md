@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 9: how degree of crystallinity governs density, tensile and yield strength, elastic modulus, melting temperature Tm, optical transparency, chemical resistance, and drawn polymer fibres"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 9: how degree of crystallinity governs density, tensile and yield strength, elastic modulus, melting temperature Tm, optical transparency, chemical resistance, and drawn polymer fibres"
 bank_id: B83
 title: "Crystallinity effects on polymer properties"
 category: mt3_test_block
@@ -17,7 +18,7 @@ concepts:
   - u9-crystal-order-strength-ranking
   - u9-crystal-anisotropy-drawn-film
 difficulty: 2
-origen: "Includes Question 3(a) of MATERIALS_FINALEXAM_2015_ORD.pdf and Question 7(a) of MATERIALS_FINALEXAM_2013_EXTRA.pdf alongside practice adaptations of Problems T9 Q3, Q4 and Q6. Content from Session 19 Slides 23–28, 34, 38–39, 43 and 45, and Session 20 Slides 10, 16 and 35."
+sources: "Includes Question 3(a) of MATERIALS_FINALEXAM_2015_ORD.pdf and Question 7(a) of MATERIALS_FINALEXAM_2013_EXTRA.pdf alongside practice adaptations of Problems T9 Q3, Q4 and Q6. Content from Session 19 Slides 23–28, 34, 38–39, 43 and 45, and Session 20 Slides 10, 16 and 35."
 tags:
   - problem-bank
   - midterm-3

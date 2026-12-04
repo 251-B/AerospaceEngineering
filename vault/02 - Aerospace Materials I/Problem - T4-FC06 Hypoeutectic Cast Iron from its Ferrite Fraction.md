@@ -1,8 +1,10 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 4: Phase Diagrams and Solidification"
-origen: "Problems T4_PhaseDiagrams II.pdf, Problem 6"
-dificultad: medium
+type: problem
+subject: Aerospace Materials I
+unit: 4
+topic: "Topic 4: Phase Diagrams and Solidification"
+sources: "Problems T4_PhaseDiagrams II.pdf, Problem 6"
+difficulty: 2
 tags:
   - official-problem
   - solved
@@ -20,7 +22,7 @@ tags:
 
 ---
 
-## 📊 1. Phase 1: Hypotheses and Degrees of Freedom
+## 📊 1. Hypotheses and Degrees of Freedom
 
 1. Equilibrium, Fe-Fe₃C diagram [Session 9 Slide 4]: α 0.022, γ 2.14 (at 1147 °C), eutectic 4.30, Fe₃C 6.67 % C.
 2. Unknown first: $C_0$, from the ferrite fraction just below 727 °C.
@@ -28,7 +30,7 @@ tags:
 
 ---
 
-## 🧠 2. Phase 2: Frames and Change of Basis
+## 🧠 2. Frames and Change of Basis
 
 Frame: the Fe-Fe₃C diagram (wt% C, °C), with tie lines at 727 − ΔT (α-Fe₃C), 1147 + ΔT (γ-L) and 1147 − ΔT (γ-Fe₃C). Step 1 solves the lever rule for $C_0$; steps 2-3 apply it at 1147 ± ΔT; microconstituents as in Session 7 Slide 32.
 
@@ -36,7 +38,7 @@ Frame: the Fe-Fe₃C diagram (wt% C, °C), with tie lines at 727 − ΔT (α-Fe�
 
 ---
 
-## 🔢 3. Phase 3: Step-by-Step Derivation
+## 🔢 3. Step-by-Step Derivation
 
 ### 1. Composition
 $$W_\alpha = \frac{C_{\text{Fe}_3\text{C}} - C_0}{C_{\text{Fe}_3\text{C}} - C_\alpha} \;\Rightarrow\; C_0 = C_{\text{Fe}_3\text{C}} - W_\alpha\,(C_{\text{Fe}_3\text{C}} - C_\alpha) = 6.67 - 0.47 \times 6.648 = 6.67 - 3.125 = 3.545 \approx 3.55\ \%\,\text{C}$$
@@ -51,7 +53,7 @@ $$W_{\text{Fe}_3\text{C}} = \frac{3.545 - 2.14}{4.53} = \frac{1.405}{4.53} = 0.3
 
 ---
 
-## 🔍 4. Phase 4: Units and Limits, with Physical and Dimensional Verification
+## 🔍 4. Units and Limits, with Physical and Dimensional Verification
 
 - Ledeburite make-up: $0.340/0.650 = 0.523$ γ, as in Worked example 14 ✓.
 - Mass balance at $T_2$: $0.690 \times 2.14 + 0.310 \times 6.67 = 1.48 + 2.07 = 3.55$ % C ✓.

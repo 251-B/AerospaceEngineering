@@ -1,13 +1,15 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 7: Viscous Flows"
+type: problem
+subject: Fluid Mechanics
+unit: 7
+topic: "Topic 7: Viscous Flows"
 tags:
-  - problema-examen
-  - flujo-viscoso
-  - pelicula-delgada
-  - chorro
-dificultad: media
-fuente: "sources/cuatrimestre-1/01-fluid-mechanics/unit-07-viscous-flow/problemas/VF20.pdf"
+  - exam-problem
+  - viscous-flow
+  - thin-film
+  - jet
+difficulty: 2
+sources: "sources/cuatrimestre-1/01-fluid-mechanics/unit-07-viscous-flow/problemas/VF20.pdf"
 id: "vf20"
 pill: "VF20: Jet-supported cylinder"
 sheets:

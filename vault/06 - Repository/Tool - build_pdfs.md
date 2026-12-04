@@ -1,10 +1,11 @@
 ---
-subject: "Repository"
+type: tool
+subject: Repository
 tags:
   - repository
   - tool
   - generator
-source: "tools/build_pdfs.py"
+sources: "tools/build_pdfs.py"
 ---
 
 # Tool - build_pdfs
@@ -27,7 +28,7 @@ Prints every theory and problem page to A4 PDF for the "Download PDF" and "Open 
 ## When to run
 
 - After editing any theory or problem page, `assets/css/print.css` or `assets/js/pdf-export.js`.
-- Gate: `--check` must pass. `assets/pdf/` is never edited by hand. Where the CDN is blocked, print with `--katex` (see [[Rules - AGENTS.md]]).
+- Gate: `--check` must pass. `assets/pdf/` is never edited by hand. Where the CDN is blocked, print with `--katex` (see [[Rules - AGENTS]]).
 
 ## Related
 

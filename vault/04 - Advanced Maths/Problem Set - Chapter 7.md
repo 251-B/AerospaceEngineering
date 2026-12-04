@@ -1,9 +1,11 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 7: Heat, Wave and Laplace Equations"
+type: problem-set
+subject: Advanced Maths
+unit: 7
+topic: "Tema 7: Heat, Wave and Laplace Equations"
 tags:
   - problem-set
-  - problemas-resueltos
+  - solved-problems
 ---
 
 # Problem Set - Chapter 7

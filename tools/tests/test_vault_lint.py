@@ -9,7 +9,7 @@ sys.path.insert(0, str(TOOLS))
 
 import vault_lint as vl  # noqa: E402
 
-FM = "---\ntags:\n  - teoria\nsubject: Fluid Mechanics\ntopic: 1\n---\n"
+FM = "---\ntype: concept\nsubject: Fluid Mechanics\ntags:\n  - theory\nunit: 1\n---\n"
 
 
 class VaultCase(unittest.TestCase):
@@ -47,15 +47,15 @@ class FrontmatterTests(VaultCase):
     def test_complete_frontmatter_passes(self):
         self.assertEqual(self.lint(self.note("# T\n")), [])
 
-    def test_missing_tags_is_a_warning(self):
+    def test_schema_breaks_are_errors(self):
         f = self.lint({"vault/01/A.md": "---\nsubject: X\n---\n# T\n"})
         hits = self.of(f, "frontmatter-keys")
-        self.assertEqual(len(hits), 1)
-        self.assertEqual(hits[0].severity, "warn")
+        self.assertEqual({h.severity for h in hits}, {"error"})
+        self.assertTrue(any("type" in h.message for h in hits) and any("tags" in h.message for h in hits))
 
-    def test_spanish_key_names_are_accepted(self):
-        f = self.lint({"vault/01/A.md": "---\ntags: [a]\nmateria: Fluidos\n---\n# T\n"})
-        self.assertEqual(self.of(f, "frontmatter-keys"), [])
+    def test_spanish_key_names_are_rejected(self):
+        f = self.lint({"vault/01/A.md": "---\ntype: concept\nsubject: Fluid Mechanics\ntags: [a]\nmateria: Fluidos\n---\n# T\n"})
+        self.assertTrue(any("legacy keys: materia" in h.message for h in self.of(f, "frontmatter-keys")))
 
     def test_obsidian_templates_and_attachments_are_not_linted(self):
         f = self.lint({"vault/.obsidian/app.json": "{}", "vault/Templates/T.md": "# {{title}} [[Nombre]]",
@@ -237,7 +237,8 @@ class RunnerTests(VaultCase):
     def test_exit_one_on_errors_zero_on_warnings_only(self):
         root = self.repo({"vault/01/A.md": "# no frontmatter\n"})
         self.assertEqual(vl.main(["--root", str(root / "vault"), "--quiet"]), 1)
-        root2 = self.repo({"vault/01/A.md": "---\nsubject: X\n---\n# T\n"})  # warn only
+        spanish = "el fluido de la tabla para la que se usa por las condiciones del flujo en el caso y de la presion " * 3
+        root2 = self.repo({"vault/01/A.md": FM + "# T\n" + spanish})  # warn only (spanish-note)
         self.assertEqual(vl.main(["--root", str(root2 / "vault"), "--quiet"]), 0)
 
     def test_fix_flag_resolves_fixable_errors(self):

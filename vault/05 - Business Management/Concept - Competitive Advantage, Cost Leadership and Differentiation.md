@@ -1,13 +1,16 @@
 ---
-materia: Business Management
-tema: "Topic 2: Value Creation - Environment and Competitive Advantage"
+type: concept
+subject: Business Management
+unit: 2
+topic: "Topic 2: Value Creation - Environment and Competitive Advantage"
 tags:
-  - teoria
-  - concepto-clave
+  - theory
+  - key-concept
   - business-management
   - estrategia-competitiva
-dificultad: media
-prerrequisitos: []
+difficulty: 2
+prerequisites: []
+summary: "Summarises competitive advantage, cost leadership drivers, differentiation dimensions, and Porter's strategic trade-off."
 ---
 
 # 📖 Concept: Competitive Advantage — Cost Leadership vs Differentiation
@@ -17,10 +20,7 @@ prerrequisitos: []
 ---
 
 ## 🎯 1. Definition and Economic Mechanics of Competitive Advantage
-
-A business possesses a **competitive advantage** over its rivals when it can generate a rate of return on invested capital persistently exceeding the industry average ($\text{ROIC} > \overline{\text{ROIC}}_{\text{industry}}$).
-
-In economic terms, competitive advantage is dictated by the spread between customer perceived value ($V$), price ($P$), and unit cost ($C$):
+A firm holds a competitive advantage when it persistently earns returns above the industry average ($\boxed{\text{ROIC} > \overline{\text{ROIC}}_{\text{industry}}}$) by widening the margin $P - C$ through either **cost advantage** (lowering unit cost $C$) or **differentiation** (raising perceived value $V$ to support a premium price $P$). Used to choose a business-level positioning; see [[Topic 2 - Value Creation - Environment and Competitive Advantage#14. Business strategy sources of competitive advantage Slide 20|14. Business strategy: sources of competitive advantage]].
 
 ```
                         ECONOMIC VALUE CREATION TRIANGLE
@@ -36,58 +36,27 @@ In economic terms, competitive advantage is dictated by the spread between custo
                    Unit Cost of Production = C
 ```
 
-To create superior profit margins ($P - C$), Michael Porter demonstrated that a firm must make a clear strategic choice between two fundamental generic routes:
-1. **Cost Advantage:** Lowering $C$ significantly below the industry average while offering standard utility ($V \approx \overline{V}$).
-2. **Differentiation Advantage:** Raising perceived value $V$ substantially, allowing the firm to charge a premium price $P \gg \overline{P}$ that more than compensates for the added cost of differentiation.
-
 ---
 
 ## 📉 2. Route A: The Cost Leadership Strategy
+Cost leadership aims to become the lowest-cost producer via Grant's seven drivers (economies of scale, economies of learning, production techniques, product design, input costs, capacity utilization, and residual efficiency). See [[Topic 2 - Value Creation - Environment and Competitive Advantage#15. Drivers of cost advantage Slides 21-22|15. Drivers of cost advantage]].
 
-Under cost leadership, the enterprise aims to become the lowest-cost producer in its industry.
-
-### The Seven Drivers of Cost Advantage (Grant, 2002):
-1. **Economies of Scale:**
-   * Declining average unit cost as production output expands over a fixed timeframe.
-   * Driven by the indivisibility of heavy capital assets (e.g., autoclaves, wind tunnels) and specialized division of engineering labour.
-2. **Economies of Learning (The Experience Curve):**
-   * Reductions in labor hours and error rates as cumulative lifetime production volume increases:
-     $$C_N = C_1 \cdot N^{-b}$$
-   * Workers and engineers discover streamlined routines, tooling tricks, and optimal assembly flows.
-3. **Production Techniques & Process Innovation:**
-   * Revolutionary transformation of manufacturing methods (e.g., additive manufacturing, robotic friction stir welding, lean production).
-4. **Product Design (Design for Manufacture — DFM):**
-   * Designing parts with modular architectures, standardizing fasteners, and minimizing unique part counts to drastically simplify assembly.
-5. **Input Costs & Sourcing Advantages:**
-   * Favorable geographical access to low-cost raw materials, competitive energy tariffs, non-union specialized labor, or volume purchasing power.
-6. **Capacity Utilization:**
-   * Operating plants near theoretical capacity to absorb massive fixed asset amortization. Unused capacity results in severe cost penalties.
-7. **Residual Efficiency & Elimination of Slack:**
-   * Eradicating organizational fat, redundant administrative layers, and operational waste ("X-inefficiency").
+* **Experience Curve:** Unit cost declines with cumulative lifetime output $N$:
+  $$\boxed{C_N = C_1 \cdot N^{-b}}$$
+* **Aerospace & Industrial Examples:** Indivisible capital assets (autoclaves, wind tunnels), process innovation (additive manufacturing, robotic friction stir welding, lean production), modular **Design for Manufacture (DFM)** minimizing unique fasteners/part counts, and removing organizational slack ("X-inefficiency").
 
 ---
 
 ## ✨ 3. Route B: The Differentiation Strategy
-
-Differentiation entails creating product or service offerings that buyers perceive as uniquely tailored, superior, or irreplaceable.
+Differentiation creates buyer-valued uniqueness—tangible, intangible, and across total customer responsiveness—that justifies a price premium above the added cost of differentiation. See [[Topic 2 - Value Creation - Environment and Competitive Advantage#16. Differentiation Slides 23-24|16. Differentiation]].
 
 > *"Differentiation is providing something unique that is valuable to the buyer beyond simply offering a low price."*  
 > — Michael E. Porter (1985)
 
-### Dimensions of Differentiation:
-* **Tangible Differentiation:**
-  * Objective, observable, and measurable engineering characteristics:
-    * Superior technical performance (e.g., lighter composite weight, lower specific fuel consumption).
-    * Enhanced reliability, structural durability, and extended Mean Time Between Failures (MTBF).
-    * Cutting-edge avionics interfaces and ergonomically optimized cockpits.
-    * Comprehensive bundled services (e.g., 24/7 global parts dispatch, flight simulator training packages).
-* **Intangible Differentiation:**
-  * Subjective, psychological, and social attributes:
-    * Brand equity, corporate prestige, and pedigree.
-    * Safety reputation and defense credibility.
-    * Exclusivity, aesthetics, and environmental stewardship (e.g., SAF certification).
-* **Total Customer Responsiveness:**
-  * Extending differentiation beyond the physical artifact to encompass the entirety of the buyer-supplier interaction: pre-purchase engineering co-design, responsive technical customization, rapid warranty turnaround, and lifecycle fleet support.
+* **Aerospace Examples:**
+  * *Tangible:* Lighter composite weight, lower specific fuel consumption, extended Mean Time Between Failures (MTBF), advanced avionics/cockpits, 24/7 global parts dispatch, and flight simulator training packages.
+  * *Intangible:* Safety reputation, defense credibility, and environmental stewardship (e.g., SAF certification).
+  * *Responsiveness:* Pre-purchase engineering co-design, technical customization, rapid warranty turnaround, and lifecycle fleet support.
 
 ---
 

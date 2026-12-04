@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 10: composite materials"
+type: problem
+subject: Aerospace Materials I
+topic: "Unit 10: composite materials"
 bank_id: P21
 title: "Unidirectional carbon-epoxy rod under axial load"
 category: mt3_problem
@@ -11,7 +12,7 @@ difficulty: 1
 points: 5.0
 time_minutes: 25
 official: false
-origen: "Problem written for the bank in the style of Assessment Test III Paper B (2020, p. 8) in MATERIALS_THIRDPARTIAL_2020_V2.pdf and the final of June 2017 (question 9) in MATERIALS_FINALEXAM_2017_EXTRA.pdf; not an official exercise. Verified with tools/materials_bank/verify_mt3.py"
+sources: "Problem written for the bank in the style of Assessment Test III Paper B (2020, p. 8) in MATERIALS_THIRDPARTIAL_2020_V2.pdf and the final of June 2017 (question 9) in MATERIALS_FINALEXAM_2017_EXTRA.pdf; not an official exercise. Verified with tools/materials_bank/verify_mt3.py"
 tags:
   - problem-bank
   - midterm-3

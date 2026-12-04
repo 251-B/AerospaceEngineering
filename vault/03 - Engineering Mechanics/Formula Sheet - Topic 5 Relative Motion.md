@@ -1,8 +1,10 @@
 ---
+type: formula-sheet
+subject: Engineering Mechanics
 title: "Formula Sheet - Topic 5: Relative Motion"
-subject: "Mechanics Applied to Aerospace Engineering"
+course_title: "Mechanics Applied to Aerospace Engineering"
 course: "251-14165 (UC3M)"
-ground_truth: "slides/05_-_Relative_motion.pdf & teoria/Notes.pdf (Secs. 1.5, 1.7, Ch. 3, Sec. 4.9)"
+sources: "slides/05_-_Relative_motion.pdf & teoria/Notes.pdf (Secs. 1.5, 1.7, Ch. 3, Sec. 4.9)"
 tier: "Formula Cheat Sheet"
 language: "English"
 tags:

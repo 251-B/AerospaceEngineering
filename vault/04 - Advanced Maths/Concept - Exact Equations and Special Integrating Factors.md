@@ -1,16 +1,19 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 2: First-Order ODEs and Qualitative Dynamics"
+type: concept
+subject: Advanced Maths
+unit: 2
+topic: "Tema 2: First-Order ODEs and Qualitative Dynamics"
 tags:
-  - teoria
-  - concepto-clave
-  - ecuaciones-exactas
-  - factor-integrante-especial
-  - funcion-potencial
-  - formas-diferenciales
-dificultad: media
-prerrequisitos:
+  - theory
+  - key-concept
+  - exact-equations
+  - special-integrating-factor
+  - potential-function
+  - differential-forms
+difficulty: 2
+prerequisites:
   - "Calculus II (Multivariable partial derivatives, Gradient, Conservative vector fields)"
+summary: "Exact differential equations, Schwarz compatibility test, potential reconstruction, special integrating factors, and exactness of separated forms."
 ---
 
 # 📖 Ecuaciones Exactas y Factores Integrantes Especiales
@@ -19,32 +22,11 @@ prerrequisitos:
 
 ---
 
-## 🎯 1. Differential Forms and The Exactness Criterion
+## 🎯 1. Exactness Criterion and Potential Reconstruction
 
-Consider a first-order differential equation written symmetrically in differential form:
-
-$$ M(x, y) \, dx + N(x, y) \, dy = 0 \tag{1} $$
-
-or equivalently in derivative notation:
-$$ M(x, y) + N(x, y) \frac{dy}{dx} = 0 $$
-
-### Definition: Exact Differential Form
-The expression $(1)$ is an **exact differential equation** on an open, simply connected domain $D \subseteq \mathbb{R}^2$ if there exists a continuously differentiable ($C^2$) scalar potential function $F(x, y)$ such that its total differential equals the differential form:
-
-$$ dF = \frac{\partial F}{\partial x} \, dx + \frac{\partial F}{\partial y} \, dy \equiv M(x, y) \, dx + N(x, y) \, dy \tag{2} $$
-
-If such a potential function $F(x, y)$ exists, equation $(1)$ is simply $dF = 0$, whose general solution is the level curves of the potential surface:
-$$ \mathbf{F(x, y) = C} \tag{3} $$
-where $C \in \mathbb{R}$ is an arbitrary integration constant.
-
----
-
-## 📐 2. The Necessary and Sufficient Condition for Exactness
-
-### Theorem (Euler-Cauchy-Schwarz Compatibility Criterion)
-Let $M(x, y)$ and $N(x, y)$ have continuous first partial derivatives on a simply connected open region $D \subseteq \mathbb{R}^2$. The differential equation $M \, dx + N \, dy = 0$ is **exact if and only if**:
-
-$$ \mathbf{\frac{\partial M}{\partial y} = \frac{\partial N}{\partial x}} \quad \forall (x, y) \in D \tag{4} $$
+A first-order ODE in differential form $M(x,y)\,dx + N(x,y)\,dy = 0$ is exact on a simply connected domain $D$ when $M\,dx + N\,dy = dF$ for a $C^2$ potential $F(x,y)$, tested by Schwarz's equality of mixed partials and solved implicitly as $F(x,y) = C$:
+$$\boxed{\frac{\partial M}{\partial y} = \frac{\partial N}{\partial x} \quad\Longrightarrow\quad F(x,y) = \int M(x,y)\,dx + h(y) = C, \quad h'(y) = N - \frac{\partial}{\partial y}\!\int M\,dx}$$
+Use this whenever a first-order equation is neither separable nor linear, or to reconstruct a conserved quantity directly. Full proof, sufficiency, and worked examples: [[Topic 2 - First-Order ODEs and Qualitative Dynamics#8. Explicit solutions (3) exact equations Notes, p. 4; Robinson, Sec. 10.1|8. Explicit solutions (3): exact equations]].
 
 ```mermaid
 flowchart TD
@@ -61,39 +43,8 @@ flowchart TD
     CheckMuY -- "Depends only on y" --> MuY["μ(y) = exp( ∫ ψ(y) dy )"]
 ```
 
-#### Proof of Necessity:
-If the equation is exact, there exists $F$ such that:
-$$ M(x, y) = \frac{\partial F}{\partial x} \quad \text{and} \quad N(x, y) = \frac{\partial F}{\partial y} $$
-Differentiating $M$ with respect to $y$ and $N$ with respect to $x$:
-$$ \frac{\partial M}{\partial y} = \frac{\partial}{\partial y} \left( \frac{\partial F}{\partial x} \right) = \frac{\partial^2 F}{\partial y \partial x} $$
-$$ \frac{\partial N}{\partial x} = \frac{\partial}{\partial x} \left( \frac{\partial F}{\partial y} \right) = \frac{\partial^2 F}{\partial x \partial y} $$
-By **Schwarz's Theorem (Clairaut's Theorem)** on the equality of mixed partial derivatives for $C^2$ functions:
-$$ \frac{\partial^2 F}{\partial y \partial x} = \frac{\partial^2 F}{\partial x \partial y} \implies \frac{\partial M}{\partial y} = \frac{\partial N}{\partial x} $$
-Sufficiency follows from Poincaré's Lemma on simply connected domains.
-
----
-
-## 🔍 3. Systematic Reconstruction of the Potential Function $F(x, y)$
-
-Once condition $(4)$ is verified, determine $F(x, y)$ by the two-step partial integration method:
-
-### Step 1: Integrate with respect to $x$
-Since $\frac{\partial F}{\partial x} = M(x, y)$, integrate holding $y$ constant:
-$$ F(x, y) = \int M(x, y) \, dx + h(y) \tag{5} $$
-where the integration "constant" $h(y)$ is an unknown function depending solely on $y$.
-
-### Step 2: Differentiate with respect to $y$ and equate to $N(x, y)$
-Differentiate equation $(5)$ with respect to $y$:
-$$ \frac{\partial F}{\partial y} = \frac{\partial}{\partial y} \left( \int M(x, y) \, dx \right) + h'(y) $$
-Equating this to the prescribed $N(x, y)$:
-$$ \frac{\partial}{\partial y} \left( \int M(x, y) \, dx \right) + h'(y) = N(x, y) $$
-Isolate $h'(y)$:
-$$ h'(y) = N(x, y) - \frac{\partial}{\partial y} \left( \int M(x, y) \, dx \right) \tag{6} $$
-
 > [!NOTE] Independence from $x$
-> Because the equation is exact ($\frac{\partial M}{\partial y} = \frac{\partial N}{\partial x}$), the right-hand side of equation $(6)$ is **guaranteed to be completely independent of $x$**. If any $x$ remains, an algebraic error was made in previous steps!
-
-Integrate $h'(y)$ with respect to $y$ to obtain $h(y)$, and write the implicit solution $F(x, y) = C$.
+> Because the equation is exact ($\frac{\partial M}{\partial y} = \frac{\partial N}{\partial x}$), the right-hand side of $h'(y) = N - \frac{\partial}{\partial y}\int M\,dx$ is **guaranteed to be completely independent of $x$**. If any $x$ remains, an algebraic error was made in previous steps!
 
 ---
 

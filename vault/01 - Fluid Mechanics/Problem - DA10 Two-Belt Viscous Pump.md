@@ -1,13 +1,15 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 6: Dimensional Analysis"
+type: problem
+subject: Fluid Mechanics
+unit: 6
+topic: "Topic 6: Dimensional Analysis"
 tags:
-  - problema-examen
-  - analisis-dimensional
-  - teorema-pi
-  - semejanza-fisica
-dificultad: alta
-fuente: "sources/cuatrimestre-1/01-fluid-mechanics/unit-06-dimensional-analysis/problemas/DA10.pdf"
+  - exam-problem
+  - dimensional-analysis
+  - pi-theorem
+  - physical-similarity
+difficulty: 3
+sources: "sources/cuatrimestre-1/01-fluid-mechanics/unit-06-dimensional-analysis/problemas/DA10.pdf"
 id: "da10"
 pill: "DA10: Belt pump"
 sheets:

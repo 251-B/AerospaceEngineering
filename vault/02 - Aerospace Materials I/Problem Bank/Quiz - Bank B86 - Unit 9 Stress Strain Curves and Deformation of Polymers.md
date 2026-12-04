@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 9: polymer stress-strain curves, semicrystalline deformation mechanisms, cold drawing, orientation hardening, rolling vs casting, and elastomer elasticity"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 9: polymer stress-strain curves, semicrystalline deformation mechanisms, cold drawing, orientation hardening, rolling vs casting, and elastomer elasticity"
 bank_id: B86
 title: "Stress-strain curves and deformation of polymers"
 category: mt3_test_block
@@ -17,7 +18,7 @@ concepts:
   - u9-elastomer-uncoiling-curve
   - u9-ss-elastic-modulus-calc
 difficulty: 2
-origen: "Questions written for the bank in the style of Part I of MATERIALS_THIRDPARTIAL_2020.pdf, including 2020 Model B Q6, 2014 ORD Q6, and Problems T9 Q3. Content from Session 19 Slides 32-44."
+sources: "Questions written for the bank in the style of Part I of MATERIALS_THIRDPARTIAL_2020.pdf, including 2020 Model B Q6, 2014 ORD Q6, and Problems T9 Q3. Content from Session 19 Slides 32-44."
 tags:
   - problem-bank
   - midterm-3

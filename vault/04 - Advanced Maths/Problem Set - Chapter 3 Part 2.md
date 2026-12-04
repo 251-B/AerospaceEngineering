@@ -1,9 +1,11 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 3: Second-Order Linear ODEs General Theory and Constant Coefficients"
+type: problem-set
+subject: Advanced Maths
+unit: 3
+topic: "Tema 3: Second-Order Linear ODEs General Theory and Constant Coefficients"
 tags:
   - problem-set
-  - problemas-resueltos
+  - solved-problems
 ---
 
 # Problem Set - Chapter 3 Part 2

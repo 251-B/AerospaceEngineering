@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 5: mechanical properties, mechanical tests and engineering stress and strain"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 5: mechanical properties, mechanical tests and engineering stress and strain"
 bank_id: B16
 title: "Mechanical tests, the tension test and engineering stress and strain"
 category: mt2_test_block
@@ -12,7 +13,7 @@ concepts:
   - u5-engineering-stress-calc
   - u5-engineering-strain-calc
 difficulty: 1
-origen: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf; not official exercises. Data from Session 11, Slides 2-4 and 9."
+sources: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf; not official exercises. Data from Session 11, Slides 2-4 and 9."
 tags:
   - problem-bank
   - midterm-2

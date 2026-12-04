@@ -1,4 +1,5 @@
 ---
+type: source
 subject: "Aerospace Materials I"
 tags:
   - source
@@ -47,4 +48,4 @@ bytes: 851639
 - [[02 - Aerospace Materials I/Problem Bank/Quiz - Bank B96 - Unit 10 Polymer Matrices Thermoset vs Thermoplastic]]
 - [[02 - Aerospace Materials I/Problem Bank/Quiz - Bank B97 - Unit 10 Composite Interface and Fiber Alignment]]
 - [[02 - Aerospace Materials I/Problem Bank/Quiz - Bank B98 - Unit 10 Longitudinal Isostrain Micromechanics]]
-- [[02 - Aerospace Materials I/Problem Bank/Rules - Midterm 3 Exam Style Analysis]]
+- [[02 - Aerospace Materials I/Problem Bank/Rules - MAT Midterm 3 Exam Style Analysis]]

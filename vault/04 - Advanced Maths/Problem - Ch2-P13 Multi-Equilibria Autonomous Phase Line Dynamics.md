@@ -1,10 +1,12 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 2: First-Order ODEs and Qualitative Dynamics"
-origen: "ProblemsCh2.pdf — Exercise 2.13"
-dificultad: media
+type: problem
+subject: Advanced Maths
+unit: 2
+topic: "Tema 2: First-Order ODEs and Qualitative Dynamics"
+sources: "ProblemsCh2.pdf — Exercise 2.13"
+difficulty: 2
 tags:
-  - problema-resuelto
+  - solved-problem
   - autonomous-odes
   - phase-line
   - equilibria
@@ -35,7 +37,7 @@ In each of the following cases, what can you conclude based on the uniqueness th
 
 ---
 
-## Phase 1: Classification, Hypotheses and Domain
+## Classification, Hypotheses and Domain
 
 Autonomous equation $\dot{y} = f(y)$ with the cubic polynomial
 
@@ -49,7 +51,7 @@ Equilibria ($f(y^*) = 0$): $y^* = 0,\ 2,\ 3$. They give the constant solutions $
 
 ---
 
-## Phase 2: Choice of Method and Change of Variables
+## Choice of Method and Change of Variables
 
 Why this method: by uniqueness, two different solutions of the same autonomous equation never touch. A non-constant solution therefore cannot reach an equilibrium value in finite time, so it stays in one of the four intervals
 
@@ -76,7 +78,7 @@ Time scale for blow-up: for $\lvert y\rvert$ large, $f(y) \sim y^3$, and the tim
 
 ---
 
-## Phase 3: Step-by-Step Derivation
+## Step-by-Step Derivation
 
 ### Separation of variables with partial fractions
 
@@ -150,7 +152,7 @@ Cross-check with the closed form: $K = \frac{4\cdot 1}{8} = \frac12$, and $1 = \
 
 ---
 
-## Phase 4: Verification, Limits and Interpretation
+## Verification, Limits and Interpretation
 
 Numerical checks (computed): the partial-fraction decomposition from sympy is $\frac{1}{6y} - \frac{1}{2(y-2)} + \frac{1}{3(y-3)}$, matching $A, B, C$. An independent fourth-order Runge-Kutta integration of $\dot{y} = y(y-2)(y-3)$ with step $1.5\times 10^{-6}$ reaches $\lvert y\rvert > 10^{7}$ at $t \approx 0.115526$ for $y_0 = 4$ (formula: $0.115525$) and at $t \approx 0.087210$ for $y_0 = -1$ (formula: $0.087208$).
 

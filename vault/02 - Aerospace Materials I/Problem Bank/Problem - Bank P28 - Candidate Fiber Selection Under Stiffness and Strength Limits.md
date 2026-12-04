@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 10: composite materials"
+type: problem
+subject: Aerospace Materials I
+topic: "Unit 10: composite materials"
 bank_id: P28
 title: "Candidate fiber selection under stiffness and strength limits"
 category: mt3_problem
@@ -11,7 +12,7 @@ difficulty: 2
 points: 5.0
 time_minutes: 25
 official: false
-origen: "Problem written for the bank in the style of the final of May 2012 (question 5) in MATERIALS_FINALEXAM_2012_ORD.pdf and Problems T10_CompositeMaterials.pdf (Problem 2); not an official exercise. Verified with tools/materials_bank/verify_mt3.py"
+sources: "Problem written for the bank in the style of the final of May 2012 (question 5) in MATERIALS_FINALEXAM_2012_ORD.pdf and Problems T10_CompositeMaterials.pdf (Problem 2); not an official exercise. Verified with tools/materials_bank/verify_mt3.py"
 tags:
   - problem-bank
   - midterm-3

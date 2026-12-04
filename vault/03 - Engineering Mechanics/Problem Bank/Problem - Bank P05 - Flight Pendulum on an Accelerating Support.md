@@ -1,6 +1,7 @@
 ---
-materia: Engineering Mechanics
-tema: "Units 2 and 5: dynamics in a translating non-inertial frame"
+type: problem
+subject: Engineering Mechanics
+topic: "Units 2 and 5: dynamics in a translating non-inertial frame"
 bank_id: P05
 title: "Flight pendulum on an accelerating support: inertia forces, equilibrium and a change of regime"
 category: midterm_problem
@@ -11,7 +12,7 @@ difficulty: 2
 points: 10.0
 time_minutes: 60
 official: false
-origen: "Problem written for the bank in the style of the Midterm 1 papers (MECHANICS_FIRSTPARTIAL_2015 to 2019); not an official exercise. Verified with scripts/mechanics/p05.py"
+sources: "Problem written for the bank in the style of the Midterm 1 papers (MECHANICS_FIRSTPARTIAL_2015 to 2019); not an official exercise. Verified with scripts/mechanics/p05.py"
 tags:
   - problem-bank
   - midterm-1

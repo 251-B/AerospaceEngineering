@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 5: Hooke's law, Young's modulus, elastic elongation and engineering stress and strain"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 5: Hooke's law, Young's modulus, elastic elongation and engineering stress and strain"
 bank_id: B18
 title: "Hooke's law, Young's modulus and elastic elongation"
 category: mt2_test_block
@@ -12,7 +13,7 @@ concepts:
   - u5-engineering-strain-calc
   - u5-modulus-bond-strength
 difficulty: 2
-origen: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf; not official exercises. Data from Session 11, Slides 9, 12-13 and 17."
+sources: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf; not official exercises. Data from Session 11, Slides 9, 12-13 and 17."
 tags:
   - problem-bank
   - midterm-2

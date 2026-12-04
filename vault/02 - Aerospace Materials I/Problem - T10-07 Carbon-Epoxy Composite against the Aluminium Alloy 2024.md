@@ -1,8 +1,10 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 10: Composite Materials"
-origen: "Problems T10_CompositeMaterials.pdf, Problem 7"
-dificultad: easy
+type: problem
+subject: Aerospace Materials I
+unit: 10
+topic: "Topic 10: Composite Materials"
+sources: "Problems T10_CompositeMaterials.pdf, Problem 7"
+difficulty: 1
 badge: "Density · weight fraction · weight saving against Al 2024"
 tags:
   - official-problem

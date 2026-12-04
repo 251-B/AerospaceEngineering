@@ -1,15 +1,18 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 5: Mechanical Properties"
-fuentes: "Session 11 T5 Mechanical properties I.pdf, Slides 12-18"
+type: concept
+subject: Aerospace Materials I
+unit: 5
+topic: "Topic 5: Mechanical Properties"
+sources: "Session 11 T5 Mechanical properties I.pdf, Slides 12-18"
 tags:
   - concept
   - elastic-modulus
   - hookes-law
   - bond-relaxation
-dificultad: medium
-prerrequisitos:
+difficulty: 2
+prerequisites:
   - "[[Concept - Uniaxial Tension Test and Engineering Stress-Strain]]"
+summary: "States Hooke's law, links Young's modulus to atomic bond stiffness, and defines initial, secant, and tangent moduli for non-linear elasticity."
 ---
 
 # Concept: Hooke's Law, Young's Modulus and Non-Linear Elasticity
@@ -30,7 +33,7 @@ prerrequisitos:
 - Slides 16-18: tensile curves of different materials, tables of $E$ and the bubble chart.
 
 ## Related
-- [[Topic 5 - Mechanical Properties]] (Section 3)
+- [[Topic 5 - Mechanical Properties#3. The elastic zone Session 11 Slides 10, 12-18|3. The elastic zone]]
 - [[Concept - Poisson's Ratio and the Shear Modulus]]
 - [[Concept - Toughness and Modulus of Resilience]]
 

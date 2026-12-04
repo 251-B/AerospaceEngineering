@@ -1,8 +1,10 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 4: Phase Diagrams and Solidification"
-origen: "Problems T4_PhaseDiagrams I.pdf, Problem 12"
-dificultad: medium
+type: problem
+subject: Aerospace Materials I
+unit: 4
+topic: "Topic 4: Phase Diagrams and Solidification"
+sources: "Problems T4_PhaseDiagrams I.pdf, Problem 12"
+difficulty: 2
 tags:
   - official-problem
   - solved
@@ -23,7 +25,7 @@ tags:
 
 ---
 
-## 📊 1. Phase 1: Hypotheses and Degrees of Freedom
+## 📊 1. Hypotheses and Degrees of Freedom
 
 ### Hypotheses
 1. **Equilibrium**, Ni-Mo diagram of the sheet. Its axis reads only "Mo (%)", but the compounds sit at their **atomic** compositions (Ni₄Mo ≈ 20, Ni₃Mo = 25, NiMo ≈ 52 % Mo; in wt% they would be at 29.0, 35.3 and 62.0), so the axis is in **atomic % Mo** (at.%), like the Ti-Si diagram of Problem 13. Printed temperatures: 1455, 2623, 1362, 1310, 910 and 870 °C. Compositions are **readings of the figure** (±1 at.%).
@@ -38,13 +40,13 @@ tags:
 
 ---
 
-## 🧠 2. Phase 2: Frames and Change of Basis
+## 🧠 2. Frames and Change of Basis
 
 Frame: the Ni-Mo diagram (at.% Mo, °C); one horizontal line per question, so no change of basis is needed. Reactions are named by their shape [Session 8 Slide 6]; amounts by the lever rule [Session 7 Slides 16, 32].
 
 ---
 
-## 🔢 3. Phase 3: Step-by-Step Derivation
+## 🔢 3. Step-by-Step Derivation
 
 ### a) Invariant reactions (on cooling)
 | T (°C) | Reaction | Type |
@@ -72,7 +74,7 @@ $$X_{\text{NiMo},p} = \frac{C_0 - C_e}{C_{\text{NiMo}} - C_e} = \frac{40 - 36}{5
 
 ---
 
-## 🔍 4. Phase 4: Units and Limits, with Physical and Dimensional Verification
+## 🔍 4. Units and Limits, with Physical and Dimensional Verification
 
 ### Checks
 - Atom balance at 1309 °C: $0.48 \times 27 + 0.52 \times 52 = 12.96 + 27.04 = 40.0$ at.% Mo.

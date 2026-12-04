@@ -1,12 +1,13 @@
 ---
+type: source
 subject: "Engineering Mechanics"
 tags:
   - source
   - slides
-  - not-referenced
+  - published
 path: "sources/cuatrimestre-1/03-engineering-mechanics/unit-02-dynamics-point-particle/slides/06-oscillations-and-linearization.pdf"
 kind: slides
-status: not-referenced
+status: published
 bytes: 2088977
 ---
 
@@ -19,7 +20,7 @@ bytes: 2088977
 - **Path:** `sources/cuatrimestre-1/03-engineering-mechanics/unit-02-dynamics-point-particle/slides/06-oscillations-and-linearization.pdf`
 - **Kind:** slides
 - **Size:** 2.1 MB
-- **Status:** not referenced yet: no vault note mentions this file, so its content still has to be extracted
+- **Status:** published in the portal's PDF library (assets/data/sources.js); no vault note cites it yet
 
 ## Referenced by
 

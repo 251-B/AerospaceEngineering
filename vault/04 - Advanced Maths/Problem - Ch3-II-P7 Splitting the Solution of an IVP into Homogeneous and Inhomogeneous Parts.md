@@ -1,15 +1,17 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 3: Second-Order Linear ODEs General Theory and Constant Coefficients"
-origen: "probls_ch3-ii_2627.pdf - Exercise 7"
-dificultad: media
+type: problem
+subject: Advanced Maths
+unit: 3
+topic: "Tema 3: Second-Order Linear ODEs General Theory and Constant Coefficients"
+sources: "probls_ch3-ii_2627.pdf - Exercise 7"
+difficulty: 2
 id: "e7"
 pill: "Initial Value Problem • Superposition • Uniqueness"
 tags:
-  - problema-resuelto
+  - solved-problem
   - pvi-segundo-orden
-  - superposicion
-  - unicidad
+  - superposition
+  - uniqueness
 ---
 
 # Problem 3.II.7: Splitting the Solution of an IVP into Homogeneous and Inhomogeneous Parts
@@ -26,18 +28,18 @@ can be written as $y(t) = u(t) + v(t)$, where $u$ and $v$ are solutions of two d
 
 $$ \begin{aligned} L[u] &= 0, & u(t_0) &= y_0, & u'(t_0) &= y_0', \\ L[v] &= g(t), & v(t_0) &= 0, & v'(t_0) &= 0. \end{aligned} $$
 
-## Phase 1: Setup and hypotheses
+## Setup and hypotheses
 
 Hypotheses: $p, q, g$ are continuous on an open interval $I \ni t_0$. Under these hypotheses the existence and uniqueness theorem (Robinson Thm 11.1, Topic 3 Sec. 1; for linear equations the solution exists on the whole of $I$) states that every IVP $L[w] = h$, $w(t_0) = w_0$, $w'(t_0) = w_1$ has exactly one solution on $I$. Define $L[y] = y'' + p\,y' + q\,y$; $L$ is a **linear operator**: $L[\alpha y_1 + \beta y_2] = \alpha L[y_1] + \beta L[y_2]$ (Robinson Eq. 11.11).
 
-## Phase 2: Formulation
+## Formulation
 
 Let $y$ be the unique solution of the original IVP, $u$ the unique solution of the homogeneous IVP with the data of $y$, and $v$ the unique solution of the inhomogeneous IVP with zero data (both exist on $I$ by the theorem). The claim is $y = u + v$ on $I$. Proof strategy: show that $u + v$ solves the **original** IVP; uniqueness then forces $u + v = y$.
 
 > [!info] Method of the class notes [Notes, pp. 5–6]
 > The theorem of the notes (p. 5) gives the three unique solutions $y$, $u$, $v$. The splitting is the argument the notes use for $x = x_H + x_N$ (p. 6): the difference of two solutions of the inhomogeneous equation solves the homogeneous one. Here the roles are fixed by the data: $u$ carries the initial values and $v$ carries the forcing.
 
-## Phase 3: Derivation
+## Derivation
 
 #### Step 1: $u + v$ solves the differential equation
 
@@ -58,7 +60,7 @@ Both $y$ and $u + v$ solve the IVP $L[w] = g$, $w(t_0) = y_0$, $w'(t_0) = y_0'$ 
 - Linearity of $L$: Steps 1 and the alternative argument.
 - Uniqueness: Step 3. Existence of $u$ and $v$ on all of $I$: needed so that $u + v$ is defined where $y$ is; it holds because $L$ is linear with continuous coefficients.
 
-## Phase 4: Interpretation and checks
+## Interpretation and checks
 
 - Meaning: $u$ is the **free response** (the system left to itself with the given initial state) and $v$ the **forced response** from rest (zero state). This is the decomposition used in control and vibration analysis, e.g. $u$ = transient from initial displacement and velocity, $v$ = response to the external force from a state of rest.
 - It reduces any IVP with general data to two simpler ones: the homogeneous one with the data, and the inhomogeneous one with zero data. Variation of constants gives $v$ directly: with $x_1, x_2$ independent homogeneous solutions and $W$ their Wronskian, $v(t) = \int_{t_0}^{t}\dfrac{x_1(s)x_2(t) - x_1(t)x_2(s)}{W(s)}\,g(s)\,ds$ (check: $v(t_0) = 0$ and $v'(t_0) = 0$ because the integrand vanishes at $s = t$ and the extra boundary term is $0$).

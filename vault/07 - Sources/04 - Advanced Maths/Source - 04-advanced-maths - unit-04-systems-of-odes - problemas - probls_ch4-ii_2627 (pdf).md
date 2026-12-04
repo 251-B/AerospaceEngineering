@@ -1,4 +1,5 @@
 ---
+type: source
 subject: "Advanced Maths"
 tags:
   - source
@@ -19,10 +20,11 @@ bytes: 33481
 - **Path:** `sources/cuatrimestre-1/04-advanced-maths/unit-04-systems-of-odes/problemas/probls_ch4-ii_2627.pdf`
 - **Kind:** problemas
 - **Size:** 33.5 kB
-- **Status:** referenced by 9 note(s) below
+- **Status:** referenced by 10 note(s) below
 
 ## Referenced by
 
+- [[00 - Map/Map - Advanced Maths]]
 - [[04 - Advanced Maths/Problem - Ch4-II-P1 Eight Spiral and Centre Portraits from Complex Eigen-data]]
 - [[04 - Advanced Maths/Problem - Ch4-II-P2 General Solutions for the Eight Complex Eigen-data]]
 - [[04 - Advanced Maths/Problem - Ch4-II-P3 Canonical Form of Four Systems with Complex Eigenvalues]]

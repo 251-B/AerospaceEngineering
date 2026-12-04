@@ -1,8 +1,10 @@
 ---
-materia: Business Management
-tema: "Topic 3: Financial Management (I) - Financial Statements"
-origen: "T3_Financial Statements_EXERCISES.pdf, Exercise 4, p. 2"
-dificultad: easy
+type: problem
+subject: Business Management
+unit: 3
+topic: "Topic 3: Financial Management (I) - Financial Statements"
+sources: "T3_Financial Statements_EXERCISES.pdf, Exercise 4, p. 2"
+difficulty: 1
 tags:
   - problem
   - solved
@@ -23,11 +25,11 @@ Prepare the income statement for Hawkins Partners using the following figures (i
 | 4 | Property sold to another company (income) | 10,500 | 9 | Sales | 130,800 |
 | 5 | Interests received by the company | 15,200 | 10 | Inventory at the end of the period | 500 |
 
-## Phase 1 — Setup: what each figure is
+## Setup: what each figure is
 
 The statement mixes the three kinds of income-statement lines of [Slide 9]: items of the primary operation (sales, goods, wages, rent, utilities), **non-operating items** (interests, the sale of property) [Slide 11], and the tax. It also gives the initial and final **inventory**, which adjust the cost of goods sold.
 
-## Phase 2 — Frames: classification of every item
+## Frames: classification of every item
 
 | Item | Line of the income statement |
 | :--- | :--- |
@@ -39,7 +41,7 @@ The statement mixes the three kinds of income-statement lines of [Slide 9]: item
 | 6. Interests on long-term debt | Non-operating item: interest expense [Slide 11] |
 | Tax 30% | Income taxes [Slide 11] |
 
-## Phase 3 — Derivation
+## Derivation
 
 ### Step 1. Cost of goods sold
 
@@ -67,7 +69,7 @@ The inventory fell by $600 - 500 = 100$ €: those 100 € of goods were also so
 | − Income taxes (30%) | $0.30 \times 52{,}000$ | 15,600 |
 | **= Net income** | $52{,}000 - 15{,}600$ | **36,400** |
 
-## Phase 4 — Interpretation and checks
+## Interpretation and checks
 
 - **Non-operating items add 20,200 €** ($10{,}500 + 15{,}200 - 5{,}500$): almost 39% of the income before taxes does not come from the primary operation, which is why the slides separate them [Slide 11].
 - **The tax base** is the income before taxes (52,000), not the income from operations [Slide 11].

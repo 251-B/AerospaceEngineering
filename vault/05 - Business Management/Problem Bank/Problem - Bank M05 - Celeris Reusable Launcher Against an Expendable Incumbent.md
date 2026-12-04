@@ -1,6 +1,7 @@
 ---
-materia: Business Management
-tema: "Unit 7: entrepreneurship and innovation"
+type: problem
+subject: Business Management
+topic: "Unit 7: entrepreneurship and innovation"
 bank_id: M05
 title: "Celeris reusable launcher against an expendable incumbent"
 category: mt2_problem
@@ -11,7 +12,7 @@ difficulty: 2
 points: 2.5
 time_minutes: 20
 official: false
-origen: "Case written for the bank in the style of Exercises 2 and 3 of BUSINESS_SECONDPARTIAL_2026_EXAMPLES_SOL.pdf (the examples PDF has no Topic 7 exercise); companies and figures are fictitious; not an official exercise. Content from Topic 7, Slides 3-19."
+sources: "Case written for the bank in the style of Exercises 2 and 3 of BUSINESS_SECONDPARTIAL_2026_EXAMPLES_SOL.pdf (the examples PDF has no Topic 7 exercise); companies and figures are fictitious; not an official exercise. Content from Topic 7, Slides 3-19."
 tags:
   - problem-bank
   - midterm-2

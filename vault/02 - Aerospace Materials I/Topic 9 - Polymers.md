@@ -1,7 +1,9 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 9: Polymers"
-fuentes: "Session 19 T9 Polymers.pdf, Slides 1-50; Session 20 T9 Classification and Polymer Processing.pdf, Slides 1-38"
+type: topic
+subject: Aerospace Materials I
+unit: 9
+topic: "Topic 9: Polymers"
+sources: "Session 19 T9 Polymers.pdf, Slides 1-50; Session 20 T9 Classification and Polymer Processing.pdf, Slides 1-38"
 tags:
   - theory
   - topic-moc
@@ -16,8 +18,8 @@ tags:
   - thermosets
   - elastomers
   - polymer-processing
-dificultad: medium
-prerrequisitos:
+difficulty: 2
+prerequisites:
   - "[[Topic 1 - Bonding in Solids and Material Properties]]"
   - "[[Topic 5 - Mechanical Properties]]"
   - "[[Topic 7 - Magnetic and Thermal Properties]]"

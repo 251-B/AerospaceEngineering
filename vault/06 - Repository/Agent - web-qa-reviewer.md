@@ -1,9 +1,10 @@
 ---
-subject: "Repository"
+type: agent
+subject: Repository
 tags:
   - repository
   - agent
-source: ".claude/agents/web-qa-reviewer.md"
+sources: ".claude/agents/web-qa-reviewer.md"
 ---
 
 # Agent - web-qa-reviewer
@@ -18,7 +19,7 @@ Quality auditor and technical reviewer. It runs the `review` gate, coordinates `
 
 ## Scope
 
-The frontmatter does not restrict paths. The body covers review and version control across the repository. [[Rules - AGENTS.md]] assigns it commits and pushes to `origin/main` when a task is closed. The body mentions version control but does not name a push.
+The frontmatter does not restrict paths. The body covers review and version control across the repository. [[Rules - AGENTS]] assigns it commits and pushes to `origin/main` when a task is closed. The body mentions version control but does not name a push.
 
 ## Rule it enforces
 
@@ -28,4 +29,4 @@ The frontmatter does not restrict paths. The body covers review and version cont
 
 ## Related
 
-[[Repository MOC]] · [[Rules - AGENTS.md]] · [[Agent - subject-web-builder]] · [[Agent - aerospace-pedagogue]] · [[Agent - problem-step-mentor]]
+[[Repository MOC]] · [[Rules - AGENTS]] · [[Agent - subject-web-builder]] · [[Agent - aerospace-pedagogue]] · [[Agent - problem-step-mentor]]

@@ -1,8 +1,10 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 2: Structure of Materials and Crystalline Defects"
-origen: "Problems T2_CrystStruct.pdf, Problem 14"
-dificultad: low
+type: problem
+subject: Aerospace Materials I
+unit: 2
+topic: "Topic 2: Structure of Materials and Crystalline Defects"
+sources: "Problems T2_CrystStruct.pdf, Problem 14"
+difficulty: 1
 tags:
   - official-problem
   - solved
@@ -24,7 +26,7 @@ tags:
 
 ---
 
-## 📊 1. Phase 1: Hypotheses and Degrees of Freedom
+## 📊 1. Hypotheses and Degrees of Freedom
 
 ### Input Data:
 * Lattice parameter of the BCC phase ($\alpha\text{-Fe}$): $a_{\text{BCC}} = 0.2864\text{ nm}$.
@@ -35,7 +37,7 @@ tags:
 
 ---
 
-## 🧠 2. Phase 2: Frames and Change of Basis
+## 🧠 2. Frames and Change of Basis
 
 For any crystal with cubic symmetry, the interplanar spacing $d_{hkl}$ separating two parallel planes of the same Miller family is given by the fundamental relation [Session 3 Slide 53]:
 
@@ -50,7 +52,7 @@ $$d_{hkl} = \frac{a}{\sqrt{h^2 + k^2 + l^2}}$$
 
 ---
 
-## 🔢 3. Phase 3: Step-by-Step Derivation
+## 🔢 3. Step-by-Step Derivation
 
 ### 1. Part a: Distance between $(020)$ Planes
 * **For the BCC Structure:**
@@ -70,7 +72,7 @@ $$d_{hkl} = \frac{a}{\sqrt{h^2 + k^2 + l^2}}$$
 
 ---
 
-## 🎯 4. Phase 4: Units and Limits
+## 🎯 4. Units and Limits
 
 1. **Correlation with Bragg's Law:** In an X-ray diffraction test with copper $K\alpha$ radiation ($\lambda = 1.5418\text{ \AA} = 0.15418\text{ nm}$), the diffraction angle $\theta$ is inversely related to $d_{hkl}$:
    $$\sin\theta = \frac{\lambda}{2 d_{hkl}}$$

@@ -1,3 +1,5 @@
+> Note (2026-12): the statement and the solution of each problem now live in one note, `vault/03 - Engineering Mechanics/Problems/Problem - EM-NN ...` (`EM-RBNN` for rigid body); where this brief says a section of `Problem Set - Topic N` or `Solution Set - Topic N`, read or edit the `## Statement` / `## Solution` of that note. The Set notes are index notes.
+
 # Brief: solving a batch of rigid body problems (Engineering Mechanics, structure 4)
 
 Working brief for the agent that writes the worked solutions of the rigid body problems `rb-NN`. It is deleted when the

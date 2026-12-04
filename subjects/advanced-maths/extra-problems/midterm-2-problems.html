@@ -384,10 +384,10 @@
         </div>
         <div class="phase-block">
           <h3 class="phase-title">Setup and canonical formulation</h3>
-<h4 class="step-title">Phase 1. Hypotheses and setup</h4>
+<h4 class="step-title">Hypotheses and setup</h4>
 <ul><li>Unknowns $x(t)$, $y(t)$; independent variable $t\ge0$; the right-hand side is polynomial, hence $C^1$, so solutions exist and are unique (Picard). Autonomous, <strong>nonlinear</strong> (quadratic terms), planar.</li><li>The axes are invariant: $x=0\Rightarrow x'=0$, $y=0\Rightarrow y'=0$. By uniqueness no orbit crosses them, so the closed first quadrant is invariant (populations stay non-negative).</li><li>Parameter: $b&gt;0$, the harm done to $y$ by each unit of $x$.</li></ul>
 <div class="table-container"><table class="data-table"><thead><tr><th>Coefficient</th><th>Meaning</th></tr></thead><tbody><tr><td>$6$, $4$</td><td>intrinsic growth rates of $x$, $y$ (year$^{-1}$)</td></tr><tr><td>$-2x^2$, $-y^2$</td><td>intraspecific competition; carrying capacities $K_x=3$, $K_y=4$</td></tr><tr><td>$-xy$ in $x'$</td><td>harm to $x$ from encounters with $y$</td></tr><tr><td>$-bxy$ in $y'$</td><td>harm to $y$ from encounters with $x$</td></tr></tbody></table></div>
-<h4 class="step-title">Phase 2. Canonical formulation</h4>
+<h4 class="step-title">Canonical formulation</h4>
 <p>$\mathbf x'=\mathbf F(\mathbf x)$ with $\mathbf F(x,y)=\big(x(6-2x-y),\ y(4-y-bx)\big)^T$. Near an equilibrium $\mathbf x_0$, $\mathbf u=\mathbf x-\mathbf x_0$ obeys $\mathbf u'\approx D\mathbf F(\mathbf x_0)\,\mathbf u$; when the equilibrium is hyperbolic (no eigenvalue with zero real part) the Hartman-Grobman theorem (Robinson Sec. 32.4.3) says the nonlinear portrait near it is the linear one.</p>
         </div>
         <div class="phase-block">
@@ -453,7 +453,7 @@
         </div>
         <div class="phase-block">
           <h3 class="phase-title">Interpretation and checks</h3>
-<h4 class="step-title">Phase 4. Asymptotic and physical checks</h4>
+<h4 class="step-title">Asymptotic and physical checks</h4>
 <ul><li><strong>Limits:</strong> $b\to0^+$: $x^*\to1$, $y^*\to4$; $y$ no longer feels $x$, and $x$ settles at $6-2x-4=0$. $b\to\tfrac43^-$: $(x^*,y^*)\to(3,0)$ and $\det D\mathbf F\to0$, the exchange of stability with $(3,0)$ (a transcritical bifurcation, <strong>extension</strong>: a bifurcation where two equilibria cross and swap their stability). For every $b&gt;\tfrac43$ the outcome is that of (d).</li><li><strong>Checks:</strong> $\mathbf F=\mathbf 0$ at each equilibrium; triangular Jacobians read directly; $\operatorname{tr}D\mathbf F(x^*,y^*)=-6$ for every $b$; at $b=1$, $\lambda_s+\lambda_f=-6$ and $\lambda_s\lambda_f=9-5=4=\det$. Units: each bracket has units of year$^{-1}$ when the coefficients carry year$^{-1}$ and (thousand individuals)$^{-1}$ year$^{-1}$.</li><li><strong>Common mistakes in the exam:</strong> (1) keeping the coexistence point for $\tfrac43&lt;b&lt;2$ although $y^*&lt;0$; (2) using the full Jacobian formula at $(x^*,y^*)$ without the simplification $6-2x^*-y^*=0$, which hides that $\operatorname{tr}=-6$; (3) concluding stability at $b=\tfrac43$ from the linearisation (zero eigenvalue); (4) predicting the long-time outcome from local stability alone, without the nullcline and trapping-region argument.</li></ul>
         </div>
       </section>
@@ -470,9 +470,9 @@
         </div>
         <div class="phase-block">
           <h3 class="phase-title">Setup and canonical formulation</h3>
-<h4 class="step-title">Phase 1. Hypotheses and setup</h4>
+<h4 class="step-title">Hypotheses and setup</h4>
 <ul><li>Unknown $x(t)$, $t\in\mathbb R$. Second-order, autonomous, <strong>nonlinear</strong> (cubic term), no damping. The right-hand side is $C^1$, so solutions exist and are unique (Picard).</li><li>The force does not depend on $x'$: the system is conservative (Robinson Sec. 34.1), and the energy will organise the whole portrait.</li><li>Symmetries: the force is odd, so $V$ is even and the portrait is symmetric under $x\mapsto-x$; replacing $(y,t)$ by $(-y,-t)$ leaves the equation unchanged, so the portrait is symmetric under $y\mapsto-y$ with arrows reversed.</li></ul>
-<h4 class="step-title">Phase 2. Canonical formulation</h4>
+<h4 class="step-title">Canonical formulation</h4>
 <div class="math-block">$$x'=y,\qquad y'=4x-x^3=-V'(x),\qquad V(x)=\frac{x^4}{4}-2x^2.$$</div>
         </div>
         <div class="phase-block">
@@ -539,7 +539,7 @@
         </div>
         <div class="phase-block">
           <h3 class="phase-title">Interpretation and checks</h3>
-<h4 class="step-title">Phase 4. Asymptotic and physical checks</h4>
+<h4 class="step-title">Asymptotic and physical checks</h4>
 <ul><li><strong>Limits:</strong> $E\to-4^+$: small ellipses $4(x-2)^2+\tfrac12y^2=E+4$, period $\to\pi/\sqrt2$ (the linear value). $E\to0$: the period grows without bound (the orbit lingers near the saddle). $E\to\infty$: $V\approx x^4/4$ dominates and the amplitude grows like $(4E)^{1/4}$.</li><li><strong>Checks:</strong> $dE/dt=0$ identically; the separatrix leaves the origin with slopes $\pm2$, matching the saddle eigenvectors; the homoclinic solution has $E=0$ and maximum speed $2\sqrt2$, matching the height of the loop. Dimensions, if $x$ is in metres and $t$ in seconds: the coefficients 4 and 1 carry s$^{-2}$ and m$^{-2}$s$^{-2}$, and $E$ is an energy per unit mass, m$^2$s$^{-2}$.</li><li><strong>Common mistakes in the exam:</strong> (1) stating that the linear centres are centres of the nonlinear system "by Hartman-Grobman": that theorem does not apply to non-hyperbolic points, the first integral is needed; (2) a sign error in $V$ (taking $V'=4x-x^3$), which turns minima into maxima and swaps saddles and centres; (3) forgetting the root $X=4-2\sqrt{4+E}$ and describing one orbit instead of two for $-4&lt;E&lt;0$; (4) drawing the separatrix as crossing itself transversally at angles other than those of the eigenvectors $(1,\pm2)$.</li></ul>
         </div>
       </section>
@@ -557,9 +557,9 @@
         </div>
         <div class="phase-block">
           <h3 class="phase-title">Setup and canonical formulation</h3>
-<h4 class="step-title">Phase 1. Hypotheses and setup</h4>
+<h4 class="step-title">Hypotheses and setup</h4>
 <ul><li>Unknowns: the coefficients $a_0$, $a_n$, $b_n$ ($n\ge1$). Independent variable $x\in\mathbb R$, period $2\pi$ ($L=\pi$).</li><li>$f$ is bounded, and on each of $(-\pi,0)$ and $(0,\pi)$ it is a polynomial: $f$ and $f'$ are piecewise continuous, so $f$ is piecewise smooth and the Dirichlet theorem applies.</li><li>No symmetry: $f$ is neither even nor odd, so both $a_n$ and $b_n$ are needed. Since $f=0$ on $(-\pi,0)$, every integral reduces to $(0,\pi)$.</li></ul>
-<h4 class="step-title">Phase 2. Canonical formulation</h4>
+<h4 class="step-title">Canonical formulation</h4>
 <p>Euler formulas on $(-\pi,\pi)$:</p>
 <div class="math-block">$$a_n=\frac1\pi\int_{-\pi}^{\pi}f(x)\cos nx\,dx\ (n\ge0),\qquad b_n=\frac1\pi\int_{-\pi}^{\pi}f(x)\sin nx\,dx\ (n\ge1).$$</div>
 <p>Dirichlet theorem: for a piecewise smooth $2\pi$-periodic $f$, the series converges at every $x$ to $\tfrac12\big[f(x^+)+f(x^-)\big]$.</p>
@@ -628,7 +628,7 @@
         </div>
         <div class="phase-block">
           <h3 class="phase-title">Interpretation and checks</h3>
-<h4 class="step-title">Phase 4. Asymptotic and physical checks</h4>
+<h4 class="step-title">Asymptotic and physical checks</h4>
 <ul><li><strong>Limits:</strong> $a_n=O(1/n^2)$ because $f$ is continuous at $0$, while $b_n\sim(-1)^{n+1}\pi/n$ decays only like $1/n$: that slow part is produced by the jump of size $\pi^2$ at $x=\pm\pi$ (a jump of size $J$ at $x=\pi$ always gives a contribution $\frac{J}{\pi}\frac{(-1)^{n}}{n}$ with $J=-\pi^2$ here). Near the jump the partial sums overshoot by about 9% of the jump (Gibbs phenomenon, <strong>extension</strong>: the overshoot of partial sums near a jump, which does not vanish as $N\to\infty$).</li><li><strong>Checks:</strong> the antiderivatives of Steps 3 and 4 give back $x^2\cos nx$ and $x^2\sin nx$ when differentiated; partial sums with 4000 terms reproduce $0$ at $x=0$, $\pi^2/2$ at $x=\pi$ and $\pi^2/4$ at $x=\pi/2$ to $10^{-3}$; the mean value $a_0/2=\pi^2/6$ equals $\frac{1}{2\pi}\int_{-\pi}^{\pi}f\,dx$.</li><li><strong>Common mistakes in the exam:</strong> (1) dividing by $2\pi$ instead of $\pi$ in $a_n$, or forgetting that the constant term is $a_0/2$; (2) evaluating the series at $x=\pi$ as $f(\pi^-)=\pi^2$ instead of the midpoint $\pi^2/2$, which gives $\sum1/n^2=5\pi^2/12$ (wrong); (3) dropping the term $2((-1)^n-1)/(\pi n^3)$ of $b_n$, which only lives on odd $n$; (4) treating $f$ as even or odd and discarding one family of coefficients.</li></ul>
         </div>
       </section>
@@ -646,9 +646,9 @@
         </div>
         <div class="phase-block">
           <h3 class="phase-title">Setup and canonical formulation</h3>
-<h4 class="step-title">Phase 1. Hypotheses and setup</h4>
+<h4 class="step-title">Hypotheses and setup</h4>
 <ul><li>Data: $f(x)=x^2$ on the half-period $(0,L)$ with $L=\pi$. $f$ is smooth on $[0,\pi]$ with $f(0)=0$, $f(\pi)=\pi^2$, $f'(x)=2x$, so $f'(0)=0$, $f'(\pi)=2\pi$.</li><li>Unknowns: the coefficients $b_n$ (sine series) and $a_0,a_n$ (cosine series), and the pointwise sums of both series on all of $\mathbb R$.</li><li>Regularity: $f$ and $f'$ are continuous on $[0,\pi]$, so both extensions are piecewise smooth and the convergence theorem (Haberman Sec. 3.2) applies: each series converges to the extension where it is continuous and to the average of the side limits at a jump.</li></ul>
-<h4 class="step-title">Phase 2. Canonical formulation</h4>
+<h4 class="step-title">Canonical formulation</h4>
 <p>With $L=\pi$ (Haberman Sec. 3.3):</p>
 <div class="math-block">$$f(x)\sim\sum_{n=1}^{\infty}b_n\sin nx,\qquad b_n=\frac{2}{\pi}\int_0^{\pi}x^2\sin nx\,dx$$</div>
 <div class="math-block">$$f(x)\sim\frac{a_0}{2}+\sum_{n=1}^{\infty}a_n\cos nx,\qquad a_n=\frac{2}{\pi}\int_0^{\pi}x^2\cos nx\,dx\quad(n\ge 0)$$</div>
@@ -724,7 +724,7 @@
         </div>
         <div class="phase-block">
           <h3 class="phase-title">Interpretation and checks</h3>
-<h4 class="step-title">Phase 4. Asymptotic and physical checks</h4>
+<h4 class="step-title">Asymptotic and physical checks</h4>
 <ul><li><strong>Limits:</strong> the sine series converges to $0$ at $x=\pi$ although $f(\pi)=\pi^2$; near $x=\pi$ the partial sums overshoot (Gibbs phenomenon, extension: the overshoot of the partial sums near a jump does not vanish as more terms are added, it only moves closer to the jump). The cosine series converges uniformly, since $\sum 4/n^2&lt;\infty$.</li><li><strong>Checks:</strong> $S_3=1-0.037037+0.008+\dots$: the first three terms give $0.970963$, already within $0.0021$ of $\pi^3/32$. Differentiating the cosine series term by term gives $2x=\sum\frac{4(-1)^{n+1}}{n}\sin nx$, the sine series of $2x$ (as Haberman Sec. 3.4 allows for a continuous even extension).</li><li><strong>Common mistakes in the exam:</strong> (1) using the general $a_n$ formula with $n=0$ (division by zero) instead of computing $a_0$ apart; (2) forgetting the factor $\tfrac12$ in $a_0/2$, which gives the wrong constant $2\pi^2/3$; (3) claiming the sine series equals $\pi^2$ at $x=\pi$; (4) evaluating at $x=-\pi/2$ with $f$ instead of the extension (the sine series gives $-\pi^2/4$, not $+\pi^2/4$).</li></ul>
         </div>
       </section>
@@ -742,9 +742,9 @@
         </div>
         <div class="phase-block">
           <h3 class="phase-title">Setup and canonical formulation</h3>
-<h4 class="step-title">Phase 1. Hypotheses and setup</h4>
+<h4 class="step-title">Hypotheses and setup</h4>
 <ul><li>Unknown $u(x,t)$, independent variables $x\in[0,L]$, $t\ge0$. One-dimensional conduction, constant properties, uniform volumetric source.</li><li>Operator: linear, second order, parabolic; <strong>non-homogeneous</strong> twice: the source $Q$ in the equation and the Dirichlet data $T_A,T_B$ (non-zero). Separation of variables needs homogeneous boundary conditions, so the inhomogeneities are removed first with the steady state.</li><li>Data: $L$ [m], $k$ [m$^2$/s], $Q$ [K/s], $T_A,T_B$ [°C or K].</li></ul>
-<h4 class="step-title">Phase 2. Canonical formulation</h4>
+<h4 class="step-title">Canonical formulation</h4>
 <div class="math-block">$$u_t=k u_{xx}+Q,\quad u(0,t)=T_A,\quad u(L,t)=T_B,\quad u(x,0)=u_0(x)$$</div>
 <p>Split $u(x,t)=u_s(x)+v(x,t)$, where $u_s$ absorbs the source and the boundary data and $v$ solves a homogeneous problem with homogeneous Dirichlet conditions (Haberman Sec. 7.2).</p>
         </div>
@@ -819,7 +819,7 @@
         </div>
         <div class="phase-block">
           <h3 class="phase-title">Interpretation and checks</h3>
-<h4 class="step-title">Phase 4. Asymptotic and physical checks</h4>
+<h4 class="step-title">Asymptotic and physical checks</h4>
 <ul><li><strong>Limits:</strong> $Q\to0$ gives $u_s=u_0$ and $v\equiv0$: nothing happens, as expected. $t\to\infty$: $u\to u_s$, a parabola above the straight line between $T_A$ and $T_B$; with these numbers its maximum is interior, at $x^*=\dfrac L2+\dfrac{k(T_B-T_A)}{QL}=0.25+0.2=0.45$ m, since $u_s'(x^*)=0$.</li><li><strong>Checks:</strong> dimensions: $\dfrac{Q}{k}x^2$ is $\dfrac{\text{K s}^{-1}}{\text{m}^2\text{s}^{-1}}\text{m}^2=$ K; $\tau_1=L^2/k$ is s. Each mode satisfies $v_t=kv_{xx}$ and vanishes at both ends; the series at $t=0$ reproduces $u_0$ (checked numerically in the script).</li><li><strong>Common mistakes in the exam:</strong> (1) separating variables directly in $u$, whose boundary conditions are not homogeneous; (2) taking $v(x,0)=u_0$ instead of $u_0-u_s$; (3) skipping the cases $\lambda\le0$; (4) giving the time constant as $L^2/k$ (forgetting $\pi^2$) or using the decay rate of $v^2$.</li></ul>
         </div>
       </section>
@@ -838,9 +838,9 @@
         </div>
         <div class="phase-block">
           <h3 class="phase-title">Setup and canonical formulation</h3>
-<h4 class="step-title">Phase 1. Hypotheses and setup</h4>
+<h4 class="step-title">Hypotheses and setup</h4>
 <ul><li>Unknown $u(x,y)$ on the rectangle $R=(0,\pi)\times(0,1)$; steady two-dimensional conduction, no sources.</li><li>Operator: Laplacian, linear, second order, elliptic, homogeneous equation. The conditions are homogeneous (Neumann) in $x$ and non-homogeneous (Dirichlet) in $y$, so the eigenvalue problem is posed in $x$.</li><li>Data: the bottom and top temperatures are <strong>finite cosine sums</strong>, i.e. already combinations of the eigenfunctions found in (a); no integral is needed for the coefficients.</li></ul>
-<h4 class="step-title">Phase 2. Canonical formulation</h4>
+<h4 class="step-title">Canonical formulation</h4>
 <div class="math-block">$$\Delta u=0\ \text{in }R,\qquad \frac{\partial u}{\partial x}=0\ \text{on }x=0,\pi,\qquad u=f(x)\ \text{on }y=0,\qquad u=g(x)\ \text{on }y=1$$</div>
 <p>with $f(x)=2+\cos2x$ and $g(x)=4+3\cos x$. Sturm-Liouville problem in $x$: $X''+\lambda X=0$, $X'(0)=X'(\pi)=0$.</p>
         </div>
@@ -906,7 +906,7 @@
         </div>
         <div class="phase-block">
           <h3 class="phase-title">Interpretation and checks</h3>
-<h4 class="step-title">Phase 4. Asymptotic and physical checks</h4>
+<h4 class="step-title">Asymptotic and physical checks</h4>
 <ul><li><strong>Limits:</strong> the $\cos2x$ mode imposed at the bottom decays upward like $\sinh(2(1-y))/\sinh2\approx e^{-2y}$; higher modes $\cos nx$ would decay like $e^{-ny}$, so fine detail of boundary data is felt only near the side where it is imposed. The zero mode does not decay: it is the only part of the data felt across the whole plate.</li><li><strong>Checks:</strong> $u(x,0)=2+0+0+\cos2x$ and $u(x,1)=4+3\cos x+0$; $u_x(0,y)=u_x(\pi,y)=0$; the centre value $2.676$ lies between the boundary extremes $1$ and $7$.</li><li><strong>Common mistakes in the exam:</strong> (1) discarding $\lambda=0$ as "trivial", which loses the linear part $2+2y$ and makes the constant data impossible to match; (2) using $\sin nx$ eigenfunctions (those belong to Dirichlet sides); (3) writing $Y_n=A_ne^{ny}+B_ne^{-ny}$ and then solving a $2\times2$ system with large numbers instead of using $\sinh(n(1-y))$; (4) claiming uniqueness only up to a constant, which is true only when every side is insulated.</li></ul>
         </div>
       </section>
@@ -926,9 +926,9 @@
         </div>
         <div class="phase-block">
           <h3 class="phase-title">Setup and canonical formulation</h3>
-<h4 class="step-title">Phase 1. Hypotheses and setup</h4>
+<h4 class="step-title">Hypotheses and setup</h4>
 <ul><li>Unknown $u(x,t)$ on $0\le x\le L$, $t\ge0$; small transverse vibrations, uniform string, no damping, no gravity.</li><li>Operator: linear, second order, hyperbolic, homogeneous, with homogeneous Dirichlet conditions $u(0,t)=u(L,t)=0$.</li><li>Data: $L$ [m], $c$ [m/s], $V$ [m/s], $\rho$ [kg/m], $T_0=\rho c^2$ [N]. Two initial conditions are needed (second order in $t$): zero displacement, non-zero velocity.</li></ul>
-<h4 class="step-title">Phase 2. Canonical formulation</h4>
+<h4 class="step-title">Canonical formulation</h4>
 <div class="math-block">$$u_{tt}=c^2u_{xx},\quad u(0,t)=u(L,t)=0,\quad u(x,0)=0,\quad u_t(x,0)=g(x)$$</div>
 <p>Eigenvalue problem in $x$: $X''+\lambda X=0$, $X(0)=X(L)=0$. In $t$: $T''+\lambda c^2T=0$, with $T(0)=0$ from the zero initial displacement.</p>
         </div>
@@ -996,7 +996,7 @@
         </div>
         <div class="phase-block">
           <h3 class="phase-title">Interpretation and checks</h3>
-<h4 class="step-title">Phase 4. Asymptotic and physical checks</h4>
+<h4 class="step-title">Asymptotic and physical checks</h4>
 <ul><li><strong>Limits:</strong> $c\to\infty$ (very stiff string): $u\to0$, the displacement amplitude $VL/(3c)$ vanishes. Small $t$: $u\approx tg(x)$, consistent with the initial velocity. The coefficients decay as $n^{-4}$, faster than for a plucked string ($n^{-2}$), because the displacement is the time integral of a smooth velocity profile.</li><li><strong>Checks:</strong> dimensions: $B_n=\dfrac{32VL}{c\pi^4n^4}$ is $\dfrac{(\text{m/s})\,\text{m}}{\text{m/s}}=$ m; $E=\rho LV^2$ is (kg/m)(m)(m$^2$/s$^2$) $=$ J. Two independent routes (series and d'Alembert) give the same midpoint displacement $VL/(3c)$.</li><li><strong>Common mistakes in the exam:</strong> (1) keeping $\cos\omega_nt$ terms although the initial displacement is zero; (2) setting $B_n$ equal to the sine coefficients of $g$, forgetting the factor $1/\omega_n$ from differentiating in $t$; (3) using $g$ itself instead of its odd periodic extension in d'Alembert's formula when $ct&gt;L/2$; (4) giving the period as $L/c$: that is only the half-period after which $u$ changes sign.</li></ul>
         </div>
       </section>

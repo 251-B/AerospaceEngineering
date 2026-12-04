@@ -1,21 +1,24 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 1: Bonding in Solids"
-fuentes: "Session 2 T1 Bonding_2025.pdf, Slides 23-27"
+type: concept
+subject: Aerospace Materials I
+unit: 1
+topic: "Topic 1: Bonding in Solids"
+sources: "Session 2 T1 Bonding_2025.pdf, Slides 23-27"
 tags:
   - theory
   - key-concept
   - metallic-bonding
   - band-theory
-dificultad: medium
-prerrequisitos: []
+difficulty: 2
+prerequisites: []
+summary: "Summarises metallic bonding via delocalized electrons, macroscopic metal properties, and energy band formation."
 ---
 
 # 📖 Concept: Metallic Bonding and Energy Band Theory
 
 > **Key idea in one sentence:** in a metal the atoms give up their valence electrons to an electron sea, and the positive cores are held together by their attraction to these delocalized electrons.
 
-Full explanation: [[Topic 1 - Bonding in Solids and Material Properties]].
+Full explanation: [[Topic 1 - Bonding in Solids and Material Properties#4. Metallic bonding Slides 23-27|4. Metallic bonding]].
 
 ## 1. What it is [Slide 23]
 - Electrostatic attraction between metal cations and **delocalized electrons**.

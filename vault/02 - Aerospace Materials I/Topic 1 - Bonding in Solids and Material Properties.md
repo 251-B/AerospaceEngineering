@@ -1,7 +1,9 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 1: Bonding in Solids"
-fuentes: "Session 2 T1 Bonding_2025.pdf, Slides 1-39"
+type: topic
+subject: Aerospace Materials I
+unit: 1
+topic: "Topic 1: Bonding in Solids"
+sources: "Session 2 T1 Bonding_2025.pdf, Slides 1-39"
 tags:
   - theory
   - topic-moc
@@ -10,8 +12,8 @@ tags:
   - covalent-bonding
   - metallic-bonding
   - secondary-bonding
-dificultad: medium
-prerrequisitos: []
+difficulty: 2
+prerequisites: []
 ---
 
 # 🌐 Topic 1: Bonding in Solids

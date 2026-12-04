@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 4: phase diagrams"
+type: problem
+subject: Aerospace Materials I
+topic: "Unit 4: phase diagrams"
 bank_id: P08
 title: "Cooling history of a 50 kg casting from a table of tie-line compositions"
 category: mt2_problem
@@ -11,7 +12,7 @@ difficulty: 2
 points: 3.0
 time_minutes: 30
 official: false
-origen: "Problem written for the bank in the style of Slide 23 of Session 7 (compositions of the liquid and the solid tabulated along the cooling) and of the finals that ask for kg of each constituent (2016 and 2017 extraordinary), with a hypothetical eutectic system given only as a table; not an official exercise. Verified with tools/materials_bank/verify_mt2.py"
+sources: "Problem written for the bank in the style of Slide 23 of Session 7 (compositions of the liquid and the solid tabulated along the cooling) and of the finals that ask for kg of each constituent (2016 and 2017 extraordinary), with a hypothetical eutectic system given only as a table; not an official exercise. Verified with tools/materials_bank/verify_mt2.py"
 tags:
   - problem-bank
   - midterm-2

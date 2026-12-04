@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 9: temperature and strain rate effects, viscoelastic creep and stress relaxation, log Er vs T regimes, and shifts with MW, crosslinking and crystallinity"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 9: temperature and strain rate effects, viscoelastic creep and stress relaxation, log Er vs T regimes, and shifts with MW, crosslinking and crystallinity"
 bank_id: B87
 title: "Temperature, strain rate and viscoelasticity"
 category: mt3_test_block
@@ -17,7 +18,7 @@ concepts:
   - u9-log-er-mw-crosslink-cryst
   - u9-visco-relaxation-calc
 difficulty: 2
-origen: "Questions written for the bank in the style of Part I of MATERIALS_THIRDPARTIAL_2020.pdf, including 2012 ORD Q9 / 2012 EXTRA Q8 and Problems T9 Q5-Q6. Content from Session 19 Slides 42 and 45-49."
+sources: "Questions written for the bank in the style of Part I of MATERIALS_THIRDPARTIAL_2020.pdf, including 2012 ORD Q9 / 2012 EXTRA Q8 and Problems T9 Q5-Q6. Content from Session 19 Slides 42 and 45-49."
 tags:
   - problem-bank
   - midterm-3

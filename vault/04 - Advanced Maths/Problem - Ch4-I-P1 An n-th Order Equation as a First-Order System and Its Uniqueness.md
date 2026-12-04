@@ -1,15 +1,17 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 4: Systems of First-Order ODEs and the Phase Plane"
-origen: "probls_ch4-i_2627_v2.pdf - Exercise 1"
-dificultad: media
+type: problem
+subject: Advanced Maths
+unit: 4
+topic: "Tema 4: Systems of First-Order ODEs and the Phase Plane"
+sources: "probls_ch4-i_2627_v2.pdf - Exercise 1"
+difficulty: 2
 id: "e1"
 pill: "Reduction to a System • Existence and Uniqueness"
 tags:
-  - problema-resuelto
-  - sistemas
-  - reduccion-de-orden
-  - unicidad
+  - solved-problem
+  - systems
+  - reduction-of-order
+  - uniqueness
 ---
 
 # Problem 4.I.1: An n-th Order Equation as a First-Order System and Its Uniqueness
@@ -24,11 +26,11 @@ $$ \frac{d^nx}{dt^n} = f\left(\frac{d^{n-1}x}{dt^{n-1}}, \dots, \frac{dx}{dt}, x
 
 as a set of $n$ coupled linear first order equations. Find the conditions on the function $f(x_n, \dots, x_1, t)$ for the original differential equation to have a unique solution.
 
-## Phase 1: Setup and hypotheses
+## Setup and hypotheses
 
 Unknown: $x(t)$, $n$ times differentiable on an interval $I$. Data: $f(x_n, \dots, x_1, t)$ defined on a region $\Omega \subset \mathbb R^{n+1}$. The initial value problem prescribes the $n$ numbers $x(t_0), \dot x(t_0), \dots, x^{(n-1)}(t_0)$. The tool for uniqueness is the existence and uniqueness theorem for first-order systems $\dot{\mathbf x} = \mathbf F(\mathbf x, t)$ (Robinson Thm 25.2, Topic 4 Sec. 1).
 
-## Phase 2: Formulation: the new variables
+## Formulation: the new variables
 
 Introduce one variable for the function and for each derivative below the highest order (Robinson Sec. 25.1):
 
@@ -37,7 +39,7 @@ $$ x_1 = x,\quad x_2 = \frac{dx}{dt},\quad x_3 = \frac{d^2x}{dt^2},\quad \dots,\
 > [!info] Method of the class notes [Notes, p. 9]
 > The important point of the notes: an ODE of order $n \ge 2$ is a system of $n$ first-order ODEs; for $\ddot x = f(\dot x, x, t)$ they set $x_1 = x$, $x_2 = \dot x$, so that $\dot x_1 = x_2$ and $\dot x_2 = f(x_2, x_1, t)$. The variables above are the same choice for order $n$. Uniqueness then follows from the condition the notes state for systems: $\mathbf f$ and its Jacobian $D\mathbf f$ continuous near $(\mathbf x_0, t_0)$. Only the last component $f$ is not trivial, so the condition falls on $f$ and its partial derivatives $\partial f/\partial x_k$.
 
-## Phase 3: Derivation
+## Derivation
 
 #### The system
 
@@ -62,7 +64,7 @@ The first $n - 1$ rows are constant, hence continuous. Therefore all the conditi
 > [!result] Condition for uniqueness
 > **$f(x_n, \dots, x_1, t)$ and its partial derivatives $\partial f/\partial x_j$, $j = 1, \dots, n$, must be continuous in an open region containing the initial point $(x(t_0), \dots, x^{(n-1)}(t_0), t_0)$.** Then the IVP has exactly one solution on some interval around $t_0$ (local existence and uniqueness), and two solutions with the same $x(t_0), \dots, x^{(n-1)}(t_0)$ coincide wherever both exist.
 
-## Phase 4: Interpretation and checks
+## Interpretation and checks
 
 - For $n = 2$ the system is $\dot x_1 = x_2$, $\dot x_2 = f(x_2, x_1, t)$ and the condition is Theorem 11.1 of Topic 3 (continuity of $f$, $\partial f/\partial x_1$, $\partial f/\partial x_2$); for $n = 1$ it is Picard's theorem.
 - No condition on $\partial f/\partial t$ is needed: the theorem asks continuity in $t$ but no differentiability in $t$.

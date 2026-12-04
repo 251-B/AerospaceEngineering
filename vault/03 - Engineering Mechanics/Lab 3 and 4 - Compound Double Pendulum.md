@@ -1,5 +1,7 @@
 ---
-subject: Mechanics Applied to Aerospace Engineering
+type: lab
+subject: Engineering Mechanics
+course_title: "Mechanics Applied to Aerospace Engineering"
 topic: Laboratory 3 & 4 - Compound Double Pendulum
 course_code: "251-14165"
 tags:
@@ -11,7 +13,7 @@ tags:
   - ode23s
   - newton-euler
   - video-tracking
-difficulty: expert
+difficulty: 3
 sources:
   - "sources/cuatrimestre-1/03-engineering-mechanics/laboratorios/general-instructions/mechanics_labs.pdf"
 ---

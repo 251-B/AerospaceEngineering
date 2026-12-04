@@ -1,8 +1,10 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 9: Polymers"
-origen: "Problems T9_Polymers.pdf, Problem 8"
-dificultad: medium
+type: problem
+subject: Aerospace Materials I
+unit: 9
+topic: "Topic 9: Polymers"
+sources: "Problems T9_Polymers.pdf, Problem 8"
+difficulty: 2
 badge: "Mn and Mw · monomer identification · nylon 6,6"
 tags:
   - official-problem

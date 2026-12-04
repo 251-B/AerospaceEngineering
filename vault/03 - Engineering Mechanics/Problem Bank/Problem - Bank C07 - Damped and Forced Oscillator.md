@@ -1,6 +1,7 @@
 ---
-materia: Engineering Mechanics
-tema: "Unit 2: damped harmonic oscillator, energy decay and forced response"
+type: problem
+subject: Engineering Mechanics
+topic: "Unit 2: damped harmonic oscillator, energy decay and forced response"
 bank_id: C07
 title: "Damped and forced oscillator: energy decay per period and where the amplitude really peaks"
 category: conceptual_question
@@ -11,7 +12,7 @@ difficulty: 2
 points: 2.0
 time_minutes: 15
 official: false
-origen: "Question written for the bank in the style of the true/false questions of the final exams (MECHANICS_FINALEXAM_2013, 2014 and 2015); not an official exercise. Verified with scripts/mechanics/c07.py"
+sources: "Question written for the bank in the style of the true/false questions of the final exams (MECHANICS_FINALEXAM_2013, 2014 and 2015); not an official exercise. Verified with scripts/mechanics/c07.py"
 tags:
   - problem-bank
   - midterm-1

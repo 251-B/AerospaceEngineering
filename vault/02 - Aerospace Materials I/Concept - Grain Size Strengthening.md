@@ -1,15 +1,18 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 5: Mechanical Properties"
-fuentes: "Session 12 T5 Mechanical properties II.pdf, Slides 10-11"
+type: concept
+subject: Aerospace Materials I
+unit: 5
+topic: "Topic 5: Mechanical Properties"
+sources: "Session 12 T5 Mechanical properties II.pdf, Slides 10-11"
 tags:
   - concept
   - grain-size
   - grain-boundary
   - strengthening
-dificultad: low
-prerrequisitos:
+difficulty: 1
+prerequisites:
   - "[[Topic 2 - Structure of Materials and Crystalline Defects]]"
+summary: "Explains how reducing grain size multiplies grain-boundary barriers to dislocation slip and increases yield strength."
 ---
 
 # Concept: Grain Size Strengthening
@@ -28,7 +31,7 @@ prerrequisitos:
 - Slide 11: the micrograph of dislocations blocked by a boundary.
 
 ## Related
-- [[Topic 5 - Mechanical Properties]] (Section 13)
+- [[Topic 5 - Mechanical Properties#13. Grain size reduction strengthening Session 12 Slides 10-11|13. Grain size reduction strengthening]]
 - [[Concept - Slip Systems and Dislocation Glide]]
 
 **Back to:** [[Topic 5 - Mechanical Properties]]

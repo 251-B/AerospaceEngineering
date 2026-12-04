@@ -1,7 +1,7 @@
 """Read a problem note of the vault back into the problem dict that build.py renders.
 
 The notes are the source of truth: each note holds the frontmatter (id, short name, tags) and the statement,
-the source line and the four phases in the markdown layout written by build.note_md. Block types are recovered
+the source line and the solution sections in the markdown layout written by build.note_md. Block types are recovered
 from that layout: "### " heading (h4), "- " list (ul), "| " table, "> [!kind]" callout (note), "$$ ... $$" line
 (m), the bold label + "$$" + caption + table block (bal), otherwise paragraph (p).
 """
@@ -156,17 +156,20 @@ def _read(path, prefix="CL", folder="FM-T3"):
         raise ValueError("the statement must end with the 'Source: ...' line")
     statement = _blocks(lines_of["Statement"][:lines_of["Statement"].index(statement_chunks[-1][0])], folder)
 
-    phases = []
+    # the solution is every section after the statement, in the lecturer's order; a section is told apart by its position
+    steps = []
     for name, body_lines in sections:
-        if name.startswith("Phase "):
-            badge, head = name.split(": ", 1)
-            phases.append((badge, head, _blocks(body_lines, folder)))
+        if name == "Statement":
+            continue
+        if re.match(r"(?i)phase", name):
+            raise ValueError(f"section '{name}' (no Phase labels)")
+        steps.append((name, _blocks(body_lines, folder)))
 
     problem = {"id": fm["id"], "pill": fm["pill"], "title": title, "note_title": path.stem,
                "tags_md": fm["tags"], "tags_html": fm["tags_html"], "statement": statement,
-               "source_line": source_line, "phases": phases}
-    if "dificultad" in fm and fm["dificultad"] != "media":
-        problem["difficulty"] = fm["dificultad"]
+               "source_line": source_line, "sections": steps}
+    if str(fm.get("difficulty", 2)) != "2":
+        problem["difficulty"] = fm["difficulty"]
     return problem
 
 

@@ -1,14 +1,16 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 4: The Navier-Stokes Equations"
+type: problem
+subject: Fluid Mechanics
+unit: 4
+topic: "Topic 4: The Navier-Stokes Equations"
 tags:
-  - problema-examen
+  - exam-problem
   - navier-stokes
   - couette
-  - transpiracion
+  - transpiration
   - balance-integral
-dificultad: alta
-fuente: "sources/cuatrimestre-1/01-fluid-mechanics/unit-04-navier-stokes/problemas/NS11.pdf"
+difficulty: 3
+sources: "sources/cuatrimestre-1/01-fluid-mechanics/unit-04-navier-stokes/problemas/NS11.pdf"
 id: "ns11"
 pill: "NS11: Porous Couette"
 tags_html:
@@ -21,7 +23,7 @@ tags_html:
 # Problem NS11: Couette Flow between Porous Plates
 
 > Official UC3M Navier-Stokes problem collection (Introduction to Fluid Mechanics). Part of [[Topic 4 - The Navier-Stokes Equations]]. Related: [[Concept - Navier-Poisson Constitutive Equation|Navier-Poisson law]], [[Concept - Fourier's Law and Heat Conduction|Fourier's law]], [[Formula Sheet - Topic 3 Conservation Laws|Topic 3 formula sheet]].
-> Method: the statement is transcribed word for word; the solution follows the four phases (setup, frames and field form, step-by-step derivation, interpretation), with continuity and each component of the Navier-Stokes equations simplified term by term and every integration constant fixed with its boundary condition.
+> Method: the statement is transcribed word for word; the solution follows the four steps (setup, frames and field form, step-by-step derivation, interpretation), with continuity and each component of the Navier-Stokes equations simplified term by term and every integration constant fixed with its boundary condition.
 
 ## Statement
 
@@ -52,7 +54,7 @@ The sheet is headed "INTRODUCTION TO FLUID MECHANICS, Jan 14, 2013, PROBLEM 2 (1
 
 Source: NS11.pdf (page 1 of 3: statement; pages 2 and 3: handwritten solution). Notes.pdf, Chapter 4: continuity Eq. 4.40, momentum Eq. 4.41, energy Eq. 4.42, internal-energy balance Eq. 4.25, stress components in Cartesian coordinates.
 
-## Phase 1: Hypotheses, Data and Unknowns
+## Hypotheses, Data and Unknowns
 
 - Steady planar flow of a perfect liquid (constant $\rho$, $\mu$, $k$, $c$) between two porous plates, with $\partial/\partial x = \partial/\partial z = \partial/\partial t = 0$ for the velocity. Gravity neglected; no chemical reaction and no radiation.
 - The lower wall ($y = 0$) is at rest at $T_l$ and injects the liquid with the uniform normal velocity $v_l > 0$; the upper wall ($y = h$) moves with $U\bar{e}_x$ at $T_u$ and the pressure on it is $p_u$. The tangential velocity of the liquid equals that of each wall (no-slip).
@@ -68,7 +70,7 @@ Source: NS11.pdf (page 1 of 3: statement; pages 2 and 3: handwritten solution). 
 | $T_l$, $T_u$ | wall temperatures | K |
 | $\mathrm{Re}$, $\mathrm{Pr}$ | injection Reynolds number, Prandtl number | 1 |
 
-## Phase 2: Frames, Field Form and Boundary Conditions
+## Frames, Field Form and Boundary Conditions
 
 - Cartesian frame $(x,y,z)$: $x$ along the plates in the direction of $U$, $y$ normal to the plates and upward from the lower wall, $z$ spanwise. The basis is orthonormal and right-handed (no change of basis).
 - Field form: $\bar{v} = u(y)\,\bar{e}_x + v(y)\,\bar{e}_y$, $T = T(y)$, $p = p(x,y)$.
@@ -80,7 +82,7 @@ Source: NS11.pdf (page 1 of 3: statement; pages 2 and 3: handwritten solution). 
 | $y = h$ | $u = U$, $v = v_u$, $T = T_u$ | upper wall moving, removal |
 | $y = h$ | $p = p_u$ | statement |
 
-## Phase 3: Step-by-Step Derivation
+## Step-by-Step Derivation
 
 ### 3.1 Continuity: $v_u$ and $v(y)$ (item 1)
 
@@ -193,7 +195,7 @@ $$ \rho c\,v_l\,(T_u - T_l)\,\Delta x = -(q_u + q_l)\,\Delta x \;\Longrightarrow
 
 which agrees with (17): the heat conducted into the liquid through the two walls, $-(q_u + q_l) = \rho cv_l(T_u - T_l)$, equals the net internal-energy flux convected across the control volume.
 
-## Phase 4: Interpretation, Limits and Dimensional Check
+## Interpretation, Limits and Dimensional Check
 
 - **Physical meaning.** The injection convects momentum and heat across the channel: for $\mathrm{Re} > 0$ the profiles are exponential, with the velocity gradient concentrated near the upper wall (towards which the liquid is carried), and the thermal profile has the same form with $\mathrm{Re}\,\mathrm{Pr}$.
 - **Limits.** For $\mathrm{Re} \to 0$: $u = Uy/h$, $Q = Uh/2$, $\bar{f}_l = -\bar{f}_u = \mu U/h\,\bar{e}_x$ and the temperature is linear (Couette flow with conduction). For $\mathrm{Re} \gg 1$, $u \simeq U\,e^{\mathrm{Re}\,(y - h)/h}$: the horizontal velocity is confined to a layer of thickness $h/\mathrm{Re}$ at the upper wall and $Q \simeq Uh/\mathrm{Re} \to 0$, since the injected liquid, which starts at rest, is swept to the upper wall before it can be dragged.

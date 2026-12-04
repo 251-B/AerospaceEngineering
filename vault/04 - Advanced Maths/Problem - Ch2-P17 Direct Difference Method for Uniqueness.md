@@ -1,10 +1,12 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 2: First-Order ODEs and Qualitative Dynamics"
-origen: "ProblemsCh2.pdf — Exercise 2.17"
-dificultad: media
+type: problem
+subject: Advanced Maths
+unit: 2
+topic: "Tema 2: First-Order ODEs and Qualitative Dynamics"
+sources: "ProblemsCh2.pdf — Exercise 2.17"
+difficulty: 2
 tags:
-  - problema-resuelto
+  - solved-problem
   - uniqueness
   - existence
   - difference-method
@@ -30,7 +32,7 @@ For existence, just find a solution by inspection. Then suppose that there are t
 
 ---
 
-## Phase 1: Classification, Hypotheses and Domain
+## Classification, Hypotheses and Domain
 
 Data: a constant $a \in \mathbb{R}$ (of either sign), an initial time $t_0$ and an initial value $y_0 \in \mathbb{R}$. A solution is a differentiable function $y: \mathbb{R} \to \mathbb{R}$ with $y' + a y = 0$ and $y(t_0) = y_0$. This is a special case of $y' + p(t)y = 0$ with $p \equiv a$ continuous, so the result also follows from Problem 2.10 or from Picard's theorem; here we are asked for a direct proof.
 
@@ -38,7 +40,7 @@ We prove two statements: (E) a solution exists, (U) two solutions of the same IV
 
 ---
 
-## Phase 2: Choice of Method and Change of Variables
+## Choice of Method and Change of Variables
 
 Existence by inspection: the exponential function reproduces itself under differentiation up to a constant factor, which is exactly the behavior required by $y' = -a\,y$. We propose $y(t) = y_0 e^{-a(t - t_0)}$ and verify it.
 
@@ -55,7 +57,7 @@ Picard's theorem of the notes would also give uniqueness ($f = -a\,y$ and $\part
 
 ---
 
-## Phase 3: Step-by-Step Derivation
+## Step-by-Step Derivation
 
 ### Existence
 
@@ -111,7 +113,7 @@ In both approaches $w \equiv 0$, i.e. $y_1 \equiv y_2$. Uniqueness is proved.
 
 ---
 
-## Phase 4: Verification, Limits and Interpretation
+## Verification, Limits and Interpretation
 
 Numerical sanity check: $a = 2$, $t_0 = 1$, $y_0 = 3$: $y(t) = 3e^{-2(t-1)}$, $y(1) = 3$, $y'(t) = -6e^{-2(t-1)} = -2y$. For $a = -1.5$ the same formula gives exponential growth, and the uniqueness argument is unchanged.
 

@@ -1,14 +1,16 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 4: The Navier-Stokes Equations"
+type: problem
+subject: Fluid Mechanics
+unit: 4
+topic: "Topic 4: The Navier-Stokes Equations"
 tags:
-  - problema-examen
+  - exam-problem
   - navier-stokes
-  - succion
-  - capa-limite
-  - conduccion
-dificultad: media
-fuente: "sources/cuatrimestre-1/01-fluid-mechanics/unit-04-navier-stokes/problemas/NS1.pdf"
+  - suction
+  - boundary-layer
+  - conduction
+difficulty: 2
+sources: "sources/cuatrimestre-1/01-fluid-mechanics/unit-04-navier-stokes/problemas/NS1.pdf"
 id: "ns1"
 pill: "NS1: Suction"
 tags_html:
@@ -21,7 +23,7 @@ tags_html:
 # Problem NS1: Porous Wall with Suction
 
 > Official UC3M Navier-Stokes problem collection (Introduction to Fluid Mechanics). Part of [[Topic 4 - The Navier-Stokes Equations]]. Related: [[Concept - Navier-Poisson Constitutive Equation|Navier-Poisson law]], [[Concept - Fourier's Law and Heat Conduction|Fourier's law]], [[Formula Sheet - Topic 3 Conservation Laws|Topic 3 formula sheet]].
-> Method: the statement is transcribed word for word; the solution follows the four phases (setup, frames and field form, step-by-step derivation, interpretation), with continuity and each component of the Navier-Stokes equations simplified term by term and every integration constant fixed with its boundary condition.
+> Method: the statement is transcribed word for word; the solution follows the four steps (setup, frames and field form, step-by-step derivation, interpretation), with continuity and each component of the Navier-Stokes equations simplified term by term and every integration constant fixed with its boundary condition.
 
 ## Statement
 
@@ -44,7 +46,7 @@ Transcribed as printed, including "and well as" in item 1.
 
 Source: NS1.pdf (page 1). Notes.pdf, Chapter 4: continuity Eq. 4.7, incompressible momentum Eq. 4.12, perfect-liquid energy Eq. 4.42, no-slip and far-field conditions (Section on initial and boundary conditions).
 
-## Phase 1: Hypotheses, Data and Unknowns
+## Hypotheses, Data and Unknowns
 
 - Steady planar flow of an incompressible liquid with constant $\rho$, $\mu$, $k$, $c$ (perfect liquid, Notes.pdf, Eq. 4.38): the equations to use are (4.40), (4.41) and (4.42).
 - Gravity acts along $-\bar{e}_z$ (the far-field pressure is $p + \rho g z = P_\infty$, so $\bar{f}_m = -g\,\bar{e}_z$).
@@ -62,7 +64,7 @@ Source: NS1.pdf (page 1). Notes.pdf, Chapter 4: continuity Eq. 4.7, incompressib
 | $U_\infty$, $V_w$ | free-stream velocity, suction velocity | m/s |
 | $P_\infty$, $T_\infty$, $T_w$ | far-field reduced pressure, far-field and wall temperatures | Pa, K, K |
 
-## Phase 2: Frames, Field Form and Boundary Conditions
+## Frames, Field Form and Boundary Conditions
 
 - Cartesian frame $(x,y,z)$ with $x$ along the wall (in the direction of $U_\infty$), $z$ normal to it and pointing into the liquid, $y$ out of the plane. The basis $\{\bar{e}_x,\bar{e}_y,\bar{e}_z\}$ is orthonormal and right-handed, so no change of basis is needed ($\det R = 1$, $R R^T = I$ with $R = I$).
 - Field form: $\bar{v} = v_x(z)\,\bar{e}_x + v_z(z)\,\bar{e}_z$, $T = T(z)$, $p = p(x,z)$.
@@ -77,7 +79,7 @@ Source: NS1.pdf (page 1). Notes.pdf, Chapter 4: continuity Eq. 4.7, incompressib
 | $z \to \infty$ | $p + \rho g z \to P_\infty$ | free stream (statement) |
 | $z \to \infty$ | $T \to T_\infty$ | free stream (statement) |
 
-## Phase 3: Step-by-Step Derivation
+## Step-by-Step Derivation
 
 ### 3.1 Continuity and the normal velocity
 
@@ -187,7 +189,7 @@ $$ \boxed{\,\bar{q}\cdot\bar{n}\Big|_w = \rho c V_w\left[T_\infty - T_w + \frac{
 
 The result does not depend on the Prandtl number.
 
-## Phase 4: Interpretation, Limits and Dimensional Check
+## Interpretation, Limits and Dimensional Check
 
 - **Physical meaning.** Suction pins the shear layer to the wall: the velocity reaches $99\%$ of $U_\infty$ at $z \approx 4.6\,\nu/V_w$ and the thickness $\nu/V_w$ does not grow with $x$. The liquid is pulled towards the wall by the pores, and the viscous diffusion away from the wall balances this convection (equation (6)).
 - **Limits.** For $V_w \to 0$ the layer thickens without bound, consistent with the absence of a steady unidirectional solution. For $z \to \infty$, $v_x \to U_\infty$ and $T \to T_\infty$. At $z = 0$, $v_x = 0$ and $T = T_w$.

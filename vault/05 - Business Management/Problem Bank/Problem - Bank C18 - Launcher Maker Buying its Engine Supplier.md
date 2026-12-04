@@ -1,6 +1,7 @@
 ---
-materia: Business Management
-tema: "Topic 2: Value Creation - Environment and Competitive Advantage"
+type: problem
+subject: Business Management
+topic: "Topic 2: Value Creation - Environment and Competitive Advantage"
 bank_id: C18
 title: "A launcher maker buys its engine supplier: vertical integration"
 category: short_theory_case
@@ -10,7 +11,7 @@ difficulty: 2
 points: 2.0
 time_minutes: 15
 official: false
-origen: "Practice case written for the problem bank (not an official exercise), based on Topic 2_ Value creation.pdf, Slides 19 and 26-27"
+sources: "Practice case written for the problem bank (not an official exercise), based on Topic 2_ Value creation.pdf, Slides 19 and 26-27"
 tags:
   - problem-bank
   - theory-case

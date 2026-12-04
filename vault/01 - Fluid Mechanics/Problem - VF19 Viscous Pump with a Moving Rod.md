@@ -1,13 +1,15 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 7: Viscous Flows"
+type: problem
+subject: Fluid Mechanics
+unit: 7
+topic: "Topic 7: Viscous Flows"
 tags:
-  - problema-examen
-  - flujo-viscoso
-  - flujo-anular
+  - exam-problem
+  - viscous-flow
+  - annular-flow
   - bomba-viscosa
-dificultad: alta
-fuente: "sources/cuatrimestre-1/01-fluid-mechanics/unit-07-viscous-flow/problemas/VF19.pdf"
+difficulty: 3
+sources: "sources/cuatrimestre-1/01-fluid-mechanics/unit-07-viscous-flow/problemas/VF19.pdf"
 id: "vf19"
 pill: "VF19: Rod pump"
 sheets:

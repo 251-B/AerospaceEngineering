@@ -1,21 +1,24 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 1: Bonding in Solids"
-fuentes: "Session 2 T1 Bonding_2025.pdf, Slides 17-21"
+type: concept
+subject: Aerospace Materials I
+unit: 1
+topic: "Topic 1: Bonding in Solids"
+sources: "Session 2 T1 Bonding_2025.pdf, Slides 17-21"
 tags:
   - theory
   - key-concept
   - covalent-bonding
   - polar-bond
-dificultad: medium
-prerrequisitos: []
+difficulty: 2
+prerequisites: []
+summary: "Summarises covalent bonding, network solid properties, polar ionic character, and bond order relationships."
 ---
 
 # 📖 Concept: Covalent Bonding and Polar Character
 
 > **Key idea in one sentence:** a covalent bond forms when two atoms share their outer s and p electrons to reach a noble-gas configuration; it is highly directional and leaves no free electrons.
 
-Full explanation: [[Topic 1 - Bonding in Solids and Material Properties]].
+Full explanation: [[Topic 1 - Bonding in Solids and Material Properties#3. Covalent bonding Slides 17-21|3. Covalent bonding]].
 
 ## 1. What it is [Slides 17-18]
 - Usually between **nonmetals**, with small electronegativity differences, close in the periodic table.

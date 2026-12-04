@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 5: hardness tests (Brinell, Vickers, Rockwell) and the relation between hardness and tensile strength"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 5: hardness tests (Brinell, Vickers, Rockwell) and the relation between hardness and tensile strength"
 bank_id: B32
 title: "Hardness tests and hardness against tensile strength"
 category: mt2_test_block
@@ -11,7 +12,7 @@ concepts:
   - u5-vickers-rockwell
   - u5-hardness-tensile-relation
 difficulty: 2
-origen: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf; not official exercises. Data from Session 12, Slides 15-30."
+sources: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf; not official exercises. Data from Session 12, Slides 15-30."
 tags:
   - problem-bank
   - midterm-2

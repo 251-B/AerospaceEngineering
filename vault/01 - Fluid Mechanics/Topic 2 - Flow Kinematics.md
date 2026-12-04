@@ -1,7 +1,9 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 2: Flow Kinematics"
-fuentes:
+type: topic
+subject: Fluid Mechanics
+unit: 2
+topic: "Topic 2: Flow Kinematics"
+sources:
   - "Notes.pdf (Sánchez & Rodríguez-Rodríguez, UC3M), Chapter 2, pp. 9-24"
   - "slides_Chapters1-2.pdf, Slides 2.0 to 2.24 and Figures 3.8 to 3.16"
 tags:
@@ -9,7 +11,7 @@ tags:
   - fluid-mechanics
   - kinematics
   - second-year
-dificultad: high
+difficulty: 3
 ---
 
 # 🌊 Topic 2: Flow Kinematics

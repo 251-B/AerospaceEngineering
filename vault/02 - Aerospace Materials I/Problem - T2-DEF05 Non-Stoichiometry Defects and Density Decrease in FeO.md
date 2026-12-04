@@ -1,8 +1,10 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 2: Structure of Materials and Crystalline Defects"
-origen: "Problems T2 defects.pdf, Problem 5"
-dificultad: high
+type: problem
+subject: Aerospace Materials I
+unit: 2
+topic: "Topic 2: Structure of Materials and Crystalline Defects"
+sources: "Problems T2 defects.pdf, Problem 5"
+difficulty: 3
 tags:
   - official-problem
   - solved
@@ -21,7 +23,7 @@ tags:
 
 ---
 
-## 📊 1. Phase 1: Hypotheses and Parameters
+## 📊 1. Hypotheses and Parameters
 
 ### Chemical and Physical Context:
 Iron(II) oxide ($\text{FeO}$, wüstite) crystallises in the rock-salt structure ($\text{NaCl}$, FCC) with a close-packed anionic sublattice of $\text{O}^{2-}$ and a cationic iron sublattice. In oxidising atmospheres, part of the $\text{Fe}^{2+}$ ions oxidise to $\text{Fe}^{3+}$.
@@ -37,7 +39,7 @@ Iron(II) oxide ($\text{FeO}$, wüstite) crystallises in the rock-salt structure 
 
 ---
 
-## 🧠 2. Phase 2: Formulation and Justification
+## 🧠 2. Formulation and Justification
 
 1. **Electroneutrality principle [Session 4 Slide 22]:**
    Each $\text{Fe}^{3+}$ ion carries an excess charge of $+1$ relative to the normal $\text{Fe}^{2+}$ position. To preserve global electrical neutrality:
@@ -52,7 +54,7 @@ Iron(II) oxide ($\text{FeO}$, wüstite) crystallises in the rock-salt structure 
 
 ---
 
-## 🔢 3. Phase 3: Step-by-Step Derivation
+## 🔢 3. Step-by-Step Derivation
 
 ### 1. Part a: Cationic Vacancy Fraction
 * Basis: $1\text{ mol}$ of cation sites of the perfect crystal, i.e. $1\text{ mol}$ of $\text{Fe}^{2+}$ and $1\text{ mol}$ of $\text{O}^{2-}$ (the unit used in the official answer, "mol vacancies/mol $\text{Fe}^{2+}$").
@@ -82,7 +84,7 @@ Value coincides with the official answer $0.033$.
 
 ---
 
-## 🎯 4. Phase 4: Physical Interpretation and Verification
+## 🎯 4. Physical Interpretation and Verification
 
 * **The wüstite phenomenon:** $\text{FeO}$ practically never exists with exact $1:1$ stoichiometry at room temperature; it always appears as an iron-deficient non-stoichiometric phase $\text{Fe}_{1-x}\text{O}$ ($0.05 \le x \le 0.15$). The cationic vacancies $V_{\text{Fe}}''$ reduce its macroscopic density (in this problem, $\approx -2.6\%$) and give the material $p$-type semiconductor behaviour.
 

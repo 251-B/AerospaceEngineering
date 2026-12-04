@@ -1,21 +1,24 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 3: Diffusion in Solids and Mass Transport"
-fuentes: "Session 5 T3  Difussion_2025.pdf, Slides 5, 23-27"
+type: concept
+subject: Aerospace Materials I
+unit: 3
+topic: "Topic 3: Diffusion in Solids and Mass Transport"
+sources: "Session 5 T3  Difussion_2025.pdf, Slides 5, 23-27"
 tags:
   - theory
   - key-concept
   - arrhenius
   - diffusivity
-dificultad: medium
-prerrequisitos: []
+difficulty: 2
+prerequisites: []
+summary: "Presents the Arrhenius diffusivity equation and summarises how mechanism, crystal structure, defects, concentration, and temperature affect diffusivity."
 ---
 
 # 📖 Concept: The Arrhenius Equation and Factors Influencing Diffusivity
 
 > **Key idea in one sentence:** the diffusivity grows exponentially with temperature and depends on the diffusing atom, the host structure, its defects and the concentration.
 
-Full explanation: [[Topic 3 - Diffusion in Solids and Mass Transport]].
+Full explanation: [[Topic 3 - Diffusion in Solids and Mass Transport#8. Factors that influence the diffusivity Session 5 Slides 23-26|8. Factors that influence the diffusivity]] and [[Topic 3 - Diffusion in Solids and Mass Transport#9. Summary what makes diffusion fast or slow Session 5 Slide 27|9. Summary: what makes diffusion fast or slow]].
 
 ## Arrhenius [Session 5 Slides 5, 26]
 $$D = D_0\,e^{-E_D/RT}, \qquad \ln D = \ln D_0 - \frac{E_D}{R}\cdot\frac{1}{T}$$

@@ -1,4 +1,5 @@
 ---
+type: sources-index
 subject: "Business Management"
 tags:
   - source-index
@@ -12,7 +13,8 @@ tags:
 
 - Files: 32
 - Referenced by at least one note (a mention counts): 23
-- Not referenced yet: 9
+- Published in the portal's PDF library, not cited by a note: 1
+- Not referenced yet: 8
 - Build artifacts: 0
 - Working files: 0
 
@@ -71,7 +73,7 @@ tags:
 | File | Kind | Status |
 | :--- | :--- | :--- |
 | [[Source - 05-business-management - unit-03-financial-management-statements - teoria - notebooklm-financial-accounting-videos (md)\|notebooklm-financial-accounting-videos.md]] | teoria | not-referenced |
-| [[Source - 05-business-management - unit-03-financial-management-statements - teoria - The_3_Financial_Statements_EN (pdf)\|The_3_Financial_Statements_EN.pdf]] | teoria | not-referenced |
+| [[Source - 05-business-management - unit-03-financial-management-statements - teoria - The_3_Financial_Statements_EN (pdf)\|The_3_Financial_Statements_EN.pdf]] | teoria | published |
 | [[Source - 05-business-management - unit-03-financial-management-statements - teoria - Topic 3_Financial Management (I) (pdf)\|Topic 3_Financial Management (I).pdf]] | teoria | referenced |
 | [[Source - 05-business-management - unit-03-financial-management-statements - teoria - Topic 3_Financial Management (II) (pdf)\|Topic 3_Financial Management (II).pdf]] | teoria | referenced |
 

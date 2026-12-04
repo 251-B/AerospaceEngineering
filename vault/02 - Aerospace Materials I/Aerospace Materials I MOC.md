@@ -1,5 +1,5 @@
 ---
-materia: "Aerospace Materials I"
+type: moc
 subject: Aerospace Materials I
 tags:
   - moc
@@ -12,7 +12,7 @@ tags:
 > **Subject:** Aerospace Materials I (2nd year, BSc in Aerospace Engineering, UC3M)  
 > **NotebookLM Notebook:** `9b324478-69e9-482c-813c-5709ec031820`  
 > **Web Portal:** `subjects/aerospace-materials-1/`  
-> **Return:** [[00 - Indice Central/Master Index|⬅️ Master Index]]  
+> **Return:** [[00 - Map/Master Index|⬅️ Master Index]]  
 > **Source files:** [[07 - Sources/02 - Aerospace Materials I/Sources Index - Aerospace Materials I|one note per file under `sources/`]]
 
 ---
@@ -343,12 +343,12 @@ tags:
   * Sources: `1stPartial2022.pdf`, `1stPartial2023.pdf`, `1stPartialTipoTestsVariados.pdf`, `First Partial Aerospace Materials.pdf`.
 * **Test 2 (Second Partial):** Topics 4, 5, 6 and 7.
   * Sources: `MATERIALS_SECONDPARTIAL_2019.pdf`, `MATERIALS_SECONDPARTIAL_2018.docx`.
-  * **Midterm 2 bank (practice items, not official exercises):** [[02 - Aerospace Materials I/Problem Bank/Problem Set - Aerospace Materials I Problem Bank|Problem Set - Aerospace Materials I Problem Bank]] - blocks of ten test questions and Part II problems, specified by [[02 - Aerospace Materials I/Problem Bank/Rules - Midterm 2 Exam Style Analysis|Rules - Midterm 2 Exam Style Analysis]]. Web pages: `subjects/aerospace-materials-1/extra-problems/`; timed exams: `subjects/aerospace-materials-1/simulator/index.html`.
+  * **Midterm 2 bank (practice items, not official exercises):** [[02 - Aerospace Materials I/Problem Bank/Problem Set - Aerospace Materials I Problem Bank|Problem Set - Aerospace Materials I Problem Bank]] - blocks of ten test questions and Part II problems, specified by [[02 - Aerospace Materials I/Problem Bank/Rules - MAT Midterm 2 Exam Style Analysis|Rules - Midterm 2 Exam Style Analysis]]. Web pages: `subjects/aerospace-materials-1/extra-problems/`; timed exams: `subjects/aerospace-materials-1/simulator/index.html`.
 * **Test 3 (Third Partial):** Topics 8, 9, 10 and 11.
 * **Final Exam:** Ordinary and extraordinary sittings.
 
 ---
-*Return:* [[00 - Indice Central/Master Index|🗺️ Master Index]]
+*Return:* [[00 - Map/Master Index|🗺️ Master Index]]
 
 ## Class schedule
 

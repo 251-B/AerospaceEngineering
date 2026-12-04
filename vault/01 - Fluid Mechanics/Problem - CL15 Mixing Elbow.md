@@ -1,14 +1,16 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 3: Conservation Laws"
+type: problem
+subject: Fluid Mechanics
+unit: 3
+topic: "Topic 3: Conservation Laws"
 tags:
-  - problema-examen
-  - leyes-de-conservacion
-  - momento-angular
-  - energia
+  - exam-problem
+  - conservation-laws
+  - angular-momentum
+  - energy
   - mezcla
-dificultad: media
-fuente: "sources/cuatrimestre-1/01-fluid-mechanics/unit-03-conservation-laws/problemas/CL15.pdf"
+difficulty: 2
+sources: "sources/cuatrimestre-1/01-fluid-mechanics/unit-03-conservation-laws/problemas/CL15.pdf"
 id: "cl15"
 pill: "CL15: Mixing Elbow"
 tags_html:
@@ -37,7 +39,7 @@ Consider the mixing elbow shown schematically in the figure of CL15.pdf. Cold wa
 
 Source: CL15.pdf (pages 1-2, exam of Dec 18, 2012, with solution). Notes.pdf, Chapter 3: integral mass balance Eq. 3.11, integral momentum balance Eq. 3.36, integral angular momentum balance Eq. 3.38, integral total energy balance Eq. 3.46.
 
-## Phase 1: Hypotheses, Data and Unknowns
+## Hypotheses, Data and Unknowns
 
 - Steady, incompressible liquid with constant properties, $e = e_0 + cT$; neglect $\bar{g}$; adiabatic walls; uniform properties at the three sections; complete mixing.
 - Geometry (figure): main inlet along $+\bar{e}_x$ (section $A_1 = \pi D_1^2/4$), secondary inlet along $+\bar{e}_y$ ($A_2 = \pi D_2^2/4$), exit along $+\bar{e}_y$ (section $A_1$) at $p_a$. The secondary inlet and the exit share the same vertical axis, at a horizontal distance $L_1 + D_1 + D_1/2 = L_1 + \tfrac{3}{2}D_1$ from $\bar{x}_1$ (bend of inner radius $D_1$; reading of the figure, as in the official solution).
@@ -51,7 +53,7 @@ Source: CL15.pdf (pages 1-2, exam of Dec 18, 2012, with solution). Notes.pdf, Ch
 | $D_1$, $D_2$, $L_1$ | diameters and length | m |
 | $\bar{F}$, $\bar{M}_1$ | force and torque on the elbow | N, N$\cdot$m |
 
-## Phase 2: Frames, Control Volume and Surfaces
+## Frames, Control Volume and Surfaces
 
 - Frame fixed to the elbow: $\bar{e}_x$ horizontal (main inlet flow), $\bar{e}_y$ vertical upwards, $\bar{e}_z$ towards the reader; moments about $\bar{x}_1$.
 - Surfaces (fixed CV, as in the official solution): $\Sigma_1$ (main inlet, $\bar{n} = -\bar{e}_x$), $\Sigma_2$ (secondary inlet, $\bar{n} = -\bar{e}_y$), $\Sigma_{out}$ (exit, $\bar{n} = +\bar{e}_y$), $\Sigma_{wall}$.
@@ -63,7 +65,7 @@ $$ \boxed{\,\bar{F} = -\int_{\Sigma_{wall}}\left[-(p - p_a)\,\bar{n} + \bar{\bar
 
 $$ \boxed{\bar{M}_1 = -\int_{\Sigma_{wall}}(\bar{x} - \bar{x}_1)\wedge\left[-(p - p_a)\,\bar{n} + \bar{\bar{\tau}}'\cdot\bar{n}\right]d\sigma\,} $$
 
-## Phase 3: Balances, Surface by Surface
+## Balances, Surface by Surface
 
 **Mass (Notes Eq. 3.11)**
 
@@ -140,7 +142,7 @@ $$ \boxed{\,\bar{M}_1 = \left[\left(\rho v_2^2 + p_2 - p_a\right)A_2 - \rho v_s^
 | $\bar{F}$ | $1.65\,\bar{e}_x -0.967\,\bar{e}_y$ N |
 | $\bar{M}_1$ | $-0.338\,\bar{e}_z$ N$\cdot$m |
 
-## Phase 4: Interpretation, Limits and Dimensional Check
+## Interpretation, Limits and Dimensional Check
 
 - (2) is a mass-weighted average of the inlet temperatures, corrected by the tiny flow-work and kinetic-energy terms ($\Delta p/(\rho c) \sim 10^{-5}$ K here): $T_s \approx (v_1A_1T_1 + v_2A_2T_2)/(v_sA_1)$.
 - $F_y < 0$: the exit momentum flux exceeds the momentum and gauge pressure brought in by the small inlet, so the elbow is pulled downwards; $\bar{M}_1$ follows from the same vertical imbalance acting at the arm $d$.

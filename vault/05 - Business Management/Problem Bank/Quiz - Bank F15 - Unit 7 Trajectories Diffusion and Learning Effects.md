@@ -1,6 +1,7 @@
 ---
-materia: Business Management
-tema: "Unit 7: spillovers, technology trajectories, innovation types, diffusion and the selection of a dominant design"
+type: quiz
+subject: Business Management
+topic: "Unit 7: spillovers, technology trajectories, innovation types, diffusion and the selection of a dominant design"
 bank_id: F15
 title: "Spillovers, trajectories, diffusion and learning effects"
 category: mt2_tf_block
@@ -17,7 +18,7 @@ concepts:
   - u7-diffusion-cumulative-shares
   - u7-complementary-goods
 difficulty: 2
-origen: "Statements written for the bank in the style of Exercise 4 of BUSINESS_SECONDPARTIAL_2026_EXAMPLES_SOL.pdf; not official exercises. Content from Topic 7, Slides 9-19."
+sources: "Statements written for the bank in the style of Exercise 4 of BUSINESS_SECONDPARTIAL_2026_EXAMPLES_SOL.pdf; not official exercises. Content from Topic 7, Slides 9-19."
 tags:
   - problem-bank
   - midterm-2

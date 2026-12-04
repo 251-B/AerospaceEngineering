@@ -1,6 +1,7 @@
 ---
-materia: Business Management
-tema: "Unit 6: decision-making, managerial roles and skills, organizational configurations, human resources and controlling"
+type: quiz
+subject: Business Management
+topic: "Unit 6: decision-making, managerial roles and skills, organizational configurations, human resources and controlling"
 bank_id: B04
 title: "Roles, configurations and people"
 category: mt2_mcq_block
@@ -17,7 +18,7 @@ concepts:
   - u6-controlling
   - u6-adhocracy
 difficulty: 2
-origen: "Questions written for the bank (multiple-choice practice format of the portal, agreed with the student; the examples PDF has no multiple-choice part); not official exercises. Content from Topic 6, Slides 5-6, 8-10, 12, 15, 18, 22-24."
+sources: "Questions written for the bank (multiple-choice practice format of the portal, agreed with the student; the examples PDF has no multiple-choice part); not official exercises. Content from Topic 6, Slides 5-6, 8-10, 12, 15, 18, 22-24."
 tags:
   - problem-bank
   - midterm-2

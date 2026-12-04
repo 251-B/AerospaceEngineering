@@ -1,12 +1,14 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 7: Heat, Wave and Laplace Equations"
-origen: "probls_ch7_2627.pdf - Exercise 8"
-dificultad: media
+type: problem
+subject: Advanced Maths
+unit: 7
+topic: "Tema 7: Heat, Wave and Laplace Equations"
+sources: "probls_ch7_2627.pdf - Exercise 8"
+difficulty: 2
 id: "e8"
 pill: "Uniqueness via divergence"
 tags:
-  - problema-resuelto
+  - solved-problem
   - laplace-equation
   - uniqueness
   - divergence-theorem

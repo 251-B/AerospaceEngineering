@@ -1,21 +1,24 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 3: Diffusion in Solids and Mass Transport"
-fuentes: "Session 5 T3  Difussion_2025.pdf, Slides 18-21"
+type: concept
+subject: Aerospace Materials I
+unit: 3
+topic: "Topic 3: Diffusion in Solids and Mass Transport"
+sources: "Session 5 T3  Difussion_2025.pdf, Slides 18-21"
 tags:
   - theory
   - key-concept
   - ficks-second-law
   - error-function
-dificultad: medium
-prerrequisitos: []
+difficulty: 2
+prerequisites: []
+summary: "States Fick's second law for non-steady-state diffusion and its error-function solution for a semi-infinite solid."
 ---
 
 # 📖 Concept: Fick's Second Law, Non-Steady-State Diffusion and the Error Function
 
 > **Key idea in one sentence:** when the concentration changes with time, Fick's second law gives its evolution; for a semi-infinite solid with constant surface concentration the solution is an error function.
 
-Full explanation: [[Topic 3 - Diffusion in Solids and Mass Transport]].
+Full explanation: [[Topic 3 - Diffusion in Solids and Mass Transport#7. Non-steady-state diffusion Fick's second law Session 5 Slides 18-21|7. Non-steady-state diffusion: Fick's second law]].
 
 ## Law [Session 5 Slides 18-19]
 $$\frac{\partial C_x}{\partial t} = \frac{\partial}{\partial x}\left(D\frac{\partial C}{\partial x}\right) \;\xrightarrow{\;D \neq f(C)\;}\; \frac{\partial C_x}{\partial t} = D\,\frac{\partial^2 C}{\partial x^2}$$

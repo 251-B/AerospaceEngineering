@@ -1,6 +1,7 @@
 ---
-materia: Business Management
-tema: "Topic 2: Value Creation - Environment and Competitive Advantage"
+type: problem
+subject: Business Management
+topic: "Topic 2: Value Creation - Environment and Competitive Advantage"
 bank_id: C14
 title: "Nordic MRO Group: corporate strategy, business strategy and levels of decision"
 category: short_theory_case
@@ -10,7 +11,7 @@ difficulty: 2
 points: 2.0
 time_minutes: 15
 official: false
-origen: "Practice case written for the problem bank (not an official exercise), based on Topic 2_ Value creation.pdf, Slides 8-10 and 16-19"
+sources: "Practice case written for the problem bank (not an official exercise), based on Topic 2_ Value creation.pdf, Slides 8-10 and 16-19"
 tags:
   - problem-bank
   - theory-case

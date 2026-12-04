@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 7: Meissner effect and critical field of superconductors, heat capacity and specific heat"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 7: Meissner effect and critical field of superconductors, heat capacity and specific heat"
 bank_id: B49
 title: "Superconductivity and heat capacity"
 category: mt2_test_block
@@ -12,7 +13,7 @@ concepts:
   - u7-heat-capacity-debye
   - u7-specific-heat-energy
 difficulty: 2
-origen: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf; not official exercises. Content and data from Session 15, Slides 26-27, 34-35 and 38."
+sources: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf; not official exercises. Content and data from Session 15, Slides 26-27, 34-35 and 38."
 tags:
   - problem-bank
   - midterm-2

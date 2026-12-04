@@ -1,8 +1,10 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 4: Phase Diagrams and Solidification"
-origen: "Problems T4_PhaseDiagrams I.pdf, Problem 15"
-dificultad: hard
+type: problem
+subject: Aerospace Materials I
+unit: 4
+topic: "Topic 4: Phase Diagrams and Solidification"
+sources: "Problems T4_PhaseDiagrams I.pdf, Problem 15"
+difficulty: 3
 tags:
   - official-problem
   - solved
@@ -23,7 +25,7 @@ tags:
 
 ---
 
-## 📊 1. Phase 1: Hypotheses and Degrees of Freedom
+## 📊 1. Hypotheses and Degrees of Freedom
 
 ### Hypotheses
 1. **Equilibrium**, Ti-B diagram of the sheet, read on its **weight percent** scale (bottom axis). Printed values: 1540, 884, ~2200, 2080, 3225 and 2092 °C. Compositions are **readings of the figure** (±1 wt%).
@@ -40,13 +42,13 @@ tags:
 
 ---
 
-## 🧠 2. Phase 2: Frames and Change of Basis
+## 🧠 2. Frames and Change of Basis
 
 Frame: the Ti-B diagram (wt% B, °C); horizontal tie lines and the vertical line of each alloy; no change of basis. Names of reactions from their shape [Session 8 Slide 6]; amounts from the lever rule [Session 7 Slides 16, 32].
 
 ---
 
-## 🔢 3. Phase 3: Step-by-Step Derivation
+## 🔢 3. Step-by-Step Derivation
 
 ### a) Invariant reactions (on cooling)
 | T (°C) | Reaction | Name |
@@ -82,7 +84,7 @@ The same at 1000 and 500 °C (the 884 °C change affects only the Ti inside the 
 
 ---
 
-## 🔍 4. Phase 4: Units and Limits, with Physical and Dimensional Verification
+## 🔍 4. Units and Limits, with Physical and Dimensional Verification
 
 ### Checks
 - (c): $0.44 \times 0 + 0.56 \times 18 = 10$ wt% B; the eutectic (0.50) contains all the Ti (0.44) and $0.56 - 0.50 = 0.06$ of TiB, $0.44 + 0.06 = 0.50$ ✓.

@@ -1,19 +1,22 @@
 ---
-materia: "Advanced Mathematics"
-tema: "Tema 1: Introduction, Modeling and Classification of ODEs"
+type: concept
+subject: Advanced Maths
+unit: 1
+topic: "Tema 1: Introduction, Modeling and Classification of ODEs"
 tags:
-  - teoria
-  - concepto-clave
-  - modelado-fisico
+  - theory
+  - key-concept
+  - physical-modelling
   - malthus
-  - decaimiento
-  - enfriamiento-newton
+  - decay
+  - newton-cooling
   - cstr
-  - caida-libre
-dificultad: media
-prerrequisitos:
+  - free-fall
+difficulty: 2
+prerequisites:
   - "Physics I (Newtonian mechanics, thermal principles)"
   - "Calculus I (Separation of variables, integration)"
+summary: "Five canonical first-order and kinematic balance models: Malthusian growth, radioactive decay, Newton cooling, CSTR mixing, and free fall."
 ---
 
 # 📖 First-Order Physical Models
@@ -55,16 +58,10 @@ mindmap
 ## 📐 2. The Five Canonical Models
 
 ### 1. Malthusian Population Dynamics
-* **Physical Postulate:** The rate of change of a population $x(t)$ in an unconstrained environment is directly proportional to the current population size (constant per-capita growth rate $k = \beta - \delta$, where $\beta$ is birth rate and $\delta$ is death rate):
-  $$ \frac{dx}{dt} = k x(t), \quad x(0) = x_0 \tag{2} $$
-* **Analytical Solution:** Separating variables $\int \frac{dx}{x} = \int k \, dt \implies \ln|x| = kt + C$:
-  $$ x(t) = x_0 e^{kt} \tag{3} $$
-* **Asymptotic Regimes:**
-  * $k > 0$: Exponential explosion ($\lim_{t\to\infty} x(t) = +\infty$).
-  * $k < 0$: Exponential extinction ($\lim_{t\to\infty} x(t) = 0$).
-  * $k = 0$: Steady state ($x(t) \equiv x_0$).
-* **Doubling Time ($t_d$):** Time required for $x(t_d) = 2x_0$:
-  $$ x_0 e^{k t_d} = 2 x_0 \implies e^{k t_d} = 2 \implies \mathbf{t_d = \frac{\ln 2}{k}} \tag{4} $$
+
+Unconstrained population growth or decay assumes the rate of change is proportional to the current size ($\dot{x} = kx$, $x(0)=x_0$, $k = \beta - \delta$), yielding exponential growth ($k>0$, doubling time $t_d$), decay ($k<0$), or equilibrium ($k=0$); used as the baseline linear model before adding saturation:
+$$\boxed{x(t) = x_0 e^{kt}, \qquad t_d = \frac{\ln 2}{k} \ (k > 0)}$$
+Full derivation (both integration routes and discussion): [[Topic 1 - Introduction, Modeling and Classification of ODEs#5. Example 1 population growth and decay Notes, p. 2; Robinson, Secs. 8.2-8.3|5. Example 1: population growth and decay]].
 
 ---
 
@@ -110,14 +107,13 @@ mindmap
 ---
 
 ### 5. Free Fall Motion under Gravity
-* **Kinematics & Newton's 2nd Law:** For a point mass $m$ falling vertically along the coordinate $y$ (measured upwards from the ground) in the absence of aerodynamic drag:
-  $$ m \frac{d^2 y}{dt^2} = -m g \implies \frac{d^2 y}{dt^2} = -g \tag{12} $$
+
+For vertical motion under constant gravity without drag ($y'' = -g$), direct double integration yields the ballistic trajectory with two constants determined by initial height $y_0$ and initial velocity $v_0$; used for drag-free vertical kinematics:
+$$\boxed{y(t) = y_0 + v_0 t - \frac{1}{2} g t^2}$$
+Full integration and impact formulas: [[Topic 1 - Introduction, Modeling and Classification of ODEs#6. Example 2 Newton's second law, free fall Notes, p. 2; Robinson, Sec. 5.3|6. Example 2: Newton's second law, free fall]].
+
 * **First-Order State Space System:** Defining velocity $v(t) \equiv \frac{dy}{dt}$:
   $$ \begin{cases} \dfrac{dy}{dt} = v \\ \dfrac{dv}{dt} = -g \end{cases} \tag{13} $$
-* **Step-by-step Integration:**
-  $$ \int_0^t \frac{dv}{ds} \, ds = \int_0^t -g \, ds \implies v(t) - v_0 = -g t \implies v(t) = v_0 - gt $$
-  $$ \int_0^t \frac{dy}{ds} \, ds = \int_0^t (v_0 - gs) \, ds \implies y(t) - y_0 = v_0 t - \frac{1}{2}gt^2 $$
-  $$ \mathbf{y(t) = y_0 + v_0 t - \frac{1}{2} g t^2} \tag{14} $$
 
 ---
 

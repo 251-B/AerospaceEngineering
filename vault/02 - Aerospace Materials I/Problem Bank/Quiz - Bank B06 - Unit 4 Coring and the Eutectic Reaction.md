@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 4: non-equilibrium solidification, coring and the eutectic reaction"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 4: non-equilibrium solidification, coring and the eutectic reaction"
 bank_id: B06
 title: "Coring and the eutectic reaction"
 category: mt2_test_block
@@ -12,7 +13,7 @@ concepts:
   - u4-eutectic-reaction
   - u4-eutectic-lines
 difficulty: 2
-origen: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf; not official exercises. Data from Session 7 Slides 23-27 and Session 8 Slide 6."
+sources: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf; not official exercises. Data from Session 7 Slides 23-27 and Session 8 Slide 6."
 tags:
   - problem-bank
   - midterm-2

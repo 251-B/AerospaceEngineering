@@ -1,6 +1,7 @@
 ---
-materia: Engineering Mechanics
-tema: "Units 2 and 5: forced damped oscillator in a translating frame"
+type: problem
+subject: Engineering Mechanics
+topic: "Units 2 and 5: forced damped oscillator in a translating frame"
 bank_id: P08
 title: "Seismic accelerometer on a vibrating base: inertia force, frequency response and the two operating regimes"
 category: midterm_problem
@@ -11,7 +12,7 @@ difficulty: 2
 points: 10.0
 time_minutes: 60
 official: false
-origen: "Problem written for the bank in the style of the Midterm 1 papers; not an official exercise. Verified with scripts/mechanics/p08.py"
+sources: "Problem written for the bank in the style of the Midterm 1 papers; not an official exercise. Verified with scripts/mechanics/p08.py"
 tags:
   - problem-bank
   - midterm-1

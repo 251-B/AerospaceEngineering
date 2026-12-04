@@ -1,8 +1,10 @@
 ---
-materia: Business Management
-tema: "Topic 3: Financial Management (I) - Financial Statements"
-origen: "T3_Financial Statements_EXERCISES.pdf, Exercise 2, p. 1"
-dificultad: easy
+type: problem
+subject: Business Management
+unit: 3
+topic: "Topic 3: Financial Management (I) - Financial Statements"
+sources: "T3_Financial Statements_EXERCISES.pdf, Exercise 2, p. 1"
+difficulty: 1
 tags:
   - problem
   - solved
@@ -15,13 +17,13 @@ tags:
 
 The JUGA S.A. firm is started with a shareholders' contribution of 60,000 €. Of those, 30,000 € are paid in and deposited in a bank account, and the remaining 30,000 € correspond to the transfer of a patent. With the cash of the bank account, raw materials are purchased for 10,500 € and machinery for 15,000 €. Detail the balance sheet at the start of operations.
 
-## Phase 1 — Setup: data and hypotheses
+## Setup: data and hypotheses
 
 - The capital contributed is **60,000 €**: 30,000 € in money and 30,000 € in kind (a patent).
 - The purchases are paid **with the bank account** (no debt is created).
 - It is the **start** of operations: nothing has been produced or sold yet, so there are no revenues or expenses and no income statement.
 
-## Phase 2 — Frames: effect of each operation on the balance sheet
+## Frames: effect of each operation on the balance sheet
 
 | Operation | Assets | Liabilities | Equity |
 | :--- | :--- | :--- | :--- |
@@ -32,7 +34,7 @@ The JUGA S.A. firm is started with a shareholders' contribution of 60,000 €. O
 
 Each row keeps Assets = Liabilities + Equity [Slide 12]: the contributions increase both sides; the purchases only change the composition of the assets.
 
-## Phase 3 — Derivation
+## Derivation
 
 ### Step 1. Bank balance
 
@@ -58,7 +60,7 @@ $$\text{Bank} = 30{,}000 - 10{,}500 - 15{,}000 = 4{,}500 \text{ €}$$
 | **Current assets** | **15,000** | | |
 | **Total assets** | **60,000** | **Total liabilities and equity** | **60,000** |
 
-## Phase 4 — Interpretation and checks
+## Interpretation and checks
 
 - **Balance:** $45{,}000 + 15{,}000 = 60{,}000 = 60{,}000 + 0$.
 - **Typical mistake:** keeping the bank at 30,000 € while also adding the machinery and the raw materials gives assets of 85,000 € against 60,000 € of equity. Spending cash on an asset never changes the total.

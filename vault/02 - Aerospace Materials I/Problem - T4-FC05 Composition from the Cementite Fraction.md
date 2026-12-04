@@ -1,8 +1,10 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 4: Phase Diagrams and Solidification"
-origen: "Problems T4_PhaseDiagrams II.pdf, Problem 5"
-dificultad: easy
+type: problem
+subject: Aerospace Materials I
+unit: 4
+topic: "Topic 4: Phase Diagrams and Solidification"
+sources: "Problems T4_PhaseDiagrams II.pdf, Problem 5"
+difficulty: 1
 tags:
   - official-problem
   - solved
@@ -20,7 +22,7 @@ tags:
 
 ---
 
-## 📊 1. Phase 1: Hypotheses and Degrees of Freedom
+## 📊 1. Hypotheses and Degrees of Freedom
 
 1. Equilibrium; just below 727 °C every Fe-C alloy is α (0.022 % C) + Fe₃C (6.67 % C) [Session 9 Slides 4, 9].
 2. The range given (2.11-4.3 % C) is that of hypoeutectic cast irons (the diagram of the slides puts the steel limit at 2.14 %).
@@ -28,7 +30,7 @@ tags:
 
 ---
 
-## 🧠 2. Phase 2: Frames and Change of Basis
+## 🧠 2. Frames and Change of Basis
 
 Frame: the Fe-Fe₃C diagram (wt% C, °C), on the tie line at 727 − ΔT, from 0.022 to 6.67 % C; one-dimensional, no change of basis. The lever rule is solved for the alloy composition instead of the fraction [Session 7 Slide 16].
 
@@ -36,14 +38,14 @@ Frame: the Fe-Fe₃C diagram (wt% C, °C), on the tie line at 727 − ΔT, from 
 
 ---
 
-## 🔢 3. Phase 3: Step-by-Step Derivation
+## 🔢 3. Step-by-Step Derivation
 
 $$W_{\text{Fe}_3\text{C}} = \frac{C_0 - C_\alpha}{C_{\text{Fe}_3\text{C}} - C_\alpha} \;\Rightarrow\; C_0 = C_\alpha + W_{\text{Fe}_3\text{C}}\,(C_{\text{Fe}_3\text{C}} - C_\alpha)$$
 $$C_0 = 0.022 + 0.38 \times (6.67 - 0.022) = 0.022 + 0.38 \times 6.648 = 0.022 + 2.526 = 2.55\ \%\,\text{C}$$
 
 ---
 
-## 🔍 4. Phase 4: Units and Limits, with Physical and Dimensional Verification
+## 🔍 4. Units and Limits, with Physical and Dimensional Verification
 
 - Check: $(2.548 - 0.022)/6.648 = 0.380$ ✓; and $2.11 < 2.55 < 4.3$, inside the given range ✓.
 - Units: percentages of C on both sides; $W$ dimensionless.

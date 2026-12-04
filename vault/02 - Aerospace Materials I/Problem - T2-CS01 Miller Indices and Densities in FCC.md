@@ -1,8 +1,10 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 2: Structure of Materials and Crystalline Defects"
-origen: "Problems T2_CrystStruct.pdf, Problem 1"
-dificultad: medium
+type: problem
+subject: Aerospace Materials I
+unit: 2
+topic: "Topic 2: Structure of Materials and Crystalline Defects"
+sources: "Problems T2_CrystStruct.pdf, Problem 1"
+difficulty: 2
 tags:
   - official-problem
   - solved
@@ -23,7 +25,7 @@ tags:
 
 ---
 
-## 📊 1. Phase 1: Hypotheses and Degrees of Freedom
+## 📊 1. Hypotheses and Degrees of Freedom
 
 ### Physical Context:
 Three crystallographic planes drawn inside cubic cells of edge $a$ are analysed. Afterwards, a Face-Centred Cubic (FCC) lattice of lattice parameter $a$ is evaluated.
@@ -41,7 +43,7 @@ Three crystallographic planes drawn inside cubic cells of edge $a$ are analysed.
 
 ---
 
-## 🧠 2. Phase 2: Frames and Change of Basis
+## 🧠 2. Frames and Change of Basis
 
 Before calculating, we identify the governing principles of the official syllabus:
 * **Determination of Miller Indices $(h\, k\, l)$ [Session 3 Slides 44–45]:**
@@ -57,7 +59,7 @@ Before calculating, we identify the governing principles of the official syllabu
 
 ---
 
-## 🔢 3. Phase 3: Step-by-Step Derivation
+## 🔢 3. Step-by-Step Derivation
 
 ### 1. Miller Indices of the Planes:
 * **Figure I:**
@@ -115,7 +117,7 @@ Before calculating, we identify the governing principles of the official syllabu
 
 ---
 
-## 🎯 4. Phase 4: Units and Limits
+## 🎯 4. Units and Limits
 
 1. **Dimensionality:**
    * $[\rho_l] = \text{length}^{-1} \implies \frac{\sqrt{2}}{a}$ has dimensions of $\text{atoms/m}$.

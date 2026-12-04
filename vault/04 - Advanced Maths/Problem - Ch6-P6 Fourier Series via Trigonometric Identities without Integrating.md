@@ -1,12 +1,14 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 6: The Heat Equation, Sturm-Liouville Problems and Fourier Series"
-origen: "probls_ch6_2627.pdf - Exercise 6"
-dificultad: media
+type: problem
+subject: Advanced Maths
+unit: 6
+topic: "Tema 6: The Heat Equation, Sturm-Liouville Problems and Fourier Series"
+sources: "probls_ch6_2627.pdf - Exercise 6"
+difficulty: 2
 id: "e6"
 pill: "Series from identities"
 tags:
-  - problema-resuelto
+  - solved-problem
   - fourier-series
   - orthogonality
 ---

@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 9: molecular weight distributions, Mn, Mw, polydispersity index (PDI), degree of polymerization Xn, and effects of molecular weight on Tm, Tg, strength and melt viscosity"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 9: molecular weight distributions, Mn, Mw, polydispersity index (PDI), degree of polymerization Xn, and effects of molecular weight on Tm, Tg, strength and melt viscosity"
 bank_id: B78
 title: "Molecular weight averages and polydispersity"
 category: mt3_test_block
@@ -17,7 +18,7 @@ concepts:
   - u9-mw-low-mw-wax-regimes
   - u9-mw-average-ordering
 difficulty: 2
-origen: "Practice items written for the bank in the style of Part I of Assessment Test III. Content from Session 19 Slides 12–15, 29–30, 43 and 45, and Problems T9 Q1, Q7 and Q8."
+sources: "Practice items written for the bank in the style of Part I of Assessment Test III. Content from Session 19 Slides 12–15, 29–30, 43 and 45, and Problems T9 Q1, Q7 and Q8."
 tags:
   - problem-bank
   - midterm-3

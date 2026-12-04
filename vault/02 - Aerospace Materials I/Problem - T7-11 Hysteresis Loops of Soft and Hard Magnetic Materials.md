@@ -1,8 +1,10 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 7: Magnetic and Thermal Properties"
-origen: "Problems T6andT7_Electric and Magnetic Properties.pdf, Problem 11"
-dificultad: medium
+type: problem
+subject: Aerospace Materials I
+unit: 7
+topic: "Topic 7: Magnetic and Thermal Properties"
+sources: "Problems T6andT7_Electric and Magnetic Properties.pdf, Problem 11"
+difficulty: 2
 badge: "Soft and hard magnets · B-H loop"
 tags:
   - official-problem

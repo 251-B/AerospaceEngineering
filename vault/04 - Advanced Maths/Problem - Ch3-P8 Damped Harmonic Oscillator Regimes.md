@@ -1,15 +1,17 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 3: Second-Order Linear ODEs General Theory and Constant Coefficients"
-origen: "ProblemsCh3.pdf — Exercise 8"
-dificultad: media
+type: problem
+subject: Advanced Maths
+unit: 3
+topic: "Tema 3: Second-Order Linear ODEs General Theory and Constant Coefficients"
+sources: "ProblemsCh3.pdf — Exercise 8"
+difficulty: 2
 tags:
-  - problema-resuelto
-  - oscilador-amortiguado
-  - amortiguamiento-critico
-  - subamortiguado
-  - sobreamortiguado
-  - aeroelasticidad
+  - solved-problem
+  - damped-oscillator
+  - critical-damping
+  - underdamped
+  - overdamped
+  - aeroelasticity
 ---
 
 # ✏️ Problem 3.8: Damped Harmonic Oscillator Regimes
@@ -23,7 +25,7 @@ Discuss how the form of the solutions changes, depending on the value of the dam
 
 ---
 
-## 📊 1. Identificación de Datos e Hipótesis (Phase 1)
+## 📊 1. Identificación de Datos e Hipótesis
 
 ### Physical Parameters:
 - Mass: $m > 0$ [$\text{kg}$]
@@ -38,7 +40,7 @@ Discuss how the form of the solutions changes, depending on the value of the dam
 
 ---
 
-## 🧠 2. Estrategia y Planteamiento Físico-Matemático (Phase 2)
+## 🧠 2. Estrategia y Planteamiento Físico-Matemático
 
 ### Plan:
 1. **Characteristic Equation:**
@@ -62,7 +64,7 @@ Case 01 for $\mu > \mu_c$ (two negative real roots); Case 02 for $\mu = \mu_c$ (
 
 ---
 
-## 🔢 3. Resolución Matemática Paso a Paso (Phase 3)
+## 🔢 3. Resolución Matemática Paso a Paso
 
 ### Step 1: Root Derivation of the Auxiliary Equation
 The quadratic formula yields:
@@ -131,7 +133,7 @@ $$ \mathbf{x(t) = c_1 e^{r_1 t} + c_2 e^{r_2 t}} \tag{7} $$
 
 ---
 
-## 🎯 4. Resultado Final y Síntesis Comparativa (Phase 4)
+## 🎯 4. Resultado Final y Síntesis Comparativa
 
 ### Master Regime Classification Table:
 

@@ -1,7 +1,9 @@
 ---
-materia: Business Management
-tema: "Topic 6: The Management Function"
-fuentes:
+type: topic
+subject: Business Management
+unit: 6
+topic: "Topic 6: The Management Function"
+sources:
   - "Topic 6_ The Management Function.pdf (Prof. Carmen Paz-Aparicio, UC3M), Slides 1-25"
 tags:
   - theory
@@ -9,8 +11,8 @@ tags:
   - business-management
   - management
   - organizational-structure
-dificultad: medium
-prerrequisitos:
+difficulty: 2
+prerequisites:
   - "[[Topic 1 - The Firm - Types and Objectives]]"
 ---
 

@@ -1,7 +1,9 @@
 ---
-materia: Business Management
-tema: "Topic 3: Financial Management - Investment Selection"
-origen: "3_II_NPV IRR.pdf (9 problems) and 3_II_NPV_NPV IRR_solutions.pdf"
+type: problem-set
+subject: Business Management
+unit: 3
+topic: "Topic 3: Financial Management - Investment Selection"
+sources: "3_II_NPV IRR.pdf (9 problems) and 3_II_NPV_NPV IRR_solutions.pdf"
 tags:
   - problem-set
   - business-management

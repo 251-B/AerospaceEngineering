@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 7: superconductor envelope, Josephson effect and applications, heat capacity and specific heat, bimetals and Invar"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 7: superconductor envelope, Josephson effect and applications, heat capacity and specific heat, bimetals and Invar"
 bank_id: B61
 title: "Superconductor applications, heat capacity and thermal expansion"
 category: mt2_test_block
@@ -17,7 +18,7 @@ concepts:
   - u7-bimetal-cooling-invar
   - u7-expansion-melting-allotropy
 difficulty: 2
-origen: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf, including Q6 (June 2012 final) and Q12 of MATERIALS_THIRDPARTIAL_2020_V2.pdf p. 5. Content from Session 15 Slides 25-27, 31-32, 34-39."
+sources: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf, including Q6 (June 2012 final) and Q12 of MATERIALS_THIRDPARTIAL_2020_V2.pdf p. 5. Content from Session 15 Slides 25-27, 31-32, 34-39."
 tags:
   - problem-bank
   - midterm-2

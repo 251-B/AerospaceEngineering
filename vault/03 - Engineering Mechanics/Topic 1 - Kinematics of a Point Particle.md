@@ -1,5 +1,8 @@
 ---
-subject: Mechanics Applied to Aerospace Engineering
+type: topic
+subject: Engineering Mechanics
+unit: 1
+course_title: "Mechanics Applied to Aerospace Engineering"
 topic: 1 - Fundamentals and Particle Kinematics
 course_code: "251-14165"
 tags:
@@ -8,7 +11,7 @@ tags:
   - point-particle
   - coordinate-systems
   - frenet-serret
-difficulty: medium
+difficulty: 2
 prerequisites:
   - "Calculus I & II"
   - "Linear Algebra"

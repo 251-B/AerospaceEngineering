@@ -1,7 +1,9 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 5: Mechanical Properties"
-fuentes: "Session 11 T5 Mechanical properties I.pdf, Slides 3, 5-7"
+type: concept
+subject: Aerospace Materials I
+unit: 5
+topic: "Topic 5: Mechanical Properties"
+sources: "Session 11 T5 Mechanical properties I.pdf, Slides 3, 5-7"
 tags:
   - concept
   - compression
@@ -9,9 +11,10 @@ tags:
   - bending
   - shear
   - torsion
-dificultad: low
-prerrequisitos:
+difficulty: 1
+prerequisites:
   - "[[Concept - Uniaxial Tension Test and Engineering Stress-Strain]]"
+summary: "Summarises compression, impact, three-point bending, shear, and torsion tests and their main governing formulas."
 ---
 
 # Concept: Compression, Impact, Bending, Shear and Torsion Tests
@@ -31,7 +34,7 @@ prerrequisitos:
 - Slides 5-7: compression, impact, three-point bend, shear and torsion.
 
 ## Related
-- [[Topic 5 - Mechanical Properties]] (Section 5)
+- [[Topic 5 - Mechanical Properties#5. Other mechanical tests Session 11 Slides 5-7|5. Other mechanical tests]]
 - [[Concept - Poisson's Ratio and the Shear Modulus]]
 - [[Concept - Hardness Tests Mohs Brinell Rockwell Vickers]]
 

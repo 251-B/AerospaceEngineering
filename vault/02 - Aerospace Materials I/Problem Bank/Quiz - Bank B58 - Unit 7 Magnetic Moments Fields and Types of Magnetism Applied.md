@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 7: atomic moments of the 3d elements, susceptibility and induction, classification of materials by chi and by B against B0, examples of each type of magnetism and arrangement of dipoles (applied)"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 7: atomic moments of the 3d elements, susceptibility and induction, classification of materials by chi and by B against B0, examples of each type of magnetism and arrangement of dipoles (applied)"
 bank_id: B58
 title: "Magnetic moments, fields and types of magnetism applied"
 category: mt2_test_block
@@ -17,7 +18,7 @@ concepts:
   - u7-titanium-gold-induction
   - u7-magnetization-removal-comparison
 difficulty: 2
-origen: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf, including Q11 of MATERIALS_THIRDPARTIAL_2020_V2.pdf p. 5. Content and data from Session 15 Slides 3-13."
+sources: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf, including Q11 of MATERIALS_THIRDPARTIAL_2020_V2.pdf p. 5. Content and data from Session 15 Slides 3-13."
 tags:
   - problem-bank
   - midterm-2

@@ -1,12 +1,13 @@
 ---
+type: source
 subject: "Fluid Mechanics"
 tags:
   - source
   - examenes
-  - not-referenced
+  - published
 path: "sources/cuatrimestre-1/01-fluid-mechanics/examenes/FLUIDS_FIRSTPARTIAL_2013_QUIZ.pdf"
 kind: examenes
-status: not-referenced
+status: published
 bytes: 352677
 ---
 
@@ -19,7 +20,7 @@ bytes: 352677
 - **Path:** `sources/cuatrimestre-1/01-fluid-mechanics/examenes/FLUIDS_FIRSTPARTIAL_2013_QUIZ.pdf`
 - **Kind:** examenes
 - **Size:** 352.7 kB
-- **Status:** not referenced yet: no vault note mentions this file, so its content still has to be extracted
+- **Status:** published in the portal's PDF library (assets/data/sources.js); no vault note cites it yet
 
 ## Referenced by
 

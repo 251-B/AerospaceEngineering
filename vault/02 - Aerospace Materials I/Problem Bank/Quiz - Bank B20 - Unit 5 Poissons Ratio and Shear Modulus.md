@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 5: Poisson's ratio, lateral contraction, modulus from the contraction and shear modulus"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 5: Poisson's ratio, lateral contraction, modulus from the contraction and shear modulus"
 bank_id: B20
 title: "Poisson's ratio, lateral contraction and the shear modulus"
 category: mt2_test_block
@@ -11,7 +12,7 @@ concepts:
   - u5-modulus-from-poisson-contraction
   - u5-shear-modulus-relation
 difficulty: 2
-origen: "Includes official exam question (MATERIALS_SECONDPARTIAL_2019.pdf, Q8) and practice items in the style of Part I of Assessment Test II. Data from Session 11, Slides 7, 12 and 19."
+sources: "Includes official exam question (MATERIALS_SECONDPARTIAL_2019.pdf, Q8) and practice items in the style of Part I of Assessment Test II. Data from Session 11, Slides 7, 12 and 19."
 tags:
   - problem-bank
   - midterm-2

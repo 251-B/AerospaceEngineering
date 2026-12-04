@@ -1,7 +1,9 @@
 ---
-subject: Mechanics Applied to Aerospace Engineering
-topic: 2 - Point Particle Dynamics
 type: formula-sheet
+subject: Engineering Mechanics
+unit: 2
+course_title: "Mechanics Applied to Aerospace Engineering"
+topic: 2 - Point Particle Dynamics
 tags:
   - formulas
   - point-particle

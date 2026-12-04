@@ -1,15 +1,17 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 4: Systems of First-Order ODEs and the Phase Plane"
-origen: "probls_ch4-i_2627_v2.pdf - Exercise 9"
-dificultad: media
+type: problem
+subject: Advanced Maths
+unit: 4
+topic: "Tema 4: Systems of First-Order ODEs and the Phase Plane"
+sources: "probls_ch4-i_2627_v2.pdf - Exercise 9"
+difficulty: 2
 id: "e9"
 pill: "Diagonalisation • Decoupling • Four Matrices"
 tags:
-  - problema-resuelto
-  - diagonalizacion
-  - desacoplamiento
-  - retrato-de-fase
+  - solved-problem
+  - diagonalization
+  - decoupling
+  - phase-portrait
 ---
 
 # Problem 4.I.9: Decoupling Four Systems with Real Eigenvalues
@@ -25,18 +27,18 @@ Find the eigenvalues and eigenvectors of the matrix on the right-hand side in ea
 - (iii) $\dfrac{d\mathbf x}{dt} = \begin{pmatrix} 11 & -2 \\ 3 & 4 \end{pmatrix}\mathbf x$;
 - (iv) $\dfrac{d\mathbf x}{dt} = \begin{pmatrix} 1 & 20 \\ 40 & -19 \end{pmatrix}\mathbf x$.
 
-## Phase 1: Setup
+## Setup
 
 Each system is $\dot{\mathbf x} = A\mathbf x$ with a constant $2\times 2$ matrix. Plan (Topic 4 Sec. 4 and 5): (a) characteristic equation $\det(A - \lambda I) = 0$; (b) eigenvectors from $(A - \lambda I)\mathbf v = \mathbf 0$; (c) if the eigenvalues are real and distinct the eigenvectors are independent and $Q = [\mathbf v_1\ \mathbf v_2]$ defines $\mathbf z = Q^{-1}\mathbf x$ with $\dot{\mathbf z} = Q^{-1}AQ\,\mathbf z$; (d) show $Q^{-1}AQ = \Lambda$ by explicit multiplication.
 
-## Phase 2: Formulation
+## Formulation
 
 Since $\mathbf x = Q\mathbf z$ with $Q$ constant, $\dot{\mathbf x} = Q\dot{\mathbf z}$ and $A\mathbf x = AQ\mathbf z$, so $\dot{\mathbf z} = Q^{-1}AQ\,\mathbf z$. If $Q^{-1}AQ = \Lambda = \operatorname{diag}(\lambda_1, \lambda_2)$ the equations $\dot z_1 = \lambda_1z_1$, $\dot z_2 = \lambda_2z_2$ are uncoupled.
 
 > [!info] Method of the class notes [Notes, p. 9]
 > The diagonalisation of the notes: $A = PDP^{-1}$ with $P = (\mathbf v_1, \mathbf v_2)$ and $D = \operatorname{diag}(\lambda_1, \lambda_2)$; with $\mathbf z = P^{-1}\mathbf x$, $\dot{\mathbf z} = P^{-1}A\mathbf x = DP^{-1}\mathbf x = D\mathbf z$, so $z_1 = C_1e^{\lambda_1t}$ and $z_2 = C_2e^{\lambda_2t}$ are uncoupled. The $Q$ and $\Lambda$ of this page are the notes' $P$ and $D$. Item (i) is the matrix of Exercise 7 (vii): elimination and eigenvalues give the same characteristic polynomial, $\lambda^2 - 9\lambda - 90$.
 
-## Phase 3: Derivation
+## Derivation
 
 ### (i) $A = \begin{pmatrix} 8 & 14 \\ 7 & 1 \end{pmatrix}$
 
@@ -446,7 +448,7 @@ The map $\mathbf x = Q\mathbf z$ sends the $z_1$-axis to the line through $\math
 ![[attachments/AM-PS/ch4a-e9-iv-x.svg]]
 *Original $(x, y)$-plane (saddle): dashed lines are the eigenlines $\mathbf v_1 = (1, 1)$ and $\mathbf v_2 = (1, -2)$.*
 
-## Phase 4: Interpretation and checks
+## Interpretation and checks
 
 - Each $Q^{-1}AQ$ was multiplied out entry by entry above and equals $\Lambda$ exactly; the eigenvalues satisfy $\lambda_1 + \lambda_2 = \operatorname{tr}A$ and $\lambda_1\lambda_2 = \det A$.
 - (i) $15$ and $-6$: saddle; (ii) $2$ and $-3$ (lower-triangular matrix: the eigenvalues are the diagonal entries): saddle; (iii) $10$ and $5$: unstable node, tangent at the origin to the eigenvector of $5$; (iv) $21$ and $-39$: saddle with very different rates.

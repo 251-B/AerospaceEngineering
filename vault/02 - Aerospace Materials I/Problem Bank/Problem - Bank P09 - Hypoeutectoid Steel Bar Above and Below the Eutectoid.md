@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 4: the Fe-Fe3C diagram and steels"
+type: problem
+subject: Aerospace Materials I
+topic: "Unit 4: the Fe-Fe3C diagram and steels"
 bank_id: P09
 title: "Hypoeutectoid steel bar above and below the eutectoid temperature"
 category: mt2_problem
@@ -11,7 +12,7 @@ difficulty: 2
 points: 3.0
 time_minutes: 30
 official: false
-origen: "Problem written for the bank in the style of the finals of 2017 (extraordinary, question 4) and 2016 (extraordinary, question 4), MATERIALS_FINALEXAM_2017_EXTRA.pdf and MATERIALS_FINALEXAM_2016_EXTRA_SOL.pdf, and of January 2013 (question 5) in MATERIALS_FINALEXAM_COMPILATION_2013-2017.pdf; not an official exercise. Verified with tools/materials_bank/verify_mt2.py"
+sources: "Problem written for the bank in the style of the finals of 2017 (extraordinary, question 4) and 2016 (extraordinary, question 4), MATERIALS_FINALEXAM_2017_EXTRA.pdf and MATERIALS_FINALEXAM_2016_EXTRA_SOL.pdf, and of January 2013 (question 5) in MATERIALS_FINALEXAM_COMPILATION_2013-2017.pdf; not an official exercise. Verified with tools/materials_bank/verify_mt2.py"
 tags:
   - problem-bank
   - midterm-2

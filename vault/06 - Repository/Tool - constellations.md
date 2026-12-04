@@ -1,17 +1,18 @@
 ---
-subject: "Repository"
+type: tool
+subject: Repository
 tags:
   - repository
   - tool
   - web
-source: "assets/js/constellations.js"
+sources: "assets/js/constellations.js"
 ---
 
 # Tool - constellations
 
 ## Purpose
 
-Stellar view of the landing page: `assets/js/constellations.js` and `assets/css/constellations.css`, used by the root `index.html` only. Each of the five subjects is a constellation with the silhouette of its icon (Stella Fluidorum, Stella Materiae, Stella Mechanicae, Stella Matheseos, Stella Oeconomiae); its stars are the main areas of the subject (Theory, Solved Problems, Extra Problems, Formula Sheet, Exam Simulator, PDFs, Exams), read from `window.AE_NAV` ([[Tool - build_nav]]), with the counters of the classic cards. Related: [[Rules - AGENTS.md]], [[Tool - audit_portal]].
+Stellar view of the landing page: `assets/js/constellations.js` and `assets/css/constellations.css`, used by the root `index.html` only. Each of the five subjects is a constellation with the silhouette of its icon (Stella Fluidorum, Stella Materiae, Stella Mechanicae, Stella Matheseos, Stella Oeconomiae); its stars are the main areas of the subject (Theory, Solved Problems, Extra Problems, Formula Sheet, Exam Simulator, PDFs, Exams), read from `window.AE_NAV` ([[Tool - build_nav]]), with the counters of the classic cards. Related: [[Rules - AGENTS]], [[Tool - audit_portal]].
 
 ## Behaviour
 

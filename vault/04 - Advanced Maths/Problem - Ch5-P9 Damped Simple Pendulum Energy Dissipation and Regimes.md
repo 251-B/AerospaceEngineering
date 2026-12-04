@@ -1,12 +1,14 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 5: Coupled Nonlinear Systems and the Phase Plane"
-origen: "probls_ch5_2627.pdf - Exercise 9"
-dificultad: media
+type: problem
+subject: Advanced Maths
+unit: 5
+topic: "Tema 5: Coupled Nonlinear Systems and the Phase Plane"
+sources: "probls_ch5_2627.pdf - Exercise 9"
+difficulty: 2
 id: "e9"
 pill: "Damped pendulum regimes"
 tags:
-  - problema-resuelto
+  - solved-problem
   - advanced-maths
   - phase-plane
   - pendulum

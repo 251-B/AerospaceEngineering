@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 6: conductive polymers, graphene and ceramics; semiconductor types; carriers of intrinsic semiconductors"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 6: conductive polymers, graphene and ceramics; semiconductor types; carriers of intrinsic semiconductors"
 bank_id: B37
 title: "Non-metallic conductors and intrinsic semiconductors"
 category: mt2_test_block
@@ -11,7 +12,7 @@ concepts:
   - u6-semiconductor-definition-types
   - u6-intrinsic-carriers
 difficulty: 1
-origen: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf; not official exercises. Content and data from Session 13 Slides 20-22, 25-28 and 31-33."
+sources: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf; not official exercises. Content and data from Session 13 Slides 20-22, 25-28 and 31-33."
 tags:
   - problem-bank
   - midterm-2

@@ -4,7 +4,7 @@
 Every note in vault/03 - Engineering Mechanics/Problem Bank/ named "Problem - Bank <ID> - <title>.md" is one bank item:
 Pnn are 10-point exam-style problems (one per Midterm 1, 5 to 7 parts), Cnn are 2-point short conceptual questions in the
 style of the final-exam questions on the same units. The note carries its metadata in the YAML frontmatter (bank_id, title,
-category, archetype, level, unit, difficulty, points, time_minutes, tags, origen) and its content in "## " sections:
+category, archetype, level, unit, difficulty, points, time_minutes, tags, sources) and its content in "## " sections:
 
     ## Statement                       -> statement_html (may embed a figure: ![[attachments/EM-M1/<name>.svg]])
     ## Setup                           -> setup_html (optional: data, hypotheses, frames)
@@ -60,7 +60,7 @@ ARCHETYPES = {
 LEVELS = {"standard": "Standard exam level", "trap": "High difficulty / trap", "conceptual": "Conceptual / fast"}
 UNITS = {1: "Unit 1 · Kinematics", 2: "Unit 2 · Particle dynamics", 3: "Unit 3 · Constraints and reactions",
          4: "Unit 4 · Angular momentum and central forces", 5: "Unit 5 · Relative motion"}
-REQUIRED = ("bank_id", "title", "category", "archetype", "level", "unit", "difficulty", "points", "time_minutes", "tags", "origen")
+REQUIRED = ("bank_id", "title", "category", "archetype", "level", "unit", "difficulty", "points", "time_minutes", "tags", "sources")
 _NAME = re.compile(r"Problem - Bank ([PC]\d{2}) - .+\.md$")
 _SUB = bpb._SUB
 _FIG = re.compile(r"!\[\[attachments/EM-M1/([\w-]+)\.svg\]\]")
@@ -134,7 +134,7 @@ def parse_note(path):
         "id": meta["bank_id"], "category": category, "archetype": meta["archetype"], "theme": meta["archetype"],
         "level": meta["level"], "unit": meta["unit"], "title": meta["title"], "difficulty": meta["difficulty"],
         "points": points, "time_minutes": meta["time_minutes"], "tags": [t for t in meta["tags"] if t != "problem-bank"],
-        "official": bool(meta.get("official", False)), "source": meta["origen"],
+        "official": bool(meta.get("official", False)), "source": meta["sources"],
         "vault_note": path.relative_to(REPO).as_posix() if path.is_relative_to(REPO) else path.name,
         "statement_html": None, "setup_html": None, "subquestions": [], "interpretation_html": None, "figures": [],
     }

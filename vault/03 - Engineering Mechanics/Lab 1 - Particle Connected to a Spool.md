@@ -1,5 +1,7 @@
 ---
-subject: Mechanics Applied to Aerospace Engineering
+type: lab
+subject: Engineering Mechanics
+course_title: "Mechanics Applied to Aerospace Engineering"
 topic: Laboratory 1 - Particle Connected to a Spool
 course_code: "251-14165"
 tags:
@@ -10,7 +12,7 @@ tags:
   - kinematics
   - rheonomic
   - energy-conservation
-difficulty: hard
+difficulty: 3
 sources:
   - "sources/cuatrimestre-1/03-engineering-mechanics/laboratorios/general-instructions/mechanics_labs.pdf"
   - "sources/cuatrimestre-1/03-engineering-mechanics/laboratorios/lab-1/Lab1-Ismael/Lab1_notes.pptx"

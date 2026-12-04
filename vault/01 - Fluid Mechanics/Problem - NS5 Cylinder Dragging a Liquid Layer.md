@@ -1,14 +1,16 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 4: The Navier-Stokes Equations"
+type: problem
+subject: Fluid Mechanics
+unit: 4
+topic: "Topic 4: The Navier-Stokes Equations"
 tags:
-  - problema-examen
+  - exam-problem
   - navier-stokes
-  - capa-de-liquido
-  - flujo-anular
-  - conduccion
-dificultad: media
-fuente: "sources/cuatrimestre-1/01-fluid-mechanics/unit-04-navier-stokes/problemas/NS5.pdf"
+  - liquid-layer
+  - annular-flow
+  - conduction
+difficulty: 2
+sources: "sources/cuatrimestre-1/01-fluid-mechanics/unit-04-navier-stokes/problemas/NS5.pdf"
 id: "ns5"
 pill: "NS5: Dragged layer"
 tags_html:
@@ -21,7 +23,7 @@ tags_html:
 # Problem NS5: Cylinder Dragging a Liquid Layer
 
 > Official UC3M Navier-Stokes problem collection (Introduction to Fluid Mechanics). Part of [[Topic 4 - The Navier-Stokes Equations]]. Related: [[Concept - Navier-Poisson Constitutive Equation|Navier-Poisson law]], [[Concept - Fourier's Law and Heat Conduction|Fourier's law]], [[Formula Sheet - Topic 3 Conservation Laws|Topic 3 formula sheet]].
-> Method: the statement is transcribed word for word; the solution follows the four phases (setup, frames and field form, step-by-step derivation, interpretation), with continuity and each component of the Navier-Stokes equations simplified term by term and every integration constant fixed with its boundary condition.
+> Method: the statement is transcribed word for word; the solution follows the four steps (setup, frames and field form, step-by-step derivation, interpretation), with continuity and each component of the Navier-Stokes equations simplified term by term and every integration constant fixed with its boundary condition.
 
 ## Statement
 
@@ -40,7 +42,7 @@ The solid cylinder of radius $a$ shown in the figure moves vertically with veloc
 
 Source: NS5.pdf (page 1). Notes.pdf, Chapter 4: continuity Eq. 4.40, momentum Eq. 4.41 in cylindrical coordinates, energy Eq. 4.42, stress components in cylindrical coordinates.
 
-## Phase 1: Hypotheses, Data and Unknowns
+## Hypotheses, Data and Unknowns
 
 - Steady motion of a perfect liquid (constant $\rho$, $\mu$, $k$, $c$): equations (4.40)-(4.42) in cylindrical coordinates.
 - Axisymmetric ($\partial/\partial\theta = 0$) with $v_r = v_\theta = 0$ (given). Gravity acts along $-\bar{e}_z$, opposite to the motion of the cylinder.
@@ -57,7 +59,7 @@ Source: NS5.pdf (page 1). Notes.pdf, Chapter 4: continuity Eq. 4.40, momentum Eq
 | $T_c$ | cylinder temperature | K |
 | $\rho$, $\mu$, $k$, $c$ | liquid properties | kg/m$^3$, Pa s, W/(m K), J/(kg K) |
 
-## Phase 2: Frames, Field Form and Boundary Conditions
+## Frames, Field Form and Boundary Conditions
 
 - Cylindrical frame $(r,\theta,z)$ with $z$ along the axis, upward (direction of $U$). The basis $\{\bar{e}_r,\bar{e}_\theta,\bar{e}_z\}$ is orthonormal and right-handed.
 - Field form: $\bar{v} = v_z\,\bar{e}_z$, $p = p(r,z)$, $T = T(r)$. The liquid occupies $a < r < b$.
@@ -70,7 +72,7 @@ Source: NS5.pdf (page 1). Notes.pdf, Chapter 4: continuity Eq. 4.40, momentum Eq
 | $r = a$ | $T = T_c$ | uniform temperature of the cylinder |
 | $r = b$ | $\partial T/\partial r = 0$ | conductivity of the air much smaller than $k$: adiabatic free surface |
 
-## Phase 3: Step-by-Step Derivation
+## Step-by-Step Derivation
 
 ### 3.1 Continuity
 
@@ -160,7 +162,7 @@ $$ \boxed{\,q_w = -\frac{\rho^2g^2}{4\mu}\left[\frac{a^3}{4} - ab^2 + \frac{3b^4
 
 *Check.* The outer surface is adiabatic, so all the viscous heating generated in the layer must leave through the wall: $\dot{Q}_w = \int_a^b\phi_v\,2\pi r\,dr$. Evaluating both sides numerically for $\rho = 1000$ kg/m$^3$, $\mu = 0.1$ Pa s, $k = 0.6$ W/(m K), $a = 20$ mm, $h = 5$ mm, $U = 0.7$ m/s and $g = 9.81$ m/s$^2$ gives the same value, $6.344$ W/m, to the precision of the integration.
 
-## Phase 4: Interpretation, Limits and Dimensional Check
+## Interpretation, Limits and Dimensional Check
 
 - **Physical meaning.** The velocity decreases from $U$ at the wall; the shear stress is largest at the wall and zero at the free surface. The cylinder must support the weight of the layer, which is what (9) says. The pressure plays no role because the free surface is at $p_a$ and the layer is fully developed.
 - **Limits.** For $h \ll a$ the layer behaves as a flat film: (11) tends to $Q \simeq 2\pi a\left(Uh - gh^3/(3\nu)\right)$ and (12) to $U_0 \simeq gh^2/(3\nu)$. For $h \to 0$ the force and the flux vanish. For $g \to 0$ the profile is uniform, $v_z = U$.

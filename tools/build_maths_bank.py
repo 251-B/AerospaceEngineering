@@ -102,7 +102,7 @@ def parse_note(path):
         "id": meta["bank_id"], "category": category, "archetype": meta["archetype"], "theme": meta["archetype"],
         "level": meta["level"], "unit": meta["unit"], "title": meta["title"], "difficulty": meta["difficulty"],
         "points": points, "time_minutes": meta["time_minutes"], "tags": [t for t in meta["tags"] if t != "problem-bank"],
-        "official": bool(meta.get("official", False)), "source": meta["origen"],
+        "official": bool(meta.get("official", False)), "source": meta["sources"],
         "vault_note": path.relative_to(REPO).as_posix() if path.is_relative_to(REPO) else path.name,
         "statement_html": None, "setup_html": None, "subquestions": [], "interpretation_html": None,
     }

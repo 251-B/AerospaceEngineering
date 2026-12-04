@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 10: concept of composite materials, synergism, natural composites, constituents and interface, classification by matrix and reinforcement, geometric factors and mixture density"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 10: concept of composite materials, synergism, natural composites, constituents and interface, classification by matrix and reinforcement, geometric factors and mixture density"
 bank_id: B91
 title: "Composite concept and classification"
 category: mt3_test_block
@@ -17,7 +18,7 @@ concepts:
   - u10-concept-temperature-ordering
   - u10-concept-mixture-density
 difficulty: 1
-origen: "Practice items written for the bank in the style of Part I of MATERIALS_THIRDPARTIAL_2020.pdf; not official exercises. Content and data from Session 21 Slides 1-8 and Session 22 Slide 27."
+sources: "Practice items written for the bank in the style of Part I of MATERIALS_THIRDPARTIAL_2020.pdf; not official exercises. Content and data from Session 21 Slides 1-8 and Session 22 Slide 27."
 tags:
   - problem-bank
   - midterm-3

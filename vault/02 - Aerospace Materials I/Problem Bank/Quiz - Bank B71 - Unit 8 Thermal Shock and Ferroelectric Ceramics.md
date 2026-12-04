@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 8: thermal shock resistance, rapid cooling vs heating, low-alpha ceramics and ferroelectric/piezoelectric BaTiO3 ceramics"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 8: thermal shock resistance, rapid cooling vs heating, low-alpha ceramics and ferroelectric/piezoelectric BaTiO3 ceramics"
 bank_id: B71
 title: "Thermal shock and ferroelectric ceramics"
 category: mt3_test_block
@@ -15,7 +16,7 @@ concepts:
   - u8-ferro-dipole-symmetry
   - u8-ferro-piezo-mechanisms
 difficulty: 2
-origen: "Includes an official exam adaptation from MATERIALS_FINALEXAM_2016_EXTRA_SOL.pdf (Q7a); remaining items written for the bank in the style of Part I of Assessment Test III. Content from Session 16, Slides 3, 21-22 and 31."
+sources: "Includes an official exam adaptation from MATERIALS_FINALEXAM_2016_EXTRA_SOL.pdf (Q7a); remaining items written for the bank in the style of Part I of Assessment Test III. Content from Session 16, Slides 3, 21-22 and 31."
 tags:
   - problem-bank
   - midterm-3

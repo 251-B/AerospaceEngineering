@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 4: hypoeutectoid and hypereutectoid steels, proeutectoid phases and pearlite"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 4: hypoeutectoid and hypereutectoid steels, proeutectoid phases and pearlite"
 bank_id: B14
 title: "Steel microstructures and amounts"
 category: mt2_test_block
@@ -13,7 +14,7 @@ concepts:
   - u4-steel-carbon-from-microstructure
   - u4-pearlite-composition
 difficulty: 2
-origen: "Includes official exam question Q6 of MATERIALS_SECONDPARTIAL_2019.pdf (p. 3); other questions written for the bank in the style of Part I of Assessment Test II. Data from Session 9 Slides 4 and 10-20 (0.022, 0.76 and 6.67 wt% C at 727 °C)."
+sources: "Includes official exam question Q6 of MATERIALS_SECONDPARTIAL_2019.pdf (p. 3); other questions written for the bank in the style of Part I of Assessment Test II. Data from Session 9 Slides 4 and 10-20 (0.022, 0.76 and 6.67 wt% C at 727 °C)."
 tags:
   - problem-bank
   - midterm-2

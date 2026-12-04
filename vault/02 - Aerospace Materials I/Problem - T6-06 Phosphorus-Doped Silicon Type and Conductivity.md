@@ -1,8 +1,10 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 6: Electrical Properties"
-origen: "Problems T6andT7_Electric and Magnetic Properties.pdf, Problem 6"
-dificultad: easy
+type: problem
+subject: Aerospace Materials I
+unit: 6
+topic: "Topic 6: Electrical Properties"
+sources: "Problems T6andT7_Electric and Magnetic Properties.pdf, Problem 6"
+difficulty: 1
 badge: "n-type silicon · conductivity"
 tags:
   - official-problem

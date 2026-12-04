@@ -1,12 +1,13 @@
 ---
+type: source
 subject: "Advanced Maths"
 tags:
   - source
   - examenes
-  - not-referenced
+  - published
 path: "sources/cuatrimestre-1/04-advanced-maths/examenes/MATHS_SECONDPARTIAL_2020_G45_SOL.pdf"
 kind: examenes
-status: not-referenced
+status: published
 bytes: 176379
 ---
 
@@ -19,7 +20,7 @@ bytes: 176379
 - **Path:** `sources/cuatrimestre-1/04-advanced-maths/examenes/MATHS_SECONDPARTIAL_2020_G45_SOL.pdf`
 - **Kind:** examenes
 - **Size:** 176.4 kB
-- **Status:** not referenced yet: no vault note mentions this file, so its content still has to be extracted
+- **Status:** published in the portal's PDF library (assets/data/sources.js); no vault note cites it yet
 
 ## Referenced by
 

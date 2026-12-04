@@ -1,4 +1,5 @@
 ---
+type: sources-index
 subject: "Fluid Mechanics"
 tags:
   - source-index
@@ -12,7 +13,8 @@ tags:
 
 - Files: 231
 - Referenced by at least one note (a mention counts): 108
-- Not referenced yet: 123
+- Published in the portal's PDF library, not cited by a note: 50
+- Not referenced yet: 73
 - Build artifacts: 0
 - Working files: 0
 
@@ -26,67 +28,67 @@ tags:
 
 | File | Kind | Status |
 | :--- | :--- | :--- |
-| [[Source - 01-fluid-mechanics - examenes - FLUIDS_FINALEXAM_2012_EXTRA (pdf)\|FLUIDS_FINALEXAM_2012_EXTRA.pdf]] | examenes | not-referenced |
-| [[Source - 01-fluid-mechanics - examenes - FLUIDS_FINALEXAM_2012_ORD (pdf)\|FLUIDS_FINALEXAM_2012_ORD.pdf]] | examenes | not-referenced |
-| [[Source - 01-fluid-mechanics - examenes - FLUIDS_FINALEXAM_2014_ORD_SOL_P1 (pdf)\|FLUIDS_FINALEXAM_2014_ORD_SOL_P1.pdf]] | examenes | not-referenced |
-| [[Source - 01-fluid-mechanics - examenes - FLUIDS_FINALEXAM_2014_ORD_SOL_P2 (pdf)\|FLUIDS_FINALEXAM_2014_ORD_SOL_P2.pdf]] | examenes | not-referenced |
-| [[Source - 01-fluid-mechanics - examenes - FLUIDS_FINALEXAM_2014_ORD_SOL_P3 (pdf)\|FLUIDS_FINALEXAM_2014_ORD_SOL_P3.pdf]] | examenes | not-referenced |
-| [[Source - 01-fluid-mechanics - examenes - FLUIDS_FINALEXAM_2014_ORD_SOL_P4 (pdf)\|FLUIDS_FINALEXAM_2014_ORD_SOL_P4.pdf]] | examenes | not-referenced |
-| [[Source - 01-fluid-mechanics - examenes - FLUIDS_FINALEXAM_2015_EXTRA_SOL (pdf)\|FLUIDS_FINALEXAM_2015_EXTRA_SOL.pdf]] | examenes | not-referenced |
+| [[Source - 01-fluid-mechanics - examenes - FLUIDS_FINALEXAM_2012_EXTRA (pdf)\|FLUIDS_FINALEXAM_2012_EXTRA.pdf]] | examenes | published |
+| [[Source - 01-fluid-mechanics - examenes - FLUIDS_FINALEXAM_2012_ORD (pdf)\|FLUIDS_FINALEXAM_2012_ORD.pdf]] | examenes | published |
+| [[Source - 01-fluid-mechanics - examenes - FLUIDS_FINALEXAM_2014_ORD_SOL_P1 (pdf)\|FLUIDS_FINALEXAM_2014_ORD_SOL_P1.pdf]] | examenes | published |
+| [[Source - 01-fluid-mechanics - examenes - FLUIDS_FINALEXAM_2014_ORD_SOL_P2 (pdf)\|FLUIDS_FINALEXAM_2014_ORD_SOL_P2.pdf]] | examenes | published |
+| [[Source - 01-fluid-mechanics - examenes - FLUIDS_FINALEXAM_2014_ORD_SOL_P3 (pdf)\|FLUIDS_FINALEXAM_2014_ORD_SOL_P3.pdf]] | examenes | published |
+| [[Source - 01-fluid-mechanics - examenes - FLUIDS_FINALEXAM_2014_ORD_SOL_P4 (pdf)\|FLUIDS_FINALEXAM_2014_ORD_SOL_P4.pdf]] | examenes | published |
+| [[Source - 01-fluid-mechanics - examenes - FLUIDS_FINALEXAM_2015_EXTRA_SOL (pdf)\|FLUIDS_FINALEXAM_2015_EXTRA_SOL.pdf]] | examenes | published |
 | [[Source - 01-fluid-mechanics - examenes - FLUIDS_FINALEXAM_2015_ORD_SOL (docx)\|FLUIDS_FINALEXAM_2015_ORD_SOL.docx]] | examenes | not-referenced |
-| [[Source - 01-fluid-mechanics - examenes - FLUIDS_FINALEXAM_2017_ORD (pdf)\|FLUIDS_FINALEXAM_2017_ORD.pdf]] | examenes | not-referenced |
-| [[Source - 01-fluid-mechanics - examenes - FLUIDS_FINALEXAM_2021_ORD (pdf)\|FLUIDS_FINALEXAM_2021_ORD.pdf]] | examenes | not-referenced |
-| [[Source - 01-fluid-mechanics - examenes - FLUIDS_FINALEXAM_2022_EXTRA (pdf)\|FLUIDS_FINALEXAM_2022_EXTRA.pdf]] | examenes | not-referenced |
-| [[Source - 01-fluid-mechanics - examenes - FLUIDS_FINALEXAM_2022_ORD (pdf)\|FLUIDS_FINALEXAM_2022_ORD.pdf]] | examenes | not-referenced |
-| [[Source - 01-fluid-mechanics - examenes - FLUIDS_FIRSTPARTIAL_2011 (pdf)\|FLUIDS_FIRSTPARTIAL_2011.pdf]] | examenes | not-referenced |
-| [[Source - 01-fluid-mechanics - examenes - FLUIDS_FIRSTPARTIAL_2013 (pdf)\|FLUIDS_FIRSTPARTIAL_2013.pdf]] | examenes | not-referenced |
-| [[Source - 01-fluid-mechanics - examenes - FLUIDS_FIRSTPARTIAL_2013_QUIZ (pdf)\|FLUIDS_FIRSTPARTIAL_2013_QUIZ.pdf]] | examenes | not-referenced |
-| [[Source - 01-fluid-mechanics - examenes - FLUIDS_FIRSTPARTIAL_2014_QUIZ (pdf)\|FLUIDS_FIRSTPARTIAL_2014_QUIZ.pdf]] | examenes | not-referenced |
-| [[Source - 01-fluid-mechanics - examenes - FLUIDS_FIRSTPARTIAL_2014_SOL (pdf)\|FLUIDS_FIRSTPARTIAL_2014_SOL.pdf]] | examenes | not-referenced |
-| [[Source - 01-fluid-mechanics - examenes - FLUIDS_FIRSTPARTIAL_2016 (pdf)\|FLUIDS_FIRSTPARTIAL_2016.pdf]] | examenes | not-referenced |
-| [[Source - 01-fluid-mechanics - examenes - FLUIDS_FIRSTPARTIAL_2017_SOL (pdf)\|FLUIDS_FIRSTPARTIAL_2017_SOL.pdf]] | examenes | not-referenced |
-| [[Source - 01-fluid-mechanics - examenes - FLUIDS_FIRSTPARTIAL_2020 (pdf)\|FLUIDS_FIRSTPARTIAL_2020.pdf]] | examenes | not-referenced |
-| [[Source - 01-fluid-mechanics - examenes - FLUIDS_FIRSTPARTIAL_2021 (pdf)\|FLUIDS_FIRSTPARTIAL_2021.pdf]] | examenes | not-referenced |
-| [[Source - 01-fluid-mechanics - examenes - FLUIDS_FIRSTPARTIAL_2022 (pdf)\|FLUIDS_FIRSTPARTIAL_2022.pdf]] | examenes | not-referenced |
-| [[Source - 01-fluid-mechanics - examenes - FLUIDS_FIRSTPARTIAL_2024 (pdf)\|FLUIDS_FIRSTPARTIAL_2024.pdf]] | examenes | not-referenced |
-| [[Source - 01-fluid-mechanics - examenes - FLUIDS_FIRSTPARTIAL_2025 (pdf)\|FLUIDS_FIRSTPARTIAL_2025.pdf]] | examenes | not-referenced |
-| [[Source - 01-fluid-mechanics - examenes - FLUIDS_SECONDPARTIAL_2011 (pdf)\|FLUIDS_SECONDPARTIAL_2011.pdf]] | examenes | not-referenced |
-| [[Source - 01-fluid-mechanics - examenes - FLUIDS_SECONDPARTIAL_2013_SOL_P1 (pdf)\|FLUIDS_SECONDPARTIAL_2013_SOL_P1.pdf]] | examenes | not-referenced |
-| [[Source - 01-fluid-mechanics - examenes - FLUIDS_SECONDPARTIAL_2013_SOL_P2 (pdf)\|FLUIDS_SECONDPARTIAL_2013_SOL_P2.pdf]] | examenes | not-referenced |
-| [[Source - 01-fluid-mechanics - examenes - FLUIDS_SECONDPARTIAL_2013_SOL_P3 (pdf)\|FLUIDS_SECONDPARTIAL_2013_SOL_P3.pdf]] | examenes | not-referenced |
-| [[Source - 01-fluid-mechanics - examenes - FLUIDS_SECONDPARTIAL_2013_SOL_P4 (pdf)\|FLUIDS_SECONDPARTIAL_2013_SOL_P4.pdf]] | examenes | not-referenced |
-| [[Source - 01-fluid-mechanics - examenes - FLUIDS_SECONDPARTIAL_2014_SOL (pdf)\|FLUIDS_SECONDPARTIAL_2014_SOL.pdf]] | examenes | not-referenced |
-| [[Source - 01-fluid-mechanics - examenes - FLUIDS_SECONDPARTIAL_2015 (pdf)\|FLUIDS_SECONDPARTIAL_2015.pdf]] | examenes | not-referenced |
-| [[Source - 01-fluid-mechanics - examenes - FLUIDS_SECONDPARTIAL_2016 (pdf)\|FLUIDS_SECONDPARTIAL_2016.pdf]] | examenes | not-referenced |
-| [[Source - 01-fluid-mechanics - examenes - FLUIDS_SECONDPARTIAL_2016_RETAKE (pdf)\|FLUIDS_SECONDPARTIAL_2016_RETAKE.pdf]] | examenes | not-referenced |
-| [[Source - 01-fluid-mechanics - examenes - FLUIDS_SECONDPARTIAL_2016_SOL (pdf)\|FLUIDS_SECONDPARTIAL_2016_SOL.pdf]] | examenes | not-referenced |
-| [[Source - 01-fluid-mechanics - examenes - FLUIDS_SECONDPARTIAL_2017 (pdf)\|FLUIDS_SECONDPARTIAL_2017.pdf]] | examenes | not-referenced |
-| [[Source - 01-fluid-mechanics - examenes - FLUIDS_SECONDPARTIAL_2017_RETAKE (pdf)\|FLUIDS_SECONDPARTIAL_2017_RETAKE.pdf]] | examenes | not-referenced |
-| [[Source - 01-fluid-mechanics - examenes - FLUIDS_SECONDPARTIAL_2018_RETAKE_SOL_P1 (pdf)\|FLUIDS_SECONDPARTIAL_2018_RETAKE_SOL_P1.pdf]] | examenes | not-referenced |
-| [[Source - 01-fluid-mechanics - examenes - FLUIDS_SECONDPARTIAL_2018_RETAKE_SOL_P2 (pdf)\|FLUIDS_SECONDPARTIAL_2018_RETAKE_SOL_P2.pdf]] | examenes | not-referenced |
-| [[Source - 01-fluid-mechanics - examenes - FLUIDS_SECONDPARTIAL_2021 (pdf)\|FLUIDS_SECONDPARTIAL_2021.pdf]] | examenes | not-referenced |
-| [[Source - 01-fluid-mechanics - examenes - FLUIDS_SECONDPARTIAL_2021_RETAKE (pdf)\|FLUIDS_SECONDPARTIAL_2021_RETAKE.pdf]] | examenes | not-referenced |
-| [[Source - 01-fluid-mechanics - examenes - FLUIDS_SECONDPARTIAL_2022 (pdf)\|FLUIDS_SECONDPARTIAL_2022.pdf]] | examenes | not-referenced |
-| [[Source - 01-fluid-mechanics - examenes - FLUIDS_SECONDPARTIAL_2025 (pdf)\|FLUIDS_SECONDPARTIAL_2025.pdf]] | examenes | not-referenced |
+| [[Source - 01-fluid-mechanics - examenes - FLUIDS_FINALEXAM_2017_ORD (pdf)\|FLUIDS_FINALEXAM_2017_ORD.pdf]] | examenes | published |
+| [[Source - 01-fluid-mechanics - examenes - FLUIDS_FINALEXAM_2021_ORD (pdf)\|FLUIDS_FINALEXAM_2021_ORD.pdf]] | examenes | published |
+| [[Source - 01-fluid-mechanics - examenes - FLUIDS_FINALEXAM_2022_EXTRA (pdf)\|FLUIDS_FINALEXAM_2022_EXTRA.pdf]] | examenes | published |
+| [[Source - 01-fluid-mechanics - examenes - FLUIDS_FINALEXAM_2022_ORD (pdf)\|FLUIDS_FINALEXAM_2022_ORD.pdf]] | examenes | published |
+| [[Source - 01-fluid-mechanics - examenes - FLUIDS_FIRSTPARTIAL_2011 (pdf)\|FLUIDS_FIRSTPARTIAL_2011.pdf]] | examenes | published |
+| [[Source - 01-fluid-mechanics - examenes - FLUIDS_FIRSTPARTIAL_2013 (pdf)\|FLUIDS_FIRSTPARTIAL_2013.pdf]] | examenes | published |
+| [[Source - 01-fluid-mechanics - examenes - FLUIDS_FIRSTPARTIAL_2013_QUIZ (pdf)\|FLUIDS_FIRSTPARTIAL_2013_QUIZ.pdf]] | examenes | published |
+| [[Source - 01-fluid-mechanics - examenes - FLUIDS_FIRSTPARTIAL_2014_QUIZ (pdf)\|FLUIDS_FIRSTPARTIAL_2014_QUIZ.pdf]] | examenes | published |
+| [[Source - 01-fluid-mechanics - examenes - FLUIDS_FIRSTPARTIAL_2014_SOL (pdf)\|FLUIDS_FIRSTPARTIAL_2014_SOL.pdf]] | examenes | published |
+| [[Source - 01-fluid-mechanics - examenes - FLUIDS_FIRSTPARTIAL_2016 (pdf)\|FLUIDS_FIRSTPARTIAL_2016.pdf]] | examenes | published |
+| [[Source - 01-fluid-mechanics - examenes - FLUIDS_FIRSTPARTIAL_2017_SOL (pdf)\|FLUIDS_FIRSTPARTIAL_2017_SOL.pdf]] | examenes | published |
+| [[Source - 01-fluid-mechanics - examenes - FLUIDS_FIRSTPARTIAL_2020 (pdf)\|FLUIDS_FIRSTPARTIAL_2020.pdf]] | examenes | published |
+| [[Source - 01-fluid-mechanics - examenes - FLUIDS_FIRSTPARTIAL_2021 (pdf)\|FLUIDS_FIRSTPARTIAL_2021.pdf]] | examenes | published |
+| [[Source - 01-fluid-mechanics - examenes - FLUIDS_FIRSTPARTIAL_2022 (pdf)\|FLUIDS_FIRSTPARTIAL_2022.pdf]] | examenes | published |
+| [[Source - 01-fluid-mechanics - examenes - FLUIDS_FIRSTPARTIAL_2024 (pdf)\|FLUIDS_FIRSTPARTIAL_2024.pdf]] | examenes | published |
+| [[Source - 01-fluid-mechanics - examenes - FLUIDS_FIRSTPARTIAL_2025 (pdf)\|FLUIDS_FIRSTPARTIAL_2025.pdf]] | examenes | published |
+| [[Source - 01-fluid-mechanics - examenes - FLUIDS_SECONDPARTIAL_2011 (pdf)\|FLUIDS_SECONDPARTIAL_2011.pdf]] | examenes | published |
+| [[Source - 01-fluid-mechanics - examenes - FLUIDS_SECONDPARTIAL_2013_SOL_P1 (pdf)\|FLUIDS_SECONDPARTIAL_2013_SOL_P1.pdf]] | examenes | published |
+| [[Source - 01-fluid-mechanics - examenes - FLUIDS_SECONDPARTIAL_2013_SOL_P2 (pdf)\|FLUIDS_SECONDPARTIAL_2013_SOL_P2.pdf]] | examenes | published |
+| [[Source - 01-fluid-mechanics - examenes - FLUIDS_SECONDPARTIAL_2013_SOL_P3 (pdf)\|FLUIDS_SECONDPARTIAL_2013_SOL_P3.pdf]] | examenes | published |
+| [[Source - 01-fluid-mechanics - examenes - FLUIDS_SECONDPARTIAL_2013_SOL_P4 (pdf)\|FLUIDS_SECONDPARTIAL_2013_SOL_P4.pdf]] | examenes | published |
+| [[Source - 01-fluid-mechanics - examenes - FLUIDS_SECONDPARTIAL_2014_SOL (pdf)\|FLUIDS_SECONDPARTIAL_2014_SOL.pdf]] | examenes | published |
+| [[Source - 01-fluid-mechanics - examenes - FLUIDS_SECONDPARTIAL_2015 (pdf)\|FLUIDS_SECONDPARTIAL_2015.pdf]] | examenes | published |
+| [[Source - 01-fluid-mechanics - examenes - FLUIDS_SECONDPARTIAL_2016 (pdf)\|FLUIDS_SECONDPARTIAL_2016.pdf]] | examenes | published |
+| [[Source - 01-fluid-mechanics - examenes - FLUIDS_SECONDPARTIAL_2016_RETAKE (pdf)\|FLUIDS_SECONDPARTIAL_2016_RETAKE.pdf]] | examenes | published |
+| [[Source - 01-fluid-mechanics - examenes - FLUIDS_SECONDPARTIAL_2016_SOL (pdf)\|FLUIDS_SECONDPARTIAL_2016_SOL.pdf]] | examenes | published |
+| [[Source - 01-fluid-mechanics - examenes - FLUIDS_SECONDPARTIAL_2017 (pdf)\|FLUIDS_SECONDPARTIAL_2017.pdf]] | examenes | published |
+| [[Source - 01-fluid-mechanics - examenes - FLUIDS_SECONDPARTIAL_2017_RETAKE (pdf)\|FLUIDS_SECONDPARTIAL_2017_RETAKE.pdf]] | examenes | published |
+| [[Source - 01-fluid-mechanics - examenes - FLUIDS_SECONDPARTIAL_2018_RETAKE_SOL_P1 (pdf)\|FLUIDS_SECONDPARTIAL_2018_RETAKE_SOL_P1.pdf]] | examenes | published |
+| [[Source - 01-fluid-mechanics - examenes - FLUIDS_SECONDPARTIAL_2018_RETAKE_SOL_P2 (pdf)\|FLUIDS_SECONDPARTIAL_2018_RETAKE_SOL_P2.pdf]] | examenes | published |
+| [[Source - 01-fluid-mechanics - examenes - FLUIDS_SECONDPARTIAL_2021 (pdf)\|FLUIDS_SECONDPARTIAL_2021.pdf]] | examenes | published |
+| [[Source - 01-fluid-mechanics - examenes - FLUIDS_SECONDPARTIAL_2021_RETAKE (pdf)\|FLUIDS_SECONDPARTIAL_2021_RETAKE.pdf]] | examenes | published |
+| [[Source - 01-fluid-mechanics - examenes - FLUIDS_SECONDPARTIAL_2022 (pdf)\|FLUIDS_SECONDPARTIAL_2022.pdf]] | examenes | published |
+| [[Source - 01-fluid-mechanics - examenes - FLUIDS_SECONDPARTIAL_2025 (pdf)\|FLUIDS_SECONDPARTIAL_2025.pdf]] | examenes | published |
 
 ## examenes/ExamInstructionsMidterm
 
 | File | Kind | Status |
 | :--- | :--- | :--- |
-| [[Source - 01-fluid-mechanics - examenes - ExamInstructionsMidterm - exam_instructions_midterm (pdf)\|exam_instructions_midterm.pdf]] | examenes | not-referenced |
+| [[Source - 01-fluid-mechanics - examenes - ExamInstructionsMidterm - exam_instructions_midterm (pdf)\|exam_instructions_midterm.pdf]] | examenes | published |
 
 ## examenes/other-universities
 
 | File | Kind | Status |
 | :--- | :--- | :--- |
-| [[Source - 01-fluid-mechanics - examenes - other-universities - FLUIDS_OTHERUNI_2023_SEVILLA_EXTRA_P2 (pdf)\|FLUIDS_OTHERUNI_2023_SEVILLA_EXTRA_P2.pdf]] | examenes | not-referenced |
-| [[Source - 01-fluid-mechanics - examenes - other-universities - FLUIDS_OTHERUNI_2024_SEVILLA_PRACTICE_P2 (pdf)\|FLUIDS_OTHERUNI_2024_SEVILLA_PRACTICE_P2.pdf]] | examenes | not-referenced |
-| [[Source - 01-fluid-mechanics - examenes - other-universities - FLUIDS_OTHERUNI_2025_SEVILLA_EXTRA_P2 (pdf)\|FLUIDS_OTHERUNI_2025_SEVILLA_EXTRA_P2.pdf]] | examenes | not-referenced |
-| [[Source - 01-fluid-mechanics - examenes - other-universities - FLUIDS_OTHERUNI_2025_SEVILLA_EXTRA_P3 (pdf)\|FLUIDS_OTHERUNI_2025_SEVILLA_EXTRA_P3.pdf]] | examenes | not-referenced |
-| [[Source - 01-fluid-mechanics - examenes - other-universities - FLUIDS_OTHERUNI_2025_SEVILLA_ORD (pdf)\|FLUIDS_OTHERUNI_2025_SEVILLA_ORD.pdf]] | examenes | not-referenced |
-| [[Source - 01-fluid-mechanics - examenes - other-universities - FLUIDS_OTHERUNI_2026_CORDOBA_MECHANICAL_ENGINEERING_ORD_SOL (pdf)\|FLUIDS_OTHERUNI_2026_CORDOBA_MECHANICAL_ENGINEERING_ORD_SOL.pdf]] | examenes | not-referenced |
+| [[Source - 01-fluid-mechanics - examenes - other-universities - FLUIDS_OTHERUNI_2023_SEVILLA_EXTRA_P2 (pdf)\|FLUIDS_OTHERUNI_2023_SEVILLA_EXTRA_P2.pdf]] | examenes | published |
+| [[Source - 01-fluid-mechanics - examenes - other-universities - FLUIDS_OTHERUNI_2024_SEVILLA_PRACTICE_P2 (pdf)\|FLUIDS_OTHERUNI_2024_SEVILLA_PRACTICE_P2.pdf]] | examenes | published |
+| [[Source - 01-fluid-mechanics - examenes - other-universities - FLUIDS_OTHERUNI_2025_SEVILLA_EXTRA_P2 (pdf)\|FLUIDS_OTHERUNI_2025_SEVILLA_EXTRA_P2.pdf]] | examenes | published |
+| [[Source - 01-fluid-mechanics - examenes - other-universities - FLUIDS_OTHERUNI_2025_SEVILLA_EXTRA_P3 (pdf)\|FLUIDS_OTHERUNI_2025_SEVILLA_EXTRA_P3.pdf]] | examenes | published |
+| [[Source - 01-fluid-mechanics - examenes - other-universities - FLUIDS_OTHERUNI_2025_SEVILLA_ORD (pdf)\|FLUIDS_OTHERUNI_2025_SEVILLA_ORD.pdf]] | examenes | published |
+| [[Source - 01-fluid-mechanics - examenes - other-universities - FLUIDS_OTHERUNI_2026_CORDOBA_MECHANICAL_ENGINEERING_ORD_SOL (pdf)\|FLUIDS_OTHERUNI_2026_CORDOBA_MECHANICAL_ENGINEERING_ORD_SOL.pdf]] | examenes | published |
 | [[Source - 01-fluid-mechanics - examenes - other-universities - FLUIDS_OTHERUNI_2026_SEVILLA_ORD_P2 (jpg)\|FLUIDS_OTHERUNI_2026_SEVILLA_ORD_P2.jpg]] | examenes | not-referenced |
-| [[Source - 01-fluid-mechanics - examenes - other-universities - FLUIDS_OTHERUNI_UNDATED_SEVILLA_EXTRA_SOL (pdf)\|FLUIDS_OTHERUNI_UNDATED_SEVILLA_EXTRA_SOL.pdf]] | examenes | not-referenced |
+| [[Source - 01-fluid-mechanics - examenes - other-universities - FLUIDS_OTHERUNI_UNDATED_SEVILLA_EXTRA_SOL (pdf)\|FLUIDS_OTHERUNI_UNDATED_SEVILLA_EXTRA_SOL.pdf]] | examenes | published |
 
 ## laboratorios/general-instructions
 
@@ -315,7 +317,7 @@ tags:
 | [[Source - 01-fluid-mechanics - unit-03-conservation-laws - problemas - CL20 (pdf)\|CL20.pdf]] | problemas | referenced |
 | [[Source - 01-fluid-mechanics - unit-03-conservation-laws - problemas - CL21 (pdf)\|CL21.pdf]] | problemas | referenced |
 | [[Source - 01-fluid-mechanics - unit-03-conservation-laws - problemas - CL22 (pdf)\|CL22.pdf]] | problemas | referenced |
-| [[Source - 01-fluid-mechanics - unit-03-conservation-laws - problemas - examen_midterm_2014 (pdf)\|examen_midterm_2014.pdf]] | problemas | not-referenced |
+| [[Source - 01-fluid-mechanics - unit-03-conservation-laws - problemas - examen_midterm_2014 (pdf)\|examen_midterm_2014.pdf]] | problemas | published |
 
 ## unit-04-navier-stokes/problemas
 

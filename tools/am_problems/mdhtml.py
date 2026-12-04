@@ -144,7 +144,7 @@ def render(blocks, figure_html):
 
 
 def split_note(text):
-    """(front matter dict, title, statement markdown, [(phase number, heading, markdown)]) of an exercise note."""
+    """(front matter dict, title, statement markdown, [(block number 1-4 by position, heading, markdown)]) of an exercise note."""
     m = re.match(r"---\n(.*?)\n---\n", text, re.S)
     fm, tags = {}, []
     for ln in m.group(1).split("\n"):
@@ -166,11 +166,8 @@ def split_note(text):
     statement, phases = "", []
     for part in parts:
         head, _, rest = part.partition("\n")
-        pm = re.match(r"Phase (\d+): (.*)", head)
         if head.strip() == "Statement":
             statement = rest
-        elif pm:
-            phases.append((int(pm.group(1)), pm.group(2).strip(), rest))
-        elif head.strip():
+        elif head.strip():                      # solution sections are told apart by position (1 to 4), never by a label
             phases.append((min(len(phases) + 1, 4), head.strip(), rest))
     return fm, title, statement, phases

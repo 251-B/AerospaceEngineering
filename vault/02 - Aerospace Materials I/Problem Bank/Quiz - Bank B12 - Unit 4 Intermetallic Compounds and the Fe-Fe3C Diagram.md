@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 4: intermetallic compounds, congruent and incongruent melting; phases of the Fe-Fe3C diagram"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 4: intermetallic compounds, congruent and incongruent melting; phases of the Fe-Fe3C diagram"
 bank_id: B12
 title: "Intermetallic compounds and the Fe-Fe3C diagram"
 category: mt2_test_block
@@ -14,7 +15,7 @@ concepts:
   - u4-fec-carbon-solubility
   - u4-fec-ranges
 difficulty: 2
-origen: "Includes official exam statements from Q2(a) of MATERIALS_FINALEXAM_2015_EXTRA.pdf (p. 3); other questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf. Data from Session 8 Slides 14-17 and Session 9 Slides 4-8 (Fe-Fe3C: 0.022 wt% C at 727 °C, 2.14 wt% C at 1147 °C, Fe3C at 6.67 wt% C)."
+sources: "Includes official exam statements from Q2(a) of MATERIALS_FINALEXAM_2015_EXTRA.pdf (p. 3); other questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf. Data from Session 8 Slides 14-17 and Session 9 Slides 4-8 (Fe-Fe3C: 0.022 wt% C at 727 °C, 2.14 wt% C at 1147 °C, Fe3C at 6.67 wt% C)."
 tags:
   - problem-bank
   - midterm-2

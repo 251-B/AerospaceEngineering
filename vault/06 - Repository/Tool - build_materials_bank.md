@@ -1,17 +1,18 @@
 ---
-subject: "Repository"
+type: tool
+subject: Repository
 tags:
   - repository
   - tool
   - generator
-source: "tools/build_materials_bank.py"
+sources: "tools/build_materials_bank.py"
 ---
 
 # Tool - build_materials_bank
 
 ## Purpose
 
-Builds the Aerospace Materials I Midterm 2 bank (Assessment Test II, Units 4 to 7) from the notes of `vault/02 - Aerospace Materials I/Problem Bank/`, indexed by [[Problem Set - Aerospace Materials I Problem Bank]] and specified by [[Rules - Midterm 2 Exam Style Analysis]].
+Builds the Aerospace Materials I Midterm 2 bank (Assessment Test II, Units 4 to 7) from the notes of `vault/02 - Aerospace Materials I/Problem Bank/`, indexed by [[Problem Set - Aerospace Materials I Problem Bank]] and specified by [[Rules - MAT Midterm 2 Exam Style Analysis]].
 
 Two kinds of notes:
 

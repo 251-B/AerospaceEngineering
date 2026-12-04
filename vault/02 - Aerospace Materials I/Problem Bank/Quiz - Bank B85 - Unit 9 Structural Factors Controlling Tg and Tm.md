@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 9: structural factors controlling Tg and Tm — side groups, polarity, crosslinking, chain stiffness, hydrogen bonding and crystallinity"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 9: structural factors controlling Tg and Tm — side groups, polarity, crosslinking, chain stiffness, hydrogen bonding and crystallinity"
 bank_id: B85
 title: "Structural factors controlling Tg and Tm"
 category: mt3_test_block
@@ -17,7 +18,7 @@ concepts:
   - u9-tm-tacticity-polarity-pairs
   - u9-tg-matching-polymers
 difficulty: 2
-origen: "Questions written for the bank in the style of Part I of MATERIALS_THIRDPARTIAL_2020.pdf, including adaptations of 2017 ORD Q8a, 2016 EXTRA Q8a, 2014 EXTRA Q5a, and Problems T9 Q4. Content from Session 19 Slides 24-29 and Session 20 Slides 8-9."
+sources: "Questions written for the bank in the style of Part I of MATERIALS_THIRDPARTIAL_2020.pdf, including adaptations of 2017 ORD Q8a, 2016 EXTRA Q8a, 2014 EXTRA Q5a, and Problems T9 Q4. Content from Session 19 Slides 24-29 and Session 20 Slides 8-9."
 tags:
   - problem-bank
   - midterm-3

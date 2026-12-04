@@ -1,4 +1,5 @@
 ---
+type: source
 subject: "Business Management"
 tags:
   - source
@@ -36,5 +37,5 @@ bytes: 416086
 - [[05 - Business Management/Problem Bank/Quiz - Bank B03 - Unit 5 Marketing Mix Segmentation and Price Elasticity]]
 - [[05 - Business Management/Problem Bank/Quiz - Bank B08 - Unit 5 Revenue Life Cycle Pricing and Channels]]
 - [[05 - Business Management/Problem Bank/Quiz - Bank F03 - Unit 5 Marketing Concepts Mix and Elasticity]]
-- [[05 - Business Management/Problem Bank/Rules - Midterm 2 Exam Style Analysis]]
+- [[05 - Business Management/Problem Bank/Rules - BM Midterm 2 Exam Style Analysis]]
 - [[05 - Business Management/Topic 5 - Marketing and Sales Management]]

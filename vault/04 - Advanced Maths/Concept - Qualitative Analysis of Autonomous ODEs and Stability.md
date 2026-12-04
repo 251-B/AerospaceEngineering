@@ -1,18 +1,21 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 2: First-Order ODEs and Qualitative Dynamics"
+type: concept
+subject: Advanced Maths
+unit: 2
+topic: "Tema 2: First-Order ODEs and Qualitative Dynamics"
 tags:
-  - teoria
-  - concepto-clave
-  - sistemas-autonomos
-  - estabilidad-lineal
-  - retrato-de-fase
-  - no-interseccion
-  - picard-confinamiento
-dificultad: alta
-prerrequisitos:
+  - theory
+  - key-concept
+  - autonomous-systems
+  - linear-stability
+  - phase-portrait
+  - non-intersection
+  - picard-confinement
+difficulty: 3
+prerequisites:
   - "Calculus I (Taylor expansion, Curve sketching)"
   - "[[04 - Advanced Maths/Concept - Well-Posed Problems and Picard Theorem|Well-Posed Problems and Picard Theorem]]"
+summary: "Qualitative phase-line analysis of autonomous first-order ODEs, linear and higher-order stability tests, Picard no-crossing confinement, and pitchfork bifurcations."
 ---
 
 # 📖 Análisis Cualitativo de EDOs Autónomas y Estabilidad
@@ -23,19 +26,9 @@ prerrequisitos:
 
 ## 🎯 1. Autonomous Differential Equations and Equilibria
 
-An ordinary differential equation is **autonomous** if the rate of change $\dot{x} \equiv \frac{dx}{dt}$ does not depend explicitly on the independent variable time $t$:
-
-$$ \frac{dx}{dt} = f(x) \tag{1} $$
-
-where $f: \mathbb{R} \to \mathbb{R}$ is a $C^1$ scalar vector field.
-
-### Stationary Points (Equilibria / Critical Points)
-A state $x^* \in \mathbb{R}$ is an **equilibrium point** (or stationary/fixed point) of $(1)$ if the velocity vanishes:
-
-$$ f(x^*) = 0 \tag{2} $$
-
-If the system starts at an equilibrium $x(0) = x^*$, the unique solution is constant for all time:
-$$ x(t) \equiv x^* \quad \forall t \in \mathbb{R} $$
+An autonomous ODE $\dot{x} = f(x)$ has no explicit time dependence; its stationary points $x^*$ are the constant solutions where $f$ vanishes, used to partition the real line before evaluating stability:
+$$\boxed{\frac{dx}{dt} = f(x), \qquad f(x^*) = 0 \implies x(t) \equiv x^*}$$
+Full introduction and class examples: [[Topic 2 - First-Order ODEs and Qualitative Dynamics#4. Autonomous first-order ODEs and stationary points Notes, p. 3; Robinson, Secs. 7.1-7.3|4. Autonomous first-order ODEs and stationary points]].
 
 ```mermaid
 flowchart LR
@@ -77,9 +70,9 @@ $$ \xi(t) = \xi_0 \exp\left( f'(x^*) t \right) \tag{5} $$
 
 ## 🧭 3. 1D Phase Line Dynamics
 
-Because $x$ is a scalar, the state space is the real line $\mathbb{R}$ (the **phase line**). The sign of $f(x)$ dictates the direction of motion:
-* If $f(x) > 0$: $\dot{x} > 0 \implies$ the state $x(t)$ moves to the **right** ($\to$).
-* If $f(x) < 0$: $\dot{x} < 0 \implies$ the state $x(t)$ moves to the **left** ($\leftarrow$).
+On the scalar phase line $\mathbb{R}$, the sign of $f(x)$ fixes the flow direction without integrating:
+$$\boxed{f(x) > 0 \implies \dot{x} > 0 \ (\to), \qquad f(x) < 0 \implies \dot{x} < 0 \ (\leftarrow)}$$
+Use this between equilibria to sketch qualitative trajectories; see [[Topic 2 - First-Order ODEs and Qualitative Dynamics#4. Autonomous first-order ODEs and stationary points Notes, p. 3; Robinson, Secs. 7.1-7.3|4. Autonomous first-order ODEs and stationary points]].
 
 ```mermaid
 stateDiagram-v2

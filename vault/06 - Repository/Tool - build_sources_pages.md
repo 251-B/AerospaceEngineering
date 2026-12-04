@@ -1,10 +1,11 @@
 ---
-subject: "Repository"
+type: tool
+subject: Repository
 tags:
   - repository
   - tool
   - generator
-source: "tools/build_sources_pages.py"
+sources: "tools/build_sources_pages.py"
 ---
 
 # Tool - build_sources_pages
@@ -24,7 +25,7 @@ It reads `sources/cuatrimestre-1/` through `build_manifest` in `tools/sources_ma
 ## When to run
 
 - After adding, renaming or removing a PDF under `sources/`.
-- Gate: run with `--check`. These pages are never edited by hand (see [[Rules - AGENTS.md]]).
+- Gate: run with `--check`. These pages are never edited by hand (see [[Rules - AGENTS]]).
 
 ## Related
 

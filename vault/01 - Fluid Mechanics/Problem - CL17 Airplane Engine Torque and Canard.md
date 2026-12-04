@@ -1,14 +1,16 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 3: Conservation Laws"
+type: problem
+subject: Fluid Mechanics
+unit: 3
+topic: "Topic 3: Conservation Laws"
 tags:
-  - problema-examen
-  - leyes-de-conservacion
-  - momento-angular
-  - energia
-  - empuje
-dificultad: media
-fuente: "sources/cuatrimestre-1/01-fluid-mechanics/unit-03-conservation-laws/problemas/CL17.pdf"
+  - exam-problem
+  - conservation-laws
+  - angular-momentum
+  - energy
+  - buoyancy
+difficulty: 2
+sources: "sources/cuatrimestre-1/01-fluid-mechanics/unit-03-conservation-laws/problemas/CL17.pdf"
 id: "cl17"
 pill: "CL17: Ramjet Airplane"
 tags_html:
@@ -37,7 +39,7 @@ An experimental airplane is powered by an engine without moving parts that deliv
 
 Source: CL17.pdf (page 1, exam of June 27, 2013; statement only, no official solution in the source). Notes.pdf, Chapter 3: integral mass balance Eq. 3.11, integral momentum balance Eq. 3.36, integral angular momentum balance Eq. 3.38, integral total energy balance Eq. 3.46.
 
-## Phase 1: Hypotheses, Data and Unknowns
+## Hypotheses, Data and Unknowns
 
 - Steady; neglect $\bar{g}$; uniform properties at the inlet and outlet; perfect gas, $h = \frac{\gamma}{\gamma-1}\frac{p}{\rho}$; no moving parts (no shaft work); the heat $\dot{Q}$ is the only energy input.
 - Surrounding air at $p_a$ everywhere except at the two sections; viscous stresses negligible on the sections.
@@ -55,7 +57,7 @@ Source: CL17.pdf (page 1, exam of June 27, 2013; statement only, no official sol
 > [!info] No official solution
 > CL17.pdf contains only the statement. The solution below is derived independently and checked numerically; there is no official key to compare with.
 
-## Phase 2: Frames, Control Volume and Surfaces
+## Frames, Control Volume and Surfaces
 
 - Frame fixed to the airplane (steady flight or test bench), origin at the CoG, $\bar{e}_x$ towards the tail, $\bar{e}_y$ upwards, $\bar{e}_z$ towards the reader. Fixed control volume: the air inside the engine.
 - Surfaces: $\Sigma_i$ (inlet, $\bar{n} = -\bar{e}_x$, area $a_ib$), $\Sigma_o$ (outlet, $\bar{n} = +\bar{e}_x$, area $a_ob$), $\Sigma_w$ (engine walls, at rest).
@@ -67,7 +69,7 @@ $$ \boxed{\,\bar{T} = \int_{\Sigma_w}\left[(p - p_a)\,\bar{n} - \bar{\bar{\tau}}
 
 $$ \boxed{\,\bar{M} = \int_{\Sigma_w}\bar{x}\wedge\left[(p - p_a)\,\bar{n} - \bar{\bar{\tau}}'\cdot\bar{n}\right]d\sigma\,} $$
 
-## Phase 3: Balances, Surface by Surface
+## Balances, Surface by Surface
 
 **1. Mass (Notes Eq. 3.11)**
 
@@ -139,7 +141,7 @@ The lift $F\bar{e}_y$ of the canard, applied at $x = -L$, has moment $(-L\bar{e}
 
 $$ \boxed{\,L = \frac{M_z}{F} = \frac{b}{2F}\left[\left(\rho_iV_i^2 + p_i - p_a\right)a_i^2 + \left(\rho_oV_o^2 + p_o - p_a\right)a_o^2\right]\,} \tag{5} $$
 
-## Phase 4: Interpretation, Limits and Dimensional Check
+## Interpretation, Limits and Dimensional Check
 
 - The airflow enters below the CoG and leaves above it, so both the intake (pushed backwards) and the exhaust reaction (pushed forwards) create a positive $M_z$ provided $\rho V^2 + p - p_a > 0$ at each section (in the example $\rho_iV_i^2 + p_i - p_a = 12\,500$ Pa at the intake, and $p_o = p_a$ at the exit), which pitches the nose down (the nose is at $-x$). The canard ahead of the CoG with an upward lift balances it, which is why $L > 0$.
 - Heating raises the stagnation enthalpy (2): the gas leaves faster ($V_o > V_i$), giving the thrust (3) along $-\bar{e}_x$ (forwards).

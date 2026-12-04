@@ -1,13 +1,15 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 6: Dimensional Analysis"
+type: problem
+subject: Fluid Mechanics
+unit: 6
+topic: "Topic 6: Dimensional Analysis"
 tags:
-  - problema-examen
-  - analisis-dimensional
-  - teorema-pi
-  - adimensionalizacion
-dificultad: alta
-fuente: "sources/cuatrimestre-1/01-fluid-mechanics/unit-06-dimensional-analysis/problemas/DA14.pdf"
+  - exam-problem
+  - dimensional-analysis
+  - pi-theorem
+  - nondimensionalization
+difficulty: 3
+sources: "sources/cuatrimestre-1/01-fluid-mechanics/unit-06-dimensional-analysis/problemas/DA14.pdf"
 id: "da14"
 pill: "DA14: Rotating cavity"
 sheets:

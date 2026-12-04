@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 4: phase diagrams"
+type: problem
+subject: Aerospace Materials I
+topic: "Unit 4: phase diagrams"
 bank_id: P07
 title: "Composition of an Ag-Cu alloy worked backwards from its micrograph"
 category: mt2_problem
@@ -11,7 +12,7 @@ difficulty: 3
 points: 3.0
 time_minutes: 30
 official: false
-origen: "Problem written for the bank in the style of Problem 2 of Problems T4_PhaseDiagrams I.pdf and of the 2016 and 2017 extraordinary finals (composition worked backwards from a microstructure), with the Ag-Cu values of the problem sheet (p. 2); not an official exercise. Verified with tools/materials_bank/verify_mt2.py"
+sources: "Problem written for the bank in the style of Problem 2 of Problems T4_PhaseDiagrams I.pdf and of the 2016 and 2017 extraordinary finals (composition worked backwards from a microstructure), with the Ag-Cu values of the problem sheet (p. 2); not an official exercise. Verified with tools/materials_bank/verify_mt2.py"
 tags:
   - problem-bank
   - midterm-2

@@ -1,8 +1,10 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 2: Structure of Materials and Crystalline Defects"
-origen: "Problems T2 defects.pdf, Problem 7"
-dificultad: medium
+type: problem
+subject: Aerospace Materials I
+unit: 2
+topic: "Topic 2: Structure of Materials and Crystalline Defects"
+sources: "Problems T2 defects.pdf, Problem 7"
+difficulty: 2
 tags:
   - official-problem
   - solved
@@ -21,7 +23,7 @@ tags:
 
 ---
 
-## 📊 1. Phase 1: Hypotheses and Degrees of Freedom
+## 📊 1. Hypotheses and Degrees of Freedom
 
 ### Lattice Model:
 * Structure: Face-Centred Cubic (FCC), with lattice parameter $a$.
@@ -43,7 +45,7 @@ Hypotheses: both dislocations are in the same FCC crystal, so $k$ (which depends
 
 ---
 
-## 🧠 2. Phase 2: Frames and Change of Basis
+## 🧠 2. Frames and Change of Basis
 
 Citing the mechanics of dislocations [Session 4 Slides 29, 36]:
 1. **Elastic energy of a dislocation** (the course states it as "E used to move a dislocation $\propto |b|^2$" [Session 4 Slide 36]; in the literature this is the basis of Frank's criterion, an extension name not used on the slides):
@@ -58,7 +60,7 @@ Citing the mechanics of dislocations [Session 4 Slides 29, 36]:
 
 ---
 
-## 🔢 3. Phase 3: Step-by-Step Analytical Proof
+## 🔢 3. Step-by-Step Analytical Proof
 
 ### 1. Geometry of the FCC cell
 In FCC the atoms touch along the face diagonal, which holds $4R$ (a corner atom contributes $R$, the face-centre atom $2R$, the opposite corner atom $R$). By Pythagoras on a face of side $a$:
@@ -83,7 +85,7 @@ The two routes (through $a$ and through $R$) agree, and the result is the one re
 
 ---
 
-## 🎯 4. Phase 4: Units and Limits, with Metallurgical Consequences
+## 🎯 4. Units and Limits, with Metallurgical Consequences
 
 1. **Dimensional check:** $[k\,b^2] = \text{Pa}\cdot\text{m}^2 = \frac{\text{N}}{\text{m}^2}\cdot\text{m}^2 = \text{N} = \frac{\text{J}}{\text{m}}$, an energy per unit length of dislocation line, as expected. The ratio $E_1/E_2 = \frac{\text{J/m}}{\text{J/m}}$ is dimensionless, and so is $b_1/b_2 = \frac{2\sqrt{2}R}{2R} = \sqrt{2}$; squaring it gives back $(\sqrt{2})^2 = 2$.
 2. **Independence of the material:** $a$ (or $R$) and $k$ cancel, so the ratio $2$ holds for every FCC metal (Al, Cu, Ni, ...), whatever its lattice parameter or shear modulus.

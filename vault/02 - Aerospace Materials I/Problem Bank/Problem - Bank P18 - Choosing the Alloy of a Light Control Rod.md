@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 5: loaded bar"
+type: problem
+subject: Aerospace Materials I
+topic: "Unit 5: loaded bar"
 bank_id: P18
 title: "Choosing the alloy of a light control rod"
 category: mt2_problem
@@ -11,7 +12,7 @@ difficulty: 2
 points: 2.0
 time_minutes: 15
 official: false
-origen: "Problem written for the bank in the style of the final of January 2016 (question 5) in MATERIALS_FINALEXAM_2016_ORD_SOL.pdf; not an official exercise. The four alloys are hypothetical, with moduli taken from Session 11, Slide 17. Verified with tools/materials_bank/verify_mt2.py"
+sources: "Problem written for the bank in the style of the final of January 2016 (question 5) in MATERIALS_FINALEXAM_2016_ORD_SOL.pdf; not an official exercise. The four alloys are hypothetical, with moduli taken from Session 11, Slide 17. Verified with tools/materials_bank/verify_mt2.py"
 tags:
   - problem-bank
   - midterm-2

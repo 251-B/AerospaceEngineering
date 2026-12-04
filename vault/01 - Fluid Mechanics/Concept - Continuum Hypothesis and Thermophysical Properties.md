@@ -1,7 +1,9 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 1: Fluid Properties and Fundamentals"
-fuentes:
+type: concept
+subject: Fluid Mechanics
+unit: 1
+topic: "Topic 1: Fluid Properties and Fundamentals"
+sources:
   - "Notes.pdf (Sánchez & Rodríguez-Rodríguez, UC3M), Chapter 1, pp. 1-8"
   - "slides_Chapters1-2.pdf, Slides 1.0 to 1.8"
 tags:
@@ -11,8 +13,8 @@ tags:
   - fluid-particle
   - lte
   - knudsen
-dificultad: medium
-prerrequisitos: []
+difficulty: 2
+prerequisites: []
 ---
 
 # 📖 Continuum Hypothesis, Fluid Particle and Thermophysics

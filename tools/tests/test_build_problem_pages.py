@@ -20,7 +20,7 @@ tags: [x]
 
 The company sells $10$ units.
 
-## Phase 1 — Setup
+## Setup
 
 ### Step 1. Revenue
 
@@ -39,7 +39,7 @@ class HelperTests(unittest.TestCase):
     def test_sections_split_statement_and_phases(self):
         md = bpp.bt.strip_frontmatter(NOTE)
         secs = bpp.sections(md)
-        self.assertEqual([t for t, _ in secs], ["📄 Statement", "Phase 1 — Setup"])
+        self.assertEqual([t for t, _ in secs], ["📄 Statement", "Setup"])
         self.assertIn("sells $10$ units", secs[0][1])
 
     def test_render_makes_step_titles_math_and_callouts(self):

@@ -1,8 +1,10 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 2: Structure of Materials and Crystalline Defects"
-origen: "Problems T2_CrystStruct.pdf, Problem 13"
-dificultad: high
+type: problem
+subject: Aerospace Materials I
+unit: 2
+topic: "Topic 2: Structure of Materials and Crystalline Defects"
+sources: "Problems T2_CrystStruct.pdf, Problem 13"
+difficulty: 3
 tags:
   - official-problem
   - solved
@@ -29,7 +31,7 @@ tags:
 
 ---
 
-## 📊 1. Phase 1: Hypotheses and Degrees of Freedom
+## 📊 1. Hypotheses and Degrees of Freedom
 
 ### Input Data:
 * Atomic radius: $R = 1.98\text{ \AA} = 1.98 \times 10^{-8}\text{ cm}$.
@@ -43,7 +45,7 @@ tags:
 
 ---
 
-## 🧠 2. Phase 2: Frames and Change of Basis
+## 🧠 2. Frames and Change of Basis
 
 1. **Deduction of the Lattice Parameters ($a, b, c$):**
    * We know $c = 7.0\text{ \AA}$.
@@ -62,7 +64,7 @@ tags:
 
 ---
 
-## 🔢 3. Phase 3: Step-by-Step Derivation
+## 🔢 3. Step-by-Step Derivation
 
 ### 1. Part a: Parameters and Lattice Type
 * $c = 7.0\text{ \AA}$.
@@ -122,7 +124,7 @@ tags:
 
 ---
 
-## 🎯 4. Phase 4: Units and Limits
+## 🎯 4. Units and Limits
 
 * The results agree with the official solution except for rounding differences (see the discrepancy note): $\text{APF} = 0.62$ reflects the lower packing typical of an anisotropic orthorhombic cell relative to the FCC limit ($0.74$), and the planar densities confirm that the most densely packed plane $(100)$ has a smaller area and a higher atomic concentration than $(110)$.
 

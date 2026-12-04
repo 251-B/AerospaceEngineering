@@ -1,16 +1,18 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 4: Systems of First-Order ODEs and the Phase Plane"
-origen: "probls_ch4-i_2627_v2.pdf - Exercise 8"
-dificultad: media
+type: problem
+subject: Advanced Maths
+unit: 4
+topic: "Tema 4: Systems of First-Order ODEs and the Phase Plane"
+sources: "probls_ch4-i_2627_v2.pdf - Exercise 8"
+difficulty: 2
 id: "e8"
 pill: "Eigen-data • Nodes and Saddles • Eight Portraits"
 tags:
-  - problema-resuelto
-  - retrato-de-fase
+  - solved-problem
+  - phase-portrait
   - nodos
   - puntos-silla
-  - autovalores-reales
+  - real-eigenvalues
 ---
 
 # Problem 4.I.8: General Solution and Phase Portrait from Eigenvalues and Eigenvectors
@@ -30,7 +32,7 @@ Write down the general solution and draw the phase portrait for the equation $\d
 - (vii) $\lambda_1 = 1$, $\mathbf v_1 = (1, 1)$ and $\lambda_2 = 2$, $\mathbf v_2 = (2, 1)$;
 - (viii) $\lambda_1 = -3$, $\mathbf v_1 = (1, 3)$ and $\lambda_2 = -1$, $\mathbf v_2 = (-3, 2)$;
 
-## Phase 1: Setup and classification
+## Setup and classification
 
 In every item the two eigenvalues are real and distinct, with linearly independent eigenvectors (so $\det[\mathbf v_1\ \mathbf v_2] \neq 0$, checked in each item). The general solution is then $\mathbf x = c_1e^{\lambda_1t}\mathbf v_1 + c_2e^{\lambda_2t}\mathbf v_2$ (Robinson Eq. 28.1) and the portrait is determined by the signs of $\lambda_1, \lambda_2$ (Topic 4 Sec. 6 and 9):
 
@@ -51,14 +53,14 @@ In every item the two eigenvalues are real and distinct, with linearly independe
 | (vii) | $1, 2$ | unstable node | $\mathbf v_1$ = $(1, 1)$ |
 | (viii) | $-3, -1$ | stable node | $\mathbf v_2$ = $(-3, 2)$ |
 
-## Phase 2: Formulation: how each item is treated
+## Formulation: how each item is treated
 
 For each item: (1) the general solution; (2) the matrix $A = Q\Lambda Q^{-1}$ reconstructed from the data, used to draw and to check; (3) the canonical system $\dot{\mathbf z} = \Lambda\mathbf z$ with $\mathbf z = Q^{-1}\mathbf x$ and its solution; (4) the portrait in the $\mathbf z$-plane and its image under $\mathbf x = Q\mathbf z$ in the $(x, y)$-plane, with the arrows and the tangent direction decided by the rules above.
 
 > [!info] Method of the class notes [Notes, p. 9]
 > Case 1 of the notes: $\mathbf x = C_1e^{\lambda_1t}\mathbf v_1 + C_2e^{\lambda_2t}\mathbf v_2$. With $P = (\mathbf v_1, \mathbf v_2)$ (the $Q$ of this page), $\mathbf z = P^{-1}\mathbf x$ gives $\dot{\mathbf z} = D\mathbf z$ and the orbits $z_2 = \tilde C z_1^{\lambda_2/\lambda_1}$. The table of the notes reads the portrait from $r = \lambda_2/\lambda_1$: eigenvalues of one sign give a node, tangent at the origin to the axis of the eigenvalue of smaller modulus ($z_1$-axis when $r > 1$, $z_2$-axis when $0 < r < 1$); opposite signs give a saddle. Back in $\mathbf x$ the $z$-axes become the eigenvector lines.
 
-## Phase 3: Derivation of the eight portraits
+## Derivation of the eight portraits
 
 ### (i) $\lambda_1 = 1$, $\mathbf v_1 = (1, 1)^T$; $\lambda_2 = 2$, $\mathbf v_2 = (1, -1)^T$
 
@@ -620,7 +622,7 @@ The map $\mathbf x = Q\mathbf z$ sends the $z_1$-axis to the line through $\math
 ![[attachments/AM-PS/ch4a-e8-viii-x.svg]]
 *Original $(x, y)$-plane (stable node): dashed lines are the eigenlines $\mathbf v_1 = (1, 3)$ and $\mathbf v_2 = (-3, 2)$.*
 
-## Phase 4: Interpretation and checks
+## Interpretation and checks
 
 | Item | General solution |
 | :--- | :--- |

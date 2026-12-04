@@ -1,22 +1,25 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 2: Structure of Materials and Crystalline Defects"
-fuentes: "Session 3 T2 Structure of Materials I_2025.pdf, Slides 37-52"
+type: concept
+subject: Aerospace Materials I
+unit: 2
+topic: "Topic 2: Structure of Materials and Crystalline Defects"
+sources: "Session 3 T2 Structure of Materials I_2025.pdf, Slides 37-52"
 tags:
   - theory
   - key-concept
   - miller-indices
   - directions
   - planes
-dificultad: medium
-prerrequisitos: []
+difficulty: 2
+prerequisites: []
+summary: "Summarises Miller index rules for drawing and reading crystallographic directions, planes, families, and hexagonal four-index conversions."
 ---
 
 # 📖 Concept: Miller Notation for Cubic and Hexagonal Directions and Planes
 
 > **Key idea in one sentence:** directions [u v w] are the components of a vector reduced to the smallest integers; planes (h k l) are the reciprocals of the intercepts with the axes.
 
-Full explanation: [[Topic 2 - Structure of Materials and Crystalline Defects]].
+Full explanation: [[Topic 2 - Structure of Materials and Crystalline Defects#10. Directions in the cubic cell Session 3 Slides 39-42|10. Directions in the cubic cell]], [[Topic 2 - Structure of Materials and Crystalline Defects#11. Planes in the cubic cell Session 3 Slides 44-50|11. Planes in the cubic cell]], and [[Topic 2 - Structure of Materials and Crystalline Defects#12. Directions and planes in the hexagonal cell Session 3 Slides 51-52|12. Directions and planes in the hexagonal cell]].
 
 ## 1. Directions [Session 3 Slides 39-42]
 - **Draw:** origin (or $O'$ with a 1 where an index is negative), scale so the largest index is 1, arrow to the tip.

@@ -1,12 +1,13 @@
 ---
+type: source
 subject: "Aerospace Materials I"
 tags:
   - source
   - examenes
-  - not-referenced
+  - published
 path: "sources/cuatrimestre-1/02-aerospace-materials-1/examenes/MATERIALS_FINALEXAM_2015_EXTRA_SOL.pdf"
 kind: examenes
-status: not-referenced
+status: published
 bytes: 2576326
 ---
 
@@ -19,7 +20,7 @@ bytes: 2576326
 - **Path:** `sources/cuatrimestre-1/02-aerospace-materials-1/examenes/MATERIALS_FINALEXAM_2015_EXTRA_SOL.pdf`
 - **Kind:** examenes
 - **Size:** 2.6 MB
-- **Status:** not referenced yet: no vault note mentions this file, so its content still has to be extracted
+- **Status:** published in the portal's PDF library (assets/data/sources.js); no vault note cites it yet
 
 ## Referenced by
 

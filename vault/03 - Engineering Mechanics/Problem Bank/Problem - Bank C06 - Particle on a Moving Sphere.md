@@ -1,6 +1,7 @@
 ---
-materia: Engineering Mechanics
-tema: "Unit 3: degrees of freedom, classification of constraints and work of the reaction"
+type: problem
+subject: Engineering Mechanics
+topic: "Unit 3: degrees of freedom, classification of constraints and work of the reaction"
 bank_id: C06
 title: "Particle on a moving sphere: degrees of freedom, constraint type and the work of a smooth reaction"
 category: conceptual_question
@@ -11,7 +12,7 @@ difficulty: 1
 points: 2.0
 time_minutes: 15
 official: false
-origen: "Question written for the bank in the style of the true/false questions of the final exams (MECHANICS_FINALEXAM_2013 to 2016); not an official exercise. Verified with scripts/mechanics/c06.py"
+sources: "Question written for the bank in the style of the true/false questions of the final exams (MECHANICS_FINALEXAM_2013 to 2016); not an official exercise. Verified with scripts/mechanics/c06.py"
 tags:
   - problem-bank
   - midterm-1

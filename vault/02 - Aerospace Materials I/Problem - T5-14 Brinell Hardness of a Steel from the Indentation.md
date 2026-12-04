@@ -1,8 +1,10 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 5: Mechanical Properties"
-origen: "Problems T5_MechanicalProperties.pdf, Problem 14"
-dificultad: easy
+type: problem
+subject: Aerospace Materials I
+unit: 5
+topic: "Topic 5: Mechanical Properties"
+sources: "Problems T5_MechanicalProperties.pdf, Problem 14"
+difficulty: 1
 badge: "Brinell hardness"
 tags:
   - official-problem

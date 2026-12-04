@@ -1,4 +1,5 @@
 ---
+type: source
 subject: "Advanced Maths"
 tags:
   - source
@@ -19,10 +20,11 @@ bytes: 34958
 - **Path:** `sources/cuatrimestre-1/04-advanced-maths/unit-05-fourier-series-pdes/problemas/probls_ch6_2627.pdf`
 - **Kind:** problemas
 - **Size:** 35.0 kB
-- **Status:** referenced by 12 note(s) below
+- **Status:** referenced by 13 note(s) below
 
 ## Referenced by
 
+- [[00 - Map/Map - Advanced Maths]]
 - [[04 - Advanced Maths/Advanced Maths MOC]]
 - [[04 - Advanced Maths/Problem - Ch6-P1 Sturm-Liouville Eigenvalues under Four Boundary Conditions]]
 - [[04 - Advanced Maths/Problem - Ch6-P2 Non-Standard Constant-Coefficient Eigenvalue Problems]]

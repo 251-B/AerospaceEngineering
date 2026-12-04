@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 4: binary eutectic systems and reading the Pb-Sn diagram"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 4: binary eutectic systems and reading the Pb-Sn diagram"
 bank_id: B07
 title: "Eutectic systems and the Pb-Sn diagram"
 category: mt2_test_block
@@ -12,7 +13,7 @@ concepts:
   - u4-eutectic-reaction
   - u4-eutectic-lines
 difficulty: 2
-origen: "Includes official exam question Q7 of MATERIALS_SECONDPARTIAL_2019.pdf (p. 3); other questions written for the bank in the style of Part I of Assessment Test II. Data from Session 7 Slides 26-32 (Pb-Sn: 183 °C, 18.3, 61.9 and 97.8 wt% Sn) and the melting points of Problems T4_PhaseDiagrams I.pdf, p. 1."
+sources: "Includes official exam question Q7 of MATERIALS_SECONDPARTIAL_2019.pdf (p. 3); other questions written for the bank in the style of Part I of Assessment Test II. Data from Session 7 Slides 26-32 (Pb-Sn: 183 °C, 18.3, 61.9 and 97.8 wt% Sn) and the melting points of Problems T4_PhaseDiagrams I.pdf, p. 1."
 tags:
   - problem-bank
   - midterm-2

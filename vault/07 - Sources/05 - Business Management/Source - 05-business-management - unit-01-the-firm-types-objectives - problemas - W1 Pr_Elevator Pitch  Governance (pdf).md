@@ -1,4 +1,5 @@
 ---
+type: source
 subject: "Business Management"
 tags:
   - source
@@ -23,5 +24,5 @@ bytes: 647249
 
 ## Referenced by
 
-- [[05 - Business Management/Practica 1.1 - Elevator Pitch and Value Proposition]]
-- [[05 - Business Management/Practica 1.2 - Corporate Governance and CNMV Good Governance Code]]
+- [[05 - Business Management/Practical 1.1 - Elevator Pitch and Value Proposition]]
+- [[05 - Business Management/Practical 1.2 - Corporate Governance and CNMV Good Governance Code]]

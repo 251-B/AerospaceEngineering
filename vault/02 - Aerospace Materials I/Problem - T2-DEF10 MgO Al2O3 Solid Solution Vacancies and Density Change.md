@@ -1,8 +1,10 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 2: Structure of Materials and Crystalline Defects"
-origen: "Problems T2 defects.pdf, Problem 10"
-dificultad: high
+type: problem
+subject: Aerospace Materials I
+unit: 2
+topic: "Topic 2: Structure of Materials and Crystalline Defects"
+sources: "Problems T2 defects.pdf, Problem 10"
+difficulty: 3
 tags:
   - official-problem
   - solved
@@ -23,7 +25,7 @@ tags:
 
 ---
 
-## 📊 1. Phase 1: Hypotheses and Degrees of Freedom
+## 📊 1. Hypotheses and Degrees of Freedom
 
 ### Input Data:
 * Starting matrix: Pure, perfect $\text{MgO}$ crystal (FCC rock-salt type lattice with an $\text{Mg}^{2+}$ sublattice and an $\text{O}^{2-}$ sublattice).
@@ -42,7 +44,7 @@ tags:
 
 ---
 
-## 🧠 2. Phase 2: Frames and Change of Basis
+## 🧠 2. Frames and Change of Basis
 
 1. **Cationic Vacancy Balance [Session 4 Slide 22]:**
    $$3\,\text{Mg}^{2+} \longleftrightarrow 2\,\text{Al}^{3+} + 1\,V_{\text{Mg}}''$$
@@ -67,7 +69,7 @@ tags:
 
 ---
 
-## 🔢 3. Phase 3: Step-by-Step Derivation
+## 🔢 3. Step-by-Step Derivation
 
 ### 1. Part a: Number of Vacancies per Mg Atom
 Taking the atomic proportion $N_{\text{Al}} = 15$ and $N_{\text{Mg}} = 85$:
@@ -99,7 +101,7 @@ $$\frac{N_{\text{vac}}}{N_{\text{Mg}}} = \frac{7.5}{85} = \mathbf{0.088235\text{
 
 ---
 
-## 🎯 4. Phase 4: Units and Limits
+## 🎯 4. Units and Limits
 
 * **Origin of the Density Loss:** Even though the $\text{Al}^{3+}$ cation ($M_{\text{Al}} = 26.98\text{ g/mol}$) is slightly heavier than $\text{Mg}^{2+}$ ($M_{\text{Mg}} = 24.31\text{ g/mol}$), the need to neutralise the extra charge leaves $7.5$ of the $107.5$ cation sites ($7\%$) as vacancies, which produces an overall mass deficit and a **net reduction of $\approx 3.3\%$ in the volumetric density** of the ceramic material.
 

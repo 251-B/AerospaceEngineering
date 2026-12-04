@@ -1,6 +1,7 @@
 ---
-materia: Engineering Mechanics
-tema: "Units 3 and 4: motion on a smooth surface, axial angular momentum and orbits"
+type: problem
+subject: Engineering Mechanics
+topic: "Units 3 and 4: motion on a smooth surface, axial angular momentum and orbits"
 bank_id: P02
 title: "Particle on a smooth paraboloid of revolution: axial angular momentum, circular orbits and radial oscillations"
 category: midterm_problem
@@ -11,7 +12,7 @@ difficulty: 3
 points: 10.0
 time_minutes: 60
 official: false
-origen: "Problem written for the bank in the style of the Midterm 1 papers (MECHANICS_FIRSTPARTIAL_2015 to 2019); not an official exercise. Verified with scripts/mechanics/p02.py"
+sources: "Problem written for the bank in the style of the Midterm 1 papers (MECHANICS_FIRSTPARTIAL_2015 to 2019); not an official exercise. Verified with scripts/mechanics/p02.py"
 tags:
   - problem-bank
   - midterm-1

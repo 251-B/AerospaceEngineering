@@ -1,15 +1,17 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 4: Systems of First-Order ODEs and the Phase Plane"
-origen: "probls_ch4-i_2627_v2.pdf - Exercise 3"
-dificultad: media
+type: problem
+subject: Advanced Maths
+unit: 4
+topic: "Tema 4: Systems of First-Order ODEs and the Phase Plane"
+sources: "probls_ch4-i_2627_v2.pdf - Exercise 3"
+difficulty: 2
 id: "e3"
 pill: "Wronskian • Liouville • Dichotomy"
 tags:
-  - problema-resuelto
-  - wronskiano
-  - formula-de-liouville
-  - sistemas-lineales
+  - solved-problem
+  - wronskian
+  - liouville-formula
+  - linear-systems
 ---
 
 # Problem 4.I.3: The Wronskian of a Linear System: Liouville's Formula and the Dichotomy
@@ -24,20 +26,20 @@ $$ \frac{dW}{dt} = \left(a_1(t) + b_2(t)\right)W. $$
 
 Deduce that this Wronskian is either identically $0$ or nowhere zero in $[a, b]$.
 
-## Phase 1: Setup
+## Setup
 
 System (1) of Exercise 2 with $a_1, b_1, a_2, b_2$ continuous on $[a, b]$. For two solutions $(x_1, y_1)$ and $(x_2, y_2)$ the Wronskian is the determinant of the matrix whose columns are the solutions (Topic 4 Sec. 3):
 
 $$ W(t) = \begin{vmatrix} x_1 & x_2 \\ y_1 & y_2 \end{vmatrix} = x_1y_2 - x_2y_1 $$
 
-## Phase 2: Formulation
+## Formulation
 
 Differentiate $W$ with the product rule, substitute the equations (H) of Exercise 2 for each derivative, and recognise $W$. The resulting scalar linear ODE is solved by an integrating factor.
 
 > [!info] Class notes and complement [Notes, p. 9]
 > The notes state that $\mathbf x_1, \mathbf x_2$ are independent if and only if $W = \det(x_{ij}) \neq 0$ for all $t \in I$; the words for all $t$ are what this exercise proves. The equation $W' = (\operatorname{tr}A)\,W$ and its solution $W(t) = W(t_0)e^{\int_{t_0}^{t}\operatorname{tr}A}$ (Liouville's formula) are a complement (not in the class notes). For the system of a second-order equation $\operatorname{tr}A = -p$, and it becomes the $W' = -pW$ of Topic 3 (Exercise 6).
 
-## Phase 3: Derivation
+## Derivation
 
 #### Step 1: the product rule
 
@@ -65,7 +67,7 @@ $$ W(t) = W(t_0)\exp\left(\int_{t_0}^{t}\left[a_1(s) + b_2(s)\right]ds\right), \
 
 The exponential is finite and strictly positive, so $W(t) = 0$ exactly when $W(t_0) = 0$. Since $t_0 \in [a, b]$ was arbitrary: either $W(t_0) = 0$ for one (hence every) $t_0$, and then $W \equiv 0$ on $[a, b]$; or $W(t_0) \neq 0$ for one (hence every) $t_0$, and then $W$ does not vanish anywhere on $[a, b]$. There is no third possibility. $\blacksquare$
 
-## Phase 4: Interpretation and checks
+## Interpretation and checks
 
 - Constant coefficients: $W(t) = W(0)e^{(a_1 + b_2)t} = W(0)e^{(\operatorname{tr}A)t}$ (Topic 4 Sec. 3, Liouville). Check with Example 28.1: eigenvalues $2$ and $-3$ have trace $-1$ and $W \propto e^{2t}e^{-3t} = e^{-t}$.
 - For the system of a second-order equation $\ddot x + p\dot x + qx = 0$, $a_1 = 0$ and $b_2 = -p$ and the result is Abel's identity $\dot W = -pW$ (Exercise 6).

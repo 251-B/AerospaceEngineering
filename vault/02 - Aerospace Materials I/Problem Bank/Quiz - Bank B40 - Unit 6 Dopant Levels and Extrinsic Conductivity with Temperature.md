@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 6: dopants of silicon and germanium, ionisation energies, p-type conductivity and the temperature ranges of extrinsic semiconductors"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 6: dopants of silicon and germanium, ionisation energies, p-type conductivity and the temperature ranges of extrinsic semiconductors"
 bank_id: B40
 title: "Dopant levels and extrinsic conductivity with temperature"
 category: mt2_test_block
@@ -14,7 +15,7 @@ concepts:
   - u6-extrinsic-to-intrinsic
   - u6-extrinsic-temperature-regions
 difficulty: 2
-origen: "Includes Question 5 of MATERIALS_SECONDPARTIAL_2019.pdf (and 2018) alongside practice items in the style of Part I. Content and data from Session 13 Slides 31 and 35-44."
+sources: "Includes Question 5 of MATERIALS_SECONDPARTIAL_2019.pdf (and 2018) alongside practice items in the style of Part I. Content and data from Session 13 Slides 31 and 35-44."
 tags:
   - problem-bank
   - midterm-2

@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 7: magnetic domains, Bloch walls, soft vs. hard hysteresis loops and permanent-magnet selection"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 7: magnetic domains, Bloch walls, soft vs. hard hysteresis loops and permanent-magnet selection"
 bank_id: B59
 title: "Domains, hysteresis and the selection of magnetic materials"
 category: mt2_test_block
@@ -17,7 +18,7 @@ concepts:
   - u7-loop-area-energy-loss
   - u7-rectangular-loop-materials
 difficulty: 2
-origen: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf, including Q7 of the January 2016 final exam. Content and data from Session 15, Slides 11-24."
+sources: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf, including Q7 of the January 2016 final exam. Content and data from Session 15, Slides 11-24."
 tags:
   - problem-bank
   - midterm-2

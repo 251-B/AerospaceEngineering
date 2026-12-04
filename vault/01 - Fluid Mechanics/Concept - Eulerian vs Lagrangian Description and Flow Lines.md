@@ -1,13 +1,15 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 2: Flow Kinematics"
+type: concept
+subject: Fluid Mechanics
+unit: 2
+topic: "Topic 2: Flow Kinematics"
 tags:
   - theory
   - key-concept
   - euler-lagrange
   - streamlines
-dificultad: medium
-prerrequisitos: []
+difficulty: 2
+prerequisites: []
 ---
 
 # 🌀 Concept: Eulerian and Lagrangian Descriptions and Flow Lines

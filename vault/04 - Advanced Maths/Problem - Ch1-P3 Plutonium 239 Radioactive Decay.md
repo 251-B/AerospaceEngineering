@@ -1,14 +1,16 @@
 ---
-materia: "Advanced Mathematics"
-tema: "Tema 1: Introduction, Modeling and Classification of ODEs"
-origen: "ProblemsCh1.pdf — Exercise 1.3"
-dificultad: baja
+type: problem
+subject: Advanced Maths
+unit: 1
+topic: "Tema 1: Introduction, Modeling and Classification of ODEs"
+sources: "ProblemsCh1.pdf — Exercise 1.3"
+difficulty: 1
 tags:
-  - problema-resuelto
-  - decaimiento-radiactivo
-  - vida-media
+  - solved-problem
+  - radioactive-decay
+  - half-life
   - plutonio-239
-  - edos-separables
+  - separable-odes
 ---
 
 # ✏️ Problem 1.3: Plutonium-239 Radioactive Decay
@@ -21,7 +23,7 @@ Using $\frac{dN}{dt} = -kN$ as an appropriate model for radioactive decay, where
 
 ---
 
-## 📊 1. Identificación de Datos e Hipótesis (Phase 1)
+## 📊 1. Identificación de Datos e Hipótesis
 
 ### Known Data:
 * Half-life of Plutonium-239: $t_{1/2} = 24{,}000\text{ years} = 2.4 \times 10^4\text{ yr}$.
@@ -37,7 +39,7 @@ Using $\frac{dN}{dt} = -kN$ as an appropriate model for radioactive decay, where
 
 ---
 
-## 🧠 2. Estrategia y Planteamiento Físico (Phase 2)
+## 🧠 2. Estrategia y Planteamiento Físico
 
 1. Solve the first-order linear homogeneous ODE $\frac{dN}{dt} = -kN$ subject to the initial condition $N(0) = N_0$ via separation of variables.
 2. Apply the physical definition of **half-life**: at $t = t_{1/2}$, the remaining quantity of active isotopes equals exactly half of the initial quantity:
@@ -47,7 +49,7 @@ Using $\frac{dN}{dt} = -kN$ as an appropriate model for radioactive decay, where
 
 ---
 
-## 🔢 3. Resolución Matemática Paso a Paso (Phase 3)
+## 🔢 3. Resolución Matemática Paso a Paso
 
 ### Step 1: Solution of the Radioactive Decay ODE
 The governing differential equation is:
@@ -103,7 +105,7 @@ $$ k_{\text{SI}} = \frac{2.88811 \times 10^{-5}\text{ yr}^{-1}}{31{,}557{,}600\t
 
 ---
 
-## 🎯 4. Resultado Final y Análisis Físico (Phase 4)
+## 🎯 4. Resultado Final y Análisis Físico
 
 ### Final Value of Decay Constant:
 $$ \mathbf{k = \frac{\ln 2}{24{,}000}\text{ yr}^{-1} \approx 2.888 \times 10^{-5}\text{ yr}^{-1}} $$

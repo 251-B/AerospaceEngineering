@@ -1,6 +1,7 @@
 ---
-materia: Advanced Maths
-tema: "Unit 1: modelling with first-order linear ODEs"
+type: problem
+subject: Advanced Maths
+topic: "Unit 1: modelling with first-order linear ODEs"
 bank_id: P01
 title: "Two brine tanks in cascade: separation for the first tank, integrating factor for the second, the equal-rate case and the peak of salt"
 category: midterm_1_problem
@@ -11,7 +12,7 @@ difficulty: 2
 points: 5.0
 time_minutes: 30
 official: false
-origen: "Problem written for the bank in the style of MATHS_FIRSTPARTIAL_2019_MT1_SOL (problem 1) and MATHS_FIRSTPARTIAL_2020_G47_SOL (problem 1); not an official exercise. Verified with scripts/am_bank/p01.py"
+sources: "Problem written for the bank in the style of MATHS_FIRSTPARTIAL_2019_MT1_SOL (problem 1) and MATHS_FIRSTPARTIAL_2020_G47_SOL (problem 1); not an official exercise. Verified with scripts/am_bank/p01.py"
 tags:
   - problem-bank
   - midterm-1
@@ -33,7 +34,7 @@ Two well-stirred tanks are connected in series. Tank A holds $V_A=100$ L of brin
 
 ## Setup
 
-#### Phase 1. Hypotheses and setup
+#### Hypotheses and setup
 
 - Unknowns $x(t)$, $y(t)$ (kg), independent variable $t\ge0$ (min).
 - Hypotheses: perfect mixing (the concentration of the outflow of each tank is its mean concentration), equal inflow and outflow, so the volumes stay constant; salt is conserved (no reaction, no precipitation).
@@ -48,7 +49,7 @@ Two well-stirred tanks are connected in series. Tank A holds $V_A=100$ L of brin
 | Initial salt in B | $y(0)$ | $0$ | kg |
 | Rate constants | $k_A=r/V_A$, $k_B=r/V_B$ | $0.1$; $0.1$ or $0.2$ | min$^{-1}$ |
 
-#### Phase 2. Canonical formulation
+#### Canonical formulation
 
 The balance law (rate of change = rate in $-$ rate out) for each tank, in the linear standard form $y'+p(t)\,y=q(t)$ of Topic 2:
 
@@ -216,7 +217,7 @@ the whole initial mass $x_0$, as conservation of salt requires.
 
 ## Interpretation
 
-#### Phase 4. Asymptotic and physical checks
+#### Asymptotic and physical checks
 
 - **Limits:** $t\to0^+$: $y\approx k_Ax_0\,t$ (B starts filling at the rate A loses salt, $k_Ax_0=2$ kg/min). $t\to\infty$: $y\sim\frac{k_Ax_0}{k_B-k_A}e^{-k_At}$ when $k_A<k_B$, so the slower tank sets the decay. $V_B\to0$ ($k_B\to\infty$): $y\to0$, B becomes a pipe.
 - **Checks:** both formulas satisfy the ODEs and $y(0)=0$ by substitution; the equal-rate case is the limit of the general one; $\int_0^\infty k_By\,dt=x_0$. Dimensions: $k\,x_0\,t$ is (min$^{-1}$)(kg)(min) $=$ kg, $t^*=1/k$ and $\ln(k_B/k_A)/(k_B-k_A)$ are in minutes.

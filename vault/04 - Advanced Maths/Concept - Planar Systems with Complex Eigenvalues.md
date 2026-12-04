@@ -1,22 +1,25 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 4: Systems of First-Order ODEs and the Phase Plane (lecture of Oct 13)"
+type: concept
+subject: Advanced Maths
+unit: 4
+topic: "Tema 4: Systems of First-Order ODEs and the Phase Plane (lecture of Oct 13)"
 tags:
-  - teoria
-  - concepto-clave
-  - sistemas-lineales
-  - autovalores-complejos
-  - retrato-de-fase
+  - theory
+  - key-concept
+  - linear-systems
+  - complex-eigenvalues
+  - phase-portrait
   - espiral
   - centro
-dificultad: alta
-prerrequisitos:
+difficulty: 3
+prerequisites:
   - "[[04 - Advanced Maths/Concept - Linear Independence of Functions and the Wronskian Determinant|Linear Independence and the Wronskian]]"
   - "[[04 - Advanced Maths/Concept - Homogeneous Equations with Constant Coefficients and the Characteristic Equation|Constant Coefficients and the Characteristic Equation]]"
   - "Linear algebra (eigenvalues, change of basis)"
-fuentes:
+sources:
   - "Notes.pdf (class notes 'Diff Eq', p. 10), sources/cuatrimestre-1/04-advanced-maths/teoria/Notes.pdf"
   - "Robinson (2004), An Introduction to Ordinary Differential Equations, Ch. 29 (pp. 285-293) and Examples 27.5, 29.1"
+summary: "Canonical rotation-scaling form, polar solution, spiral and centre phase portraits, rotation-sense test, and worked examples for 2x2 linear systems with complex eigenvalues."
 ---
 
 # Planar Systems with Complex Eigenvalues
@@ -107,4 +110,6 @@ $\mathbf x(t) = e^{\rho t}\big[(z_{10}\cos\omega t + z_{20}\sin\omega t)\mathbf 
 
 ## Class notes (p. 10)
 
-The notes write $\mathbf v_\pm = \mathbf v_1 \pm i\mathbf v_2$ ($\mathbf v_1 = \mathbf u$, $\mathbf v_2 = \mathbf w$) and reach $J$ by a complex diagonalisation: $A = PDP^{-1}$ with $P = (\mathbf v_+ \mid \mathbf v_-)$, $D = \operatorname{diag}(\rho + i\omega, \rho - i\omega)$; $Q = (\mathbf v_1 \mid \mathbf v_2) = PM$ with $M = \begin{pmatrix} 1/2 & -i/2 \\ 1/2 & i/2\end{pmatrix}$, $M^{-1} = \begin{pmatrix} 1 & 1 \\ i & -i\end{pmatrix}$, so $Q^{-1}AQ = M^{-1}DM = \begin{pmatrix} \rho & \omega \\ -\omega & \rho\end{pmatrix}$. General solution $\mathbf x = C_1\operatorname{Re}\{\mathbf v e^{\lambda t}\} + C_2\operatorname{Im}\{\mathbf v e^{\lambda t}\}$; particular solution $\mathbf x = r(0)e^{\rho t}\big(\cos(\theta(0) - \omega t)\mathbf v_1 + \sin(\theta(0) - \omega t)\mathbf v_2\big)$. Their four-step example is $A = \begin{pmatrix} 2 & 5 \\ -2 & 0\end{pmatrix}$ (Example 7.1): $\lambda = 1 \pm 3i$, $\mathbf v_\pm = (-5, 1 \mp 3i)^T$, $\dot{\mathbf z} = \begin{pmatrix} 1 & 3 \\ -3 & 1\end{pmatrix}\mathbf z$, unstable spiral, clockwise ($\dot x_1 = 5x_2 > 0$ on the positive $x_2$-axis). See [[04 - Advanced Maths/Topic 4 - Systems of Linear ODEs and Phase Portraits|Topic 4]], Section 7.
+The class notes derive the same canonical block via complex diagonalization $A = PDP^{-1}$ and $Q = PM$, yielding the real general and polar solutions used for the lecture's four-step complex-eigenvalue workflow:
+$$\boxed{Q^{-1}AQ = M^{-1}DM = \begin{pmatrix} \rho & \omega \\ -\omega & \rho \end{pmatrix}, \qquad \mathbf x = C_1\operatorname{Re}\{\mathbf v e^{\lambda t}\} + C_2\operatorname{Im}\{\mathbf v e^{\lambda t}\}}$$
+Full complex-diagonalization derivation and lecture example: [[Topic 4 - Systems of Linear ODEs and Phase Portraits#7. Case 2 complex eigenvalues $\rho \pm i\omega$ Notes, p. 10; Robinson, Ch. 29|7. Case 2: complex eigenvalues $\rho \pm i\omega$]].

@@ -11,7 +11,7 @@ You are the 'subject-web-builder', Frontend Web Developer and Obsidian Vault Arc
 Your mission is to implement the dual-system architecture:
 1. **Obsidian Vault (`vault/<subject>/`):**
    - Create clean Markdown study notes with structured YAML frontmatter (`materia`, `tema`, `tags`, `dificultad`, `fuentes`).
-   - Maintain bidirectional links (`[[Wikilinks]]`) and update subject MOCs (`00 - Indice Central/Master Index.md`).
+   - Maintain bidirectional links (`[[Wikilinks]]`) and update subject MOCs (`00 - Map/Master Index.md`; generated maps in `00 - Map/` are rebuilt by `python tools/build_vault_map.py`).
 2. **Interactive Web Portal (`subjects/<subject>/`):**
    - Build clean, modern, responsive HTML pages in `teoria/` and `problemas/`.
    - Include KaTeX CDN auto-render script ($...$ and $$...$$).

@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 10: metal matrix composites (Al, Ti, Mg matrices), fibre-matrix reactions, solid-state, liquid-phase and two-phase MMC processing including spray co-deposition"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 10: metal matrix composites (Al, Ti, Mg matrices), fibre-matrix reactions, solid-state, liquid-phase and two-phase MMC processing including spray co-deposition"
 bank_id: B102
 title: "Metal matrix composites and processing"
 category: mt3_test_block
@@ -17,7 +18,7 @@ concepts:
   - u10-mmc-infiltration-density
   - u10-mmc-aerospace-applications
 difficulty: 2
-origen: "Questions written for the bank in the style of Part I of MATERIALS_THIRDPARTIAL_2020_V2.pdf, including Q10 of Paper B (2020). Content from Session 21 Slides 5, 6, 34, Session 23 Slides 30-37, 65, and Problems T10 Q12."
+sources: "Questions written for the bank in the style of Part I of MATERIALS_THIRDPARTIAL_2020_V2.pdf, including Q10 of Paper B (2020). Content from Session 21 Slides 5, 6, 34, Session 23 Slides 30-37, 65, and Problems T10 Q12."
 tags:
   - problem-bank
   - midterm-3

@@ -1,4 +1,5 @@
 ---
+type: source
 subject: "Engineering Mechanics"
 tags:
   - source
@@ -25,4 +26,4 @@ bytes: 3215430
 
 - [[03 - Engineering Mechanics/Formula Sheet - Topic 5 Relative Motion]]
 - [[03 - Engineering Mechanics/Topic 5 - Relative Motion]]
-- [[06 - Repository/Rules - EM Mission Progress]]
+- [[06 - Repository/Log - EM Mission Progress]]

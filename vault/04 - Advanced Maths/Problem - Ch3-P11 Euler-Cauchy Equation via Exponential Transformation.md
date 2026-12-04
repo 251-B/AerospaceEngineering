@@ -1,14 +1,16 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 3: Second-Order Linear ODEs General Theory and Constant Coefficients"
-origen: "ProblemsCh3.pdf — Exercise 11"
-dificultad: media-alta
+type: problem
+subject: Advanced Maths
+unit: 3
+topic: "Tema 3: Second-Order Linear ODEs General Theory and Constant Coefficients"
+sources: "ProblemsCh3.pdf — Exercise 11"
+difficulty: 3
 tags:
-  - problema-resuelto
-  - ecuacion-euler-cauchy
-  - cambio-de-variable
-  - regla-de-la-cadena
-  - resonancia
+  - solved-problem
+  - euler-cauchy-equation
+  - change-of-variable
+  - chain-rule
+  - resonance
 ---
 
 # ✏️ Problem 3.11: Euler-Cauchy Equation via Exponential Transformation
@@ -28,7 +30,7 @@ $$ \frac{d^2y}{dz^2} + (p - 1)\frac{dy}{dz} + q y = g(e^z) $$
 
 ---
 
-## 📊 1. Identificación de Datos e Hipótesis (Phase 1)
+## 📊 1. Identificación de Datos e Hipótesis
 
 ### Mathematical Structure:
 - The given equation is a non-homogeneous **Euler-Cauchy differential equation** of order 2.
@@ -38,7 +40,7 @@ $$ \frac{d^2y}{dz^2} + (p - 1)\frac{dy}{dz} + q y = g(e^z) $$
 
 ---
 
-## 🧠 2. Estrategia y Planteamiento Matemático (Phase 2)
+## 🧠 2. Estrategia y Planteamiento Matemático
 
 ### Plan for Part (i):
 1. Express $z = \ln x \implies \frac{dz}{dx} = \frac{1}{x}$.
@@ -60,7 +62,7 @@ With $(Aze^z)' = A(1 + z)e^z$ and $(Aze^z)'' = A(2 + z)e^z$: $A\big[(2 + z) + 2(
 
 ---
 
-## 🔢 3. Resolución Matemática Paso a Paso (Phase 3)
+## 🔢 3. Resolución Matemática Paso a Paso
 
 ### Part (i): Chain Rule Derivation of the Transformation
 
@@ -177,7 +179,7 @@ The solution is verified beyond any doubt.
 
 ---
 
-## 🎯 4. Resultado Final y Síntesis (Phase 4)
+## 🎯 4. Resultado Final y Síntesis
 
 ### Master Formulas:
 $$ \boxed{\frac{d^2 y}{dz^2} + (p - 1)\frac{dy}{dz} + q y = g(e^z)} $$

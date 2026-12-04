@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 7: soft and hard magnetic materials, their applications and the factors that control the hysteresis loop"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 7: soft and hard magnetic materials, their applications and the factors that control the hysteresis loop"
 bank_id: B47
 title: "Soft and hard magnetic materials"
 category: mt2_test_block
@@ -11,7 +12,7 @@ concepts:
   - u7-magnet-applications
   - u7-loop-microstructure-temperature
 difficulty: 2
-origen: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf, including an adaptation of Q6B from the June 2014 final exam. Content from Session 15, Slides 17-22."
+sources: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf, including an adaptation of Q6B from the June 2014 final exam. Content from Session 15, Slides 17-22."
 tags:
   - problem-bank
   - midterm-2

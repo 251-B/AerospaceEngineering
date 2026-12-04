@@ -1,14 +1,16 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 3: Conservation Laws"
+type: problem
+subject: Fluid Mechanics
+unit: 3
+topic: "Topic 3: Conservation Laws"
 tags:
-  - problema-examen
-  - leyes-de-conservacion
-  - momento-lineal
-  - momento-angular
+  - exam-problem
+  - conservation-laws
+  - linear-momentum
+  - angular-momentum
   - tobera
-dificultad: media
-fuente: "sources/cuatrimestre-1/01-fluid-mechanics/unit-03-conservation-laws/problemas/CL3.pdf"
+difficulty: 2
+sources: "sources/cuatrimestre-1/01-fluid-mechanics/unit-03-conservation-laws/problemas/CL3.pdf"
 id: "cl3"
 pill: "CL3: Mouthpiece"
 tags_html:
@@ -32,7 +34,7 @@ The double-elbow mouth piece of exit cross section $A_o$ shown in the figure of 
 
 Source: CL3.pdf (page 1). Notes.pdf, Chapter 3: integral mass balance Eq. 3.11, integral momentum balance Eq. 3.36, integral angular momentum balance Eqs. 3.37-3.38, force and moment on a body Eqs. 3.32-3.33.
 
-## Phase 1: Hypotheses, Data and Unknowns
+## Hypotheses, Data and Unknowns
 
 - Steady, incompressible (water); neglect $\bar{g}$ (handwritten addition); uniform properties at inlet and outlet; viscous stresses negligible on both sections.
 - Free jet at the exit: $p = p_a$ over $\Sigma_o$. The thin wall of the mouth piece has the atmosphere $p_a$ on its outer face; the force asked for is the net force of the water inside plus the atmosphere outside, as in the official solution. Ignoring the atmosphere would add $p_a(A_p - A_o)\,\bar{e}_x$.
@@ -48,7 +50,7 @@ Source: CL3.pdf (page 1). Notes.pdf, Chapter 3: integral mass balance Eq. 3.11, 
 | $\bar{F}_{MP}$, $\bar{M}_{MP}$ | force and moment on the mouth piece | N, N$\cdot$m |
 | $\rho$, $p_a$ | water density, ambient pressure | kg/m$^3$, Pa |
 
-## Phase 2: Frames, Control Volume and Surfaces
+## Frames, Control Volume and Surfaces
 
 - Inertial frame fixed to the pipe: $\bar{e}_x$ along the pipe axis (flow direction), $\bar{e}_y$ vertical upwards, $\bar{e}_z = \bar{e}_x\wedge\bar{e}_y$ towards the reader. Origin $O$ at the centre of the entrance section (moments about $O$).
 - Centre of the exit section: $\bar{x}_o = X\bar{e}_x - H\bar{e}_y$ relative to $O$ ($X$ drops out). Position within a circular section relative to its centre: $\bar{\eta}$, with $\int\bar{\eta}\,d\sigma = 0$.
@@ -63,7 +65,7 @@ $$ \boxed{\,\bar{F}_{MP} = \int_{\Sigma_w}(p - p_a)\,\bar{n}\,d\sigma - \int_{\S
 
 $$ \boxed{\,\bar{M}_{MP} = \int_{\Sigma_w}\bar{x}\wedge\left[(p - p_a)\,\bar{n} - \bar{\bar{\tau}}'\cdot\bar{n}\right]d\sigma\,} $$
 
-## Phase 3: Balances, Surface by Surface
+## Balances, Surface by Surface
 
 **Mass (Notes Eq. 3.11)**
 
@@ -113,7 +115,7 @@ Boxed $\Sigma_w$ terms: $-\bar{M}_{MP}$. In the $\Sigma_o$ entry, $\bar{x} = \ba
 
 $$ \rho U_o^2HA_o\,\bar{e}_z = -\bar{M}_{MP} \;\Longrightarrow\; \boxed{\,\bar{M}_{MP} = -\rho U_o^2HA_o\,\bar{e}_z = -\rho\,\frac{A_p^2}{A_o}\,U_p^2\,H\,\bar{e}_z\,} \tag{3} $$
 
-## Phase 4: Interpretation, Limits and Dimensional Check
+## Interpretation, Limits and Dimensional Check
 
 - $A_o < A_p$ gives $U_o > U_p$: the piece accelerates the water, and the wall supplies the momentum change.
 - The moment exists only because the exit axis is offset by $H$: for $H \to 0$, $\bar{M}_{MP} \to 0$. With the exit below the entrance, the moment is clockwise as seen in the figure ($\bar{e}_z$ towards the reader).

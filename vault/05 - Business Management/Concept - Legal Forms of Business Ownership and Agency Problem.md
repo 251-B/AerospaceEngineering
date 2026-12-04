@@ -1,13 +1,16 @@
 ---
-materia: Business Management
-tema: "Topic 1: The Firm - Types and Objectives"
+type: concept
+subject: Business Management
+unit: 1
+topic: "Topic 1: The Firm - Types and Objectives"
 tags:
-  - teoria
-  - concepto-clave
+  - theory
+  - key-concept
   - business-management
   - gobierno-corporativo
-dificultad: media
-prerrequisitos: []
+difficulty: 2
+prerequisites: []
+summary: "Compares legal forms of business ownership, explains the agency problem, and outlines corporate governance mechanisms."
 ---
 
 # 📖 Concept: Legal Forms of Business Ownership and the Agency Problem
@@ -40,38 +43,18 @@ Choosing an enterprise's legal form balances four fundamental economic forces:
 ---
 
 ## 🔍 2. Deep Analysis of Legal Forms
+Each legal form trades off personal liability, capital access, continuity, and taxation—from unincorporated sole proprietorships and partnerships to limited-liability corporations and member-governed cooperatives. Full definitions and pros/cons are in [[Topic 1 - The Firm - Types and Objectives#10. The sole proprietorship Slide 21|10. The sole proprietorship]], [[Topic 1 - The Firm - Types and Objectives#11. The partnership Slides 22-23|11. The partnership]], [[Topic 1 - The Firm - Types and Objectives#12. The corporation Slide 24|12. The corporation]], [[Topic 1 - The Firm - Types and Objectives#14. The cooperative Slides 27-28|14. The cooperative]], and [[Topic 1 - The Firm - Types and Objectives#15. Other forms of business ownership Slide 29|15. Other forms of business ownership]].
 
-### A. Sole Proprietorship (Empresario Individual / Autónomo)
-* **Structure:** Unincorporated entity owned, financed, and managed by a single person.
-* **Advantages:** Minimal startup costs; full managerial discretion; owner retains 100% of generated profits; transparent single taxation (profits taxed directly via personal income tax); straightforward liquidation.
-* **Disadvantages:** **Unlimited personal liability** (creditors can seize personal real estate, savings, and personal property); severe capital constraints; reliance on a single person's cognitive bandwidth and health; lack of legal perpetuity.
-
-### B. Partnerships & Joint Ventures
-* **General Partnership (Sociedad Colectiva):** All partners actively manage operations and bear **joint and several unlimited liability** ($\text{Partner Liability} = \infty$). A lawsuit against one partner can target all partners' personal assets.
-* **Limited Liability Partnership (LLP) / Sociedad Comanditaria:**
-  * *General Partners (Socios Colectivos):* Manage operations, retain executive control, and assume unlimited liability.
-  * *Limited Partners (Socios Comanditarios):* Passive financial investors whose liability is strictly capped at their contributed capital.
-* **Joint Venture:** A legally formalized contractual or equity association formed by two or more corporate entities to execute a specific, capital-intensive, high-risk aerospace project (e.g., Airbus consortium roots, CFM International between GE and Safran).
-
-### C. The Corporation (Sociedad Anónima — S.A.)
-* **Legal Personality:** The corporation is an independent legal entity distinct from its owners, granted legal personhood (it can own property, enter binding contracts, sue, and be sued).
-* **Capital Division:** Capital is divided into identical, freely transferable negotiable instruments called **shares (stocks)**.
-* **Core Strengths:**
-  1. *Limited Liability:* Shareholders cannot lose more than their invested capital:
-     $$\text{Maximum Loss} = \text{Initial Share Subscription Price}$$
-  2. *Perpetual Succession:* Share transfers or deaths of investors do not disrupt corporate existence.
-  3. *Massive Liquidity:* High liquidity via secondary stock markets (e.g., Madrid Stock Exchange, NYSE).
-* **Structural Weaknesses:** Double taxation (corporate profit taxed via corporate income tax $t = 30\%$, and distributions taxed again via personal dividend taxes); expensive incorporation; mandatory public disclosure (CNMV/SEC audits).
-
-### D. Cooperative Associations (Sociedades Cooperativas)
-* Democratic enterprises governed on the principle of **one member, one vote**, regardless of capital contributed.
-* Primary objective is mutual service and economic benefit rather than maximizing external capital returns. Surpluses are returned as cooperative patronage refunds based on member utilization.
+* **Spanish Legal Equivalents:** Sole Proprietorship (*Empresario Individual / Autónomo*), General Partnership (*Sociedad Colectiva*, $\text{Partner Liability} = \infty$), Limited Partnership / LLP (*Sociedad Comanditaria*: *Socios Colectivos* with unlimited liability and *Socios Comanditarios* capped at contributed capital), Corporation (*Sociedad Anónima — S.A.*), and Cooperative (*Sociedades Cooperativas*).
+* **Corporate Limited Liability & Double Taxation:**
+  $$\boxed{\text{Maximum Loss} = \text{Initial Share Subscription Price}}$$
+  Shares trade on secondary stock markets (e.g., Madrid Stock Exchange, NYSE) under mandatory public disclosure (CNMV/SEC audits), while profits face corporate income tax (e.g., $t = 30\%$) plus personal dividend taxation.
+* **Aerospace Joint Ventures:** Formalized contractual or equity associations between corporations for capital-intensive, high-risk aerospace programmes (e.g., Airbus consortium roots, CFM International between GE and Safran).
 
 ---
 
 ## ⚖️ 3. The Agency Problem (Separation of Ownership and Control)
-
-In small firms, the owner and manager are the same individual. In modern corporations, millions of dispersed shareholders delegate operational management to hired professional executives.
+When dispersed shareholders (principals) delegate operations to hired executives (agents), diverging goals and information asymmetry create agency costs. See [[Topic 1 - The Firm - Types and Objectives#13. Separation of ownership and control the agency problem Slides 25-26|13. Separation of ownership and control: the agency problem]].
 
 ```
        PRINCIPALS                                              AGENTS
@@ -86,12 +69,7 @@ In small firms, the owner and manager are the same individual. In modern corpora
                                        Costs
 ```
 
-### The Conflict of Interest:
-* **Shareholders (Principals):** Bear residual risk and desire the maximization of share price and long-term enterprise valuation.
-* **Managers (Agents):** May prioritize short-term personal benefits: excessive executive compensation, luxurious perks, risk-averse strategies to protect personal job tenure, or prestige-driven mergers ("empire building") that destroy shareholder value.
-* **Core Causes:**
-  1. *Information Asymmetry:* Managers possess daily operational visibility that external shareholders cannot match.
-  2. *Dispersed Ownership:* Individual small shareholders lack the financial incentive to monitor management ("free-rider problem").
+* **Additional Drivers:** Managers may pursue prestige-driven mergers ("empire building") or excessive risk aversion to protect job tenure, while small dispersed shareholders face a **free-rider problem** that weakens monitoring incentives.
 
 ---
 
@@ -123,5 +101,5 @@ The supreme governing body elected by shareholders to oversee senior management:
 
 ## 🔗 Related Notes
 * [[05 - Business Management/Topic 1 - The Firm - Types and Objectives|Topic 1: The Firm — Types and Objectives]]
-* [[05 - Business Management/Practica 1.2 - Corporate Governance and CNMV Good Governance Code|Practice 1.2: Corporate Governance in the IBEX 35]]
+* [[05 - Business Management/Practical 1.2 - Corporate Governance and CNMV Good Governance Code|Practice 1.2: Corporate Governance in the IBEX 35]]
 * [[05 - Business Management/Business Management MOC|Back to Business Management MOC]]

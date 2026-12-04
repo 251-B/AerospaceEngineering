@@ -1,13 +1,15 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 7: Viscous Flows"
+type: problem
+subject: Fluid Mechanics
+unit: 7
+topic: "Topic 7: Viscous Flows"
 tags:
-  - problema-examen
-  - flujo-viscoso
-  - pelicula-comprimida
+  - exam-problem
+  - viscous-flow
+  - squeeze-film
   - piston
-dificultad: alta
-fuente: "sources/cuatrimestre-1/01-fluid-mechanics/unit-07-viscous-flow/problemas/VF16.pdf"
+difficulty: 3
+sources: "sources/cuatrimestre-1/01-fluid-mechanics/unit-07-viscous-flow/problemas/VF16.pdf"
 id: "vf16"
 pill: "VF16: Falling piston"
 sheets:

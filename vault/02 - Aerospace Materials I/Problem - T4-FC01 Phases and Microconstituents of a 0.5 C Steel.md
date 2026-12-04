@@ -1,8 +1,10 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 4: Phase Diagrams and Solidification"
-origen: "Problems T4_PhaseDiagrams II.pdf, Problem 1"
-dificultad: medium
+type: problem
+subject: Aerospace Materials I
+unit: 4
+topic: "Topic 4: Phase Diagrams and Solidification"
+sources: "Problems T4_PhaseDiagrams II.pdf, Problem 1"
+difficulty: 2
 tags:
   - official-problem
   - solved
@@ -20,7 +22,7 @@ tags:
 
 ---
 
-## 📊 1. Phase 1: Hypotheses and Degrees of Freedom
+## 📊 1. Hypotheses and Degrees of Freedom
 
 1. **Equilibrium cooling** on the metastable Fe-Fe₃C diagram of the sheet (the diagram of Session 9 Slide 4): $C_\alpha$ = 0.022 % C, eutectoid 0.76 % C at 727 °C, cementite 6.67 % C.
 2. $C_0 = 0.5 < 0.76$: a **hypoeutectoid steel** [Session 9 Slide 14]; its solidus is far above 1147 °C, so at $T_1$, $T_2$ and $T_3$ it is fully austenitic.
@@ -34,7 +36,7 @@ tags:
 
 ---
 
-## 🧠 2. Phase 2: Frames and Change of Basis
+## 🧠 2. Frames and Change of Basis
 
 Frame: the Fe-Fe₃C diagram (wt% C, °C); each temperature is one horizontal tie line, so no change of basis is needed. Phases from the lever rule [Session 7 Slide 16]; microconstituents from the short tie line α-eutectoid (0.022-0.76), exactly as in the 0.3 % C example of the slides [Session 9 Slide 18].
 
@@ -42,7 +44,7 @@ Frame: the Fe-Fe₃C diagram (wt% C, °C); each temperature is one horizontal ti
 
 ---
 
-## 🔢 3. Phase 3: Step-by-Step Derivation
+## 🔢 3. Step-by-Step Derivation
 
 ### a) Phases
 **$T_1$, $T_2$, $T_3$:** austenite only, $C_\gamma = 0.5$ % C, $W_\gamma = 1$.
@@ -62,7 +64,7 @@ Inside the pearlite: eutectoid ferrite $W_{\alpha,E} = W_\alpha - W_{\alpha'} = 
 
 ---
 
-## 🔍 4. Phase 4: Units and Limits, with Physical and Dimensional Verification
+## 🔍 4. Units and Limits, with Physical and Dimensional Verification
 
 - $0.576 + 0.072 = 0.648 = W_{\text{pearlite}}$, and $0.648 \times 0.889 = 0.576$ (pearlite is 88.9 % ferrite, Session 9 Slide 13) ✓.
 - Mass balance at $T_5$: $0.928 \times 0.022 + 0.072 \times 6.67 = 0.020 + 0.480 = 0.50$ % C ✓.

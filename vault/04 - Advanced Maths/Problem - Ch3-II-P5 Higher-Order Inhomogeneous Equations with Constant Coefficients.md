@@ -1,15 +1,17 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 3: Second-Order Linear ODEs General Theory and Constant Coefficients"
-origen: "probls_ch3-ii_2627.pdf - Exercise 5"
-dificultad: media
+type: problem
+subject: Advanced Maths
+unit: 3
+topic: "Tema 3: Second-Order Linear ODEs General Theory and Constant Coefficients"
+sources: "probls_ch3-ii_2627.pdf - Exercise 5"
+difficulty: 2
 id: "e5"
 pill: "Third and Fourth Order • Repeated Roots • Undetermined Coefficients"
 tags:
-  - problema-resuelto
+  - solved-problem
   - orden-superior
-  - coeficientes-indeterminados
-  - raices-repetidas
+  - undetermined-coefficients
+  - repeated-roots
 ---
 
 # Problem 3.II.5: Higher-Order Inhomogeneous Equations with Constant Coefficients
@@ -24,21 +26,21 @@ Working by analogy with the second order case, find the general solution of the 
 - (ii) $y''' - 3y' + 2 = \sin x$,
 - (iii) $\dfrac{d^4x}{dt^4} - 4\dfrac{d^3x}{dt^3} + 8\dfrac{d^2x}{dt^2} - 8\dfrac{dx}{dt} + 4x = \sin t$.
 
-## Phase 1: Setup, classification and a remark on the statement
+## Setup, classification and a remark on the statement
 
 All three are linear, constant-coefficient, inhomogeneous equations of order $3$, $3$ and $4$. By the higher-order theory (Robinson Sec. 16.1, Topic 3 Sec. 3 box), the general solution of $a_nx^{(n)} + \dots + a_0x = f$ is $x = x_h + x_p$, where $x_h$ contains $n$ arbitrary constants (the solution space of the homogeneous equation has dimension $n$) and the method of undetermined coefficients gives $x_p$ exactly as for $n = 2$. Hypotheses: coefficients constant, $f$ continuous.
 
 > [!warning] Remark on the statement of (ii)
 > The sheet prints $y''' - 3y' + 2 = \sin x$. Read literally this is the linear equation $y''' - 3y' = \sin x - 2$ (the constant $2$ moves to the right-hand side), which is perfectly solvable. The other two items and the form $L[y] = \dots$ suggest that the term $2y$ may have been intended, but that is only a guess from the pattern of the sheet. We therefore solve **both readings in full**: $y''' - 3y' + 2y = \sin x$ (the guessed one) and the literal $y''' - 3y' = \sin x - 2$, each with its own general solution, so that the answer is complete whichever the author meant.
 
-## Phase 2: Method
+## Method
 
 Characteristic polynomial $P(k) = a_nk^n + \dots + a_0$. A root $k$ of multiplicity $m$ gives $t^je^{kt}$ for $j = 0, \dots, m - 1$; a complex pair $\rho \pm i\omega$ of multiplicity $m$ gives $t^je^{\rho t}\cos\omega t$ and $t^je^{\rho t}\sin\omega t$ for $j = 0, \dots, m - 1$ (Topic 3, Sec. 3 box, Robinson Sec. 16.1). The particular integral uses the guess table of Topic 3, Sec. 5, with the factor $t^{m_s}$ when the exponent $s$ of the forcing is a root of $P$ of multiplicity $m_s$. The derivatives needed are now up to order $n$.
 
 > [!info] Class notes and complement [Notes, p. 6]
 > The notes state that the educated guess works 'the same for higher order'. The homogeneous part, with $t^j$ factors for a root of multiplicity $m$, extends Cases 01 to 03 and is a complement (not in the class notes); the particular part uses the guess of the notes, times $t^{m_s}$ when the exponent of the forcing is a root.
 
-## Phase 3: Derivation
+## Derivation
 
 ### (i) $x''' - 6x'' + 11x' - 6x = e^{-t}$
 
@@ -296,7 +298,7 @@ The general solution is the complementary function plus the particular integral:
 
 $$ x(t) = x_h(t) + x_p(t) = c_{1} e^{t} \cos{t} + c_{2} e^{t} \sin{t} + c_{3} t e^{t} \cos{t} + c_{4} t e^{t} \sin{t} - \frac{3 \sin{t}}{25} + \frac{4 \cos{t}}{25} $$
 
-## Phase 4: Interpretation and checks
+## Interpretation and checks
 
 | Item | General solution |
 | :--- | :--- |

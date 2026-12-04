@@ -1,6 +1,7 @@
 ---
-materia: Advanced Maths
-tema: "Unit 6: Laplace's equation, separation of variables in polar coordinates"
+type: problem
+subject: Advanced Maths
+topic: "Unit 6: Laplace's equation, separation of variables in polar coordinates"
 bank_id: P21
 title: "Laplace's equation in a circular wedge with one edge held at zero and the other insulated: angular eigenfunctions, bounded radial powers and a datum that is a hidden finite sum"
 category: final_problem
@@ -11,7 +12,7 @@ difficulty: 2
 points: 2.5
 time_minutes: 50
 official: false
-origen: "Problem written for the bank in the style of MATHS_FINALEXAM_2014_ORD_B, MATHS_FINALEXAM_2019_ORD_SOL and MATHS_FINALEXAM_2022_EXTRA; not an official exercise. Verified with scripts/am_bank/p21.py"
+sources: "Problem written for the bank in the style of MATHS_FINALEXAM_2014_ORD_B, MATHS_FINALEXAM_2019_ORD_SOL and MATHS_FINALEXAM_2022_EXTRA; not an official exercise. Verified with scripts/am_bank/p21.py"
 tags:
   - problem-bank
   - final-exam
@@ -49,13 +50,13 @@ The straight edge $\theta=0$ is held at temperature $0$, the straight edge $\the
 
 ## Setup
 
-#### Phase 1. Hypotheses and setup
+#### Hypotheses and setup
 
 - Unknown $u(r,\theta)$, independent variables $r\in(0,a)$, $\theta\in(0,\alpha)$; $u\in C^2(D)$, continuous up to the boundary except possibly at corners.
 - Linear, homogeneous, second-order elliptic PDE (Laplace). Homogeneous conditions on the two straight edges (Dirichlet at $\theta=0$, Neumann at $\theta=\alpha$) and a boundedness condition at the vertex $r=0$; the only nonhomogeneous condition is on the arc $r=a$. This is the structure that allows separation of variables with eigenfunctions in $\theta$.
 - Data: $a>0$ (radius), $\alpha$ (opening angle), $f$ (arc datum). In (c): $\alpha=\pi/2$, $f=\sin^3\theta$; $u$ is a dimensionless temperature.
 
-#### Phase 2. Canonical formulation
+#### Canonical formulation
 
 Multiplying the PDE by $r^2$: $r^2u_{rr}+ru_r+u_{\theta\theta}=0$. With $u=R(r)\Theta(\theta)$:
 
@@ -213,7 +214,7 @@ Both lie between the minimum $0$ and the maximum $1$ of the boundary values, as 
 
 ## Interpretation
 
-#### Phase 4. Asymptotic and physical checks
+#### Asymptotic and physical checks
 
 - **Limits:** $r\to0$: $u\approx\frac34\frac ra\sin\theta\to0$, the vertex takes the temperature of the cold edge; the leading mode $r^{\nu_1}$ dominates near the vertex. For a general opening, $\nu_1=\pi/(2\alpha)<1$ when $\alpha>\pi/2$: $u$ stays bounded but $\lvert\nabla u\rvert\sim r^{\nu_1-1}\to\infty$ at the vertex (a corner singularity caused by the mixed conditions; with $u=0$ on both edges it would only appear for $\alpha>\pi$). The quarter disc, $\nu_1=1$, is exactly the borderline case with a finite gradient. Along the insulated edge, $u(r,\pi/2)=\frac34s+\frac14s^3$ with $s=r/a$ increases monotonically from $0$ to $1$.
 - **Checks:** the PDE, the two edge conditions, boundedness and the arc datum are satisfied (script, in polar and Cartesian form); the coefficient formula of (b) reproduces $A_1=\frac34$, $A_2=-\frac14$ and $A_n=0$ for $n=3,4,5$; the norm $\int_0^{\pi/2}\sin^23\theta\,d\theta=\frac\pi4=\frac\alpha2$. Dimensionless problem: $(r/a)^\nu$ is a pure number for any $a$.

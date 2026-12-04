@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 7: Curie and Néel temperatures, critical temperature, Meissner effect and types of superconductors"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 7: Curie and Néel temperatures, critical temperature, Meissner effect and types of superconductors"
 bank_id: B48
 title: "Curie and Néel temperatures and superconductors"
 category: mt2_test_block
@@ -11,7 +12,7 @@ concepts:
   - u7-superconductor-tc-meissner
   - u7-superconductor-types
 difficulty: 2
-origen: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf and of the short questions of the 2012 and June 2015 finals; not official exercises. Data from Session 15, Slides 23-29 and 44."
+sources: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf and of the short questions of the 2012 and June 2015 finals; not official exercises. Data from Session 15, Slides 23-29 and 44."
 tags:
   - problem-bank
   - midterm-2

@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 6: ln sigma against 1/T of extrinsic semiconductors, onset of the intrinsic range and semiconductor devices"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 6: ln sigma against 1/T of extrinsic semiconductors, onset of the intrinsic range and semiconductor devices"
 bank_id: B56
 title: "Extrinsic conductivity against temperature and devices"
 category: mt2_test_block
@@ -17,7 +18,7 @@ concepts:
   - u6-thermistor-resistance
   - u6-transistor-function
 difficulty: 2
-origen: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf; not official exercises. Content and data from Session 13 Slides 29 and 43-49."
+sources: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf; not official exercises. Content and data from Session 13 Slides 29 and 43-49."
 tags:
   - problem-bank
   - midterm-2

@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 9: monomers, repeat units, macromolecules, plastics vs. polymers, intra- and inter-chain bonding, addition vs. condensation polymerization and monomer functionality"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 9: monomers, repeat units, macromolecules, plastics vs. polymers, intra- and inter-chain bonding, addition vs. condensation polymerization and monomer functionality"
 bank_id: B77
 title: "Monomers, repeat units and polymerization"
 category: mt3_test_block
@@ -17,7 +18,7 @@ concepts:
   - u9-poly-pet-condensation-byproduct
   - u9-poly-conversion-growth-profile
 difficulty: 1
-origen: "Practice items written for the bank in the style of Part I of Assessment Test III. Content from Session 19 Slides 2–11 and 22."
+sources: "Practice items written for the bank in the style of Part I of Assessment Test III. Content from Session 19 Slides 2–11 and 22."
 tags:
   - problem-bank
   - midterm-3

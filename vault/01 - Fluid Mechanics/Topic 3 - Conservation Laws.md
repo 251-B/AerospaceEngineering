@@ -1,7 +1,9 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 3: Conservation Laws (Integral Form)"
-fuentes:
+type: topic
+subject: Fluid Mechanics
+unit: 3
+topic: "Topic 3: Conservation Laws (Integral Form)"
+sources:
   - "Notes.pdf (Sánchez & Rodríguez-Rodríguez, UC3M), Chapter 3, pp. 25-36"
 tags:
   - moc-topic
@@ -9,7 +11,7 @@ tags:
   - conservation-laws
   - reynolds-transport
   - second-year
-dificultad: high
+difficulty: 3
 ---
 
 # 🌊 Topic 3: Conservation Laws (Integral Form)

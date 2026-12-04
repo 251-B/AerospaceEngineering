@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 8: general ceramic properties, bonding-property chain, traditional vs engineering ceramics, Pauling ionic character and ionic packing rules"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 8: general ceramic properties, bonding-property chain, traditional vs engineering ceramics, Pauling ionic character and ionic packing rules"
 bank_id: B63
 title: "Ceramic bonding and packing rules"
 category: mt3_test_block
@@ -16,7 +17,7 @@ concepts:
   - u8-coordination-contact-stability
   - u8-electroneutrality-rule
 difficulty: 2
-origen: "Includes Question 2 of MATERIALS_THIRDPARTIAL_2020.pdf (p. 1) alongside practice items in the style of Part I of Assessment Test III. Content and data from Session 16 Slides 2-6 and Session 18 Slides 4-5, 42."
+sources: "Includes Question 2 of MATERIALS_THIRDPARTIAL_2020.pdf (p. 1) alongside practice items in the style of Part I of Assessment Test III. Content and data from Session 16 Slides 2-6 and Session 18 Slides 4-5, 42."
 tags:
   - problem-bank
   - midterm-3

@@ -1,6 +1,7 @@
 ---
-materia: Engineering Mechanics
-tema: "Unit 5: rotating frame with angular acceleration, Euler force, motor torque and power"
+type: problem
+subject: Engineering Mechanics
+topic: "Unit 5: rotating frame with angular acceleration, Euler force, motor torque and power"
 bank_id: P04
 title: "Radial tube on a turntable with increasing rate: Euler force, three regimes and the motor torque"
 category: midterm_problem
@@ -11,7 +12,7 @@ difficulty: 2
 points: 10.0
 time_minutes: 60
 official: false
-origen: "Problem written for the bank in the style of the Midterm 1 papers (MECHANICS_FIRSTPARTIAL_2015 to 2019); not an official exercise. Verified with scripts/mechanics/p04.py"
+sources: "Problem written for the bank in the style of the Midterm 1 papers (MECHANICS_FIRSTPARTIAL_2015 to 2019); not an official exercise. Verified with scripts/mechanics/p04.py"
 tags:
   - problem-bank
   - midterm-1

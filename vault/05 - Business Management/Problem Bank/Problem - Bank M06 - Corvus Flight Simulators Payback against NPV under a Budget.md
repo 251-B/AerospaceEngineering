@@ -1,6 +1,7 @@
 ---
-materia: Business Management
-tema: "Unit 3: investment selection"
+type: problem
+subject: Business Management
+topic: "Unit 3: investment selection"
 bank_id: M06
 title: "Corvus Flight Simulators: payback against NPV under a budget limit"
 category: mt2_problem
@@ -11,7 +12,7 @@ difficulty: 2
 points: 2.5
 time_minutes: 25
 official: false
-origen: "Problem written for the bank in the style of Exercises 5 and 6 of BUSINESS_SECONDPARTIAL_2026_EXAMPLES_SOL.pdf; not an official exercise. Payback with 30-day months as in 3_II_NPV IRR.pdf, Exercises 3, 5 and 9; selection of independent projects with a budget as in Exercise 7 of the same sheet; IRR and Fisher's rate as in Exercise 9."
+sources: "Problem written for the bank in the style of Exercises 5 and 6 of BUSINESS_SECONDPARTIAL_2026_EXAMPLES_SOL.pdf; not an official exercise. Payback with 30-day months as in 3_II_NPV IRR.pdf, Exercises 3, 5 and 9; selection of independent projects with a budget as in Exercise 7 of the same sheet; IRR and Fisher's rate as in Exercise 9."
 tags:
   - problem-bank
   - midterm-2

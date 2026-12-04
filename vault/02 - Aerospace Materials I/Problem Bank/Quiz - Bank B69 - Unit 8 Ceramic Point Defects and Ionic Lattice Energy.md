@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 8: ceramic point defects (Schottky and Frenkel), aliovalent impurity charge compensation (Ca2+ in NaCl, Al2O3 in MgO, Y2O3/CaO in ZrO2) and ionic lattice energy trends"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 8: ceramic point defects (Schottky and Frenkel), aliovalent impurity charge compensation (Ca2+ in NaCl, Al2O3 in MgO, Y2O3/CaO in ZrO2) and ionic lattice energy trends"
 bank_id: B69
 title: "Ceramic point defects and ionic lattice energy"
 category: mt3_test_block
@@ -16,7 +17,7 @@ concepts:
   - u8-ionic-lattice-energy-matching
   - u8-schottky-mgo-vs-nacl
 difficulty: 2
-origen: "Includes Question 7 of MATERIALS_FINALEXAM_2015_EXTRA.pdf (p. 8) alongside practice items in the style of Part I of Assessment Test III. Content from Session 2 Slides 9-13, Session 4 Slides 17-18 and 22, Session 13 Slide 22, Session 16 Slide 10, Session 18 Slide 41, and Problems T2 defects Problem 3."
+sources: "Includes Question 7 of MATERIALS_FINALEXAM_2015_EXTRA.pdf (p. 8) alongside practice items in the style of Part I of Assessment Test III. Content from Session 2 Slides 9-13, Session 4 Slides 17-18 and 22, Session 13 Slide 22, Session 16 Slide 10, Session 18 Slide 41, and Problems T2 defects Problem 3."
 tags:
   - problem-bank
   - midterm-3

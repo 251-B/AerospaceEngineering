@@ -1,13 +1,15 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 5: Hydrostatics"
+type: problem
+subject: Fluid Mechanics
+unit: 5
+topic: "Topic 5: Hydrostatics"
 tags:
-  - problema-examen
-  - hidrostatica
+  - exam-problem
+  - hydrostatics
   - superficie-inclinada
-  - momentos
-dificultad: alta
-fuente: "sources/cuatrimestre-1/01-fluid-mechanics/unit-05-hydrostatics/problemas/fluid_statics_7.pdf"
+  - moments
+difficulty: 3
+sources: "sources/cuatrimestre-1/01-fluid-mechanics/unit-05-hydrostatics/problemas/fluid_statics_7.pdf"
 id: "fs7"
 pill: "FS7: Wedge on its vertex"
 sheets:

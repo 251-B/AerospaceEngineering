@@ -1,10 +1,11 @@
 ---
-subject: "Repository"
+type: tool
+subject: Repository
 tags:
   - repository
   - tool
   - generator
-source: "tools/build_topic_pages.py"
+sources: "tools/build_topic_pages.py"
 ---
 
 # Tool - build_topic_pages
@@ -35,7 +36,7 @@ Without `--check`, the tool writes each configured page under `subjects/` and ea
 ## When to run
 
 - After editing a vault note listed in `tools/topic_pages.json`, or a figure module. Run it without `--check` to regenerate, then run `--check` in the gate.
-- For Business Management pages, the order is build_topic_pages, then [[Tool - build_problem_pages]], then [[Tool - source_links]], then [[Tool - build_pdfs]] (see [[Rules - AGENTS.md]]).
+- For Business Management pages, the order is build_topic_pages, then [[Tool - build_problem_pages]], then [[Tool - source_links]], then [[Tool - build_pdfs]] (see [[Rules - AGENTS]]).
 
 ## Related
 

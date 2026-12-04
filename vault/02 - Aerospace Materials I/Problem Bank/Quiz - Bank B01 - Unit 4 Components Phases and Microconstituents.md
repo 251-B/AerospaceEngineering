@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 4: components, phases, microconstituents, solubility limit and unary diagrams"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 4: components, phases, microconstituents, solubility limit and unary diagrams"
 bank_id: B01
 title: "Components, phases and microconstituents"
 category: mt2_test_block
@@ -13,7 +14,7 @@ concepts:
   - u4-unary-diagram-reading
   - u4-iron-allotropy
 difficulty: 1
-origen: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf; not official exercises. Data from Session 7 Slides 2-6 and 32 and Session 10 Slide 2."
+sources: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf; not official exercises. Data from Session 7 Slides 2-6 and 32 and Session 10 Slide 2."
 tags:
   - problem-bank
   - midterm-2

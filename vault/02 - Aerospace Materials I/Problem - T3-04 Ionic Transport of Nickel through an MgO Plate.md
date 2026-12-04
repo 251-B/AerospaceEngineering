@@ -1,8 +1,10 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 3: Diffusion in Solids and Mass Transport"
-origen: "Problems T3_Diffusion.pdf, Problem 4"
-dificultad: high
+type: problem
+subject: Aerospace Materials I
+unit: 3
+topic: "Topic 3: Diffusion in Solids and Mass Transport"
+sources: "Problems T3_Diffusion.pdf, Problem 4"
+difficulty: 3
 tags:
   - official-problem
   - solved
@@ -22,7 +24,7 @@ tags:
 
 ---
 
-## 📊 1. Phase 1: Hypotheses and Degrees of Freedom
+## 📊 1. Hypotheses and Degrees of Freedom
 
 ### Physical Hypotheses:
 1. **Quasi-Steady-State Regime:** Because of the relatively large thickness of the magnesium oxide ceramic plate ($\Delta x = 0.1\text{ cm} = 1000\ \mu\text{m}$) compared with the microscopic reduction of the nickel block ($\Delta h = 1\ \mu\text{m}$), the transport of $\text{Ni}^{2+}$ cations through the ceramic takes place under **steady-state** conditions according to Fick's First Law [Session 5 Slides 16-17].
@@ -40,7 +42,7 @@ tags:
 
 ---
 
-## 🧠 2. Phase 2: Frames and Change of Basis
+## 🧠 2. Frames and Change of Basis
 
 ### 1. Atomic Density of the Nickel Block ($\rho_{\text{at, Ni}}$):
 In an FCC crystal lattice, the number of atoms per unit cell is $n = 4$, and the cell volume is $V_C = a^3$. The atomic volumetric density of nickel in the metallic block is given by [Session 4 Slide 7]:
@@ -73,7 +75,7 @@ The surface recession rate of the nickel sheet depends exclusively on the diffus
 
 ---
 
-## 🔢 3. Phase 3: Step-by-Step Derivation
+## 🔢 3. Step-by-Step Derivation
 
 ### 1. Explicit Calculation of the Atomic Density of Nickel:
 * FCC unit cell volume:
@@ -106,7 +108,7 @@ $$t = \frac{1.1111 \times 10^6\text{ s}}{3600\text{ s/h}} \approx \mathbf{308.64
 
 ---
 
-## 🔍 4. Phase 4: Units and Limits, with Physical and Dimensional Verification
+## 🔍 4. Units and Limits, with Physical and Dimensional Verification
 
 ### Dimensional Analysis:
 $$[t] = \frac{[\Delta x] \cdot [\Delta h]}{[D]} = \frac{\text{cm} \cdot \text{cm}}{\text{cm}^2/\text{s}} = \text{s} \quad \checkmark$$

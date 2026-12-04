@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 10: carbon fibre precursors and heat treatment (PAN, pitch, stabilization, carbonization, graphitization, Types I-III, IUPAC classes), aramid fibres (Kevlar 29/49/149, Nomex), ceramic fibres (boron, SiC, alumina)"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 10: carbon fibre precursors and heat treatment (PAN, pitch, stabilization, carbonization, graphitization, Types I-III, IUPAC classes), aramid fibres (Kevlar 29/49/149, Nomex), ceramic fibres (boron, SiC, alumina)"
 bank_id: B94
 title: "Carbon, aramid and ceramic fibres"
 category: mt3_test_block
@@ -17,7 +18,7 @@ concepts:
   - u10-ceramic-fibre-properties
   - u10-ceramic-fibre-whiskers
 difficulty: 2
-origen: "Includes Q8 of MATERIALS_THIRDPARTIAL_2020_V2.pdf (Paper B) and Q3a of MATERIALS_FINALEXAM_2013_ORD.pdf alongside practice items in the style of Part I. Content and data from Session 21 Slides 15, 21-30, 34, 40-42."
+sources: "Includes Q8 of MATERIALS_THIRDPARTIAL_2020_V2.pdf (Paper B) and Q3a of MATERIALS_FINALEXAM_2013_ORD.pdf alongside practice items in the style of Part I. Content and data from Session 21 Slides 15, 21-30, 34, 40-42."
 tags:
   - problem-bank
   - midterm-3

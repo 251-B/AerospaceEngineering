@@ -1,8 +1,10 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 10: Composite Materials"
-origen: "Problems T10_CompositeMaterials.pdf, Problem 12"
-dificultad: easy
+type: problem
+subject: Aerospace Materials I
+unit: 10
+topic: "Topic 10: Composite Materials"
+sources: "Problems T10_CompositeMaterials.pdf, Problem 12"
+difficulty: 1
 badge: "Porosity · infiltration · density"
 tags:
   - official-problem

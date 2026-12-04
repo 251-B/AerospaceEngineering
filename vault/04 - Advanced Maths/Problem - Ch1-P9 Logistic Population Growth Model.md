@@ -1,15 +1,17 @@
 ---
-materia: "Advanced Mathematics"
-tema: "Tema 1: Introduction, Modeling and Classification of ODEs"
-origen: "ProblemsCh1.pdf — Exercise 1.9"
-dificultad: media
+type: problem
+subject: Advanced Maths
+unit: 1
+topic: "Tema 1: Introduction, Modeling and Classification of ODEs"
+sources: "ProblemsCh1.pdf — Exercise 1.9"
+difficulty: 2
 tags:
-  - problema-resuelto
-  - modelo-logistico
+  - solved-problem
+  - logistic-model
   - verhulst
-  - fracciones-parciales
-  - capacidad-carga
-  - limites-asintoticos
+  - partial-fractions
+  - load-capacity
+  - asymptotic-limits
 ---
 
 # ✏️ Problem 1.9: Logistic Population Growth Model
@@ -24,7 +26,7 @@ Solve the equation for a generic initial condition $p(t_0) = p_0$ and discuss th
 
 ---
 
-## 📊 1. Identificación de Datos e Hipótesis (Phase 1)
+## 📊 1. Identificación de Datos e Hipótesis
 
 ### Variables and Parameters:
 * **Dependent variable:** Population $p(t) > 0$ $[N]$.
@@ -41,7 +43,7 @@ Solve the equation for a generic initial condition $p(t_0) = p_0$ and discuss th
 
 ---
 
-## 🧠 2. Estrategia y Planteamiento Físico (Phase 2)
+## 🧠 2. Estrategia y Planteamiento Físico
 
 1. The logistic equation $\frac{dp}{dt} = \frac{k}{M} p(M - p)$ is a **first-order separable nonlinear ODE**.
 2. Separate variables by moving all terms in $p$ to the left-hand side and all terms in $t$ to the right-hand side:
@@ -53,7 +55,7 @@ Solve the equation for a generic initial condition $p(t_0) = p_0$ and discuss th
 
 ---
 
-## 🔢 3. Resolución Matemática Paso a Paso (Phase 3)
+## 🔢 3. Resolución Matemática Paso a Paso
 
 ### Step 1: Constant solutions and separation (method of the class notes [Notes.pdf, p. 3])
 The class notes solve this equation as their example of a separable equation. By Picard's theorem a solution that takes the value $0$ or $M$ is constant: $p \equiv 0$ or $p \equiv M$, or $p$ never reaches these values. Take $p_0 > 0$, $p_0 \neq M$; then $p(t) > 0$ and $M - p(t)$ keeps the sign of $M - p_0$. Separating ($f(p) = p(1 - p/M)$, $g = k$):
@@ -89,7 +91,7 @@ $$ \mathbf{p(t) = \frac{M p_0}{p_0 + (M - p_0) e^{-k(t - t_0)}}} \tag{5} $$
 
 ---
 
-## 🎯 4. Resultado Final y Análisis Físico (Phase 4)
+## 🎯 4. Resultado Final y Análisis Físico
 
 ### Final Analytical Solution:
 $$ \mathbf{p(t) = \frac{M p_0}{p_0 + (M - p_0) e^{-k(t - t_0)}}} $$

@@ -1,6 +1,7 @@
 ---
-materia: Engineering Mechanics
-tema: "Unit 5: inertia forces in rotating and accelerating frames, work and trajectories"
+type: problem
+subject: Engineering Mechanics
+topic: "Unit 5: inertia forces in rotating and accelerating frames, work and trajectories"
 bank_id: C05
 title: "Work of inertia forces: the Coriolis force on a rotating rod and a free particle in an accelerating frame"
 category: conceptual_question
@@ -11,7 +12,7 @@ difficulty: 1
 points: 2.0
 time_minutes: 15
 official: false
-origen: "Question written for the bank in the style of the true/false questions of the final exams (MECHANICS_FINALEXAM_2013 and 2014); not an official exercise. Verified with scripts/mechanics/c05.py"
+sources: "Question written for the bank in the style of the true/false questions of the final exams (MECHANICS_FINALEXAM_2013 and 2014); not an official exercise. Verified with scripts/mechanics/c05.py"
 tags:
   - problem-bank
   - midterm-1

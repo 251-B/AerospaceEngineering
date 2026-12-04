@@ -1,8 +1,10 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 4: Phase Diagrams and Solidification"
-origen: "Problems T4_PhaseDiagrams II.pdf, Problem 3"
-dificultad: medium
+type: problem
+subject: Aerospace Materials I
+unit: 4
+topic: "Topic 4: Phase Diagrams and Solidification"
+sources: "Problems T4_PhaseDiagrams II.pdf, Problem 3"
+difficulty: 2
 tags:
   - official-problem
   - solved
@@ -20,7 +22,7 @@ tags:
 
 ---
 
-## 📊 1. Phase 1: Hypotheses and Degrees of Freedom
+## 📊 1. Hypotheses and Degrees of Freedom
 
 1. Equilibrium cooling, Fe-Fe₃C diagram [Session 9 Slide 4].
 2. $0.76 < C_0 = 1.5 < 2.14$: a **hypereutectoid steel**; at 1147 ± ΔT it is single-phase austenite (1.5 < 2.14).
@@ -28,7 +30,7 @@ tags:
 
 ---
 
-## 🧠 2. Phase 2: Frames and Change of Basis
+## 🧠 2. Frames and Change of Basis
 
 Frame: the Fe-Fe₃C diagram (wt% C, °C); one tie line per temperature. Below $A_{cm}$ proeutectoid cementite precipitates from the austenite [Session 9 Slide 19]; at 727 °C the remaining austenite (0.76 % C) becomes pearlite.
 
@@ -36,7 +38,7 @@ Frame: the Fe-Fe₃C diagram (wt% C, °C); one tie line per temperature. Below $
 
 ---
 
-## 🔢 3. Phase 3: Step-by-Step Derivation
+## 🔢 3. Step-by-Step Derivation
 
 ### a) Phases
 **$T_1$, $T_2$:** γ, 1.5 % C, $W_\gamma = 1$.
@@ -55,7 +57,7 @@ Proeutectoid cementite = the cementite at $T_4$, $W_{\text{Fe}_3\text{C}'} = 0.1
 
 ---
 
-## 🔍 4. Phase 4: Units and Limits, with Physical and Dimensional Verification
+## 🔍 4. Units and Limits, with Physical and Dimensional Verification
 
 - $0.778 + 0.097 = 0.875 = W_{\text{pearlite}}$; and $0.875 \times 0.889 = 0.778$ ✓.
 - Mass balance at $T_5$: $0.778 \times 0.022 + 0.222 \times 6.67 = 0.017 + 1.481 = 1.50$ % C ✓.

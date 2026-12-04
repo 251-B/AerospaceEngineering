@@ -1,6 +1,7 @@
 ---
-materia: Business Management
-tema: "Unit 7: sources of innovation, types of innovation, technology trajectories and design dominance"
+type: quiz
+subject: Business Management
+topic: "Unit 7: sources of innovation, types of innovation, technology trajectories and design dominance"
 bank_id: B05
 title: "Sources of innovation, innovation types and design dominance"
 category: mt2_mcq_block
@@ -17,7 +18,7 @@ concepts:
   - u7-adopter-categories
   - u7-dominant-design-selection
 difficulty: 2
-origen: "Questions written for the bank; multiple-choice is a practice format added for the portal (the examples PDF BUSINESS_SECONDPARTIAL_2026_EXAMPLES_SOL.pdf has no multiple-choice part and no Topic 7 exercise); not official exercises. Content from Topic 7, Slides 4, 6, 9 and 11-19."
+sources: "Questions written for the bank; multiple-choice is a practice format added for the portal (the examples PDF BUSINESS_SECONDPARTIAL_2026_EXAMPLES_SOL.pdf has no multiple-choice part and no Topic 7 exercise); not official exercises. Content from Topic 7, Slides 4, 6, 9 and 11-19."
 tags:
   - problem-bank
   - midterm-2

@@ -1,6 +1,7 @@
 ---
-materia: Business Management
-tema: "Unit 6: the management function"
+type: problem
+subject: Business Management
+topic: "Unit 6: the management function"
 bank_id: M04
 title: "Altair MRO introduces a digital maintenance platform"
 category: mt2_problem
@@ -11,7 +12,7 @@ difficulty: 2
 points: 2.5
 time_minutes: 22
 official: false
-origen: "Case written for the bank in the style of Exercise 3 of BUSINESS_SECONDPARTIAL_2026_EXAMPLES_SOL.pdf; not an official exercise. Content from Topic 6, Slides 3-8, 13-16, 18, 20, 22-25."
+sources: "Case written for the bank in the style of Exercise 3 of BUSINESS_SECONDPARTIAL_2026_EXAMPLES_SOL.pdf; not an official exercise. Content from Topic 6, Slides 3-8, 13-16, 18, 20, 22-25."
 tags:
   - problem-bank
   - midterm-2

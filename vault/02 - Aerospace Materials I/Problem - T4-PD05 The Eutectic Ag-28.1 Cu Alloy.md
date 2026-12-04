@@ -1,8 +1,10 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 4: Phase Diagrams and Solidification"
-origen: "Problems T4_PhaseDiagrams I.pdf, Problem 5"
-dificultad: easy
+type: problem
+subject: Aerospace Materials I
+unit: 4
+topic: "Topic 4: Phase Diagrams and Solidification"
+sources: "Problems T4_PhaseDiagrams I.pdf, Problem 5"
+difficulty: 1
 tags:
   - official-problem
   - solved
@@ -20,7 +22,7 @@ tags:
 
 ---
 
-## 📊 1. Phase 1: Hypotheses and Degrees of Freedom
+## 📊 1. Hypotheses and Degrees of Freedom
 
 ### Hypotheses
 1. **Equilibrium cooling** with the Ag-Cu diagram of the problem sheet (p. 2): eutectic at 28.1 wt% Cu and 779.1 °C (the statement rounds it to 780 °C); at that temperature (Ag) = α contains 8.8 wt% Cu and (Cu) = β contains 92 wt% Cu. Melting points: 961.93 °C (Ag) and 1084.87 °C (Cu).
@@ -35,7 +37,7 @@ tags:
 
 ---
 
-## 🧠 2. Phase 2: Frames and Change of Basis
+## 🧠 2. Frames and Change of Basis
 
 Frame: the Ag-Cu diagram (wt% Cu, °C), one horizontal tie line per temperature; no change of basis is needed.
 
@@ -45,7 +47,7 @@ Frame: the Ag-Cu diagram (wt% Cu, °C), one horizontal tie line per temperature;
 
 ---
 
-## 🔢 3. Phase 3: Step-by-Step Derivation
+## 🔢 3. Step-by-Step Derivation
 
 ### a) Phases
 **$T_1 = 900$ °C.** Above the liquidus: liquid, $C_L = 28.1$ wt% Cu, $W_L = 1$.
@@ -63,7 +65,7 @@ All the liquid of $T_2$ became eutectic: **one microconstituent, the eutectic**,
 
 ---
 
-## 🔍 4. Phase 4: Units and Limits, with Physical and Dimensional Verification
+## 🔍 4. Units and Limits, with Physical and Dimensional Verification
 
 ### Checks
 - $W_\alpha + W_\beta = 0.768 + 0.232 = 1$.

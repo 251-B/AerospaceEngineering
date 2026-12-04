@@ -1,13 +1,15 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 5: Hydrostatics"
+type: problem
+subject: Fluid Mechanics
+unit: 5
+topic: "Topic 5: Hydrostatics"
 tags:
-  - problema-examen
-  - hidrostatica
+  - exam-problem
+  - hydrostatics
   - superficie-curva
-  - proyecciones
-dificultad: baja
-fuente: "sources/cuatrimestre-1/01-fluid-mechanics/unit-05-hydrostatics/problemas/fluid_statics_10.pdf"
+  - projections
+difficulty: 1
+sources: "sources/cuatrimestre-1/01-fluid-mechanics/unit-05-hydrostatics/problemas/fluid_statics_10.pdf"
 id: "fs10"
 pill: "FS10: Cylinder"
 sheets:

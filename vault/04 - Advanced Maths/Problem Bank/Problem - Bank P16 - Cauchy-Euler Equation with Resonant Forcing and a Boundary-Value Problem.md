@@ -1,6 +1,7 @@
 ---
-materia: Advanced Maths
-tema: "Unit 3: Cauchy-Euler equations and boundary-value problems"
+type: problem
+subject: Advanced Maths
+topic: "Unit 3: Cauchy-Euler equations and boundary-value problems"
 bank_id: P16
 title: "x^2 y'' - x y' + 2y = x sin(ln x): reduction to constant coefficients by x = e^z, a resonant particular solution x ln x cos(ln x), and a boundary-value problem on [1, b] whose existence and uniqueness depend on b"
 category: final_problem
@@ -11,7 +12,7 @@ difficulty: 3
 points: 2.5
 time_minutes: 50
 official: false
-origen: "Problem written for the bank in the style of MATHS_FINALEXAM_2020_ORD, MATHS_FINALEXAM_2021_ORD_SOL; not an official exercise. Verified with scripts/am_bank/p16.py"
+sources: "Problem written for the bank in the style of MATHS_FINALEXAM_2020_ORD, MATHS_FINALEXAM_2021_ORD_SOL; not an official exercise. Verified with scripts/am_bank/p16.py"
 tags:
   - problem-bank
   - final-exam
@@ -42,13 +43,13 @@ $$x^2y''-x\,y'+2y=x\sin(\ln x).$$
 
 ## Setup
 
-#### Phase 1. Hypotheses and setup
+#### Hypotheses and setup
 
 - Unknown $y(x)$ on $[1,b]$; $x>0$ so $\ln x$ is defined and the leading coefficient $x^2$ does not vanish.
 - Operator: linear, second order, variable coefficients of Cauchy-Euler type ($x^k y^{(k)}$), non-homogeneous with forcing $x\sin(\ln x)$.
 - Two conditions at **different** points: a boundary-value problem, for which Picard's theorem gives no existence or uniqueness guarantee.
 
-#### Phase 2. Canonical formulation
+#### Canonical formulation
 
 Standard form: $y''-\dfrac1x\,y'+\dfrac{2}{x^2}\,y=\dfrac{\sin(\ln x)}{x}$. After $x=e^z$ the problem becomes a constant-coefficient equation on $0\le z\le\ln b$ with $Y(0)=0$, $Y(\ln b)=0$.
 
@@ -163,7 +164,7 @@ With $y(e^\pi)=\beta$: $e^\pi\big(C_2\cdot0-\tfrac12\pi(-1)\big)=\beta$, i.e. $\
 
 ## Interpretation
 
-#### Phase 4. Asymptotic and physical checks
+#### Asymptotic and physical checks
 
 - **Limits:** $b\to e^{n\pi}$ from either side: $\cot(\ln b)\to\pm\infty$, so the unique solution blows up, the signature of an approaching eigenvalue. $b\to1^+$: $\ln b\cot(\ln b)\to1$ and $y\to\tfrac x2\big(\sin(\ln x)-\ln x\cos(\ln x)\big)$ restricted to a shrinking interval, which tends to $0$.
 - **Checks:** $y_p$ substituted back in the original variable: the script verifies $x^2y_p''-xy_p'+2y_p=x\sin(\ln x)$; the boundary values $y(1)=0$, $y(b)=0$ hold identically in $b$; the solution of Step 3 is the case $b=e$ with $C_2=\tfrac12\cot1\approx0.32105$.

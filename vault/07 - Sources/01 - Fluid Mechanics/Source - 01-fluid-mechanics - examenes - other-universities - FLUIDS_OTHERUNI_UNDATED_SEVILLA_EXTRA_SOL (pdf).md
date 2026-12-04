@@ -1,12 +1,13 @@
 ---
+type: source
 subject: "Fluid Mechanics"
 tags:
   - source
   - examenes
-  - not-referenced
+  - published
 path: "sources/cuatrimestre-1/01-fluid-mechanics/examenes/other-universities/FLUIDS_OTHERUNI_UNDATED_SEVILLA_EXTRA_SOL.pdf"
 kind: examenes
-status: not-referenced
+status: published
 bytes: 12720934
 ---
 
@@ -19,7 +20,7 @@ bytes: 12720934
 - **Path:** `sources/cuatrimestre-1/01-fluid-mechanics/examenes/other-universities/FLUIDS_OTHERUNI_UNDATED_SEVILLA_EXTRA_SOL.pdf`
 - **Kind:** examenes
 - **Size:** 12.7 MB
-- **Status:** not referenced yet: no vault note mentions this file, so its content still has to be extracted
+- **Status:** published in the portal's PDF library (assets/data/sources.js); no vault note cites it yet
 
 ## Referenced by
 

@@ -1,8 +1,10 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 10: Composite Materials"
-origen: "Problems T10_CompositeMaterials.pdf, Problem 3"
-dificultad: hard
+type: problem
+subject: Aerospace Materials I
+unit: 10
+topic: "Topic 10: Composite Materials"
+sources: "Problems T10_CompositeMaterials.pdf, Problem 3"
+difficulty: 3
 badge: "Hybrid composite · specific modulus and strength"
 tags:
   - official-problem

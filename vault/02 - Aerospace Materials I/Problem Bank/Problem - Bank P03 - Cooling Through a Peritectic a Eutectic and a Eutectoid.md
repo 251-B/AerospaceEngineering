@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 4: phase diagrams"
+type: problem
+subject: Aerospace Materials I
+topic: "Unit 4: phase diagrams"
 bank_id: P03
 title: "Cooling an X-40 wt% Y alloy through a peritectic, a eutectic and a eutectoid"
 category: mt2_problem
@@ -11,7 +12,7 @@ difficulty: 3
 points: 3.0
 time_minutes: 30
 official: false
-origen: "Problem written for the bank in the style of Problems T4_PhaseDiagrams I.pdf, Problem 13 (cooling sequence with microstructures at three temperatures) and of the final of January 2016, question 4 (Ni-Ti: reactions, sketch at T - ΔT, microconstituents); hypothetical system, not an official exercise. Verified with tools/materials_bank/verify_mt2.py"
+sources: "Problem written for the bank in the style of Problems T4_PhaseDiagrams I.pdf, Problem 13 (cooling sequence with microstructures at three temperatures) and of the final of January 2016, question 4 (Ni-Ti: reactions, sketch at T - ΔT, microconstituents); hypothetical system, not an official exercise. Verified with tools/materials_bank/verify_mt2.py"
 tags:
   - problem-bank
   - midterm-2

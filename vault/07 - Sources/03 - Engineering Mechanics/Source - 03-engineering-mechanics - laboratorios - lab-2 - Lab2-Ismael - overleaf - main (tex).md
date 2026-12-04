@@ -1,4 +1,5 @@
 ---
+type: source
 subject: "Engineering Mechanics"
 tags:
   - source
@@ -20,7 +21,7 @@ bytes: 28351
 - **Kind:** laboratorio
 - **Size:** 28.4 kB
 - **Status:** referenced by 1 note(s) below
-- **Shared name:** the file name is shared with 3 other copy(ies) under `sources/`; a bare mention is credited to the notes of this subject only.
+- **Shared name:** the file name is shared with 4 other copy(ies) under `sources/`; a bare mention is credited to the notes of this subject only.
 
 ## Referenced by
 

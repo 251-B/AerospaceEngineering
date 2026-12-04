@@ -1,21 +1,24 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 1: Bonding in Solids"
-fuentes: "Session 2 T1 Bonding_2025.pdf, Slides 4-15"
+type: concept
+subject: Aerospace Materials I
+unit: 1
+topic: "Topic 1: Bonding in Solids"
+sources: "Session 2 T1 Bonding_2025.pdf, Slides 4-15"
 tags:
   - theory
   - key-concept
   - ionic-bonding
   - lattice-energy
-dificultad: medium
-prerrequisitos: []
+difficulty: 2
+prerequisites: []
+summary: "Summarises ionic bonding, ion-pair force and energy equations, lattice energy, and resulting macroscopic properties."
 ---
 
 # 📖 Concept: Ionic Bonding and Lattice Energy
 
 > **Key idea in one sentence:** an ionic bond is the complete transfer of valence electrons from a metal to a nonmetal, which creates two oppositely charged ions held together by electrostatic attraction.
 
-Full explanation: [[Topic 1 - Bonding in Solids and Material Properties]].
+Full explanation: [[Topic 1 - Bonding in Solids and Material Properties#2. Ionic bonding Slides 4-15|2. Ionic bonding]].
 
 ## 1. What it is [Slides 4-6]
 - Forms between **metal and nonmetal** elements; electrons go from the less to the more electronegative atom.

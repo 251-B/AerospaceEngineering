@@ -1,6 +1,7 @@
 ---
-materia: Business Management
-tema: "Unit 7: sources of innovation, creativity, firms' R&D and collaborative networks"
+type: quiz
+subject: Business Management
+topic: "Unit 7: sources of innovation, creativity, firms' R&D and collaborative networks"
 bank_id: F14
 title: "Sources of innovation, creativity and collaborative networks"
 category: mt2_tf_block
@@ -16,7 +17,7 @@ concepts:
   - u7-university-tech-transfer
   - u7-technology-clusters
 difficulty: 2
-origen: "Statements written for the bank in the style of Exercise 4 of BUSINESS_SECONDPARTIAL_2026_EXAMPLES_SOL.pdf; not official exercises. Content from Topic 7, Slides 3-9."
+sources: "Statements written for the bank in the style of Exercise 4 of BUSINESS_SECONDPARTIAL_2026_EXAMPLES_SOL.pdf; not official exercises. Content from Topic 7, Slides 3-9."
 tags:
   - problem-bank
   - midterm-2

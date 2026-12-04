@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 5: toughness as the area under the curve, modulus of resilience and spring materials"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 5: toughness as the area under the curve, modulus of resilience and spring materials"
 bank_id: B27
 title: "Toughness and the modulus of resilience"
 category: mt2_test_block
@@ -10,7 +11,7 @@ concepts:
   - u5-modulus-resilience-calc
   - u5-resilience-spring-materials
 difficulty: 2
-origen: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf; not official exercises. Data from Session 11, Slides 5, 12 and 34-35."
+sources: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf; not official exercises. Data from Session 11, Slides 5, 12 and 34-35."
 tags:
   - problem-bank
   - midterm-2

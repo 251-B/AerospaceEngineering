@@ -1,6 +1,7 @@
 ---
-materia: Business Management
-tema: "Unit 6: management levels, decisions, roles, skills, planning, structures and human resources applied to short scenarios"
+type: quiz
+subject: Business Management
+topic: "Unit 6: management levels, decisions, roles, skills, planning, structures and human resources applied to short scenarios"
 bank_id: B09
 title: "Scenarios: levels, roles and structures"
 category: mt2_mcq_block
@@ -16,7 +17,7 @@ concepts:
   - u6-configuration-environment
   - u6-hr-staffing
 difficulty: 2
-origen: "Questions written for the bank (multiple-choice practice format of the portal, agreed with the student; the examples PDF has no multiple-choice part); not official exercises. Content from Topic 6, Slides 5, 7-10, 13-14, 16, 18 and 23."
+sources: "Questions written for the bank (multiple-choice practice format of the portal, agreed with the student; the examples PDF has no multiple-choice part); not official exercises. Content from Topic 6, Slides 5, 7-10, 13-14, 16, 18 and 23."
 tags:
   - problem-bank
   - midterm-2

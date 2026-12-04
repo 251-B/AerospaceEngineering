@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 8: drying shrinkage, green vs brown parts, debinding, solid-state and liquid-phase sintering below Tm, densifying vs non-densifying mechanisms, HIP and SPS"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 8: drying shrinkage, green vs brown parts, debinding, solid-state and liquid-phase sintering below Tm, densifying vs non-densifying mechanisms, HIP and SPS"
 bank_id: B75
 title: "Drying, debinding and sintering of ceramics"
 category: mt3_test_block
@@ -16,7 +17,7 @@ concepts:
   - u8-sintering-hip
   - u8-sintering-sps
 difficulty: 2
-origen: "Includes official exam True/False items Q7.3 and Q7.4 from MATERIALS_FINALEXAM_2017_ORD.pdf (p. 4); remaining items written for the bank in the style of Part I of Assessment Test III. Content from Session 18, Slides 15, 18 and 23-28."
+sources: "Includes official exam True/False items Q7.3 and Q7.4 from MATERIALS_FINALEXAM_2017_ORD.pdf (p. 4); remaining items written for the bank in the style of Part I of Assessment Test III. Content from Session 18, Slides 15, 18 and 23-28."
 tags:
   - problem-bank
   - midterm-3

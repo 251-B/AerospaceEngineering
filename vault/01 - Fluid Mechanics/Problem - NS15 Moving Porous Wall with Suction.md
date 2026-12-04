@@ -1,14 +1,16 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 4: The Navier-Stokes Equations"
+type: problem
+subject: Fluid Mechanics
+unit: 4
+topic: "Topic 4: The Navier-Stokes Equations"
 tags:
-  - problema-examen
+  - exam-problem
   - navier-stokes
   - pared-porosa
-  - succion
+  - suction
   - balance-integral
-dificultad: alta
-fuente: "sources/cuatrimestre-1/01-fluid-mechanics/unit-04-navier-stokes/problemas/NS15.pdf"
+difficulty: 3
+sources: "sources/cuatrimestre-1/01-fluid-mechanics/unit-04-navier-stokes/problemas/NS15.pdf"
 id: "ns15"
 pill: "NS15: Moving wall"
 tags_html:
@@ -21,7 +23,7 @@ tags_html:
 # Problem NS15: Moving Porous Wall with Suction
 
 > Official UC3M Navier-Stokes problem collection (Introduction to Fluid Mechanics). Part of [[Topic 4 - The Navier-Stokes Equations]]. Related: [[Concept - Navier-Poisson Constitutive Equation|Navier-Poisson law]], [[Concept - Fourier's Law and Heat Conduction|Fourier's law]], [[Formula Sheet - Topic 3 Conservation Laws|Topic 3 formula sheet]].
-> Method: the statement is transcribed word for word; the solution follows the four phases (setup, frames and field form, step-by-step derivation, interpretation), with continuity and each component of the Navier-Stokes equations simplified term by term and every integration constant fixed with its boundary condition.
+> Method: the statement is transcribed word for word; the solution follows the four steps (setup, frames and field form, step-by-step derivation, interpretation), with continuity and each component of the Navier-Stokes equations simplified term by term and every integration constant fixed with its boundary condition.
 
 ## Statement
 
@@ -44,7 +46,7 @@ The sheet is headed "INTRODUCTION TO FLUID MECHANICS, FINAL (Jan 21, 2014)". Tra
 
 Source: NS15.pdf (page 1). Notes.pdf, Chapter 4: continuity Eq. 4.40, momentum Eq. 4.41, energy Eq. 4.42, integral balances Eqs. 4.2 and 4.3.
 
-## Phase 1: Hypotheses, Data and Unknowns
+## Hypotheses, Data and Unknowns
 
 - Steady planar flow of a perfect liquid (constant $\rho$, $\mu$, $k$, $c$), buoyancy-free (mass forces neglected), in the half space $y > 0$ above a porous wall. The fields depend only on the distance $y$ to the wall (the wall is infinitely long and the flow is the same at every $x$).
 - The wall at $y = 0$ moves in its own plane with $U_w$ and removes the liquid with the suction velocity $V_w > 0$: $v_y(0) = -V_w$. No chemical reaction and no radiation.
@@ -60,7 +62,7 @@ Source: NS15.pdf (page 1). Notes.pdf, Chapter 4: continuity Eq. 4.40, momentum E
 | $q_w$ | heat flux from the liquid to the wall | W/m$^2$ |
 | $\mathrm{Pr}$ | Prandtl number | 1 |
 
-## Phase 2: Frames, Field Form and Boundary Conditions
+## Frames, Field Form and Boundary Conditions
 
 - Cartesian frame $(x,y,z)$ attached to the wall: $x$ along the wall in the direction of $U_w$, $y$ normal to the wall and into the liquid, $z$ out of the plane; the basis is orthonormal and right-handed. The normal $\bar{n}_w = +\bar{e}_y$ points from the wall into the liquid (figure).
 - Field form: $\bar{v} = v_x(y)\,\bar{e}_x + v_y(y)\,\bar{e}_y$, $p = p(x,y)$, $T = T(y)$.
@@ -71,7 +73,7 @@ Source: NS15.pdf (page 1). Notes.pdf, Chapter 4: continuity Eq. 4.40, momentum E
 | $y = 0$ | $v_x = U_w$, $v_y = -V_w$, $T = T_w$ | moving porous wall, suction |
 | $y \to \infty$ | $v_x \to 0$, $p \to p_\infty$, $T \to T_\infty$ | liquid at rest far from the wall |
 
-## Phase 3: Step-by-Step Derivation
+## Step-by-Step Derivation
 
 ### 3.1 Velocity and pressure (item 1)
 
@@ -153,7 +155,7 @@ $$ \rho V_w\left[c\,(T_w - T_\infty) + \frac{U_w^2}{2}\right] = \rho V_wU_w^2 - 
 
 which is (10). The simplifications used are justified by the fact that all the fields are independent of $x$ (lateral faces), that the shear and the temperature gradient decay exponentially (top surface, placed at $Y \gg \nu/V_w, \alpha/V_w$), and that the liquid is at rest and at $p_\infty$ far away.
 
-## Phase 4: Interpretation, Limits and Dimensional Check
+## Interpretation, Limits and Dimensional Check
 
 - **Physical meaning.** Suction holds the moving layer of thickness $\nu/V_w$ (momentum) and $\alpha/V_w$ (thermal) against the wall. The wall pays for the momentum of the entrained liquid ((8)), and receives the enthalpy, the kinetic energy and the viscous work ((10)).
 - **Limits.** For $U_w = 0$: no shear, no dissipation, $q_w = \rho cV_w(T_\infty - T_w)$ (pure advection-conduction). For $V_w \to 0$ the layer thickens and there is no steady solution. For $T_\infty = T_w$ the heat flux is $\tfrac{1}{2}\rho V_wU_w^2 > 0$: the wall must remove the kinetic energy of the entrained liquid even when the temperatures are equal.

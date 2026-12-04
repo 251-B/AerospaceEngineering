@@ -1,17 +1,19 @@
 ---
-materia: "Advanced Maths"
-tema: "Topic 6: The Heat Equation, Sturm-Liouville Problems and Fourier Series"
+type: topic
+subject: Advanced Maths
+unit: 6
+topic: "Topic 6: The Heat Equation, Sturm-Liouville Problems and Fourier Series"
 tags:
-  - moc-tema
+  - moc-topic
   - advanced-maths
-  - segundo-curso
+  - second-year
   - heat-equation
   - separation-of-variables
   - fourier-series
   - sturm-liouville
   - pdes
-dificultad: alta
-fuentes:
+difficulty: 3
+sources:
   - "Notes09-12-Nov.pdf (pp. 1-14), sources/cuatrimestre-1/04-advanced-maths/unit-05-fourier-series-pdes/teoria/Notes09-12-Nov.pdf"
   - "Haberman, Elementary Applied Partial Differential Equations (BookPDE's.pdf), Sec. 1.1-1.2, 2.1-2.4, 3.1-3.4, 5.3, 5.6, 5.8"
   - "probls_ch6_2627.pdf, sources/cuatrimestre-1/04-advanced-maths/unit-05-fourier-series-pdes/problemas/probls_ch6_2627.pdf"

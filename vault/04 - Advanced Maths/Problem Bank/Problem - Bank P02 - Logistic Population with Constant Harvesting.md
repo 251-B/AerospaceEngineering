@@ -1,6 +1,7 @@
 ---
-materia: Advanced Maths
-tema: "Unit 2: autonomous first-order ODEs, phase lines and separable equations"
+type: problem
+subject: Advanced Maths
+topic: "Unit 2: autonomous first-order ODEs, phase lines and separable equations"
 bank_id: P02
 title: "Logistic population with constant harvesting: equilibria against the harvest rate, the critical rate 1/4, extinction times by partial fractions and by an arctangent"
 category: midterm_1_problem
@@ -11,7 +12,7 @@ difficulty: 2
 points: 5.0
 time_minutes: 30
 official: false
-origen: "Problem written for the bank in the style of MATHS_FIRSTPARTIAL_2021_G45_SOL (problem 1: autonomous logistic equation, equilibria, partial fractions); not an official exercise. Verified with scripts/am_bank/p02.py"
+sources: "Problem written for the bank in the style of MATHS_FIRSTPARTIAL_2021_G45_SOL (problem 1: autonomous logistic equation, equilibria, partial fractions); not an official exercise. Verified with scripts/am_bank/p02.py"
 tags:
   - problem-bank
   - midterm-1
@@ -41,13 +42,13 @@ The model is used only while $p\ge0$; if $p$ reaches $0$ the population is extin
 
 ## Setup
 
-#### Phase 1. Hypotheses and setup
+#### Hypotheses and setup
 
 - Unknown $p(t)\ge0$ (fraction of the carrying capacity), independent variable $t$ (dimensionless time, unit $1/r$); parameter $h\ge0$ (dimensionless harvest).
 - Operator: first order, **nonlinear** (quadratic in $p$), **autonomous** ($f$ does not depend on $t$). $f(p)=p(1-p)-h$ is a polynomial, so $f$ and $f'$ are continuous and Picard's theorem gives a unique local solution for every $p(0)$; distinct solutions never cross, and equilibria split the line into invariant intervals.
 - Separable: $\dfrac{dp}{f(p)}=dt$ wherever $f(p)\neq0$.
 
-#### Phase 2. Canonical formulation
+#### Canonical formulation
 
 $$p'=f(p),\qquad f(p)=-\big(p^2-p+h\big)=-\Big[\Big(p-\frac12\Big)^2+h-\frac14\Big].$$
 
@@ -215,7 +216,7 @@ Check: $p(0)=\tfrac12+\tfrac12\tan\tfrac\pi4=1$; $p(\pi)=\tfrac12+\tfrac12\tan(-
 
 ## Interpretation
 
-#### Phase 4. Asymptotic and physical checks
+#### Asymptotic and physical checks
 
 - **Limits:** $h=0$ recovers the logistic equation ($p_-=0$, $p_+=1$). For $h>\tfrac14$ and $p(0)=1$, with $\omega=\sqrt{h-\frac14}$ the same arctangent integral gives $T=\frac2\omega\arctan\frac1{2\omega}$ ($=\pi$ for $\omega=\tfrac12$): $T\to\infty$ as $h\to\tfrac14^+$ (the stock lingers near $p=\tfrac12$, where $p'$ is almost zero) and $T\to0$ as $h\to\infty$.
 - **Checks:** every explicit solution was substituted back into the equation and satisfies its initial value; the solutions agree with the phase lines of (b) (monotone, no crossing of equilibria). Dimensions: $h=H/(rK)$ is (individuals/time)/((1/time)(individuals)), dimensionless; real times are the dimensionless ones divided by $r$.

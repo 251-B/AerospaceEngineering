@@ -1,13 +1,15 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 2: Flow Kinematics"
+type: concept
+subject: Fluid Mechanics
+unit: 2
+topic: "Topic 2: Flow Kinematics"
 tags:
   - theory
   - key-concept
   - vector-calculus
   - kinematics
-dificultad: medium
-prerrequisitos: []
+difficulty: 2
+prerequisites: []
 ---
 
 # 📐 Concept: Orthogonal Curvilinear Coordinates and Differential Operators

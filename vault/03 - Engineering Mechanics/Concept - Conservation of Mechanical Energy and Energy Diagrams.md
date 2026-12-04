@@ -1,5 +1,8 @@
 ---
-subject: Mechanics Applied to Aerospace Engineering
+type: concept
+subject: Engineering Mechanics
+unit: 2
+course_title: "Mechanics Applied to Aerospace Engineering"
 topic: 2 - Point Particle Dynamics
 concept: Conservation of Mechanical Energy and Energy Diagrams
 tags:
@@ -8,28 +11,12 @@ tags:
   - conservation-laws
   - energy-landscapes
   - turning-points
+summary: "States mechanical energy conservation as a first integral and summarises allowed regions, forbidden zones, and turning points in 1D energy diagrams."
 ---
 
 # Concept: Conservation of Mechanical Energy and Energy Diagrams
 
-## 1. Principle of Conservation of Mechanical Energy
-Let total forces decompose into conservative forces $\mathbf{F}_C = -\nabla V_0$ and non-conservative forces $\mathbf{F}_N$.
-Total Mechanical Energy:
-$$ E_0 = T_0 + V_0 $$
-Differentiating with respect to time:
-$$ \frac{dE_0}{dt} = \frac{dT_0}{dt} + \frac{dV_0}{dt} = (\mathbf{F}_C + \mathbf{F}_N)\cdot\mathbf{v}_0^P - (\mathbf{F}_C\cdot\mathbf{v}_0^P) = \mathbf{F}_N \cdot \mathbf{v}_0^P $$
-* If $\mathbf{F}_N = \mathbf{0}$, or if non-conservative forces are always normal to the velocity ($\mathbf{F}_N \perp \mathbf{v}_0^P$), then:
-  $$ \frac{dE_0}{dt} = 0 \iff E_0 = T_0 + V_0 = \text{constant} $$
-  This provides a **first integral of motion**.
-
----
-
-## 2. Qualitative Motion Analysis in 1D Energy Diagrams
-In a 1D system with potential curve $V_0(x)$:
-$$ T_0(x) = \frac{1}{2}m v^2 = E_0 - V_0(x) \ge 0 $$
-
-1. **Allowed Regions ($E_0 \ge V_0(x)$):** Domains where physical motion can occur.
-2. **Forbidden Regions ($E_0 < V_0(x)$):** Domains where kinetic energy would be negative (physically inaccessible).
-3. **Turning Points ($x_{\text{turn}}$):** Where $E_0 = V_0(x_{\text{turn}}) \implies T_0 = 0 \implies v = 0$. The particle stops and reverses its direction of motion.
-4. **Speed at position $x$:**
-   $$ v(x) = \sqrt{\frac{2(E_0 - V_0(x))}{m_P}} $$
+## 1. Conservation of Mechanical Energy and 1D Energy Landscapes
+For total mechanical energy $E_0 = T_0 + V_0$, its rate of change equals non-conservative power $\frac{dE_0}{dt} = \mathbf{F}_N\cdot\mathbf{v}_0^P$; when $\mathbf{F}_N = \mathbf{0}$ or $\mathbf{F}_N \perp \mathbf{v}_0^P$, energy is a conserved first integral that maps 1D allowed regions ($E_0 \ge V_0(x)$), forbidden zones ($E_0 < V_0(x)$), and turning points ($E_0 = V_0$):
+$$\boxed{E_0 = T_0 + V_0 = \text{constant}, \qquad v(x) = \sqrt{\frac{2\left(E_0 - V_0(x)\right)}{m_P}}}$$
+Used to extract speeds and bounds of motion without solving the full second-order ODE; full derivation and examples are in [[Topic 2 - Dynamics of a Point Particle, Equilibrium and Oscillations#🔋 8. Conservation of Mechanical Energy and 1D Energy Landscapes (Slides 19–20)|8. Conservation of Mechanical Energy and 1D Energy Landscapes]].

@@ -1,14 +1,16 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 4: Systems of First-Order ODEs and the Phase Plane"
-origen: "probls_ch4-i_2627_v2.pdf - Exercise 7"
-dificultad: media
+type: problem
+subject: Advanced Maths
+unit: 4
+topic: "Tema 4: Systems of First-Order ODEs and the Phase Plane"
+sources: "probls_ch4-i_2627_v2.pdf - Exercise 7"
+difficulty: 2
 id: "e7"
 pill: "Elimination Method • Seven IVPs • Undetermined Coefficients"
 tags:
-  - problema-resuelto
-  - metodo-de-eliminacion
-  - sistemas-lineales
+  - solved-problem
+  - elimination-method
+  - linear-systems
   - pvi
 ---
 
@@ -28,11 +30,11 @@ Find the general solutions of the following differential equations by converting
 - (vi) $\dot x = x + y + e^{-t},\quad \dot y = 4x - 2y + e^{2t}$, $\quad x(0) = 1,\ y(0) = -1$;
 - (vii) $\dot x = 8x + 14y,\quad \dot y = 7x + y$, $\quad x(0) = y(0) = 1$.
 
-## Phase 1: Setup and classification
+## Setup and classification
 
 Each system is linear with constant coefficients, of the form $\dot x = ax + by + f(t)$, $\dot y = cx + dy + g(t)$ (Robinson Eq. 26.1), homogeneous when $f = g = 0$. In every item $b \neq 0$, so the first equation can be solved for $y$. Hypotheses: coefficients and forcings continuous on $\mathbb R$, so the IVP has a unique solution, which exists on all of $\mathbb R$ (linear system with continuous coefficients; Thm 25.2 gives local existence and uniqueness and the continuation argument of Exercise 4 extends it). Item (iii) gives $x(0)$ and $\dot x(0)$; the value of $y(0)$ then follows from the first equation.
 
-## Phase 2: Method: elimination (Topic 4 Sec. 2.1)
+## Method: elimination (Topic 4 Sec. 2.1)
 
 Solve the first equation for $y = (\dot x - ax - f)/b$ (26.2), differentiate, and substitute in the second equation. The result is one second-order equation for $x$ (26.3):
 
@@ -45,7 +47,7 @@ Its coefficients are the trace and determinant of the matrix $\begin{pmatrix} a 
 >
 > Discrepancy with the notes: they box $\ddot x - (a + b)\dot x + (ad - bc)x = 0$, but the steps give $a + d$. Check with $x' = 2x - y$, $y' = -x + 3y$: elimination gives $\ddot x - 5\dot x + 5x = 0$, and $a + d = 5$ while $a + b = 1$.
 
-## Phase 3: Derivation of the seven solutions
+## Derivation of the seven solutions
 
 ### (i) $\dot x = 4x - y,\quad \dot y = 2x + y + t^2$, $\ x(0) = 0,\ y(0) = 1$
 
@@ -913,7 +915,7 @@ $$ \begin{aligned} \dot x &= 20 e^{15 t} + 2 e^{-6 t} \\ ax + by + f &= 20 e^{15
 
 Both pairs of expressions coincide, and $x(0) = 1$, $y(0) = 1$ reproduce the initial data.
 
-## Phase 4: Interpretation and checks
+## Interpretation and checks
 
 | Item | $x(t)$ | $y(t)$ |
 | :--- | :--- | :--- |

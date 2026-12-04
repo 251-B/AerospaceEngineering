@@ -1,5 +1,8 @@
 ---
-subject: Mechanics Applied to Aerospace Engineering
+type: concept
+subject: Engineering Mechanics
+unit: 5
+course_title: "Mechanics Applied to Aerospace Engineering"
 topic: 5 - Relative Motion
 concept: Attitude of a Reference Frame and Euler Angles
 tags:
@@ -8,11 +11,12 @@ tags:
   - attitude
   - rotation-matrix
   - euler-angles
+summary: "Summarises reference-frame attitude via direction-cosine rotation matrices, orthogonality properties, and 3-1-3 and 3-2-1 Euler angle sequences."
 ---
 
 # Concept: Attitude of a Reference Frame and Euler Angles
 
-Part of [[Topic 5 - Relative Motion]] (Sections 3–4). Builds on [[Concept - Vector Bases Rotation Matrices and Poisson Theorem]].
+Part of [[Topic 5 - Relative Motion#🧭 3. Attitude of a Reference Frame the Change of Basis (Slides 5–7, Notes Sec. 1.5)|3. Attitude of a Reference Frame: the Change of Basis]] and [[Topic 5 - Relative Motion#🔁 4. Simple Rotations and Euler Angles (Slides 8–13, Notes Secs. 1.5.2–1.5.3)|4. Simple Rotations and Euler Angles]]. Builds on [[Concept - Vector Bases Rotation Matrices and Poisson Theorem]].
 
 ## 1. Attitude
 The attitude of $S_1$ with respect to $S_0$ is the orientation of its basis $\mathcal{B}_1$; the origin plays no role (Slide 5). It is given by the change-of-basis relations $\mathbf{i}_1 = \ell_{x1,x0}\mathbf{i}_0 + \ell_{x1,y0}\mathbf{j}_0 + \ell_{x1,z0}\mathbf{k}_0$, etc. (Notes Eq. 1.8), or by the matrix

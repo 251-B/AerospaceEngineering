@@ -1,13 +1,15 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 2: Flow Kinematics"
+type: concept
+subject: Fluid Mechanics
+unit: 2
+topic: "Topic 2: Flow Kinematics"
 tags:
   - theory
   - key-concept
   - material-derivative
   - acceleration
-dificultad: medium
-prerrequisitos: []
+difficulty: 2
+prerequisites: []
 ---
 
 # ⚡ Concept: Material Derivative and Acceleration Field

@@ -1,4 +1,5 @@
 ---
+type: source
 subject: "Advanced Maths"
 tags:
   - source
@@ -19,10 +20,11 @@ bytes: 32113
 - **Path:** `sources/cuatrimestre-1/04-advanced-maths/unit-04-systems-of-odes/problemas/probls_ch5_2627.pdf`
 - **Kind:** problemas
 - **Size:** 32.1 kB
-- **Status:** referenced by 13 note(s) below
+- **Status:** referenced by 14 note(s) below
 
 ## Referenced by
 
+- [[00 - Map/Map - Advanced Maths]]
 - [[04 - Advanced Maths/Advanced Maths MOC]]
 - [[04 - Advanced Maths/Problem - Ch5-P1 Linearisation Failure at a Centre]]
 - [[04 - Advanced Maths/Problem - Ch5-P10 Quadratically Damped Pendulum and Lyapunov Stability]]

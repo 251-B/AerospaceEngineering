@@ -1,14 +1,16 @@
 ---
-materia: Fluid Mechanics
-tema: "Tema 2: Flow Kinematics"
+type: problem
+subject: Fluid Mechanics
+unit: 2
+topic: "Tema 2: Flow Kinematics"
 tags:
-  - problema-examen
-  - cinematica
-  - potencial
-  - tridimensional
-  - superficie-fluida
-dificultad: media
-fuente: "sources/cuatrimestre-1/01-fluid-mechanics/unit-02-flow-kinematics/problemas/K8.pdf"
+  - exam-problem
+  - kinematics
+  - potential
+  - three-dimensional
+  - fluid-surface
+difficulty: 2
+sources: "sources/cuatrimestre-1/01-fluid-mechanics/unit-02-flow-kinematics/problemas/K8.pdf"
 ---
 
 # Problem K8: Pulsating Three-Dimensional Potential Flow
@@ -29,7 +31,7 @@ where $A$ and $\Omega$ are known constants.
 
 Source: K8.pdf (page 1). Notes.pdf, Chapter 2: potential Eq. (2.34); expansion rate Eqs. (2.37)-(2.38); trajectories and path lines Eqs. (2.12)-(2.15); fluid surfaces Eqs. (2.18)-(2.20); stream lines Eq. (2.21).
 
-## Phase 1: Hypotheses, Degrees of Freedom and Data
+## Hypotheses, Degrees of Freedom and Data
 
 - Three-dimensional, unsteady, potential flow, $\mathbf{v} = \nabla\varphi$, in all of space. The only time dependence is the common factor $\cos\Omega t$.
 - Degrees of freedom: three coordinates $(x,y,z)$; the field is linear in them.
@@ -44,13 +46,13 @@ Source: K8.pdf (page 1). Notes.pdf, Chapter 2: potential Eq. (2.34); expansion r
 | $(x_i,y_i,z_i)$ | initial position of a particle | m |
 | $s(t) = (A/\Omega)\sin\Omega t$ | dimensionless time function, used below | 1 |
 
-## Phase 2: Coordinates, Frames and Changes of Variable
+## Coordinates, Frames and Changes of Variable
 
 - Inertial frame, Cartesian basis $(\mathbf{e}_x,\mathbf{e}_y,\mathbf{e}_z)$, origin at the centre of the field.
 - Material (Lagrangian) variables: the initial position $(x_i,y_i,z_i)$ of a particle. The trajectories give the map $(x_i,y_i,z_i) \mapsto (x,y,z)$ at time $t$, and its inverse is used in part 3.
 - Parametrisation of the initial sphere (Notes, footnote to Eq. 2.19): $x_i = -R/2 + R\sin\alpha\cos\beta$, $y_i = R\sin\alpha\sin\beta$, $z_i = R\cos\alpha$, with $0 \le \alpha \le \pi$ and $0 \le \beta < 2\pi$. This is a change of variable from the two surface labels $(\alpha,\beta)$ to the three coordinates, eliminated at the end.
 
-## Phase 3: Step-by-Step Derivation
+## Step-by-Step Derivation
 
 ### 3.1 Velocity field, curl and divergence
 
@@ -86,7 +88,7 @@ The path lines coincide with the streamlines of the flow (the direction field is
 
 Why this tool: a fluid surface is the image under the trajectories of the initial surface (Eqs. 2.18-2.20); the surface labels $(\alpha,\beta)$ are then eliminated to obtain $f(x,y,z,t) = 0$.
 
-Initial surface: $(x_i + R/2)^2 + y_i^2 + z_i^2 = R^2$, parametrised as in Phase 2. Trajectories map it to $x = x_i e^{4s}$, $y = y_ie^{-2s}$, $z = z_ie^{-2s}$, i.e. in terms of the labels,
+Initial surface: $(x_i + R/2)^2 + y_i^2 + z_i^2 = R^2$, parametrised as in the Coordinates, Frames and Changes of Variable section. Trajectories map it to $x = x_i e^{4s}$, $y = y_ie^{-2s}$, $z = z_ie^{-2s}$, i.e. in terms of the labels,
 $$ \frac{x}{-R/2 + R\sin\alpha\cos\beta} = e^{4s}, \qquad \frac{y}{R\sin\alpha\sin\beta} = e^{-2s}, \qquad \frac{z}{R\cos\alpha} = e^{-2s}. $$
 Eliminate $(\alpha,\beta)$ by inverting the map, $x_i = x\,e^{-4s}$, $y_i = y\,e^{2s}$, $z_i = z\,e^{2s}$, and substituting in the equation of the initial sphere:
 $$ \boxed{\,\left(x\,e^{-4s(t)} + \frac{R}{2}\right)^2 + \left(y\,e^{2s(t)}\right)^2 + \left(z\,e^{2s(t)}\right)^2 = R^2,\qquad s(t) = \frac{A}{\Omega}\sin\Omega t.\,} $$
@@ -95,7 +97,7 @@ This is an ellipsoid of revolution about the $x$-axis: its centre is at $x_c = -
 > [!warning] Reading of the official handwritten solution
 > The statement fixes the centre at $(-R/2, 0, 0)$. In K8.pdf (part 3), as legible in the scan, the parametrisation is written $x_i - R/2 = R\sin\alpha\cos\beta$ and the final boxed equation contains $\left(xe^{-4A\sin(\Omega t)/\Omega} - R/2\right)^2$, which corresponds to a sphere centred at $x = +R/2$. For the sphere of the statement the sign in front of $R/2$ must be $+$, as derived above. Numerical test: for $R = 1$ m, $A = 0.6$ s$^{-1}$, $\Omega = 1.9$ s$^{-1}$, $t = 1.1$ s, a particle starting on the sphere of the statement ($\alpha = 0.8$, $\beta = 1.1$) satisfies the equation with $+R/2$ to $10^{-16}$, whereas the $-R/2$ form leaves a residual of $0.349$. The remaining handwritten results (components, streamlines, trajectories, paths) agree with the above.
 
-## Phase 4: Interpretation, Limits and Dimensional Check
+## Interpretation, Limits and Dimensional Check
 
 - Physical picture: a pulsating pure-strain (stagnation-type) flow: the material is stretched along $x$ and compressed in the $(y,z)$ plane during the half cycles where $\cos\Omega t > 0$, and the opposite sense when $\cos\Omega t < 0$. The net displacement over a full period is zero.
 - Limits: $A \to 0$ gives $s \to 0$ and the surface stays the initial sphere; $\Omega \to 0$ with $c \to 1$ gives the steady flow $\mathbf{v} = A(4x,-2y,-2z)$, for which $s \to At$ and the sphere is deformed without bound; at $\sin\Omega t = 0$ every trajectory returns to its starting point.

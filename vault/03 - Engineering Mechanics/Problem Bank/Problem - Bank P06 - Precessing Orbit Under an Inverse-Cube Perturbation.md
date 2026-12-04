@@ -1,6 +1,7 @@
 ---
-materia: Engineering Mechanics
-tema: "Unit 4: central forces, Binet equation and apsidal precession"
+type: problem
+subject: Engineering Mechanics
+topic: "Unit 4: central forces, Binet equation and apsidal precession"
 bank_id: P06
 title: "Precessing orbit under an attractive inverse-cube perturbation: Binet equation, circular orbits and apsidal advance"
 category: midterm_problem
@@ -11,7 +12,7 @@ difficulty: 2
 points: 10.0
 time_minutes: 60
 official: false
-origen: "Problem written for the bank in the style of the Midterm 1 papers; not an official exercise. Verified with scripts/mechanics/p06.py"
+sources: "Problem written for the bank in the style of the Midterm 1 papers; not an official exercise. Verified with scripts/mechanics/p06.py"
 tags:
   - problem-bank
   - midterm-1

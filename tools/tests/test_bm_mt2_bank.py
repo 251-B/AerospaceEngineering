@@ -17,8 +17,8 @@ from test_focus_lab import BROWSER  # noqa: E402
 
 HARNESS = pathlib.Path(__file__).resolve().parent / "bm_mt2_simulator_harness.html"
 HEAD = """---
-materia: Business Management
-tema: "Unit 4: test block"
+subject: Business Management
+topic: "Unit 4: test block"
 bank_id: F09
 title: "Test block"
 category: mt2_tf_block
@@ -26,7 +26,7 @@ unit: 4
 concepts:
 {concepts}
 difficulty: 1
-origen: "Test"
+sources: "Test"
 tags:
   - problem-bank
 ---

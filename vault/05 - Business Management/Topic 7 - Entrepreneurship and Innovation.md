@@ -1,15 +1,17 @@
 ---
-materia: Business Management
-tema: "Topic 7: Entrepreneurship and Innovation"
-fuentes:
+type: topic
+subject: Business Management
+unit: 7
+topic: "Topic 7: Entrepreneurship and Innovation"
+sources:
   - "Topic 7_Entrepreneurship  Innovation.pdf (Prof. Carmen Paz-Aparicio, UC3M), Slides 1-19"
 tags:
   - theory
   - topic-moc
   - business-management
   - innovation
-dificultad: medium
-prerrequisitos:
+difficulty: 2
+prerequisites:
   - "[[Topic 2 - Value Creation - Environment and Competitive Advantage]]"
 ---
 

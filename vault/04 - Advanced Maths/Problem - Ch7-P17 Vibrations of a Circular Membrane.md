@@ -1,12 +1,14 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 7: Heat, Wave and Laplace Equations"
-origen: "probls_ch7_2627.pdf - Exercise 17"
-dificultad: alta
+type: problem
+subject: Advanced Maths
+unit: 7
+topic: "Tema 7: Heat, Wave and Laplace Equations"
+sources: "probls_ch7_2627.pdf - Exercise 17"
+difficulty: 3
 id: "e17"
 pill: "Circular membrane (Bessel)"
 tags:
-  - problema-resuelto
+  - solved-problem
   - wave-equation
   - bessel-functions
   - polar-coordinates

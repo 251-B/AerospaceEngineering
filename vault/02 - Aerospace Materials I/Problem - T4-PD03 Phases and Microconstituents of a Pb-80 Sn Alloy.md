@@ -1,8 +1,10 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 4: Phase Diagrams and Solidification"
-origen: "Problems T4_PhaseDiagrams I.pdf, Problem 3"
-dificultad: medium
+type: problem
+subject: Aerospace Materials I
+unit: 4
+topic: "Topic 4: Phase Diagrams and Solidification"
+sources: "Problems T4_PhaseDiagrams I.pdf, Problem 3"
+difficulty: 2
 tags:
   - official-problem
   - solved
@@ -21,7 +23,7 @@ tags:
 
 ---
 
-## 📊 1. Phase 1: Hypotheses and Degrees of Freedom
+## 📊 1. Hypotheses and Degrees of Freedom
 
 ### Hypotheses
 1. **Equilibrium cooling**, Pb-Sn diagram of the problem sheet (p. 1): eutectic at 61.9 wt% Sn and 183 °C; at 183 °C, α of 19.2 and β of 97.5 wt% Sn.
@@ -38,7 +40,7 @@ tags:
 
 ---
 
-## 🧠 2. Phase 2: Frames and Change of Basis
+## 🧠 2. Frames and Change of Basis
 
 The frame is the Pb-Sn diagram (wt% Sn, °C). At each temperature the work is on one horizontal tie line, so it is one-dimensional; no change of basis is needed.
 
@@ -48,7 +50,7 @@ The frame is the Pb-Sn diagram (wt% Sn, °C). At each temperature the work is on
 
 ---
 
-## 🔢 3. Phase 3: Step-by-Step Derivation
+## 🔢 3. Step-by-Step Derivation
 
 ### a) Phases
 **$T_1 = 250$ °C.** Above the liquidus: one phase, liquid with the composition of the alloy. $C_L = 80$ wt% Sn, $W_L = 1$.
@@ -82,7 +84,7 @@ $$W_{\beta,E} = W_\beta(T_3) - W_{\beta'} = 0.776 - 0.508 = 0.268 \qquad W_{\alp
 
 ---
 
-## 🔍 4. Phase 4: Units and Limits, with Physical and Dimensional Verification
+## 🔍 4. Units and Limits, with Physical and Dimensional Verification
 
 ### Agreement between (a) and (b)
 - $W_{\beta,E} + W_{\alpha,E} = 0.268 + 0.224 = 0.492 = W_E$: the phases of the eutectic add up to the eutectic.

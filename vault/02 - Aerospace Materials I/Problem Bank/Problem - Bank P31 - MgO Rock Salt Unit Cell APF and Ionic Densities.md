@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 8: ceramic crystal structures"
+type: problem
+subject: Aerospace Materials I
+topic: "Unit 8: ceramic crystal structures"
 bank_id: P31
 title: "MgO rock salt unit cell, APF and ionic densities"
 category: mt3_problem
@@ -11,7 +12,7 @@ difficulty: 2
 points: 5.0
 time_minutes: 30
 official: false
-origen: "Problem written for the bank in the style of Problems T8 (problem 7) and the final of January 2013 (question 6); not an official exercise. Radii and atomic masses are standard crystallographic values. Verified with tools/materials_bank/verify_mt3.py"
+sources: "Problem written for the bank in the style of Problems T8 (problem 7) and the final of January 2013 (question 6); not an official exercise. Radii and atomic masses are standard crystallographic values. Verified with tools/materials_bank/verify_mt3.py"
 tags:
   - problem-bank
   - midterm-3

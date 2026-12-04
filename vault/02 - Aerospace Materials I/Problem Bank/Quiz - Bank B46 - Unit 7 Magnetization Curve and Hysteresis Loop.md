@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 7: domains, the initial magnetization curve, permeabilities, remanence and coercivity"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 7: domains, the initial magnetization curve, permeabilities, remanence and coercivity"
 bank_id: B46
 title: "Magnetization curve and hysteresis loop"
 category: mt2_test_block
@@ -12,7 +13,7 @@ concepts:
   - u7-hysteresis-remanence-coercivity
   - u7-soft-hard-magnets
 difficulty: 2
-origen: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf; not official exercises. Content and data from Session 15, Slides 14-18 and 24."
+sources: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf; not official exercises. Content and data from Session 15, Slides 14-18 and 24."
 tags:
   - problem-bank
   - midterm-2

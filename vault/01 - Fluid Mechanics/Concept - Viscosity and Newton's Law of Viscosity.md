@@ -1,13 +1,15 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 1: Fluid Properties"
+type: concept
+subject: Fluid Mechanics
+unit: 1
+topic: "Topic 1: Fluid Properties"
 tags:
   - theory
   - viscosity
   - rheology
   - newtonian
-dificultad: medium
-prerrequisitos:
+difficulty: 2
+prerequisites:
   - "[[01 - Fluid Mechanics/Concept - Continuum Hypothesis and Thermophysical Properties|Continuum Hypothesis]]"
 ---
 

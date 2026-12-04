@@ -1,6 +1,7 @@
 ---
-materia: Engineering Mechanics
-tema: "Unit 5: dynamics in a rotating frame (Coriolis force on the Earth)"
+type: problem
+subject: Engineering Mechanics
+topic: "Unit 5: dynamics in a rotating frame (Coriolis force on the Earth)"
 bank_id: P10
 title: "Free fall from a tower on the rotating Earth: eastward deflection, the order of the north-south effect and an upward shot"
 category: midterm_problem
@@ -11,7 +12,7 @@ difficulty: 2
 points: 10.0
 time_minutes: 60
 official: false
-origen: "Problem written for the bank in the style of the Midterm 1 papers (MECHANICS_FIRSTPARTIAL_2011 to 2019); not an official exercise. Verified with scripts/mechanics/p10.py"
+sources: "Problem written for the bank in the style of the Midterm 1 papers (MECHANICS_FIRSTPARTIAL_2011 to 2019); not an official exercise. Verified with scripts/mechanics/p10.py"
 tags:
   - problem-bank
   - midterm-1

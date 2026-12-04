@@ -1,14 +1,16 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 3: Conservation Laws"
+type: problem
+subject: Fluid Mechanics
+unit: 3
+topic: "Topic 3: Conservation Laws"
 tags:
-  - problema-examen
-  - leyes-de-conservacion
-  - momento-lineal
-  - energia
+  - exam-problem
+  - conservation-laws
+  - linear-momentum
+  - energy
   - mezcla
-dificultad: media
-fuente: "sources/cuatrimestre-1/01-fluid-mechanics/unit-03-conservation-laws/problemas/CL19.pdf"
+difficulty: 2
+sources: "sources/cuatrimestre-1/01-fluid-mechanics/unit-03-conservation-laws/problemas/CL19.pdf"
 id: "cl19"
 pill: "CL19: Two-Stream Elbow"
 tags_html:
@@ -38,7 +40,7 @@ Note: for a perfect gas, $p = \rho R_gT$, where $R_g$ is the gas constant.
 
 Source: CL19.pdf (page 1, prefinal of Dec 16, 2013). Notes.pdf, Chapter 3: integral mass balance Eq. 3.11, integral momentum balance Eq. 3.36, integral total energy balance Eq. 3.46.
 
-## Phase 1: Hypotheses, Data and Unknowns
+## Hypotheses, Data and Unknowns
 
 - Steady; perfect gas, $\rho = p/(R_gT)$, $h = c_pT$; neglect $\bar{g}$; uniform velocity and pressure at the inlet; uniform state at the outlet (mixing completed); no moving parts.
 - Inlet (diameter $D$, flow along $+\bar{e}_x$): inner stream of area $\pi D^2/8$ at $T_1$, outer annulus of area $\pi D^2/4 - \pi D^2/8 = \pi D^2/8$ at $T_2$, both at $U_i$ and $p_i = 2p_a$. Outlet (diameter $D$, flow along $+\bar{e}_y$): free jet at $p_a$, $T_o$.
@@ -51,7 +53,7 @@ Source: CL19.pdf (page 1, prefinal of Dec 16, 2013). Notes.pdf, Chapter 3: integ
 | $D$ | pipe diameter | m |
 | $\dot{Q}$ | heat from the wall to the gas | W |
 
-## Phase 2: Frames, Control Volume and Surfaces
+## Frames, Control Volume and Surfaces
 
 - Frame fixed to the pipe, $\bar{e}_x$ horizontal (inlet flow), $\bar{e}_y$ vertical upwards (outlet flow). Fixed control volume. $A \equiv \pi D^2/4$.
 - Surfaces: $\Sigma_i$ (inlet, $\bar{n} = -\bar{e}_x$), $\Sigma_o$ (outlet, $\bar{n} = +\bar{e}_y$), $\Sigma_\ell$ (pipe wall).
@@ -63,7 +65,7 @@ $$ \boxed{\,\bar{F} = \int_{\Sigma_\ell}\left[(p - p_a)\,\bar{n} - \bar{\bar{\ta
 
 $$ \boxed{\,\dot{Q} = -\int_{\Sigma_\ell}\bar{q}\cdot\bar{n}\,d\sigma\,} $$
 
-## Phase 3: Balances, Surface by Surface
+## Balances, Surface by Surface
 
 **1. Mass (Notes Eq. 3.11)**
 
@@ -118,7 +120,7 @@ Boxed term: $\dot{Q}$. Combining with the pressure work, $h = c_pT$; the kinetic
 
 $$ \dot{Q} = c_p\frac{p_a}{R_g}U_iA - c_p\frac{2p_a}{R_g}U_iA \;\Longrightarrow\; \boxed{\,\dot{Q} = -\frac{c_p}{R_g}\,p_aU_i\,\frac{\pi D^2}{4}\,} \tag{3} $$
 
-## Phase 4: Interpretation, Limits and Dimensional Check
+## Interpretation, Limits and Dimensional Check
 
 - $\dot{Q} < 0$: heat leaves the gas through the wall. This is consistent with the data: $T_o = T_1T_2/(T_1 + T_2)$ is lower than both inlet temperatures, so the gas must be cooled (the official solution notes that the fluid is cooled down as it flows through the pipe).
 - The outlet velocity equals the inlet one because the density halves with the pressure ($p_a$ vs $2p_a$) while the temperature effect is exactly offset by the chosen $T_o$.

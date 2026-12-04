@@ -1,14 +1,16 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 4: The Navier-Stokes Equations"
-fuentes:
+type: topic
+subject: Fluid Mechanics
+unit: 4
+topic: "Topic 4: The Navier-Stokes Equations"
+sources:
   - "Notes.pdf (Sánchez & Rodríguez-Rodríguez, UC3M), Chapter 4, pp. 37-50 (PDF pages 46-59)"
 tags:
   - moc-topic
   - fluid-mechanics
   - navier-stokes
   - second-year
-dificultad: high
+difficulty: 3
 ---
 
 # Topic 4: The Navier-Stokes Equations

@@ -1,10 +1,11 @@
 ---
-subject: "Repository"
+type: tool
+subject: Repository
 tags:
   - repository
   - tool
   - generator
-source: "tools/build_nav.py"
+sources: "tools/build_nav.py"
 ---
 
 # Tool - build_nav
@@ -29,4 +30,4 @@ It reads `tools/nav.json` and lists the pages on disk. Without `--check`, it wri
 
 ## Related
 
-[[Repository MOC]] · [[Tool - sources_manifest]] · [[Tool - Test suite]] · [[Rules - AGENTS.md]]
+[[Repository MOC]] · [[Tool - sources_manifest]] · [[Tool - Test suite]] · [[Rules - AGENTS]]

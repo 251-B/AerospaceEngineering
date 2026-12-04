@@ -1,14 +1,16 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 3: Conservation Laws"
+type: concept
+subject: Fluid Mechanics
+unit: 3
+topic: "Topic 3: Conservation Laws"
 tags:
   - theory
   - key-concept
   - fourier
   - heat-conduction
   - prandtl
-dificultad: medium
-prerrequisitos:
+difficulty: 2
+prerequisites:
   - "[[01 - Fluid Mechanics/Topic 1 - Introductory Remarks and Starting Assumptions|Topic 1: Introductory Remarks]]"
 ---
 

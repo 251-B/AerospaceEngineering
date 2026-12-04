@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 4: solvus and solid-state precipitation; eutectoid and peritectic reactions"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 4: solvus and solid-state precipitation; eutectoid and peritectic reactions"
 bank_id: B10
 title: "Precipitation and invariant reactions"
 category: mt2_test_block
@@ -12,7 +13,7 @@ concepts:
   - u4-eutectoid-reaction
   - u4-peritectic-reaction
 difficulty: 2
-origen: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf; not official exercises. Data from Session 8 Slides 2-10 (Pb-Sn precipitation, Fe-Ni peritectic at 1517 °C) and a hypothetical eutectoid diagram."
+sources: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf; not official exercises. Data from Session 8 Slides 2-10 (Pb-Sn precipitation, Fe-Ni peritectic at 1517 °C) and a hypothetical eutectoid diagram."
 tags:
   - problem-bank
   - midterm-2

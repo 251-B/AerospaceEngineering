@@ -1,6 +1,7 @@
 ---
-materia: Advanced Maths
-tema: "Unit 6: Laplace's equation in a rectangle"
+type: problem
+subject: Advanced Maths
+topic: "Unit 6: Laplace's equation in a rectangle"
 bank_id: P13
 title: "Laplace's equation in a rectangle with Neumann conditions on the vertical sides and Dirichlet data given by finite cosine sums: the zero mode, cosh and sinh modes, flux balance and uniqueness"
 category: midterm_2_problem
@@ -11,7 +12,7 @@ difficulty: 2
 points: 5.0
 time_minutes: 45
 official: false
-origen: "Problem written for the bank in the style of MATHS_SECONDPARTIAL_2020_G47_SOL, MATHS_SECONDPARTIAL_2025_G47_SOL; not an official exercise. Verified with scripts/am_bank/p13.py"
+sources: "Problem written for the bank in the style of MATHS_SECONDPARTIAL_2020_G47_SOL, MATHS_SECONDPARTIAL_2025_G47_SOL; not an official exercise. Verified with scripts/am_bank/p13.py"
 tags:
   - problem-bank
   - midterm-2
@@ -44,13 +45,13 @@ $$u_x(0,y)=u_x(\pi,y)=0,\qquad u(x,0)=2+\cos 2x,\qquad u(x,1)=4+3\cos x .$$
 
 ## Setup
 
-#### Phase 1. Hypotheses and setup
+#### Hypotheses and setup
 
 - Unknown $u(x,y)$ on the rectangle $R=(0,\pi)\times(0,1)$; steady two-dimensional conduction, no sources.
 - Operator: Laplacian, linear, second order, elliptic, homogeneous equation. The conditions are homogeneous (Neumann) in $x$ and non-homogeneous (Dirichlet) in $y$, so the eigenvalue problem is posed in $x$.
 - Data: the bottom and top temperatures are **finite cosine sums**, i.e. already combinations of the eigenfunctions found in (a); no integral is needed for the coefficients.
 
-#### Phase 2. Canonical formulation
+#### Canonical formulation
 
 $$\Delta u=0\ \text{in }R,\qquad \frac{\partial u}{\partial x}=0\ \text{on }x=0,\pi,\qquad u=f(x)\ \text{on }y=0,\qquad u=g(x)\ \text{on }y=1$$
 with $f(x)=2+\cos2x$ and $g(x)=4+3\cos x$. Sturm-Liouville problem in $x$: $X''+\lambda X=0$, $X'(0)=X'(\pi)=0$.
@@ -189,7 +190,7 @@ If $u_y$ were prescribed on $y=0$ and $y=1$ as well, the zero mode would only fi
 
 ## Interpretation
 
-#### Phase 4. Asymptotic and physical checks
+#### Asymptotic and physical checks
 
 - **Limits:** the $\cos2x$ mode imposed at the bottom decays upward like $\sinh(2(1-y))/\sinh2\approx e^{-2y}$; higher modes $\cos nx$ would decay like $e^{-ny}$, so fine detail of boundary data is felt only near the side where it is imposed. The zero mode does not decay: it is the only part of the data felt across the whole plate.
 - **Checks:** $u(x,0)=2+0+0+\cos2x$ and $u(x,1)=4+3\cos x+0$; $u_x(0,y)=u_x(\pi,y)=0$; the centre value $2.676$ lies between the boundary extremes $1$ and $7$.

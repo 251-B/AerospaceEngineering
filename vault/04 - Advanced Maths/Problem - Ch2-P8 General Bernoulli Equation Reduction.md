@@ -1,10 +1,12 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 2: First-Order ODEs and Qualitative Dynamics"
-origen: "ProblemsCh2.pdf — Exercise 2.8"
-dificultad: media
+type: problem
+subject: Advanced Maths
+unit: 2
+topic: "Tema 2: First-Order ODEs and Qualitative Dynamics"
+sources: "ProblemsCh2.pdf — Exercise 2.8"
+difficulty: 2
 tags:
-  - problema-resuelto
+  - solved-problem
   - bernoulli-equation
   - change-of-variables
   - integrating-factor
@@ -29,7 +31,7 @@ where $\alpha \neq 0, 1$, can be transformed into a linear ODE with the change o
 
 ---
 
-## Phase 1: Classification, Hypotheses and Domain
+## Classification, Hypotheses and Domain
 
 Assume $a$ and $b$ are continuous on an interval $I$ and $\alpha \in \mathbb{R}$, $\alpha \neq 0, 1$. The power $y^{\alpha}$ and $y^{1-\alpha}$ must make sense, so we work with $y > 0$ (for rational $\alpha$ with odd denominators other branches can be treated analogously). On $y > 0$, $f(x,y) = a y + b y^{\alpha}$ and $\partial f/\partial y = a + \alpha b\,y^{\alpha-1}$ are continuous, so IVPs with $y(x_0) = y_0 > 0$ have unique local solutions.
 
@@ -37,7 +39,7 @@ The equation is non-linear because $y^{\alpha}$ with $\alpha \neq 0, 1$ is not a
 
 ---
 
-## Phase 2: Choice of Method and Change of Variables
+## Choice of Method and Change of Variables
 
 Why this substitution: dividing by $y^{\alpha}$ gives $y^{-\alpha}y' = a\,y^{1-\alpha} + b$, where the left side is, up to a constant factor, the derivative of $y^{1-\alpha}$ and the right side contains $y^{1-\alpha}$ linearly. So the natural unknown is $z = y^{1-\alpha}$.
 
@@ -47,7 +49,7 @@ Change of variables written explicitly: $z = y^{1-\alpha}$, $\ z' = (1-\alpha)\,
 
 ---
 
-## Phase 3: Step-by-Step Derivation
+## Step-by-Step Derivation
 
 ### Step 1: derive the linear equation
 
@@ -102,7 +104,7 @@ The solution exists as long as the expression in braces stays positive; if it re
 
 ---
 
-## Phase 4: Verification, Limits and Interpretation
+## Verification, Limits and Interpretation
 
 Check the general solution by differentiation. Put $B(x) = z_0 + (1-\alpha)\int_{x_0}^{x} b\,e^{-(1-\alpha)A}\,ds$, so $z = e^{(1-\alpha)A}B$ and
 

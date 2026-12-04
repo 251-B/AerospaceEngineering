@@ -1,12 +1,14 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 6: The Heat Equation, Sturm-Liouville Problems and Fourier Series"
-origen: "probls_ch6_2627.pdf - Exercise 4"
-dificultad: media
+type: problem
+subject: Advanced Maths
+unit: 6
+topic: "Tema 6: The Heat Equation, Sturm-Liouville Problems and Fourier Series"
+sources: "probls_ch6_2627.pdf - Exercise 4"
+difficulty: 2
 id: "e4"
 pill: "Euler-Cauchy eigenproblem and Rayleigh quotient"
 tags:
-  - problema-resuelto
+  - solved-problem
   - sturm-liouville
   - rayleigh-quotient
   - euler-cauchy

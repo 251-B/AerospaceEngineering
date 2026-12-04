@@ -1,6 +1,7 @@
 ---
-materia: Business Management
-tema: "Topic 3: Financial Management (I) - Financial Statements"
+type: problem
+subject: Business Management
+topic: "Topic 3: Financial Management (I) - Financial Statements"
 bank_id: C23
 title: "A flight school's simulator: leasing, a long-term loan or a credit line?"
 category: short_theory_case
@@ -10,7 +11,7 @@ difficulty: 2
 points: 2.0
 time_minutes: 15
 official: false
-origen: "Practice case written for the problem bank (not an official exercise), based on Topic 3_Financial Management (I).pdf, Slides 31, 33 and 35"
+sources: "Practice case written for the problem bank (not an official exercise), based on Topic 3_Financial Management (I).pdf, Slides 31, 33 and 35"
 tags:
   - problem-bank
   - theory-case

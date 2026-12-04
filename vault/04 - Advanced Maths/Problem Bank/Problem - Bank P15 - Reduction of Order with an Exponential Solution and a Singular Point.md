@@ -1,6 +1,7 @@
 ---
-materia: Advanced Maths
-tema: "Unit 3: reduction of order for variable-coefficient equations"
+type: problem
+subject: Advanced Maths
+topic: "Unit 3: reduction of order for variable-coefficient equations"
 bank_id: P15
 title: "x y'' - (x+2) y' + 2y = 0 with the known solution e^x: a polynomial second solution by reduction of order, the forced equation with x^3 e^x, and initial-value problems at the singular point x = 0"
 category: final_problem
@@ -11,7 +12,7 @@ difficulty: 2
 points: 2.5
 time_minutes: 50
 official: false
-origen: "Problem written for the bank in the style of MATHS_FINALEXAM_2020_ORD, MATHS_FINALEXAM_2022_ORD_SOL; not an official exercise. Verified with scripts/am_bank/p15.py"
+sources: "Problem written for the bank in the style of MATHS_FINALEXAM_2020_ORD, MATHS_FINALEXAM_2022_ORD_SOL; not an official exercise. Verified with scripts/am_bank/p15.py"
 tags:
   - problem-bank
   - final-exam
@@ -41,13 +42,13 @@ again with the substitution $y=v\,e^x$.
 
 ## Setup
 
-#### Phase 1. Hypotheses and setup
+#### Hypotheses and setup
 
 - Unknown $y(x)$, independent variable $x$, domain $x>0$ (the leading coefficient $x$ vanishes at $x=0$).
 - Operator: linear, second order, variable coefficients; (a) homogeneous, (b) non-homogeneous with $g=x^3e^x$.
 - One solution is known, so the order can be reduced: $v'$ satisfies a first-order linear equation.
 
-#### Phase 2. Canonical formulation
+#### Canonical formulation
 
 Dividing by $x$ gives the standard form $y''+p(x)y'+q(x)y=f(x)$ with
 $$p(x)=-\frac{x+2}{x}=-1-\frac2x,\qquad q(x)=\frac2x,\qquad f(x)=x^2e^x .$$
@@ -156,7 +157,7 @@ Picard's theorem needs the standard form $y''=f(x)-p(x)y'-q(x)y$ with coefficien
 
 ## Interpretation
 
-#### Phase 4. Asymptotic and physical checks
+#### Asymptotic and physical checks
 
 - **Limits:** as $x\to\infty$ the forced response $\tfrac13x^3e^x$ dominates both $e^x$ and the polynomial. As $x\to0^+$ every solution is smooth, but only data on the line $y'(0)=y(0)$ are reachable.
 - **Checks:** $y_1$, $y_2$, $y_p$ substituted back (Steps (a)4 and (b)4); Abel's formula reproduces the Wronskian; $W\neq0$ on $x>0$.

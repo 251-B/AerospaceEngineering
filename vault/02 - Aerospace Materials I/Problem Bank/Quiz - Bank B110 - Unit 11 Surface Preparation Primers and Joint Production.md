@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 11: adhesive joint production steps, surface preparation methods and primer objectives"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 11: adhesive joint production steps, surface preparation methods and primer objectives"
 bank_id: B110
 title: "Surface Preparation, Primers and Joint Production"
 category: mt3_test_block
@@ -17,7 +18,7 @@ concepts:
   - u11-primer-holding-flexibility-uv
   - u11-prep-jigging-pressure-assembly
 difficulty: 2
-origen: "Questions written for the bank in the style of Part I of Assessment Test III, including Q6A of the June 2013 and Q6A of the June 2014 final exams. Content from Session 24, Slides 15-16 and 21-24."
+sources: "Questions written for the bank in the style of Part I of Assessment Test III, including Q6A of the June 2013 and Q6A of the June 2014 final exams. Content from Session 24, Slides 15-16 and 21-24."
 tags:
   - problem-bank
   - midterm-3

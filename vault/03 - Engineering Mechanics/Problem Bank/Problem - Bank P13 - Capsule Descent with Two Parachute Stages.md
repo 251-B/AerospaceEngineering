@@ -1,6 +1,7 @@
 ---
-materia: Engineering Mechanics
-tema: "Unit 2: equations of motion with a velocity-dependent force, quadratures and work-energy"
+type: problem
+subject: Engineering Mechanics
+topic: "Unit 2: equations of motion with a velocity-dependent force, quadratures and work-energy"
 bank_id: P13
 title: "Capsule descent under quadratic drag with two parachute stages: terminal speed, quadratures and the work of drag"
 category: midterm_problem
@@ -11,7 +12,7 @@ difficulty: 2
 points: 10.0
 time_minutes: 60
 official: false
-origen: "Problem written for the bank in the style of the Midterm 1 papers (MECHANICS_FIRSTPARTIAL_2011 to 2019); not an official exercise. Verified with scripts/mechanics/p13.py"
+sources: "Problem written for the bank in the style of the Midterm 1 papers (MECHANICS_FIRSTPARTIAL_2011 to 2019); not an official exercise. Verified with scripts/mechanics/p13.py"
 tags:
   - problem-bank
   - midterm-1

@@ -1,8 +1,10 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 4: Phase Diagrams and Solidification"
-origen: "Problems T4_PhaseDiagrams I.pdf, Problem 13"
-dificultad: hard
+type: problem
+subject: Aerospace Materials I
+unit: 4
+topic: "Topic 4: Phase Diagrams and Solidification"
+sources: "Problems T4_PhaseDiagrams I.pdf, Problem 13"
+difficulty: 3
 tags:
   - official-problem
   - solved
@@ -23,11 +25,11 @@ tags:
 
 ---
 
-## 📊 1. Phase 1: Hypotheses and Degrees of Freedom
+## 📊 1. Hypotheses and Degrees of Freedom
 
 ### Hypotheses
 1. **Equilibrium**, Ti-Si diagram of the sheet. Printed temperatures: 1670, 1414, 2130, 1920, 1570, 1480, 1330 (twice), 1170 and 865 °C. Compositions are **readings of the figure** (±1 %), on the axis as printed.
-2. The axis is labelled "% wt Silicon", but the compounds sit at 25 (Ti₃Si), 37.5 (Ti₅Si₃), 44.4 (Ti₅Si₄), 50 (TiSi) and 66.7 (TiSi₂), their **atomic** percentages of Si; the numbers below are read on the axis as printed, as the key does, so the fractions $x$ are **atom (mole) fractions** and the Phase 4 balances count Si atoms. Ti₅Si₃ has a composition range on the figure: about 35 on its Ti side (1330 and 1170 °C) and up to about 38 on its Si side (1920 °C).
+2. The axis is labelled "% wt Silicon", but the compounds sit at 25 (Ti₃Si), 37.5 (Ti₅Si₃), 44.4 (Ti₅Si₄), 50 (TiSi) and 66.7 (TiSi₂), their **atomic** percentages of Si; the numbers below are read on the axis as printed, as the key does, so the fractions $x$ are **atom (mole) fractions** and the balances of the step-by-step derivation count Si atoms. Ti₅Si₃ has a composition range on the figure: about 35 on its Ti side (1330 and 1170 °C) and up to about 38 on its Si side (1920 °C).
 3. Melting is congruent at a maximum of the liquidus and incongruent at a peritectic line [Session 8 Slide 17].
 
 ### Data read on the diagram
@@ -38,13 +40,13 @@ tags:
 
 ---
 
-## 🧠 2. Phase 2: Frames and Change of Basis
+## 🧠 2. Frames and Change of Basis
 
 Frame: the Ti-Si diagram (% Si, °C); all the work is on horizontal lines and the vertical line of the alloy, so no change of basis is needed. Reactions are named by their shape [Session 8 Slide 6], amounts by the lever rule [Session 7 Slides 16, 32].
 
 ---
 
-## 🔢 3. Phase 3: Step-by-Step Derivation
+## 🔢 3. Step-by-Step Derivation
 
 ### a) Congruent and incongruent melting
 - **Congruent:** Ti₅Si₃ (top of the large dome, 2130 °C) and TiSi₂ (small maximum near 1500 °C).
@@ -85,7 +87,7 @@ $$x_{\text{Ti}_5\text{Si}_3,p} = \frac{30 - 14}{35 - 14} = \frac{16}{21} = 0.76 
 
 ---
 
-## 🔍 4. Phase 4: Units and Limits, with Physical and Dimensional Verification
+## 🔍 4. Units and Limits, with Physical and Dimensional Verification
 
 ### Checks
 - 1329 °C: $0.17 \times 5.5 + 0.83 \times 35 = 0.94 + 29.06 = 30.0$ at.% Si (atom balance).

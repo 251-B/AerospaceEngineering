@@ -1,4 +1,5 @@
 ---
+type: source
 subject: "Advanced Maths"
 tags:
   - source
@@ -19,10 +20,11 @@ bytes: 39669
 - **Path:** `sources/cuatrimestre-1/04-advanced-maths/unit-04-systems-of-odes/problemas/probls_ch4-i_2627_v2.pdf`
 - **Kind:** problemas
 - **Size:** 39.7 kB
-- **Status:** referenced by 12 note(s) below
+- **Status:** referenced by 13 note(s) below
 
 ## Referenced by
 
+- [[00 - Map/Map - Advanced Maths]]
 - [[04 - Advanced Maths/Problem - Ch4-I-P1 An n-th Order Equation as a First-Order System and Its Uniqueness]]
 - [[04 - Advanced Maths/Problem - Ch4-I-P10 Trajectories of an Uncoupled System by the Chain Rule]]
 - [[04 - Advanced Maths/Problem - Ch4-I-P11 A Zero Eigenvalue Lines of Equilibria]]

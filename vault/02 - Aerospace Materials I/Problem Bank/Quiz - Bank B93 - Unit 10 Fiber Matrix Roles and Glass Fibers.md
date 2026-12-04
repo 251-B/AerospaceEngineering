@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 10: roles of fibres and matrix in FRPs, crack transfer and critical fibre length, composite limitations, glass-fibre composition and grades (E, A, C, ECR, S) and surface sizing"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 10: roles of fibres and matrix in FRPs, crack transfer and critical fibre length, composite limitations, glass-fibre composition and grades (E, A, C, ECR, S) and surface sizing"
 bank_id: B93
 title: "Fibre-matrix roles and glass fibres"
 category: mt3_test_block
@@ -17,7 +18,7 @@ concepts:
   - u10-matrix-role-critical-length
   - u10-glass-grades-ordering
 difficulty: 2
-origen: "Includes Q8 of MATERIALS_THIRDPARTIAL_2020.pdf and Q3a of MATERIALS_FINALEXAM_2014_ORD.pdf alongside practice items in the style of Part I. Content and data from Session 21 Slides 14-20, 28, 42 and Session 22 Slides 6, 18."
+sources: "Includes Q8 of MATERIALS_THIRDPARTIAL_2020.pdf and Q3a of MATERIALS_FINALEXAM_2014_ORD.pdf alongside practice items in the style of Part I. Content and data from Session 21 Slides 14-20, 28, 42 and Session 22 Slides 6, 18."
 tags:
   - problem-bank
   - midterm-3

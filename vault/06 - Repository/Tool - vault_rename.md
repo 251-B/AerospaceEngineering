@@ -1,17 +1,18 @@
 ---
-subject: "Repository"
+type: tool
+subject: Repository
 tags:
   - repository
   - tool
   - vault
-source: "tools/vault_rename.py"
+sources: "tools/vault_rename.py"
 ---
 
 # Tool - vault_rename
 
 ## Purpose
 
-Renames vault notes from a JSON map and rewrites every wikilink that points at them, including aliases, heading links and embeds. Fenced code is left alone. The tool applies the English note naming convention in [[Rules - AGENTS.md]] (`Concept - ...`, `Problem - ...`, `Topic N - ...`, `Formula Sheet - ...` and `<Subject> MOC`).
+Renames vault notes from a JSON map and rewrites every wikilink that points at them, including aliases, heading links and embeds. Fenced code is left alone. The tool applies the English note naming convention in [[Rules - AGENTS]] (`Concept - ...`, `Problem - ...`, `Topic N - ...`, `Formula Sheet - ...` and `<Subject> MOC`).
 
 ## Command
 

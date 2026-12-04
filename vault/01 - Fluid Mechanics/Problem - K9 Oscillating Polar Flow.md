@@ -1,15 +1,17 @@
 ---
-materia: Fluid Mechanics
-tema: "Tema 2: Flow Kinematics"
+type: problem
+subject: Fluid Mechanics
+unit: 2
+topic: "Tema 2: Flow Kinematics"
 tags:
-  - problema-examen
-  - cinematica
+  - exam-problem
+  - kinematics
   - dipolo
   - polares
-  - linea-fluida
-  - aceleracion
-dificultad: media
-fuente: "sources/cuatrimestre-1/01-fluid-mechanics/unit-02-flow-kinematics/problemas/K9.pdf"
+  - fluid-line
+  - acceleration
+difficulty: 2
+sources: "sources/cuatrimestre-1/01-fluid-mechanics/unit-02-flow-kinematics/problemas/K9.pdf"
 ---
 
 # Problem K9: Oscillating Polar Flow (Planar Dipole)
@@ -33,12 +35,12 @@ where $A$ and $\Omega$ are known constants,
 
 Source: K9.pdf (page 1). Notes.pdf, Chapter 2: curl and divergence in orthogonal coordinates Eqs. (2.5)-(2.6); potential Eq. (2.34); acceleration Eqs. (2.25)-(2.26); stream function Eqs. (2.40)-(2.45); trajectories Eq. (2.12); fluid lines Eqs. (2.16)-(2.17); stream lines Eq. (2.21).
 
-## Phase 1: Hypotheses, Degrees of Freedom and Data
+## Hypotheses, Degrees of Freedom and Data
 
 - Planar, unsteady flow in the plane $(r,\theta)$, for $r > 0$; the origin is singular and excluded. Write $\sigma(t) \equiv \sin\Omega t$; the velocity is the product of the time function $\sigma$ and a steady spatial field. Both components decay as $r^{-2}$.
 - Degrees of freedom: $(r,\theta)$ and time.
 - Units: $v = A/r^2$ has units m/s, so $A$ has units m$^3$/s.
-- Hypothesis used in part 6: $A > 0$, $\Omega > 0$, and the time interval is such that the particle does not reach the singular point (discussed in Phase 4).
+- Hypothesis used in part 6: $A > 0$, $\Omega > 0$, and the time interval is such that the particle does not reach the singular point (discussed in the Interpretation, Limits and Dimensional Check section).
 
 | Symbol | Meaning | SI unit |
 | :--- | :--- | :--- |
@@ -47,7 +49,7 @@ Source: K9.pdf (page 1). Notes.pdf, Chapter 2: curl and divergence in orthogonal
 | $(r_0,\theta_0)$ | initial position of a particle | m, rad |
 | $\lambda$ | material label, $r_0 = \lambda$ on the line $\theta_0 = 0$ | m |
 
-## Phase 2: Coordinates, Frames and Changes of Variable
+## Coordinates, Frames and Changes of Variable
 
 - Inertial frame with the singular point at the origin; polar coordinates $(r,\theta)$, scale factors $(1,r)$, $x = r\cos\theta$, $y = r\sin\theta$, $\mathbf{e}_z = \mathbf{e}_r\wedge\mathbf{e}_\theta$.
 - Operators (Eqs. 2.3, 2.5, 2.6): $\nabla\varphi = \partial_r\varphi\,\mathbf{e}_r + r^{-1}\partial_\theta\varphi\,\mathbf{e}_\theta$, $\nabla\cdot\mathbf{v} = r^{-1}\left[\partial_r(rv_r) + \partial_\theta v_\theta\right]$, $\omega_z = r^{-1}\left[\partial_r(rv_\theta) - \partial_\theta v_r\right]$.
@@ -55,7 +57,7 @@ Source: K9.pdf (page 1). Notes.pdf, Chapter 2: curl and divergence in orthogonal
 - For the acceleration, the coordinate-free form of Eq. (2.26) is used, since the Cartesian component form of Eq. (2.27) does not hold in polar coordinates.
 - Material variables: initial position $(r_0,\theta_0)$ at $t = 0$.
 
-## Phase 3: Step-by-Step Derivation
+## Step-by-Step Derivation
 
 ### 3.1 Vorticity
 
@@ -122,7 +124,7 @@ At $t = 0$ the right-hand side is $0$ and the equation gives $\theta = 0$ (the i
 > [!warning] Reading of the official handwritten solution
 > In K9.pdf (part 6) the boxed final equation reads, as legible in the scan, $\frac{r^3}{2\cos^3\theta}\left(\theta + \frac{\sin 2\theta}{2}\right) = \frac{A}{\Omega}\left[1 + \cos(\Omega t)\right]$, whereas the line immediately above it in the same solution has $\frac{A}{\Omega}\left[1 - \cos(\Omega t)\right] = \frac{\lambda^3}{2}\left(\theta + \frac{\sin 2\theta}{2}\right)$. With $1 + \cos\Omega t$ the right-hand side would be $2A/\Omega$ at $t = 0$ and the initial line $\theta = 0$ would not be recovered; the correct sign is $1 - \cos\Omega t$, as derived above. Numerical test with $A = 0.7$ m$^3$/s, $\Omega = 1.6$ s$^{-1}$, $\lambda = 1.2$ m, $t = 1.4$ s: integrating the particle ODE gives $r^3(\theta + \sin 2\theta/2)/(2\cos^3\theta) = 0.708908$, equal to $(A/\Omega)(1 - \cos\Omega t) = 0.708908$, while the "plus" form would give $0.166092$.
 
-## Phase 4: Interpretation, Limits and Dimensional Check
+## Interpretation, Limits and Dimensional Check
 
 - The field is the oscillating field of a planar dipole: irrotational and incompressible, with circular streamlines through the singular point; the particles slosh back and forth along the circles ($\theta$ varies with $1 - \cos\Omega t \ge 0$, so for $A > 0$ the particle first moves towards larger $\theta$ and then returns).
 - Existence of the fluid line: since $\theta + \tfrac12\sin 2\theta \le \pi/2$ for $\theta \le \pi/2$, particles of the line with $\dfrac{2A}{\lambda^3\Omega}\cdot 2 \ge \dfrac{\pi}{2}$, i.e. $\lambda^3 \le \dfrac{8A}{\pi\Omega}$, reach $\theta = \pi/2$ and $r = 0$ (the singular point) within a cycle. The formula holds for the particles that stay at $\lvert\theta\rvert < \pi/2$ ($\lambda > (8A/\pi\Omega)^{1/3}$, which is $1.0367$ m for $A = 0.7$ m$^3$/s and $\Omega = 1.6$ s$^{-1}$).

@@ -1,22 +1,25 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 1: Bonding in Solids"
-fuentes: "Session 2 T1 Bonding_2025.pdf, Slides 7-13, 37-38"
+type: concept
+subject: Aerospace Materials I
+unit: 1
+topic: "Topic 1: Bonding in Solids"
+sources: "Session 2 T1 Bonding_2025.pdf, Slides 7-13, 37-38"
 tags:
   - theory
   - key-concept
   - potential-energy-curve
   - material-properties
-dificultad: medium
-prerrequisitos:
+difficulty: 2
+prerequisites:
   - "[[Concept - Ionic Bonding and Lattice Energy]]"
+summary: "Connects interatomic potential energy and force curves to melting point, hardness, thermal expansion, and elastic modulus."
 ---
 
 # 📖 Concept: Interatomic Potential Energy Curves and Macroscopic Properties
 
 > **Key idea in one sentence:** the shape of the energy-distance curve of a bond (how deep and how steep it is) sets the melting point, hardness, thermal expansion and Young's modulus of the material.
 
-Full explanation: [[Topic 1 - Bonding in Solids and Material Properties]].
+Full explanation: [[Topic 1 - Bonding in Solids and Material Properties#2. Ionic bonding Slides 4-15|2. Ionic bonding]] and [[Topic 1 - Bonding in Solids and Material Properties#6. Bonding and properties in materials Slides 37-38|6. Bonding and properties in materials]].
 
 ## 1. The curves [Slides 7-8]
 - The net force is attraction plus repulsion; it is zero at the equilibrium distance $a_0$.

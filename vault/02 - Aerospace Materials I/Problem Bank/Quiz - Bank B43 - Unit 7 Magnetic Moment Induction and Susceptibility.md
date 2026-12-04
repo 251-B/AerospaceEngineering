@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 7: origin of magnetism, field, induction, magnetization, permeability and susceptibility"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 7: origin of magnetism, field, induction, magnetization, permeability and susceptibility"
 bank_id: B43
 title: "Magnetic moment, induction, permeability and susceptibility"
 category: mt2_test_block
@@ -10,7 +11,7 @@ concepts:
   - u7-induction-field-magnetization
   - u7-permeability-susceptibility
 difficulty: 1
-origen: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf; not official exercises. Data from Session 15, Slides 3-5."
+sources: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf; not official exercises. Data from Session 15, Slides 3-5."
 tags:
   - problem-bank
   - midterm-2

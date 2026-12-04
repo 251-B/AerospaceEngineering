@@ -1,5 +1,8 @@
 ---
-subject: Mechanics Applied to Aerospace Engineering
+type: concept
+subject: Engineering Mechanics
+unit: 1
+course_title: "Mechanics Applied to Aerospace Engineering"
 topic: 1 - Fundamentals and Particle Kinematics
 tags:
   - theory
@@ -7,10 +10,11 @@ tags:
   - rotation-matrices
   - change-of-basis
   - time-derivative
-difficulty: medium
+difficulty: 2
 prerequisites:
   - "Linear Algebra (Orthogonal matrices)"
   - "Vector Calculus"
+summary: "Covers orthonormal change-of-basis rotation matrices, elementary axis rotations, infinitesimal commutativity, and Poisson's transport formula."
 ---
 
 # 📖 Concept: Vector Bases, Rotation Matrices, and Poisson's Theorem
@@ -31,36 +35,16 @@ Transforming vector components between these frames without changing the physica
 ---
 
 ## 📐 2. Mathematical Formulation
-
-### 2.1 Change-of-Basis Matrix $[{}_0 R_1]$
-Given bases $\mathcal{B}_0 = \{\mathbf{i}_0, \mathbf{j}_0, \mathbf{k}_0\}$ and $\mathcal{B}_1 = \{\mathbf{i}_1, \mathbf{j}_1, \mathbf{k}_1\}$:
-$$ \begin{bmatrix} A_{x0} \\ A_{y0} \\ A_{z0} \end{bmatrix}_0 = [{}_0 R_1] \begin{bmatrix} A_{x1} \\ A_{y1} \\ A_{z1} \end{bmatrix}_1 $$
-where the columns of $[{}_0 R_1]$ are the components of the unit vectors of $\mathcal{B}_1$ projected onto $\mathcal{B}_0$:
-$$ [{}_0 R_1] = \begin{bmatrix} \mathbf{i}_1 \cdot \mathbf{i}_0 & \mathbf{j}_1 \cdot \mathbf{i}_0 & \mathbf{k}_1 \cdot \mathbf{i}_0 \\ \mathbf{i}_1 \cdot \mathbf{j}_0 & \mathbf{j}_1 \cdot \mathbf{j}_0 & \mathbf{k}_1 \cdot \mathbf{j}_0 \\ \mathbf{i}_1 \cdot \mathbf{k}_0 & \mathbf{j}_1 \cdot \mathbf{k}_0 & \mathbf{k}_1 \cdot \mathbf{k}_0 \end{bmatrix} $$
-
-### 2.2 Properties of $[{}_0 R_1]$
-1. **Orthogonality:** $[{}_1 R_0] = [{}_0 R_1]^{-1} = [{}_0 R_1]^T$.
-2. **Determinant Unity:** $\det([{}_0 R_1]) = +1$.
-3. **Euler's Rotation Theorem:** Every proper rotation has at least one invariant axis corresponding to eigenvalue $\lambda = 1$.
-4. **Finite Rotation Composition:**
-   $$ [R] = [R_n]\cdots[R_1] \implies [R_i][R_j] \neq [R_j][R_i] \quad (\text{non-commutative}) $$
-
-### 2.3 Elementary Rotations About Coordinate Axes
-$$ R_x(\theta_x) = \begin{bmatrix} 1 & 0 & 0 \\ 0 & \cos\theta_x & -\sin\theta_x \\ 0 & \sin\theta_x & \cos\theta_x \end{bmatrix}, \quad R_y(\theta_y) = \begin{bmatrix} \cos\theta_y & 0 & \sin\theta_y \\ 0 & 1 & 0 \\ -\sin\theta_y & 0 & \cos\theta_y \end{bmatrix}, \quad R_z(\theta_z) = \begin{bmatrix} \cos\theta_z & -\sin\theta_z & 0 \\ \sin\theta_z & \cos\theta_z & 0 \\ 0 & 0 & 1 \end{bmatrix} $$
+An orthonormal right-handed change-of-basis matrix $[{}_0 R_1]$ transforms components via $[\mathbf{A}]_0 = [{}_0 R_1][\mathbf{A}]_1$, with columns equal to the projections of $\{\mathbf{i}_1, \mathbf{j}_1, \mathbf{k}_1\}$ onto $\mathcal{B}_0$ ($\mathbf{i}_1\cdot\mathbf{i}_0$, etc.):
+$$\boxed{[{}_1 R_0] = [{}_0 R_1]^{-1} = [{}_0 R_1]^T, \qquad \det([{}_0 R_1]) = +1}$$
+Used to project vectors across Earth, body, and wind frames and compose non-commutative finite rotations $[R] = [R_n]\cdots[R_1]$; full elementary matrices $R_x, R_y, R_z$ and Euler's rotation theorem are in [[Topic 1 - Kinematics of a Point Particle#📐 3. Vector Spaces, Bases, and Rotation Matrices|3. Vector Spaces, Bases, and Rotation Matrices]].
 
 ---
 
 ## 🔍 3. Infinitesimal Rotations and Poisson's Theorem
-
-### 3.1 Infinitesimal Rotations Commute
-For differential rotations $d\theta_x, d\theta_y, d\theta_z \ll 1$:
-$$ [R] \approx [U] + [\Omega]\,dt, \quad [\Omega] = \begin{bmatrix} 0 & -\dot{\theta}_z & \dot{\theta}_y \\ \dot{\theta}_z & 0 & -\dot{\theta}_x \\ -\dot{\theta}_y & \dot{\theta}_x & 0 \end{bmatrix} \implies [\Omega]\mathbf{A} \equiv \boldsymbol{\omega} \times \mathbf{A} $$
-
-### 3.2 Poisson's Theorem (Kinematic Transport Formula)
-The time derivative of the unit vectors of a moving frame $\mathcal{B}_1$ rotating at $\boldsymbol{\omega}_{10}$ relative to inertial frame $S_0$ is:
-$$ \left.\frac{d\mathbf{i}_1}{dt}\right|_0 = \boldsymbol{\omega}_{10} \times \mathbf{i}_1, \quad \left.\frac{d\mathbf{j}_1}{dt}\right|_0 = \boldsymbol{\omega}_{10} \times \mathbf{j}_1, \quad \left.\frac{d\mathbf{k}_1}{dt}\right|_0 = \boldsymbol{\omega}_{10} \times \mathbf{k}_1 $$
-For any arbitrary vector $\mathbf{A}(t)$:
-$$ \left.\frac{d\mathbf{A}}{dt}\right|_0 = \left.\frac{d\mathbf{A}}{dt}\right|_1 + \boldsymbol{\omega}_{10} \times \mathbf{A} $$
+Infinitesimal rotations commute ($[R] \approx [U] + [\Omega]\,dt$ with $[\Omega]\mathbf{A} \equiv \boldsymbol{\omega}\times\mathbf{A}$), giving Poisson's transport formula for differentiating any vector $\mathbf{A}(t)$ across frames rotating at $\boldsymbol{\omega}_{10}$:
+$$\boxed{\left.\frac{d\mathbf{A}}{dt}\right|_0 = \left.\frac{d\mathbf{A}}{dt}\right|_1 + \boldsymbol{\omega}_{10} \times \mathbf{A}}$$
+Used whenever differentiating vectors expressed in a rotating basis; see [[Topic 1 - Kinematics of a Point Particle#📐 3. Vector Spaces, Bases, and Rotation Matrices|3. Vector Spaces, Bases, and Rotation Matrices]] and [[Topic 1 - Kinematics of a Point Particle#⏱️ 4. Reference Frames and Vector Time Differentiation|4. Reference Frames and Vector Time Differentiation]].
 
 ---
 

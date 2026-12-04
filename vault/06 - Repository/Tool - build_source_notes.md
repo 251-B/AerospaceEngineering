@@ -1,11 +1,12 @@
 ---
-subject: "Repository"
+type: tool
+subject: Repository
 tags:
   - repository
   - tool
   - vault
   - sources
-source: "tools/build_source_notes.py"
+sources: "tools/build_source_notes.py"
 ---
 
 # Tool - build_source_notes
@@ -29,7 +30,7 @@ A note counts as referenced when a vault note contains its full repo path, or it
 
 ## When to run
 
-After adding, moving or removing a file under `sources/`, or after writing a vault note that references a source. Run `--check` in the closing gate of [[Rules - AGENTS.md]].
+After adding, moving or removing a file under `sources/`, or after writing a vault note that references a source. Run `--check` in the closing gate of [[Rules - AGENTS]].
 
 ## Related
 

@@ -1,13 +1,16 @@
 ---
-materia: Business Management
-tema: "Topic 2: Value Creation - Environment and Competitive Advantage"
+type: concept
+subject: Business Management
+unit: 2
+topic: "Topic 2: Value Creation - Environment and Competitive Advantage"
 tags:
-  - teoria
-  - concepto-clave
+  - theory
+  - key-concept
   - business-management
-  - entorno-estrategico
-dificultad: media
-prerrequisitos: []
+  - strategic-environment
+difficulty: 2
+prerequisites: []
+summary: "Summarises macro-environmental PESTEL analysis, Porter's Five Forces industry framework, and their aerospace application."
 ---
 
 # 📖 Concept: External Environment Analysis — PESTEL and Porter's Five Forces
@@ -17,10 +20,7 @@ prerrequisitos: []
 ---
 
 ## 🎯 1. The Multi-Layered Strategic Environment
-
-An enterprise operates within two nested environmental spheres:
-1. **The Remote / Macro-Environment (PESTEL):** Broad, exogenous systemic trends that affect all industries across a national or global economy.
-2. **The Industry / Specific Environment (Porter's Five Forces):** Direct competitive interactions between buyers, suppliers, rivals, substitute producers, and prospective entrants within a specific market sector.
+A firm's profitability is shaped by two nested layers: the broad **macro/generic environment** (audited here via PESTEL) and the direct **specific/industry environment** (Porter's Five Forces). Used to evaluate market attractiveness before setting strategy; see [[Topic 2 - Value Creation - Environment and Competitive Advantage#8. The business environment generic and specific Slides 11-12|8. The business environment: generic and specific]].
 
 ```
 ┌────────────────────────────────────────────────────────────────────────┐
@@ -44,7 +44,7 @@ An enterprise operates within two nested environmental spheres:
 
 ## 🌍 2. The PESTEL Framework (Macro-Environment)
 
-Firms audit six external macro-environmental dimensions to identify strategic opportunities and mitigate systemic risks:
+Firms audit six external macro-environmental dimensions to identify strategic opportunities and mitigate systemic risks (expanding the four generic factor groups in [[Topic 2 - Value Creation - Environment and Competitive Advantage#8. The business environment generic and specific Slides 11-12|8. The business environment: generic and specific]]):
 
 1. **Political ($P$):**
    * Government stability, industrial subsidies, trade tariffs, geopolitical alignments, export controls (e.g., ITAR regulations in aerospace), state defense procurement budgets.
@@ -62,44 +62,13 @@ Firms audit six external macro-environmental dimensions to identify strategic op
 ---
 
 ## ⚔️ 3. Industry Structural Analysis: Porter's Five Forces (Porter, 1982)
+Long-term industry profitability depends on five structural forces—**threat of new entrants**, **supplier power**, **buyer power**, **threat of substitutes**, and **rivalry among existing competitors**—and their economic determinants. See [[Topic 2 - Value Creation - Environment and Competitive Advantage#10. Porter's five competitive forces Slides 14-15|10. Porter's five competitive forces]].
 
-The average long-term profitability of an industry is not driven by luck or technology alone, but by five structural economic forces that dictate the distribution of economic surplus:
-
-### Force 1: Threat of New Entrants (Barriers to Entry)
-New competitors bring new capacity and desire market share, depressing prices. The height of entry barriers dictates the threat:
-* **Economies of Scale:** Minimum efficient scale forces entrants to either invest massively or suffer unit cost disadvantages.
-* **Capital Requirements:** Immense upfront capital outlays for R&D, tooling, and testing facilities.
-* **Product Differentiation & Brand Identity:** Established customer loyalty and brand prestige that newcomers must spend heavily to overcome.
-* **Switching Costs:** Fixed costs buyers face when switching suppliers (pilot retraining, tooling reconfiguration).
-* **Access to Distribution Channels & Infrastructure:** Incumbent dominance over airport gates, maintenance hubs, or supplier agreements.
-* **Government Policies & Certification:** Regulatory certification hurdles and national security constraints.
-
-### Force 2: Bargaining Power of Suppliers
-Powerful suppliers squeeze industry profits by charging higher prices, limiting supply, or shifting costs to buyers:
-* **Supplier Concentration:** A small number of dominant suppliers selling to fragmented buyers.
-* **High Switching Costs:** Difficulty in replacing specialized, proprietary component manufacturers (e.g., high-bypass turbofan OEMs).
-* **Lack of Direct Substitutes:** No viable alternative for specialized advanced aerospace alloys or carbon fiber prepregs.
-* **Threat of Forward Integration:** Suppliers possess the capability to build the final product themselves.
-
-### Force 3: Bargaining Power of Buyers (Customers)
-Powerful buyers depress industry profits by forcing down prices, demanding superior quality, and playing competitors against one another:
-* **Buyer Concentration:** A few large airline groups or leasing companies purchasing large fleets.
-* **Standardized Products:** Low product differentiation and low switching costs give buyers leverage.
-* **Price Sensitivity:** When purchases represent a high percentage of buyers' total operating costs, buyers become aggressive price negotiators.
-* **Threat of Backward Integration:** Buyers possess the financial or operational capacity to manufacture inputs internally.
-
-### Force 4: Threat of Substitute Products or Services
-Substitutes fulfill the same customer need using a different technological approach, placing an upper ceiling on the prices industry incumbents can charge:
-* Relative price-to-performance ratio of the substitute.
-* Buyer propensity to switch and switching costs involved.
-* Examples in Aerospace: High-speed passenger trains (HSR) substituting domestic short-haul flights; advanced remote video conferencing substituting corporate business travel.
-
-### Force 5: Rivalry Among Existing Competitors
-Rivalry takes the form of price discounts, new product introductions, marketing campaigns, and service warranties:
-* **Industry Growth Rate:** In stagnant or slow-growing markets, firms can only grow by cannibalizing rivals' market share.
-* **Competitor Balance:** Numerous rivals or competitors of roughly equal size and power lead to instability.
-* **High Fixed or Storage Costs:** Pressure to operate at maximum capacity leads to price wars during demand dips.
-* **High Barriers to Exit:** Specialized, non-redeployable assets, high severance and pension liabilities, strategic commitments, and emotional attachment prevent underperforming firms from leaving, keeping excess capacity in the market.
+* **Aerospace Determinants & Examples:**
+  * *Entry & Switching Costs:* Pilot retraining, tooling reconfiguration, incumbent dominance over airport gates/maintenance hubs, and national security constraints.
+  * *Supplier & Buyer Leverage:* High-bypass turbofan OEMs and specialized aerospace alloys/carbon fiber prepregs (suppliers) vs concentrated airline groups and leasing companies purchasing large fleets (buyers); threats of forward/backward integration.
+  * *Substitutes:* High-speed passenger trains (HSR) substituting domestic short-haul flights; remote video conferencing substituting corporate business travel.
+  * *Exit Barriers:* Specialized non-redeployable assets, severance/pension liabilities, strategic commitments, and emotional attachment that lock excess capacity into the market.
 
 ---
 
@@ -117,5 +86,5 @@ In the commercial aerospace airframe manufacturing industry:
 * [[05 - Business Management/Topic 2 - Value Creation - Environment and Competitive Advantage|Topic 2: Value Creation — Environment and Competitive Advantage]]
 * [[05 - Business Management/Concept - Porters Value Chain Analysis|Concept: Porter's Value Chain Analysis]]
 * [[05 - Business Management/Concept - Competitive Advantage, Cost Leadership and Differentiation|Concept: Competitive Advantage]]
-* [[05 - Business Management/Practica 2 - Business Environment and Porter 5 Forces Analysis|Practice 2: Sector Environment Analysis]]
+* [[05 - Business Management/Practical 2 - Business Environment and Porter 5 Forces Analysis|Practice 2: Sector Environment Analysis]]
 * [[05 - Business Management/Business Management MOC|Back to Business Management MOC]]

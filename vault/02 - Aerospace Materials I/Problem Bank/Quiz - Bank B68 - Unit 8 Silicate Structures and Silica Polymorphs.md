@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 8: silicate structures (SiO4^4- tetrahedron, island/ring/chain/sheet/3D networks, feldspars and clays), crystalline silica polymorphs vs fused silica"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 8: silicate structures (SiO4^4- tetrahedron, island/ring/chain/sheet/3D networks, feldspars and clays), crystalline silica polymorphs vs fused silica"
 bank_id: B68
 title: "Silicate structures and silica polymorphs"
 category: mt3_test_block
@@ -14,7 +15,7 @@ concepts:
   - u8-crystalline-silica-vs-fused-silica
   - u8-silicate-abundance-raw-materials
 difficulty: 2
-origen: "Practice items written for the bank in the style of Part I of Assessment Test III. Content and figures from Session 16 Slides 4, 23-27, 29, and 31."
+sources: "Practice items written for the bank in the style of Part I of Assessment Test III. Content and figures from Session 16 Slides 4, 23-27, 29, and 31."
 tags:
   - problem-bank
   - midterm-3

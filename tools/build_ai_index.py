@@ -62,7 +62,15 @@ def parse_frontmatter(raw):
     return meta, raw[m.end():]
 
 
+# Note types that hold no course content (vault_schema TYPES): left out of Sideris.
+SKIP_TYPES = {"rules", "log", "schedule", "exam-analysis", "practical", "lab", "map", "moc", "readme", "template", "tool", "agent"}
+KIND_OF_TYPE = {"topic": "theory", "concept": "theory", "problem": "problem", "problem-set": "problem",
+                "solution-set": "problem", "quiz": "problem", "formula-sheet": "formula"}
+
+
 def infer_kind(stem, meta):
+    if meta.get("type", "").lower() in KIND_OF_TYPE:
+        return KIND_OF_TYPE[meta["type"].lower()]
     low = stem.lower()
     if low.startswith(("problem -", "problem set -", "solution set -", "exam")):
         return "problem"
@@ -187,9 +195,12 @@ def page_index(slug):
                 cards_by_id.setdefault(cid.lower(), []).append((t, f"{rel}#{cid}"))
                 cards_by_title.setdefault(t, f"{rel}#{cid}")
 
-    def locate(stem, kind, unit):
+    def locate(stem, kind, unit, meta=None):
         if stem in theory:
             return theory[stem]
+        if stem.startswith("Problem - EM-") and meta and meta.get("id"):   # Engineering Mechanics: id prob-NN / rb-NN is the card id
+            hits = cards_by_id.get(meta["id"].lower(), [])
+            return hits[0][1] if len(hits) == 1 else ""
         if kind == "theory" and stem.lower().startswith("topic ") and len(by_unit.get(unit, [])) == 1:
             return by_unit[unit][0]
         m = _PROBLEM_NOTE_RE.match(stem)
@@ -275,10 +286,12 @@ def build_shards():
                     continue
                 raw = md.read_text(encoding="utf-8", errors="replace")
                 meta, body = parse_frontmatter(raw)
+                if meta.get("type", "").lower() in SKIP_TYPES:
+                    continue
                 kind = infer_kind(stem, meta)
                 unit = infer_unit(stem, meta)
                 title = meta.get("title") or stem
-                page = locate(stem, kind, unit)
+                page = locate(stem, kind, unit, meta)
                 if page and page not in pages:
                     pages.append(page)
                 g = pages.index(page) + 1 if page else 0

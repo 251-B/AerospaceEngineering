@@ -1,7 +1,9 @@
 ---
-materia: Business Management
-tema: "Topic 4: The Production Function"
-origen: "BEP  OL Statements.pdf (8 exercises) and BEP  OL Statements  Solutions.pdf"
+type: problem-set
+subject: Business Management
+unit: 4
+topic: "Topic 4: The Production Function"
+sources: "BEP  OL Statements.pdf (8 exercises) and BEP  OL Statements  Solutions.pdf"
 tags:
   - problem-set
   - business-management

@@ -1,14 +1,16 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 3: Conservation Laws"
+type: problem
+subject: Fluid Mechanics
+unit: 3
+topic: "Topic 3: Conservation Laws"
 tags:
-  - problema-examen
-  - leyes-de-conservacion
-  - momento-lineal
-  - energia
-  - ventilador
-dificultad: media
-fuente: "sources/cuatrimestre-1/01-fluid-mechanics/unit-03-conservation-laws/problemas/CL10.pdf"
+  - exam-problem
+  - conservation-laws
+  - linear-momentum
+  - energy
+  - fan
+difficulty: 2
+sources: "sources/cuatrimestre-1/01-fluid-mechanics/unit-03-conservation-laws/problemas/CL10.pdf"
 id: "cl10"
 pill: "CL10: Ventilator"
 tags_html:
@@ -38,7 +40,7 @@ The ventilation device shown in the figure of CL10.pdf takes air out of a room a
 
 Source: CL10.pdf (page 1). Notes.pdf: integral mass balance Eq. 3.11, integral momentum balance Eq. 3.35, integral total energy balance Eq. 3.46, Bernoulli's equation Eq. 4.17.
 
-## Phase 1: Hypotheses, Data and Unknowns
+## Hypotheses, Data and Unknowns
 
 - Steady, constant $\rho$ and $\mu$; neglect $\bar{g}$; uniform properties at $e$ and $s$; same temperature at $e$ and $s$ ($e_e = e_s$); device insulated.
 - The air in the room far from the inlet is at rest at $p_a$ (point 0); the exit is a free jet at $p_a$; the outer surface of the device is surrounded by stagnant air at $p_a$ (included through the gauge pressure).
@@ -54,7 +56,7 @@ Source: CL10.pdf (page 1). Notes.pdf: integral mass balance Eq. 3.11, integral m
 | $F_x$, $F_y$ | force on the device | N |
 | $\rho$, $\mu$ | air density and viscosity | kg/m$^3$, Pa$\cdot$s |
 
-## Phase 2: Frames, Control Volume and Surfaces
+## Frames, Control Volume and Surfaces
 
 - Frame fixed to the device: $\bar{e}_x$ horizontal (exit direction), $\bar{e}_y$ vertical upwards (inlet flow direction).
 - Surfaces: $\Sigma_e$ (inlet, $\bar{n} = -\bar{e}_y$, $\bar{v} = U_e\bar{e}_y$), $\Sigma_s$ (exit, $\bar{n} = +\bar{e}_x$, $\bar{v} = U_s\bar{e}_x$), $\Sigma_w$ (fixed walls) and $\Sigma_m$ (fan).
@@ -64,7 +66,7 @@ Source: CL10.pdf (page 1). Notes.pdf: integral mass balance Eq. 3.11, integral m
 
 $$ \boxed{\,\bar{F} = F_x\bar{e}_x + F_y\bar{e}_y = \int_{\Sigma_w,\Sigma_m}\left[(p - p_a)\,\bar{n} - \bar{\bar{\tau}}'\cdot\bar{n}\right]d\sigma\,} $$
 
-## Phase 3: Balances, Surface by Surface
+## Balances, Surface by Surface
 
 **(1) Mass (Notes Eq. 3.11)**
 
@@ -129,7 +131,7 @@ $$ \dot{W} = \dot{m}\left[\frac{p_a - p_e}{\rho} + \frac{U_s^2 - U_e^2}{2}\right
 | $F_x$ | $-\rho U_s^2\pi D_s^2/4$ | $-33.531$ N |
 | $F_y$ | $\rho U_e^2\pi D_e^2/8$ | $0.04191$ N |
 
-## Phase 4: Interpretation, Limits and Dimensional Check
+## Interpretation, Limits and Dimensional Check
 
 - The large intake makes the inlet velocity tiny ($U_e \approx 0.15$ m/s), so the suction depression $p_a - p_e$ and $F_y$ are negligible; the force is the reaction to the exit jet, $F_x < 0$ (opposite to the jet).
 - The Reynolds numbers, $\rho U_sD_s/\mu \approx 4\times10^5$ and $\rho U_eD_e/\mu \approx 2\times10^4$, are large, which supports neglecting viscous stresses on the sections and using Bernoulli upstream of the inlet (this is where $\mu$ enters).

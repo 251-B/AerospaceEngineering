@@ -1,4 +1,5 @@
 ---
+type: source
 subject: "Business Management"
 tags:
   - source
@@ -23,5 +24,5 @@ bytes: 1976952
 
 ## Referenced by
 
-- [[05 - Business Management/Problem Bank/Rules - Midterm 2 Exam Style Analysis]]
+- [[05 - Business Management/Problem Bank/Rules - BM Midterm 2 Exam Style Analysis]]
 - [[05 - Business Management/Topic 5 - Marketing and Sales Management]]

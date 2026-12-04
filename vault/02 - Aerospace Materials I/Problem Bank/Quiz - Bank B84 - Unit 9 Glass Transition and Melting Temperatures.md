@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 9: glass transition temperature Tg, melting temperature Tm, specific volume vs temperature, Tg/Tm ratio and MW-T state diagram"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 9: glass transition temperature Tg, melting temperature Tm, specific volume vs temperature, Tg/Tm ratio and MW-T state diagram"
 bank_id: B84
 title: "Glass transition and melting temperatures"
 category: mt3_test_block
@@ -15,7 +16,7 @@ concepts:
   - u9-mw-temp-state-map
   - u9-mw-temp-tg-plateau
 difficulty: 2
-origen: "Practice questions written for the bank in the style of Part I of MATERIALS_THIRDPARTIAL_2020.pdf; not official exercises. Content from Session 19 Slides 23 and 28-30."
+sources: "Practice questions written for the bank in the style of Part I of MATERIALS_THIRDPARTIAL_2020.pdf; not official exercises. Content from Session 19 Slides 23 and 28-30."
 tags:
   - problem-bank
   - midterm-3

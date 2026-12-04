@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 10: particle-reinforced composites, large particles, cermets (WC-Co), reinforced rubber, concrete aggregate, dispersion-strengthened composites (SAP, TD-Ni) and strengthening mechanisms"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 10: particle-reinforced composites, large particles, cermets (WC-Co), reinforced rubber, concrete aggregate, dispersion-strengthened composites (SAP, TD-Ni) and strengthening mechanisms"
 bank_id: B92
 title: "Particle and dispersion-strengthened composites"
 category: mt3_test_block
@@ -17,7 +18,7 @@ concepts:
   - u10-dispersion-vs-large
   - u10-particle-size-ordering
 difficulty: 2
-origen: "Practice items written for the bank in the style of Part I of MATERIALS_THIRDPARTIAL_2020.pdf; not official exercises. Content and data from Session 21 Slides 9-13 and 42."
+sources: "Practice items written for the bank in the style of Part I of MATERIALS_THIRDPARTIAL_2020.pdf; not official exercises. Content and data from Session 21 Slides 9-13 and 42."
 tags:
   - problem-bank
   - midterm-3

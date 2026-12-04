@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 11: structural and specialized adhesive families, mechanical classes and cure triggers"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 11: structural and specialized adhesive families, mechanical classes and cure triggers"
 bank_id: B108
 title: "Structural and Specialized Adhesive Families"
 category: mt3_test_block
@@ -17,7 +18,7 @@ concepts:
   - u11-families-peel-load-numeric
   - u11-families-peel-strength-ordering
 difficulty: 2
-origen: "Questions written for the bank in the style of Part I of Assessment Test III; not official exercises. Content from Session 24, Slides 12-14, 24 and 35-38."
+sources: "Questions written for the bank in the style of Part I of Assessment Test III; not official exercises. Content from Session 24, Slides 12-14, 24 and 35-38."
 tags:
   - problem-bank
   - midterm-3

@@ -1,12 +1,14 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 7: Heat, Wave and Laplace Equations"
-origen: "probls_ch7_2627.pdf - Exercise 13"
-dificultad: media
+type: problem
+subject: Advanced Maths
+unit: 7
+topic: "Tema 7: Heat, Wave and Laplace Equations"
+sources: "probls_ch7_2627.pdf - Exercise 13"
+difficulty: 2
 id: "e13"
 pill: "Laplace in a quarter ring"
 tags:
-  - problema-resuelto
+  - solved-problem
   - laplace-equation
   - polar-coordinates
   - separation-of-variables

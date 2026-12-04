@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 10: composite materials"
+type: problem
+subject: Aerospace Materials I
+topic: "Unit 10: composite materials"
 bank_id: P30
 title: "Porous metal matrix infiltration and target modulus"
 category: mt3_problem
@@ -11,7 +12,7 @@ difficulty: 2
 points: 5.0
 time_minutes: 25
 official: false
-origen: "Problem written for the bank in the style of Problems T10_CompositeMaterials.pdf (Problems 9 and 12); not an official exercise. Verified with tools/materials_bank/verify_mt3.py"
+sources: "Problem written for the bank in the style of Problems T10_CompositeMaterials.pdf (Problems 9 and 12); not an official exercise. Verified with tools/materials_bank/verify_mt3.py"
 tags:
   - problem-bank
   - midterm-3

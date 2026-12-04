@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 11: adhesive constituents, classification criteria and prepolymerized versus polymerizing adhesives"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 11: adhesive constituents, classification criteria and prepolymerized versus polymerizing adhesives"
 bank_id: B107
 title: "Adhesive Constituents and Classification"
 category: mt3_test_block
@@ -17,7 +18,7 @@ concepts:
   - u11-classification-hot-melt-psa
   - u11-classification-curing-types
 difficulty: 2
-origen: "Questions written for the bank in the style of Part I of Assessment Test III, including Q6(a) of the January 2015 final exam. Content from Session 24, Slides 10-12 and 36-37."
+sources: "Questions written for the bank in the style of Part I of Assessment Test III, including Q6(a) of the January 2015 final exam. Content from Session 24, Slides 10-12 and 36-37."
 tags:
   - problem-bank
   - midterm-3

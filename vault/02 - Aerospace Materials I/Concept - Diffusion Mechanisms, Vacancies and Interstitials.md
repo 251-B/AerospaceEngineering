@@ -1,22 +1,25 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 3: Diffusion in Solids and Mass Transport"
-fuentes: "Session 5 T3  Difussion_2025.pdf, Slides 2-13"
+type: concept
+subject: Aerospace Materials I
+unit: 3
+topic: "Topic 3: Diffusion in Solids and Mass Transport"
+sources: "Session 5 T3  Difussion_2025.pdf, Slides 2-13"
 tags:
   - theory
   - key-concept
   - diffusion
   - vacancy-diffusion
   - interstitial-diffusion
-dificultad: medium
-prerrequisitos: []
+difficulty: 2
+prerequisites: []
+summary: "Explains the driving force and activation energy for solid-state diffusion via vacancy and interstitial mechanisms."
 ---
 
 # 📖 Concept: Diffusion Mechanisms, Vacancies and Interstitials
 
 > **Key idea in one sentence:** atoms diffuse by jumping into vacancies (substitutional diffusion) or between interstitial sites (interstitial diffusion), and each jump needs an activation energy.
 
-Full explanation: [[Topic 3 - Diffusion in Solids and Mass Transport]].
+Full explanation: [[Topic 3 - Diffusion in Solids and Mass Transport#1. What diffusion is Session 5 Slide 2|1. What diffusion is]], [[Topic 3 - Diffusion in Solids and Mass Transport#2. What diffusion needs Session 5 Slides 4-6|2. What diffusion needs]], [[Topic 3 - Diffusion in Solids and Mass Transport#3. Vacancy (substitutional) diffusion Session 5 Slides 7-12|3. Vacancy (substitutional) diffusion]], and [[Topic 3 - Diffusion in Solids and Mass Transport#4. Interstitial diffusion Session 5 Slide 13|4. Interstitial diffusion]].
 
 ## 1. Requirements [Session 5 Slides 2-6]
 - Driving force: a **composition gradient**. Diffusion needs thermal activation.

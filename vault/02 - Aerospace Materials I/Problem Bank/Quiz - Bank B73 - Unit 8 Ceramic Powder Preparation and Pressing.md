@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 8: ceramic powder manufacturing, Acheson SiC, milling, conditioning additives, spray-dry granulation, uniaxial pressing and CIP"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 8: ceramic powder manufacturing, Acheson SiC, milling, conditioning additives, spray-dry granulation, uniaxial pressing and CIP"
 bank_id: B73
 title: "Ceramic powder preparation and pressing"
 category: mt3_test_block
@@ -16,7 +17,7 @@ concepts:
   - u8-pressing-cip-methods
   - u8-pressing-cip-pros-cons
 difficulty: 2
-origen: "Questions written for the bank in the style of Part I of Assessment Test III; not official exercises. Content from Session 18, Slides 4-13."
+sources: "Questions written for the bank in the style of Part I of Assessment Test III; not official exercises. Content from Session 18, Slides 4-13."
 tags:
   - problem-bank
   - midterm-3

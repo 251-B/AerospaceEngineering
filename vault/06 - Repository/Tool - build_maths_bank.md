@@ -1,10 +1,11 @@
 ---
-subject: "Repository"
+type: tool
+subject: Repository
 tags:
   - repository
   - tool
   - generator
-source: "tools/build_maths_bank.py"
+sources: "tools/build_maths_bank.py"
 ---
 
 # Tool - build_maths_bank

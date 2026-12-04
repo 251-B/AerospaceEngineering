@@ -1,6 +1,7 @@
 ---
-materia: Business Management
-tema: "Unit 5: strategic marketing, segmentation, product range, brand, promotion, distribution and price elasticity of demand"
+type: quiz
+subject: Business Management
+topic: "Unit 5: strategic marketing, segmentation, product range, brand, promotion, distribution and price elasticity of demand"
 bank_id: B03
 title: "Marketing mix, segmentation and price elasticity"
 category: mt2_mcq_block
@@ -17,7 +18,7 @@ concepts:
   - u5-distribution-intensity
   - u5-promotion-mix
 difficulty: 2
-origen: "Questions written for the bank (practice format of the portal: the examples PDF has no multiple-choice part); not official exercises. Content from Topic 5, Slides 7-8, 10, 17, 20, 24, 31 and 37, topic 5.2.2.pdf, pp. 2-3, and PED Exercises SOL.pdf, Exercises 1-4."
+sources: "Questions written for the bank (practice format of the portal: the examples PDF has no multiple-choice part); not official exercises. Content from Topic 5, Slides 7-8, 10, 17, 20, 24, 31 and 37, topic 5.2.2.pdf, pp. 2-3, and PED Exercises SOL.pdf, Exercises 1-4."
 tags:
   - problem-bank
   - midterm-2

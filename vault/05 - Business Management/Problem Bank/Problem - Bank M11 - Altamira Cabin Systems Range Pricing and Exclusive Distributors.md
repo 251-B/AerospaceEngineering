@@ -1,6 +1,7 @@
 ---
-materia: Business Management
-tema: "Unit 5: marketing and sales management"
+type: problem
+subject: Business Management
+topic: "Unit 5: marketing and sales management"
 bank_id: M11
 title: "Altamira Cabin Systems: range of products, pricing approaches, a price rise and exclusive distributors"
 category: mt2_problem
@@ -11,7 +12,7 @@ difficulty: 2
 points: 2.5
 time_minutes: 20
 official: false
-origen: "Problem written for the bank in the style of Exercise 2 of BUSINESS_SECONDPARTIAL_2026_EXAMPLES_SOL.pdf, with a price-elasticity part in the style of Exercise 1 (d); the company and its facts are invented; not an official exercise."
+sources: "Problem written for the bank in the style of Exercise 2 of BUSINESS_SECONDPARTIAL_2026_EXAMPLES_SOL.pdf, with a price-elasticity part in the style of Exercise 1 (d); the company and its facts are invented; not an official exercise."
 tags:
   - problem-bank
   - midterm-2

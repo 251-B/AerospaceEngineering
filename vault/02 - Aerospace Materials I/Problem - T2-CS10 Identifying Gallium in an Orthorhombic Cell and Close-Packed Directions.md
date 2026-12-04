@@ -1,8 +1,10 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 2: Structure of Materials and Crystalline Defects"
-origen: "Problems T2_CrystStruct.pdf, Problem 10"
-dificultad: high
+type: problem
+subject: Aerospace Materials I
+unit: 2
+topic: "Topic 2: Structure of Materials and Crystalline Defects"
+sources: "Problems T2_CrystStruct.pdf, Problem 10"
+difficulty: 3
 tags:
   - official-problem
   - solved
@@ -27,7 +29,7 @@ tags:
 
 ---
 
-## 📊 1. Phase 1: Hypotheses and Degrees of Freedom
+## 📊 1. Hypotheses and Degrees of Freedom
 
 ### Input Data:
 * Dimensions read from the planes:
@@ -39,7 +41,7 @@ tags:
 
 ---
 
-## 🧠 2. Phase 2: Frames and Change of Basis
+## 🧠 2. Frames and Change of Basis
 
 1. **Lattice Parameters ($a, b, c$):**
    * $a = 3.24\text{ \AA}$
@@ -55,7 +57,7 @@ tags:
 
 ---
 
-## 🔢 3. Phase 3: Step-by-Step Derivation
+## 🔢 3. Step-by-Step Derivation
 
 ### 1. Part a: Identification of the Crystal Lattice
 * Edges: $a = 3.24\text{ \AA}$, $b = 3.65\text{ \AA}$, $c = 3.32\text{ \AA}$ ($a \neq b \neq c$).
@@ -91,7 +93,7 @@ tags:
 
 ---
 
-## 🎯 4. Phase 4: Units and Limits
+## 🎯 4. Units and Limits
 
 * **Physics of Gallium:** Pure gallium is an extremely singular element in aerospace materials science and optoelectronics ($\text{GaAs}, \text{GaN}$). It has an extremely low melting temperature ($T_m = 29.76^\circ\text{C}$), melting with the heat of a human hand, and crystallises at room temperature in a slightly distorted orthorhombic lattice in which the atoms form almost molecular $\text{Ga}_2$ dimers oriented along the dense directions of the $(001)$ plane.
 

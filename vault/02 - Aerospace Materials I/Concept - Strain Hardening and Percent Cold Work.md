@@ -1,15 +1,18 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 5: Mechanical Properties"
-fuentes: "Session 12 T5 Mechanical properties II.pdf, Slides 4-7"
+type: concept
+subject: Aerospace Materials I
+unit: 5
+topic: "Topic 5: Mechanical Properties"
+sources: "Session 12 T5 Mechanical properties II.pdf, Slides 4-7"
 tags:
   - concept
   - strain-hardening
   - cold-work
   - strengthening
-dificultad: medium
-prerrequisitos:
+difficulty: 2
+prerequisites:
   - "[[Concept - Slip Systems and Dislocation Glide]]"
+summary: "Defines strain hardening and percent cold work and explains how dislocation multiplication raises strength while lowering ductility."
 ---
 
 # Concept: Strain Hardening and Percent Cold Work
@@ -29,7 +32,7 @@ prerrequisitos:
 - Slide 7: the charts of yield strength and ductility against cold work.
 
 ## Related
-- [[Topic 5 - Mechanical Properties]] (Section 11)
+- [[Topic 5 - Mechanical Properties#11. Strain hardening Session 12 Slides 5-7|11. Strain hardening]]
 - [[Concept - Solid Solution Strengthening]]
 - [[Concept - Precipitation Strengthening]]
 

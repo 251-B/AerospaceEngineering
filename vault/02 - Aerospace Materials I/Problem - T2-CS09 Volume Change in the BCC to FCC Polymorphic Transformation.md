@@ -1,8 +1,10 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 2: Structure of Materials and Crystalline Defects"
-origen: "Problems T2_CrystStruct.pdf, Problem 9"
-dificultad: high
+type: problem
+subject: Aerospace Materials I
+unit: 2
+topic: "Topic 2: Structure of Materials and Crystalline Defects"
+sources: "Problems T2_CrystStruct.pdf, Problem 9"
+difficulty: 3
 tags:
   - official-problem
   - solved
@@ -22,7 +24,7 @@ tags:
 
 ---
 
-## 📊 1. Phase 1: Hypotheses and Degrees of Freedom
+## 📊 1. Hypotheses and Degrees of Freedom
 
 ### Physical Context:
 The problem models the classic allotropic transformation of pure iron at the $A_3$ austenitisation point at $910^\circ\text{C}$ [Session 4 Slide 50]:
@@ -42,7 +44,7 @@ $$\frac{\Delta V}{V_{\text{BCC}}} = \frac{V_{\text{at}}^{\text{FCC}} - V_{\text{
 
 ---
 
-## 🧠 2. Phase 2: Frames and Change of Basis
+## 🧠 2. Frames and Change of Basis
 
 1. **Lattice Parameter of the BCC Phase ($a_{\text{BCC}}$):**
    From the interplanar spacing formula for cubic lattices [Session 3 Slide 53]:
@@ -58,7 +60,7 @@ $$\frac{\Delta V}{V_{\text{BCC}}} = \frac{V_{\text{at}}^{\text{FCC}} - V_{\text{
 
 ---
 
-## 🔢 3. Phase 3: Step-by-Step Derivation
+## 🔢 3. Step-by-Step Derivation
 
 ### 1. Calculation in the BCC Structure:
 * Calculation of $a_{\text{BCC}}$:
@@ -95,7 +97,7 @@ Cross-check without intermediate rounding: $\dfrac{a_{\text{FCC}}^3 / 4}{a_{\tex
 
 ---
 
-## 🎯 4. Phase 4: Units and Limits
+## 🎯 4. Units and Limits
 
 * **Interpretation of the sign and size of the result:** Both phases are compared at the same temperature ($910^\circ\text{C}$), so thermal vibration cannot explain the difference. The positive sign follows only from the data supplied: they give $a_{\text{BCC}} = 0.2831\text{ nm}$ and $a_{\text{FCC}} = 0.3630\text{ nm}$, hence $V_{\text{at}}^{\text{FCC}} > V_{\text{at}}^{\text{BCC}}$. These numbers are those of a hypothetical metal, not of real iron: real iron contracts by roughly $1\%$ in the $\alpha \to \gamma$ transformation, so a close-packed FCC phase is not expected to have a larger atomic volume than BCC. The packing factors ($\text{APF} = 0.74$ for FCC vs $0.68$ for BCC) only apply at equal atomic radius.
 * **Dimensional Control in Heat Treatments:** A macroscopic volume jump of this order ($\approx 5.4\%$ with the given data) generates high internal stresses during the cooling of thick aerospace parts made of carbon or alloy steel, and is the primary cause of possible warping or cracking during quenching.

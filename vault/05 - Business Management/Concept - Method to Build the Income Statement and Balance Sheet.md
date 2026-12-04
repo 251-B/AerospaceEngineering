@@ -1,7 +1,9 @@
 ---
-materia: Business Management
-tema: "Topic 3: Financial Management (I) - Financial Statements"
-fuentes:
+type: concept
+subject: Business Management
+unit: 3
+topic: "Topic 3: Financial Management (I) - Financial Statements"
+sources:
   - "Topic 3_Financial Management (I).pdf, Slides 7-19, 23, 35"
   - "T3_Financial Statements_EXERCISES.pdf and T3_Additional_EXERCISES.pdf (wording of the statements)"
 tags:
@@ -10,7 +12,8 @@ tags:
   - business-management
   - balance-sheet
   - income-statement
-dificultad: medium
+difficulty: 2
+summary: "Provides a six-step exam method for turning transaction lists into a balanced income statement, cash account, and balance sheet."
 ---
 
 # 🧭 Method: building the income statement and the balance sheet in an exam problem

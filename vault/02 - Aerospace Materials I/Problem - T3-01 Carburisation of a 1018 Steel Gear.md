@@ -1,8 +1,10 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 3: Diffusion in Solids and Mass Transport"
-origen: "Problems T3_Diffusion.pdf, Problem 1"
-dificultad: medium
+type: problem
+subject: Aerospace Materials I
+unit: 3
+topic: "Topic 3: Diffusion in Solids and Mass Transport"
+sources: "Problems T3_Diffusion.pdf, Problem 1"
+difficulty: 2
 tags:
   - official-problem
   - solved
@@ -21,7 +23,7 @@ tags:
 
 ---
 
-## 📊 1. Phase 1: Hypotheses and Degrees of Freedom
+## 📊 1. Hypotheses and Degrees of Freedom
 
 ### Physical Hypotheses:
 1. **Semi-Infinite Solid:** The required carburising depth ($x = 0.6\text{ mm}$) is small compared with the size of the part, so the diffusion is modelled as one-dimensional in a semi-infinite solid ($0 \le x < \infty$) [Session 5 Slide 20].
@@ -39,7 +41,7 @@ tags:
 
 ---
 
-## 🧠 2. Phase 2: Frames and Change of Basis
+## 🧠 2. Frames and Change of Basis
 
 Non-steady-state carbon diffusion in a semi-infinite medium with constant surface concentration is governed by the analytical solution of **Fick's Second Law**, expressed through the Gauss error function [Session 5 Slide 20]:
 
@@ -60,7 +62,7 @@ $$z \equiv \frac{x}{2\sqrt{Dt}}$$
 
 ---
 
-## 🔢 3. Phase 3: Step-by-Step Derivation
+## 🔢 3. Step-by-Step Derivation
 
 ### 1. Concentration Ratio:
 Substituting the values from the statement:
@@ -111,7 +113,7 @@ $$t = \frac{6638\text{ s}}{3600\text{ s/h}} \approx \mathbf{1.844\text{ h}} \qua
 
 ---
 
-## 🔍 4. Phase 4: Units and Limits, with Physical and Dimensional Verification
+## 🔍 4. Units and Limits, with Physical and Dimensional Verification
 
 ### Dimensional Analysis:
 $$[t] = \frac{[x]^2}{[z]^2 \cdot [D]} = \frac{\text{m}^2}{1 \cdot (\text{m}^2/\text{s})} = \text{s} \quad \checkmark$$

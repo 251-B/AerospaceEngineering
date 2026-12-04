@@ -1,7 +1,9 @@
 ---
-materia: Business Management
-tema: "Topic 4: The Production Function"
-fuentes:
+type: topic
+subject: Business Management
+unit: 4
+topic: "Topic 4: The Production Function"
+sources:
   - "Topic 4_ The Production Function.pdf (Prof. Carmen Paz-Aparicio, UC3M), Slides 1-43"
 tags:
   - theory
@@ -9,8 +11,8 @@ tags:
   - business-management
   - production
   - break-even
-dificultad: medium
-prerrequisitos:
+difficulty: 2
+prerequisites:
   - "[[Topic 3 - Financial Management I - Financial Statements]]"
 ---
 

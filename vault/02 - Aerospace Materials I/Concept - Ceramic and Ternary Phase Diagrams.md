@@ -1,23 +1,26 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 4: Phase Diagrams and Solidification"
-fuentes: "Session 10 T4 Phase diagrams IV.pdf, Slides 2-8"
+type: concept
+subject: Aerospace Materials I
+unit: 4
+topic: "Topic 4: Phase Diagrams and Solidification"
+sources: "Session 10 T4 Phase diagrams IV.pdf, Slides 2-8"
 tags:
   - theory
   - key-concept
   - ceramic-phase-diagrams
   - ternary-diagrams
-dificultad: medium
-prerrequisitos:
+difficulty: 2
+prerequisites:
   - "[[Concept - Tie Line and Lever Rule]]"
   - "[[Concept - Intermetallic Compounds and Congruent Melting]]"
+summary: "Summarises binary oxide ceramic phase diagrams and how to read compositions on equilateral ternary diagrams."
 ---
 
 # 📖 Concept: Ceramic and Ternary Phase Diagrams
 
 > **Key idea in one sentence:** ceramic diagrams are read like metallic ones with oxides as components, and ternary diagrams place three-component compositions in a triangle whose corners are the pure components.
 
-Full explanation: [[Topic 4 - Phase Diagrams and Solidification]].
+Full explanation: [[Topic 4 - Phase Diagrams and Solidification#17. Ceramic phase diagrams Session 10 Slides 2-4|17. Ceramic phase diagrams]] and [[Topic 4 - Phase Diagrams and Solidification#18. Ternary phase diagrams Session 10 Slides 5-8|18. Ternary phase diagrams]].
 
 ## Ceramic diagrams [Session 10 Slides 2-4]
 - Al₂O₃-Cr₂O₃: complete solid solution Al₂₋ₓCrₓO₃ between about 2100 and 950 °C; two solid solutions below 950 °C.

@@ -1,6 +1,7 @@
 ---
-materia: Engineering Mechanics
-tema: "Unit 3: rheonomic constraints, strings and the work of a moving constraint"
+type: problem
+subject: Engineering Mechanics
+topic: "Unit 3: rheonomic constraints, strings and the work of a moving constraint"
 bank_id: P11
 title: "Pendulum whose string is hauled through a ring: a rheonomic constraint, angular momentum and the work of the hauling force"
 category: midterm_problem
@@ -11,7 +12,7 @@ difficulty: 3
 points: 10.0
 time_minutes: 60
 official: false
-origen: "Problem written for the bank in the style of the Midterm 1 papers (MECHANICS_FIRSTPARTIAL_2011 to 2019); not an official exercise. Verified with scripts/mechanics/p11.py"
+sources: "Problem written for the bank in the style of the Midterm 1 papers (MECHANICS_FIRSTPARTIAL_2011 to 2019); not an official exercise. Verified with scripts/mechanics/p11.py"
 tags:
   - problem-bank
   - midterm-1

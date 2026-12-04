@@ -1,7 +1,9 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 2: Structure of Materials and Crystalline Defects"
-fuentes: "Session 3 T2 Structure of Materials I_2025.pdf (Slides 1-53), Session 4 T2 Structure of Materials II_2025.pdf (Slides 1-50)"
+type: topic
+subject: Aerospace Materials I
+unit: 2
+topic: "Topic 2: Structure of Materials and Crystalline Defects"
+sources: "Session 3 T2 Structure of Materials I_2025.pdf (Slides 1-53), Session 4 T2 Structure of Materials II_2025.pdf (Slides 1-50)"
 tags:
   - theory
   - topic-moc
@@ -9,8 +11,8 @@ tags:
   - miller-indices
   - crystalline-defects
   - dislocations
-dificultad: medium
-prerrequisitos:
+difficulty: 2
+prerequisites:
   - "[[Topic 1 - Bonding in Solids and Material Properties]]"
 ---
 

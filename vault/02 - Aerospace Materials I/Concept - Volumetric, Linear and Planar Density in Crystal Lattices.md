@@ -1,22 +1,25 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 2: Structure of Materials and Crystalline Defects"
-fuentes: "Session 4 T2 Structure of Materials II_2025.pdf, Slides 7-10"
+type: concept
+subject: Aerospace Materials I
+unit: 2
+topic: "Topic 2: Structure of Materials and Crystalline Defects"
+sources: "Session 4 T2 Structure of Materials II_2025.pdf, Slides 7-10"
 tags:
   - theory
   - key-concept
   - density
   - linear-density
   - planar-density
-dificultad: medium
-prerrequisitos: []
+difficulty: 2
+prerequisites: []
+summary: "Gives volumetric, linear, and planar atomic density formulas with worked copper FCC reference values."
 ---
 
 # 📖 Concept: Volumetric, Linear and Planar Density in Crystal Lattices
 
 > **Key idea in one sentence:** densities count the atoms that belong to a volume, a line or a plane and divide by its size.
 
-Full explanation: [[Topic 2 - Structure of Materials and Crystalline Defects]].
+Full explanation: [[Topic 2 - Structure of Materials and Crystalline Defects#14. Atomic densities Session 4 Slides 7-9|14. Atomic densities]].
 
 ## Formulas [Session 4 Slides 7-9]
 $$\rho = \frac{n\,M}{V_{cell}\,N_A}, \qquad \rho_{[uvw]} = \frac{\text{atoms centred on the line}}{\text{length}}, \qquad \rho_{(hkl)} = \frac{\text{atoms centred on the plane}}{\text{area}}$$

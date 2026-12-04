@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 6: thermal resistivity of metals, Matthiessen's rule, residual resistivity, hardening and defects"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 6: thermal resistivity of metals, Matthiessen's rule, residual resistivity, hardening and defects"
 bank_id: B36
 title: "Matthiessen's rule, residual resistivity and hardening"
 category: mt2_test_block
@@ -12,7 +13,7 @@ concepts:
   - u6-hardening-conductivity
   - u6-defects-resistivity
 difficulty: 2
-origen: "Includes Questions from MATERIALS_FINALEXAM_2017_ORD.pdf (Q6) and MATERIALS_FINALEXAM_2015_EXTRA.pdf (Q8a) alongside practice items. Content and data from Session 13 Slides 14-18; the chart of question 5 is the official figure of Slide 17."
+sources: "Includes Questions from MATERIALS_FINALEXAM_2017_ORD.pdf (Q6) and MATERIALS_FINALEXAM_2015_EXTRA.pdf (Q8a) alongside practice items. Content and data from Session 13 Slides 14-18; the chart of question 5 is the official figure of Slide 17."
 tags:
   - problem-bank
   - midterm-2

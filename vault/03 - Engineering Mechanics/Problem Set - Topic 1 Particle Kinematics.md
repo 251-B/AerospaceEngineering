@@ -1,9 +1,11 @@
 ---
+type: problem-set
+subject: Engineering Mechanics
 title: "Problem Set - Topic 1: Fundamentals and Particle Kinematics"
-subject: "Mechanics Applied to Aerospace Engineering"
+course_title: "Mechanics Applied to Aerospace Engineering"
 course: "251-14165 (UC3M)"
-source: "sources/cuatrimestre-1/03-engineering-mechanics/problemas/Problems.pdf"
-type: "Verbatim Problem Statements"
+sources: "sources/cuatrimestre-1/03-engineering-mechanics/problemas/Problems.pdf"
+description: "Verbatim Problem Statements"
 language: "English"
 tags:
   - problem-statements
@@ -22,79 +24,14 @@ Official problem statements from the UC3M Aerospace Engineering problem collecti
 
 ---
 
-## 📌 Problem 01: Rocket Helical Trajectory (MIT OCW)
 
-An out-of-control rocket traces an upward helical trajectory described in Cartesian coordinates for $t > 0$ by:
+## Problems
 
-$$ x = a\cos(\omega t) \tag{1} $$
-$$ y = a\sin(\omega t) \tag{2} $$
-$$ z = v_z t \tag{3} $$
+Each problem is one note in `Problems/` holding its statement and its worked solution (`tools/build_mech_problems.py` reads them in the order listed here, which is the order of the page).
 
-where $a$, $v_z$, and $\omega$ are constants.
-
-![[attachments/EM/T1-P01-figure.png]]
-*Figure: Helical trajectory with position r(t), the Cartesian basis i, j, k, the cylindrical basis e_R, e_theta, e_z and the intrinsic basis e_t, e_n, e_b (taken from MIT OCW) Source: Problems.pdf, p. 6.*
-
-* **(a)** Express the position, velocity, and acceleration vectors in the Cartesian $x, y, z$ system using unit vectors $\mathbf{i}, \mathbf{j}, \mathbf{k}$.
-* **(b)** Express the position, velocity, and acceleration vectors in the cylindrical coordinate system using unit vectors $\mathbf{e}_R, \mathbf{e}_\theta, \mathbf{e}_z$.
-* **(c)** Express the velocity and acceleration vectors using $s, \rho$ and the vector basis $\mathbf{e}_t, \mathbf{e}_n, \mathbf{e}_b$.
-* **(d)** Compute the modulus of the velocity vector.
-* **(e)** Express the evolution of the arc-length coordinate as a function of time.
-* **(f)** Write down the trajectory as a function of the arc-length coordinate.
-* **(g)** Where is the center of curvature for this curve when the particle is located at $(x, y, z) = (a, 0, 0)$?
-
----
-
-## 📌 Problem 02: Kinematics, Spiral
-
-A planar spiral is given by the equation $r = \alpha e^{\beta\theta}$, where $\alpha$ and $\beta$ are constants, $r$ is the radial coordinate, and $\theta$ is the angular coordinate. If a particle moves along the spiral according to the equation $\theta = \delta t^n$ (where $\delta$ is a constant), determine:
-
-* **(a)** The radial and transverse components of the velocity.
-* **(b)** The radial and transverse components of the acceleration.
-* **(c)** The tangential and normal components of the velocity.
-* **(d)** The tangential and normal components of the acceleration.
-* **(e)** The radius of curvature of the spiral.
-
----
-
-## 📌 Problem 03: Kinematics, Astroid
-
-A point particle describes the astroid:
-
-$$ x = a\cos^3\phi, \qquad y = a\sin^3\phi $$
-
-with a motion whose tangential acceleration is constant, $k$. If the point is initially at rest at $\phi = 0$, compute the evolution of the position as a function of time while the particle is in one of the smooth segments of the astroid. *(Hint: $ds = \sqrt{dx^2 + dy^2}$)*.
-
----
-
-## 📌 Problem 04: Plane at Constant Altitude
-
-An aircraft moves at constant altitude $y_0$ with velocity $v_0$ in the $x$ direction. At time $t = 0$ it is located at $x = 0$, and it begins to accelerate in the $x$ direction at a constant rate $a_x$. Describe the position, velocity, and acceleration in polar coordinates $r, \theta$, and answer the following questions:
-
-* **(a)** Show that: $\dot{r} = \frac{v(t) x(t)}{r(t)}$
-* **(b)** Show that: $\dot{\theta} = -\frac{v(t) y_0}{r^2(t)}$
-* **(c)** Show that: $\ddot{r} = \frac{v^2(t) y_0^2 + a_x x(t) r^2(t)}{r^3(t)}$
-* **(d)** Show that: $\ddot{\theta} = y_0\frac{2v^2(t) x(t) - a_x r^2(t)}{r^4(t)}$
-
-From these expressions form the acceleration vector $\mathbf{a} = a_r\mathbf{e}_r + a_\theta\mathbf{e}_\theta$. Repeat the problem using Cartesian coordinates.
-
----
-
-## 📌 Problem 05: Plane and Glider
-
-An airplane $A$ is flying horizontally with a constant speed $v_A$, and is towing a glider $B$. The glider is gaining altitude. The tow cable has a length $r$, and the angle $\theta$ formed between the tow cable and the horizontal is increasing at a constant rate of $\dot{\theta}$. We want to determine the magnitude of the velocity, $v_B^0$, and the acceleration, $a_B^0$, of the glider as a function of $\theta$ and its derivatives.
-
----
-
-## 📌 Problem 06: Particle on Sinusoidal Curve
-
-A point particle $P$ travels along a curve given by:
-
-$$ y = \sin x $$
-
-with a velocity along $x$ given by $\dot{x} = 1$.
-
-* **(a)** Find the intrinsic, unitary vector basis associated to the curve.
-* **(b)** Express $x$ as a function of an arc length parameter, $s$. You can leave your solution as a function of an integral.
-* **(c)** Find the tangent and normal acceleration components of $P$ as a function of $x$.
-* **(d)** Write the radius of curvature of the trajectory as a function of $x$.
+- [[Problem - EM-01 Rocket Helical Trajectory|Problem 01: Rocket Helical Trajectory]]
+- [[Problem - EM-02 Kinematics, Spiral|Problem 02: Kinematics, Spiral]]
+- [[Problem - EM-03 Kinematics, Astroid|Problem 03: Kinematics, Astroid]]
+- [[Problem - EM-04 Plane at Constant Altitude|Problem 04: Plane at Constant Altitude]]
+- [[Problem - EM-05 Plane and Glider|Problem 05: Plane and Glider]]
+- [[Problem - EM-06 Particle on Sinusoidal Curve|Problem 06: Particle on Sinusoidal Curve]]

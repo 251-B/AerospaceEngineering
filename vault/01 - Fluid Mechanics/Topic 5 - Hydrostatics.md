@@ -1,14 +1,16 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 5: Hydrostatics"
-fuentes:
+type: topic
+subject: Fluid Mechanics
+unit: 5
+topic: "Topic 5: Hydrostatics"
+sources:
   - "Notes.pdf (Sánchez & Rodríguez-Rodríguez, UC3M), Chapter 5, pp. 51-56 (PDF pages 60-65)"
 tags:
   - moc-topic
   - fluid-mechanics
   - hydrostatics
   - second-year
-dificultad: medium
+difficulty: 2
 ---
 
 # Topic 5: Hydrostatics

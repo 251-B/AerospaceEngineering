@@ -1,6 +1,7 @@
 ---
-materia: "Advanced Maths"
-tema: "Exam pattern analysis: structure, themes and archetypes of the official papers"
+type: exam-analysis
+subject: Advanced Maths
+topic: "Exam pattern analysis: structure, themes and archetypes of the official papers"
 tags:
   - exam-analysis
   - problem-bank
@@ -9,7 +10,7 @@ tags:
 
 # Exam Analysis - Official Papers 2011-2025
 
-> Phase 1 of the Advanced Maths problem bank. Source: the 67 files of `sources/cuatrimestre-1/04-advanced-maths/examenes/` (`MATHS_FIRSTPARTIAL_*`, `MATHS_SECONDPARTIAL_*`, `MATHS_FINALEXAM_*`, one other-university paper). The text layer of 52 papers could be read with PyMuPDF; the rest are photographs or scans (`.jpg`, `.jpeg`, `.docx`, empty-text PDFs), duplicates (`HIGHLIGHTED`) or the other-university paper, and were not counted. Hub: [[Advanced Maths MOC]]. Bank index: [[Problem Set - Advanced Maths Problem Bank]].
+> First stage of the Advanced Maths problem bank. Source: the 67 files of `sources/cuatrimestre-1/04-advanced-maths/examenes/` (`MATHS_FIRSTPARTIAL_*`, `MATHS_SECONDPARTIAL_*`, `MATHS_FINALEXAM_*`, one other-university paper). The text layer of 52 papers could be read with PyMuPDF; the rest are photographs or scans (`.jpg`, `.jpeg`, `.docx`, empty-text PDFs), duplicates (`HIGHLIGHTED`) or the other-university paper, and were not counted. Hub: [[Advanced Maths MOC]]. Bank index: [[Problem Set - Advanced Maths Problem Bank]].
 
 ## 1. Structure of the three cohorts
 

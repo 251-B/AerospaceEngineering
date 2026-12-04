@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 9: polymer molecular weight and crystallinity"
+type: problem
+subject: Aerospace Materials I
+topic: "Unit 9: polymer molecular weight and crystallinity"
 bank_id: P36
 title: "Polymer crystallinity from two density measurements"
 category: mt3_problem
@@ -11,7 +12,7 @@ difficulty: 2
 points: 5.0
 time_minutes: 30
 official: false
-origen: "Problem written for the bank in the style of Problems T9 (problems 6 and 9); not an official exercise. Verified with tools/materials_bank/verify_mt3.py"
+sources: "Problem written for the bank in the style of Problems T9 (problems 6 and 9); not an official exercise. Verified with tools/materials_bank/verify_mt3.py"
 tags:
   - problem-bank
   - midterm-3

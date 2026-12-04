@@ -1,14 +1,16 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 2: Flow Kinematics"
+type: concept
+subject: Fluid Mechanics
+unit: 2
+topic: "Topic 2: Flow Kinematics"
 tags:
   - theory
   - key-concept
   - strain-tensor
   - vorticity
   - helmholtz
-dificultad: high
-prerrequisitos: []
+difficulty: 3
+prerequisites: []
 ---
 
 # 🔬 Concept: Kinematics of Deformation, Rotation and the Rate-of-Strain Tensor

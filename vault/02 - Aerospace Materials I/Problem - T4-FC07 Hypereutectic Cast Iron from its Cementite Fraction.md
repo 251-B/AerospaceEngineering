@@ -1,8 +1,10 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 4: Phase Diagrams and Solidification"
-origen: "Problems T4_PhaseDiagrams II.pdf, Problem 7"
-dificultad: medium
+type: problem
+subject: Aerospace Materials I
+unit: 4
+topic: "Topic 4: Phase Diagrams and Solidification"
+sources: "Problems T4_PhaseDiagrams II.pdf, Problem 7"
+difficulty: 2
 tags:
   - official-problem
   - solved
@@ -20,7 +22,7 @@ tags:
 
 ---
 
-## 📊 1. Phase 1: Hypotheses and Degrees of Freedom
+## 📊 1. Hypotheses and Degrees of Freedom
 
 1. Equilibrium, Fe-Fe₃C diagram [Session 9 Slide 4].
 2. $C_0 > 4.3$: a **hypereutectic cast iron**; the primary phase is cementite, which forms in L + Fe₃C above 1147 °C.
@@ -28,7 +30,7 @@ tags:
 
 ---
 
-## 🧠 2. Phase 2: Frames and Change of Basis
+## 🧠 2. Frames and Change of Basis
 
 Frame: the Fe-Fe₃C diagram (wt% C, °C). Tie lines: 727 − ΔT (α 0.022 / Fe₃C 6.67), 1147 + ΔT (L 4.30 / Fe₃C 6.67), 1147 − ΔT (γ 2.14 / Fe₃C 6.67). Lever rule each time [Session 7 Slides 16, 32].
 
@@ -36,7 +38,7 @@ Frame: the Fe-Fe₃C diagram (wt% C, °C). Tie lines: 727 − ΔT (α 0.022 / Fe
 
 ---
 
-## 🔢 3. Phase 3: Step-by-Step Derivation
+## 🔢 3. Step-by-Step Derivation
 
 ### 1. Composition
 $$C_0 = C_\alpha + W_{\text{Fe}_3\text{C}}\,(C_{\text{Fe}_3\text{C}} - C_\alpha) = 0.022 + 0.73 \times 6.648 = 0.022 + 4.853 = 4.875\ \%\,\text{C}$$
@@ -51,7 +53,7 @@ $$W_\gamma = \frac{6.67 - 4.875}{4.53} = \frac{1.795}{4.53} = 0.396 \qquad W_{\t
 
 ---
 
-## 🔍 4. Phase 4: Units and Limits, with Physical and Dimensional Verification
+## 🔍 4. Units and Limits, with Physical and Dimensional Verification
 
 - Ledeburite make-up: $0.396/0.757 = 0.523$ γ ✓ (Worked example 14).
 - Mass balance at $T_1$: $0.757 \times 4.30 + 0.243 \times 6.67 = 3.26 + 1.62 = 4.875$ % C ✓.

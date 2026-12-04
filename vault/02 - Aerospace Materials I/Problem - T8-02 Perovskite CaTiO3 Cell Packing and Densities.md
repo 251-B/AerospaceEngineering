@@ -1,8 +1,10 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 8: Ceramic Materials"
-origen: "Problems T8_CeramicMaterials.pdf, Problem 2"
-dificultad: medium
+type: problem
+subject: Aerospace Materials I
+unit: 8
+topic: "Topic 8: Ceramic Materials"
+sources: "Problems T8_CeramicMaterials.pdf, Problem 2"
+difficulty: 2
 badge: "Perovskite CaTiO₃ · densities"
 tags:
   - official-problem

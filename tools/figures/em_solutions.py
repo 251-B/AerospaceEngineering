@@ -1,4 +1,4 @@
-"""Deduction figures of the Engineering Mechanics worked solutions (vault/03 - Engineering Mechanics/Solution Set - ...).
+"""Deduction figures of the Engineering Mechanics worked solutions (vault/03 - Engineering Mechanics/Problems/Problem - EM-*).
 
 One module per problem in tools/figures/em_sol/ (pNN.py); each registers its figures with the `figure` decorator below.
 They follow the figure rules of AGENTS.md ("Problem-solving standard"): the plane of the moving frame with dashed,

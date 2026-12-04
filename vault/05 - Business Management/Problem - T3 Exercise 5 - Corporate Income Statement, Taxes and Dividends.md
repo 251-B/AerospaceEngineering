@@ -1,8 +1,10 @@
 ---
-materia: Business Management
-tema: "Topic 3: Financial Management (I) - Financial Statements"
-origen: "T3_Financial Statements_EXERCISES.pdf, Exercise 5, p. 2"
-dificultad: medium
+type: problem
+subject: Business Management
+unit: 3
+topic: "Topic 3: Financial Management (I) - Financial Statements"
+sources: "T3_Financial Statements_EXERCISES.pdf, Exercise 5, p. 2"
+difficulty: 2
 tags:
   - problem
   - solved
@@ -24,7 +26,7 @@ Prepare the income statement of a company with the following information for 201
 - The corporate tax rate is 30%. The company has agreed to a dividend of 50%.
 - Assume no change in stocks of raw materials or finished products during the year.
 
-## Phase 1 — Setup: units and hypotheses
+## Setup: units and hypotheses
 
 All amounts are expressed in **millions of euros (M€)**. Salaries are given per employee in €, so they must be converted: $1 \text{ M€} = 10^6$ €.
 
@@ -34,7 +36,7 @@ All amounts are expressed in **millions of euros (M€)**. Salaries are given pe
 3. The loan principal is not an expense: only its interest enters the income statement [Slide 11].
 4. The dividend of 50% is applied to the **net income** [Slide 23].
 
-## Phase 2 — Frames: line of each item
+## Frames: line of each item
 
 | Item | Line |
 | :--- | :--- |
@@ -47,7 +49,7 @@ All amounts are expressed in **millions of euros (M€)**. Salaries are given pe
 | Tax 30% | Income taxes |
 | Dividend 50% | Distribution of net income (not an expense) |
 
-## Phase 3 — Derivation
+## Derivation
 
 ### Step 1. Net sales
 
@@ -87,7 +89,7 @@ $$\text{Dividends} = 0.50 \times 84.8932 = 42.447 \text{ M€}, \qquad \text{Ret
 
 Pay-out 50%, self-financing 50%.
 
-## Phase 4 — Interpretation and checks
+## Interpretation and checks
 
 - **Applying the discount to all the sales** would deduct $0.03 \times 2{,}002 = 60.06$ M€ instead of 24.024: the 40% restriction matters.
 - **The loan repayment in 2020** does not appear in 2017: repaying principal is a payment that is never an expense.

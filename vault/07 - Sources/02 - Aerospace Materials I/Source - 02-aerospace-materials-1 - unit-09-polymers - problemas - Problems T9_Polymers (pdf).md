@@ -1,4 +1,5 @@
 ---
+type: source
 subject: "Aerospace Materials I"
 tags:
   - source
@@ -41,4 +42,4 @@ bytes: 233803
 - [[02 - Aerospace Materials I/Problem Bank/Quiz - Bank B85 - Unit 9 Structural Factors Controlling Tg and Tm]]
 - [[02 - Aerospace Materials I/Problem Bank/Quiz - Bank B86 - Unit 9 Stress Strain Curves and Deformation of Polymers]]
 - [[02 - Aerospace Materials I/Problem Bank/Quiz - Bank B87 - Unit 9 Temperature Strain Rate and Viscoelasticity]]
-- [[02 - Aerospace Materials I/Problem Bank/Rules - Midterm 3 Exam Style Analysis]]
+- [[02 - Aerospace Materials I/Problem Bank/Rules - MAT Midterm 3 Exam Style Analysis]]

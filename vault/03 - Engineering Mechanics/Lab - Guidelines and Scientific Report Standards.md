@@ -1,5 +1,7 @@
 ---
-subject: Mechanics Applied to Aerospace Engineering
+type: lab
+subject: Engineering Mechanics
+course_title: "Mechanics Applied to Aerospace Engineering"
 topic: Laboratory Guidelines and Scientific Report Standards
 course_code: "251-14165"
 tags:
@@ -8,7 +10,7 @@ tags:
   - technical-report
   - matlab
   - plotting-standards
-difficulty: medium
+difficulty: 2
 sources:
   - "sources/cuatrimestre-1/03-engineering-mechanics/laboratorios/general-instructions/mechanics_labs.pdf"
   - "sources/cuatrimestre-1/03-engineering-mechanics/laboratorios/lab-1/Lab1-Ismael/Lab1_notes.pptx"
@@ -18,7 +20,7 @@ sources:
 
 > **Primary Course Reference:** *Mechanics Applied to Aerospace Engineering (MAAE) — UC3M*  
 > **Source Documents:** [[Source - 03-engineering-mechanics - laboratorios - general-instructions - mechanics_labs (pdf)|mechanics_labs.pdf]] | [[Source - 03-engineering-mechanics - laboratorios - lab-1 - Lab1-Ismael - Lab1_notes (pptx)|Lab1_notes.pptx]]  
-> **Navigation:** [[Engineering Mechanics MOC|⬅️ Mechanics MOC]] | [[00 - Indice Central/Master Index|Master Index]]
+> **Navigation:** [[Engineering Mechanics MOC|⬅️ Mechanics MOC]] | [[00 - Map/Master Index|Master Index]]
 
 ---
 

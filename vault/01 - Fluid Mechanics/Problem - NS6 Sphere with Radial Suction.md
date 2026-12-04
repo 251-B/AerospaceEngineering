@@ -1,14 +1,16 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 4: The Navier-Stokes Equations"
+type: problem
+subject: Fluid Mechanics
+unit: 4
+topic: "Topic 4: The Navier-Stokes Equations"
 tags:
-  - problema-examen
+  - exam-problem
   - navier-stokes
-  - simetria-esferica
-  - succion
-  - conduccion
-dificultad: alta
-fuente: "sources/cuatrimestre-1/01-fluid-mechanics/unit-04-navier-stokes/problemas/NS6.pdf"
+  - spherical-symmetry
+  - suction
+  - conduction
+difficulty: 3
+sources: "sources/cuatrimestre-1/01-fluid-mechanics/unit-04-navier-stokes/problemas/NS6.pdf"
 id: "ns6"
 pill: "NS6: Porous sphere"
 tags_html:
@@ -21,7 +23,7 @@ tags_html:
 # Problem NS6: Sphere with Radial Suction
 
 > Official UC3M Navier-Stokes problem collection (Introduction to Fluid Mechanics). Part of [[Topic 4 - The Navier-Stokes Equations]]. Related: [[Concept - Navier-Poisson Constitutive Equation|Navier-Poisson law]], [[Concept - Fourier's Law and Heat Conduction|Fourier's law]], [[Formula Sheet - Topic 3 Conservation Laws|Topic 3 formula sheet]].
-> Method: the statement is transcribed word for word; the solution follows the four phases (setup, frames and field form, step-by-step derivation, interpretation), with continuity and each component of the Navier-Stokes equations simplified term by term and every integration constant fixed with its boundary condition.
+> Method: the statement is transcribed word for word; the solution follows the four steps (setup, frames and field form, step-by-step derivation, interpretation), with continuity and each component of the Navier-Stokes equations simplified term by term and every integration constant fixed with its boundary condition.
 
 ## Statement
 
@@ -41,7 +43,7 @@ Transcribed as printed: "sphericosymmetrical", "then" (for "than") and "transfer
 
 Source: NS6.pdf (page 1). Notes.pdf, Chapter 4: continuity Eq. 4.40, momentum Eq. 4.41 and energy Eq. 4.42 in spherical coordinates, viscous dissipation $\phi_v$ in spherical coordinates.
 
-## Phase 1: Hypotheses, Data and Unknowns
+## Hypotheses, Data and Unknowns
 
 - Steady, spherically symmetric flow of a perfect liquid (constant $\rho$, $\mu$, $k$, $c$): $\bar{v} = v_r(r)\,\bar{e}_r$, $v_\theta = v_\phi = 0$, $\partial/\partial\theta = \partial/\partial\phi = \partial/\partial t = 0$.
 - Buoyancy-free: the mass force is neglected. No chemical reaction and no radiation. The temperature depends only on $r$.
@@ -58,7 +60,7 @@ Source: NS6.pdf (page 1). Notes.pdf, Chapter 4: continuity Eq. 4.40, momentum Eq
 | $\mathrm{Pe}$, $\beta$ | suction Péclet number, length $\beta = a\,\mathrm{Pe}$ | 1, m |
 | $\Delta T_d = 12\mu V_o/(\rho c a)$ | temperature scale of the viscous heating | K |
 
-## Phase 2: Frames, Field Form and Boundary Conditions
+## Frames, Field Form and Boundary Conditions
 
 - Spherical frame $(r,\theta,\phi)$ centred on the sphere; $\bar{e}_r$ points away from the centre; the liquid occupies $r > a$.
 - Field form: $\bar{v} = v_r(r)\,\bar{e}_r$, $p = p(r)$, $T = T(r)$.
@@ -70,7 +72,7 @@ Source: NS6.pdf (page 1). Notes.pdf, Chapter 4: continuity Eq. 4.40, momentum Eq
 | $r = a$ | $T = T_s$ | temperature of the sphere |
 | $r \to \infty$ | $T \to T_\infty$ | ambient temperature |
 
-## Phase 3: Step-by-Step Derivation
+## Step-by-Step Derivation
 
 ### 3.1 Continuity and the radial velocity
 
@@ -149,7 +151,7 @@ Using $4\pi a\,k\,\mathrm{Pe} = 4\pi\rho c\,a^2V_o$ and $e^{\mathrm{Pe}}/(e^{\ma
 
 $$ \boxed{\,\dot{Q}_s = \frac{4\pi\rho c\,a^2V_o\left[T_\infty - T_s + T_p(a)\right]}{1 - e^{-\mathrm{Pe}}} - 4\pi a\,k\,\Delta T_d\left(1 + \frac{2}{\mathrm{Pe}} + \frac{2}{\mathrm{Pe}^2}\right)\,} \tag{14} $$
 
-## Phase 4: Interpretation, Limits and Dimensional Check
+## Interpretation, Limits and Dimensional Check
 
 - **Physical meaning.** The suction brings ambient liquid at $T_\infty$ towards the cold sphere, which compresses the thermal layer against the surface: $\beta = a\,\mathrm{Pe}$ is the length over which convection and conduction compete. Unlike the cylinder of NS9, the sphere has a regular solution for blowing too: for $V_o < 0$ the exponent $\mathrm{Pe}\,a/r$ changes sign but $e^{\mathrm{Pe}\,a/r} \to 1$ at infinity, so (12) still holds.
 - **Limits.** For negligible dissipation ($\Delta T_d \to 0$): $\dot{Q}_s = 4\pi\rho ca^2V_o\,(T_\infty - T_s)/(1 - e^{-\mathrm{Pe}})$. For $\mathrm{Pe} \gg 1$ this is $\dot{m}\,c\,(T_\infty - T_s)$ with $\dot{m} = 4\pi\rho a^2V_o$ the sucked mass flow: the sphere only has to cool the liquid it takes in. For $\mathrm{Pe} \to 0$ it tends to $4\pi a k\,(T_\infty - T_s)$, pure conduction to a sphere in an unbounded medium.

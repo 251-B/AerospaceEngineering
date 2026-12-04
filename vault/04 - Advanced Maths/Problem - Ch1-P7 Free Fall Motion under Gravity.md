@@ -1,14 +1,16 @@
 ---
-materia: "Advanced Mathematics"
-tema: "Tema 1: Introduction, Modeling and Classification of ODEs"
-origen: "ProblemsCh1.pdf — Exercise 1.7"
-dificultad: baja
+type: problem
+subject: Advanced Maths
+unit: 1
+topic: "Tema 1: Introduction, Modeling and Classification of ODEs"
+sources: "ProblemsCh1.pdf — Exercise 1.7"
+difficulty: 1
 tags:
-  - problema-resuelto
-  - caida-libre
+  - solved-problem
+  - free-fall
   - newton-2a-ley
-  - integracion-sucesiva
-  - cinematica
+  - successive-integration
+  - kinematics
 ---
 
 # ✏️ Problem 1.7: Free Fall Motion under Gravity
@@ -19,7 +21,7 @@ Consider an object in free fall from an initial point $y(0) = y_0$ and with init
 
 ---
 
-## 📊 1. Identificación de Datos e Hipótesis (Phase 1)
+## 📊 1. Identificación de Datos e Hipótesis
 
 ### Variables and Parameters:
 * **Independent variable:** Time $t \ge 0$ $[s]$.
@@ -37,7 +39,7 @@ Consider an object in free fall from an initial point $y(0) = y_0$ and with init
 
 ---
 
-## 🧠 2. Estrategia y Planteamiento Físico (Phase 2)
+## 🧠 2. Estrategia y Planteamiento Físico
 
 1. Apply **Newton's Second Law of Motion**:
    $$ \sum \vec{F} = m \vec{a} $$
@@ -52,7 +54,7 @@ Consider an object in free fall from an initial point $y(0) = y_0$ and with init
 
 ---
 
-## 🔢 3. Resolución Matemática Paso a Paso (Phase 3)
+## 🔢 3. Resolución Matemática Paso a Paso
 
 ### Step 1: Formulation of the Initial Value Problem
 From Newton's Second Law:
@@ -93,7 +95,7 @@ $$ \mathbf{y(t) = y_0 - \frac{1}{2} g t^2} \tag{4} $$
 
 ---
 
-## 🎯 4. Resultado Final y Análisis Físico (Phase 4)
+## 🎯 4. Resultado Final y Análisis Físico
 
 ### Final Answers:
 * **Differential Equation:**

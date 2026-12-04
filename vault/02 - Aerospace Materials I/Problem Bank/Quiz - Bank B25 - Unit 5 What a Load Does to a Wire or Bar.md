@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 5: stress against yield and tensile strength, sizing against yielding and necking, reading the curve"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 5: stress against yield and tensile strength, sizing against yielding and necking, reading the curve"
 bank_id: B25
 title: "What a given load does to a wire, a bar or a rod"
 category: mt2_test_block
@@ -10,7 +11,7 @@ concepts:
   - u5-load-outcome-design
   - u5-curve-points-reading
 difficulty: 2
-origen: "Includes official exam question (MATERIALS_SECONDPARTIAL_2019.pdf, Q2) and practice items in the style of Part I of Assessment Test II. Data from Session 11, Slides 9-10, 12, 16 and 28-31."
+sources: "Includes official exam question (MATERIALS_SECONDPARTIAL_2019.pdf, Q2) and practice items in the style of Part I of Assessment Test II. Data from Session 11, Slides 9-10, 12, 16 and 28-31."
 tags:
   - problem-bank
   - midterm-2

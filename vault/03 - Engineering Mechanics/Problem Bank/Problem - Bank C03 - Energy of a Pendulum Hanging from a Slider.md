@@ -1,6 +1,7 @@
 ---
-materia: Engineering Mechanics
-tema: "Unit 2: work of internal forces and of a moving support, energy of a particle and of a system"
+type: problem
+subject: Engineering Mechanics
+topic: "Unit 2: work of internal forces and of a moving support, energy of a particle and of a system"
 bank_id: C03
 title: "Energy of a pendulum hanging from a slider: one particle, the system, and a driven support"
 category: conceptual_question
@@ -11,7 +12,7 @@ difficulty: 2
 points: 2.0
 time_minutes: 15
 official: false
-origen: "Question written for the bank in the style of the true/false questions of the final exams (MECHANICS_FINALEXAM_2013 to 2016); not an official exercise. Verified with scripts/mechanics/c03.py"
+sources: "Question written for the bank in the style of the true/false questions of the final exams (MECHANICS_FINALEXAM_2013 to 2016); not an official exercise. Verified with scripts/mechanics/c03.py"
 tags:
   - problem-bank
   - midterm-1

@@ -1,15 +1,17 @@
 ---
-materia: Fluid Mechanics
-tema: "Tema 2: Flow Kinematics"
+type: problem
+subject: Fluid Mechanics
+unit: 2
+topic: "Tema 2: Flow Kinematics"
 tags:
-  - problema-examen
-  - cinematica
+  - exam-problem
+  - kinematics
   - cizalladura
-  - potencial
-  - funcion-de-corriente
-  - elemento-fluido
-dificultad: media
-fuente: "sources/cuatrimestre-1/01-fluid-mechanics/unit-02-flow-kinematics/problemas/K10.pdf"
+  - potential
+  - stream-function
+  - fluid-element
+difficulty: 2
+sources: "sources/cuatrimestre-1/01-fluid-mechanics/unit-02-flow-kinematics/problemas/K10.pdf"
 ---
 
 # Problem K10: Planar Flow with Exponentially Varying Shear (Quiz, 30 September 2013)
@@ -34,7 +36,7 @@ where $A$, $B$, and $\Omega$ are constants.
 
 Source: K10.pdf (page 1). Notes.pdf, Chapter 2: expansion rate Eqs. (2.62)-(2.63); vorticity Eq. (2.52); stream lines Eq. (2.21); trajectories Eq. (2.12); potential Eq. (2.34); stream function Eqs. (2.40)-(2.45); velocity gradient and rate-of-strain tensor Eqs. (2.46)-(2.48); square element Eqs. (2.56)-(2.61).
 
-## Phase 1: Hypotheses, Degrees of Freedom and Data
+## Hypotheses, Degrees of Freedom and Data
 
 - Planar flow with a velocity that is linear in the coordinates and multiplied by the common time factor $e^{\Omega t}$. Two spatial degrees of freedom and an explicit time dependence.
 - Although the statement calls the motion "steady", the velocity depends explicitly on $t$ whenever $\Omega \neq 0$; the flow is unsteady in general (and part 3 asks for the streamline "at a given instant of time $t$"). The steady case is recovered for $\Omega = 0$. The general case $\Omega \neq 0$ is solved below, with $A \neq 0$.
@@ -47,13 +49,13 @@ Source: K10.pdf (page 1). Notes.pdf, Chapter 2: expansion rate Eqs. (2.62)-(2.63
 | $(x_0, y_0)$ | position at the reference (initial) instant | m |
 | $\tau(t) = (A/\Omega)\left(e^{\Omega t} - 1\right)$ | dimensionless time variable defined in 3.4 | 1 |
 
-## Phase 2: Coordinates, Frames and Changes of Variable
+## Coordinates, Frames and Changes of Variable
 
 - Inertial frame, Cartesian basis $(\mathbf{e}_x,\mathbf{e}_y)$, origin at the stagnation point $\mathbf{v} = 0$. Gradient convention $(\nabla\mathbf{v})_{ij} = \partial v_j/\partial x_i$.
 - Change of time variable for part 4: $\tau(t) = \dfrac{A}{\Omega}\left(e^{\Omega t} - 1\right)$, with $d\tau = A e^{\Omega t}dt$ and $\tau(0) = 0$. In terms of $\tau$ the unsteady trajectory system becomes autonomous with constant coefficients.
 - Change of basis for the sum and difference coordinates $u = x + y$, $w = x - y$ (a rotation by $45^\circ$ and a scaling by $\sqrt2$) used to decouple the trajectory equations; this is the same basis that diagonalises $\bar{\bar{T}}_d$ in part 6.
 
-## Phase 3: Step-by-Step Derivation
+## Step-by-Step Derivation
 
 ### 3.1 Volume dilation rate
 
@@ -79,7 +81,7 @@ These are rectangular hyperbolae with asymptotes $y = \pm x$; the shape does not
 
 ### 3.4 Trajectory of the particle starting at $(x_0, y_0)$
 
-Why this tool: trajectories solve $d\mathbf{x}/dt = \mathbf{v}(\mathbf{x},t)$ with $\mathbf{x}(0) = (x_0, y_0)$ (Eq. 2.12). Because $\mathbf{v}$ is a separable product of a function of time and a function of position, the change of time variable $\tau$ of Phase 2 makes the system autonomous. With $d\tau = Ae^{\Omega t}dt$:
+Why this tool: trajectories solve $d\mathbf{x}/dt = \mathbf{v}(\mathbf{x},t)$ with $\mathbf{x}(0) = (x_0, y_0)$ (Eq. 2.12). Because $\mathbf{v}$ is a separable product of a function of time and a function of position, the change of time variable $\tau$ of the Coordinates, Frames and Changes of Variable section makes the system autonomous. With $d\tau = Ae^{\Omega t}dt$:
 $$ \frac{dx}{d\tau} = y, \qquad \frac{dy}{d\tau} = x. $$
 Sum and difference: $u = x + y$ and $w = x - y$ satisfy
 $$ \frac{du}{d\tau} = y + x = u, \qquad \frac{dw}{d\tau} = y - x = -w. $$
@@ -104,7 +106,7 @@ $$ \boxed{\,\psi = \frac{A e^{\Omega t}}{2}\left(y^2 - x^2\right) + \psi_0(t).\,
 Check: $\partial_y\psi = Ae^{\Omega t}y = v_x$ and $-\partial_x\psi = Ae^{\Omega t}x = v_y$. The level curves $\psi = $ const are the hyperbolae of 3.3 (Eq. 2.42), and are orthogonal to the level curves of $\varphi$ ($xy = $ const).
 
 > [!warning] Reading of the official handwritten solution
-> K10.pdf (part 5) gives $\psi = Ae^{\Omega t}(y^2 - x^2) + \psi_0$, without the factor $1/2$. That expression would give $\partial_y\psi = 2Ae^{\Omega t}y$, twice the velocity component $v_x$. The relations written just above that line, $\partial_y\psi = Ae^{\Omega t}y$ and $\partial_x\psi = -Ae^{\Omega t}x$, are correct, and integrating them produces the factor $1/2$. The correct result is $\psi = \tfrac12Ae^{\Omega t}(y^2 - x^2) + \psi_0$. The statement also calls the motion "steady", although the velocity depends on $t$ through $e^{\Omega t}$ (see Phase 1). The velocity potential $\varphi = Ae^{\Omega t}xy + \varphi_0$ in the handwritten solution is correct.
+> K10.pdf (part 5) gives $\psi = Ae^{\Omega t}(y^2 - x^2) + \psi_0$, without the factor $1/2$. That expression would give $\partial_y\psi = 2Ae^{\Omega t}y$, twice the velocity component $v_x$. The relations written just above that line, $\partial_y\psi = Ae^{\Omega t}y$ and $\partial_x\psi = -Ae^{\Omega t}x$, are correct, and integrating them produces the factor $1/2$. The correct result is $\psi = \tfrac12Ae^{\Omega t}(y^2 - x^2) + \psi_0$. The statement also calls the motion "steady", although the velocity depends on $t$ through $e^{\Omega t}$ (see the Hypotheses, Degrees of Freedom and Data section). The velocity potential $\varphi = Ae^{\Omega t}xy + \varphi_0$ in the handwritten solution is correct.
 
 ### 3.6 Rate-of-strain tensor
 
@@ -119,7 +121,7 @@ $$ dl\,(1,0) \;\to\; dl\,(1,0) + dl\,(1,0)\,Ae^{\Omega t}\begin{pmatrix}0 & 1\\ 
 $$ dl\,(0,1) \;\to\; dl\,(0,1) + dl\,(0,1)\,Ae^{\Omega t}\begin{pmatrix}0 & 1\\ 1 & 0\end{pmatrix}dt = dl\,\left(Ae^{\Omega t}dt,\ 1\right). $$
 The horizontal side tilts upward by the angle $Ae^{\Omega t}dt$ and the vertical side tilts towards $+x$ by the same angle, so the two sides rotate towards each other, and their (initially right) angle decreases by $2Ae^{\Omega t}dt$. There is no net rotation ($\bar{\bar{T}}_r = 0$): the square deforms into a rhombus-like parallelogram by pure shear strain, with strain rate $\dot\gamma = \partial_xv_y + \partial_yv_x = 2Ae^{\Omega t}$ (the rate at which the angle between the sides decreases, Notes after Eq. 2.61). The area changes only at second order ($dl^2\left[1 - (Ae^{\Omega t}dt)^2\right]$), as required by $\nabla\cdot\mathbf{v} = 0$. Equivalently, the diagonal along $y = x$ is stretched at the rate $Ae^{\Omega t}$ and the diagonal along $y = -x$ is compressed at the same rate.
 
-## Phase 4: Interpretation, Limits and Dimensional Check
+## Interpretation, Limits and Dimensional Check
 
 - Physical picture: it is the stagnation-point flow of K7 rotated by $45^\circ$ (principal axes along the diagonals, no rotation), with a strain rate $Ae^{\Omega t}$ that grows or decays exponentially in time.
 - Steady limit $\Omega \to 0$: $\tau \to At$, and the trajectories become $x = x_0\cosh At + y_0\sinh At$, $y = y_0\cosh At + x_0\sinh At$, the standard stagnation-point trajectories. For $\Omega < 0$ the time variable saturates at $\tau_\infty = A/\lvert\Omega\rvert$, so particles approach finite limit positions (the strain rate dies out) instead of escaping.

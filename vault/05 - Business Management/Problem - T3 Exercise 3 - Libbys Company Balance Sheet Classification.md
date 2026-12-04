@@ -1,8 +1,10 @@
 ---
-materia: Business Management
-tema: "Topic 3: Financial Management (I) - Financial Statements"
-origen: "T3_Financial Statements_EXERCISES.pdf, Exercise 3, p. 2"
-dificultad: easy
+type: problem
+subject: Business Management
+unit: 3
+topic: "Topic 3: Financial Management (I) - Financial Statements"
+sources: "T3_Financial Statements_EXERCISES.pdf, Exercise 3, p. 2"
+difficulty: 1
 tags:
   - problem
   - solved
@@ -24,11 +26,11 @@ Prepare the balance sheet of Libby's Company using the following figures (in eur
 | Paid-in capital | 12,000 | Retained earnings from the year | 2,000 |
 | Accounts receivable | 3,500 | | |
 
-## Phase 1 — Setup: what has to be done
+## Setup: what has to be done
 
 Every account is already a balance-sheet item: there are no revenues or expenses. The task is pure **classification** into the five blocks of [Slide 18] and a check that the totals agree.
 
-## Phase 2 — Frames: classification of every account
+## Frames: classification of every account
 
 | Account | Block | Reason |
 | :--- | :--- | :--- |
@@ -44,7 +46,7 @@ Every account is already a balance-sheet item: there are no revenues or expenses
 | Short-term loan debts | Current liability | Paid within the year [Slide 16] |
 | Accounts payable | Current liability | Owed to suppliers, short term [Slide 13, Slide 16] |
 
-## Phase 3 — Derivation
+## Derivation
 
 ### Step 1. Block totals
 
@@ -70,7 +72,7 @@ $$\text{Long-term liabilities} = 3{,}000, \qquad \text{Current liabilities} = 15
 | **Current assets** | **19,500** | **Current liabilities** | **17,000** |
 | **Total assets** | **34,000** | **Total liabilities and equity** | **34,000** |
 
-## Phase 4 — Interpretation and checks
+## Interpretation and checks
 
 - **Balance:** $14{,}500 + 19{,}500 = 34{,}000 = 14{,}000 + 3{,}000 + 17{,}000$.
 - **Financial structure** [Slide 36]: liabilities $L = 3{,}000 + 17{,}000 = 20{,}000$, equity $E = 14{,}000$, $E + L = 34{,}000$:

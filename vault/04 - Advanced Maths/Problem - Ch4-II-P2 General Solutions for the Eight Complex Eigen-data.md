@@ -1,15 +1,17 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 4: Systems of First-Order ODEs and the Phase Plane"
-origen: "probls_ch4-ii_2627.pdf - Exercise 2"
-dificultad: media
+type: problem
+subject: Advanced Maths
+unit: 4
+topic: "Tema 4: Systems of First-Order ODEs and the Phase Plane"
+sources: "probls_ch4-ii_2627.pdf - Exercise 2"
+difficulty: 2
 id: "e2"
 pill: "Real General Solution • Euler's Formula"
 tags:
-  - problema-resuelto
-  - solucion-general
-  - autovalores-complejos
-  - formula-de-euler
+  - solved-problem
+  - general-solution
+  - complex-eigenvalues
+  - euler-formula
 ---
 
 # Problem 4.II.2: General Solutions for the Eight Complex Eigen-data
@@ -20,11 +22,11 @@ tags:
 
 Write down the general solution of the equation $d\mathbf x/dt = A\mathbf x$, when the eigenvalues ($\lambda_\pm$) and eigenvectors ($\boldsymbol\eta_\pm$) of $A$ are those in the previous exercise.
 
-## Phase 1: Setup
+## Setup
 
 The eight eigen-data are those of Exercise 1 (listed there). For each, $\boldsymbol\eta_+ = \mathbf u + i\mathbf w$ is the eigenvector of $\lambda_+ = \rho + i\omega$.
 
-## Phase 2: Formulation: the real general solution
+## Formulation: the real general solution
 
 Complex solutions $e^{\lambda_+t}\boldsymbol\eta_+$ and $e^{\lambda_-t}\bar{\boldsymbol\eta}_+$ combine into real ones: choose conjugate coefficients, $\mathbf x = 2\operatorname{Re}\left[Ce^{(\rho + i\omega)t}(\mathbf u + i\mathbf w)\right]$ with $C = \alpha + i\beta$. Expanding $e^{i\omega t} = \cos\omega t + i\sin\omega t$ (Euler) and keeping the real part, with $c_1 = 2\alpha$, $c_2 = -2\beta$ (Topic 4 Eq. 7.3, Robinson Eq. 29.2):
 
@@ -39,7 +41,7 @@ Check of the derivation of the real part: $(a + ib)(\mathbf u + i\mathbf w)$ has
 >
 > so it is the formula above with $c_1 = C_1$ and $c_2 = C_2$.
 
-## Phase 3: Derivation: the eight solutions
+## Derivation: the eight solutions
 
 ### (i) $\lambda_\pm = 1 \pm 3i \text{ with } \boldsymbol\eta_\pm = (1,\ 2 \mp i),\ \dot x < 0$
 
@@ -137,7 +139,7 @@ $$ x(t) = - 6 c_{1} e^{-13 t} \sin{17 t} - 8 c_{1} e^{-13 t} \cos{17 t} - 8 c_{2
 
 Check: with $A = \begin{pmatrix} \frac{423}{8} & \frac{425}{4} \\ - \frac{697}{16} & - \frac{631}{8} \end{pmatrix}$ (Exercise 1), $\dot{\mathbf x} - A\mathbf x = \mathbf 0$ identically (verified symbolically).
 
-## Phase 4: Interpretation and checks
+## Interpretation and checks
 
 - The two constants are real and are the initial coordinates in the $(\mathbf u, \mathbf w)$ basis: $(c_1, c_2)^T = Q^{-1}\mathbf x_0$.
 - Centres $(\rho = 0)$: (ii) and (vii) give purely periodic $\mathbf x(t)$ with period $2\pi/3$ and $2\pi/7$; spirals have an envelope $e^{\rho t}$.

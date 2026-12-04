@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 6: conductivity of intrinsic semiconductors, temperature dependence, band gap and bonding"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 6: conductivity of intrinsic semiconductors, temperature dependence, band gap and bonding"
 bank_id: B38
 title: "Intrinsic semiconductors, band gap and temperature"
 category: mt2_test_block
@@ -11,7 +12,7 @@ concepts:
   - u6-intrinsic-temperature
   - u6-gap-and-bonding
 difficulty: 2
-origen: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf; not official exercises. Content and data from Session 13 Slides 26-33."
+sources: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf; not official exercises. Content and data from Session 13 Slides 26-33."
 tags:
   - problem-bank
   - midterm-2

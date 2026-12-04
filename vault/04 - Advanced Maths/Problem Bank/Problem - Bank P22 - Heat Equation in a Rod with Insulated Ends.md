@@ -1,6 +1,7 @@
 ---
-materia: Advanced Maths
-tema: "Unit 6: heat equation, separation of variables with Neumann conditions"
+type: problem
+subject: Advanced Maths
+topic: "Unit 6: heat equation, separation of variables with Neumann conditions"
 bank_id: P22
 title: "Heat equation in a rod with insulated ends: conservation of the total heat, the zero eigenvalue, a cosine-power initial profile and the time for the midpoint to settle"
 category: final_problem
@@ -11,7 +12,7 @@ difficulty: 2
 points: 2.5
 time_minutes: 50
 official: false
-origen: "Problem written for the bank in the style of MATHS_FINALEXAM_2013_ORD, MATHS_FINALEXAM_2020_ORD and MATHS_FINALEXAM_2021_ORD_SOL; not an official exercise. Verified with scripts/am_bank/p22.py"
+sources: "Problem written for the bank in the style of MATHS_FINALEXAM_2013_ORD, MATHS_FINALEXAM_2020_ORD and MATHS_FINALEXAM_2021_ORD_SOL; not an official exercise. Verified with scripts/am_bank/p22.py"
 tags:
   - problem-bank
   - final-exam
@@ -43,7 +44,7 @@ $$
 
 ## Setup
 
-#### Phase 1. Hypotheses and setup
+#### Hypotheses and setup
 
 - Unknown $u(x,t)$ ($^\circ$C), independent variables $x\in[0,L]$ (m) and $t\ge0$ (s); $u$ is $C^2$ in $x$ and $C^1$ in $t$ for $t>0$.
 - Linear, homogeneous, second-order parabolic PDE with constant coefficient $k>0$; homogeneous Neumann (insulated) conditions at both ends (Haberman Sec. 1.3); nonhomogeneous initial condition, smooth and compatible with the end conditions ($f'(0)=f'(L)=0$).
@@ -56,7 +57,7 @@ $$
 | $f(x)=u(x,0)$ | $20+40\cos^4\frac{\pi x}{2L}$ | $^\circ$C |
 | $f(0)$, $f(L/2)$, $f(L)$ | $60$, $30$, $20$ | $^\circ$C |
 
-#### Phase 2. Canonical formulation
+#### Canonical formulation
 
 Product solutions $u=X(x)T(t)$ lead to the Sturm-Liouville problem $X''+\lambda X=0$, $X'(0)=X'(L)=0$ ($p=\sigma=1$, $q=0$) and to $T'=-\lambda kT$. The initial profile is rewritten as
 
@@ -217,7 +218,7 @@ $t_{10}/\tau_1=\frac{\ln10}{4}$, so $e^{-t_{10}/\tau_1}=10^{-1/4}\approx0.5623$,
 
 ## Interpretation
 
-#### Phase 4. Asymptotic and physical checks
+#### Asymptotic and physical checks
 
 - **Limits:** $t\to0^+$ reproduces $f$ (Step 4 of (b)); $t\to\infty$ gives the mean $35\ ^\circ$C; for $t\gg\tau_2$, $u-35\approx20e^{-t/\tau_1}\cos\frac{\pi x}{L}$, a single half cosine with the hot end at $x=0$. Doubling $L$ multiplies all times by $4$ (diffusive scaling $t\sim L^2/k$).
 - **Checks:** dimensions: $k\pi^2t/L^2$ has (m$^2$/s)(s)/m$^2$, dimensionless; $\tau_1=L^2/(k\pi^2)$ is in s. $H(t)=35L$ for all $t$ computed directly from the solution (script). The PDE, both Neumann conditions and the initial condition hold (script); the coefficients also follow from the integrals $\frac1L\int f$ and $\frac2L\int f\cos\frac{n\pi x}L$ with the original $\cos^4$ form.

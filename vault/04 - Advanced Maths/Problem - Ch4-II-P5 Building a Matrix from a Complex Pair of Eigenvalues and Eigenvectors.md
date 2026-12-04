@@ -1,15 +1,17 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 4: Systems of First-Order ODEs and the Phase Plane"
-origen: "probls_ch4-ii_2627.pdf - Exercise 5"
-dificultad: media
+type: problem
+subject: Advanced Maths
+unit: 4
+topic: "Tema 4: Systems of First-Order ODEs and the Phase Plane"
+sources: "probls_ch4-ii_2627.pdf - Exercise 5"
+difficulty: 2
 id: "e5"
 pill: "Inverse Problem • A = Q J Q⁻¹ • Three Matrices"
 tags:
-  - problema-resuelto
-  - problema-inverso
-  - autovalores-complejos
-  - construccion-de-matrices
+  - solved-problem
+  - inverse-problem
+  - complex-eigenvalues
+  - matrix-construction
 ---
 
 # Problem 4.II.5: Building a Matrix from a Complex Pair of Eigenvalues and Eigenvectors
@@ -24,11 +26,11 @@ Show how to construct a matrix with a complex conjugate pair of eigenvalues $\la
 - (ii) $\lambda_\pm = \pm 3i,\ \boldsymbol\eta_\pm = (\pm i,\ 3 \pm 2i)$;
 - (iii) $\lambda_\pm = -2 \pm i,\ \boldsymbol\eta_\pm = (1 \pm i,\ 1 \mp i)$.
 
-## Phase 1: Setup and hypotheses
+## Setup and hypotheses
 
 We look for a real matrix $A$ ($2\times 2$) with $A\boldsymbol\eta_+ = \lambda_+\boldsymbol\eta_+$ where $\boldsymbol\eta_+ = \mathbf v_1 + i\mathbf v_2$ and $\lambda_+ = \rho + i\omega$, with $\mathbf v_1, \mathbf v_2$ real and independent and $\omega \neq 0$. Because $A$ is real, $A\bar{\boldsymbol\eta}_+ = \bar\lambda_+\bar{\boldsymbol\eta}_+$ follows automatically. (Note on the statement: the sheet writes $\boldsymbol\eta_\pm = \mathbf v_1 \pm i\mathbf v_2$ for the eigenvectors of $\lambda_\pm = \rho \pm i\omega$, i.e. $\mathbf v_1 = \mathbf u$, $\mathbf v_2 = \mathbf w$ of Topic 4.)
 
-## Phase 2: Formulation: the construction
+## Formulation: the construction
 
 Expand $A(\mathbf v_1 + i\mathbf v_2) = (\rho + i\omega)(\mathbf v_1 + i\mathbf v_2)$ and separate real and imaginary parts (both $A\mathbf v_j$ are real vectors, $i^2 = -1$):
 
@@ -43,7 +45,7 @@ This $A$ is real (a product of real matrices), has the eigenvalues of $J$, $\rho
 > [!info] Method of the class notes [Notes, p. 10]
 > The identities of the notes read backwards: $A = PDP^{-1}$ and $Q = PM$ give $A = QM^{-1}DMQ^{-1} = QJQ^{-1}$ with $J = M^{-1}DM = \begin{pmatrix} \rho & \omega \\ -\omega & \rho \end{pmatrix}$. It is the matrix of the construction above, which only needs the real and imaginary parts of $A\boldsymbol\eta_+ = \lambda_+\boldsymbol\eta_+$.
 
-## Phase 3: Derivation of the three matrices
+## Derivation of the three matrices
 
 ### (i) $\lambda_\pm = 3 \pm 3i,\ \boldsymbol\eta_\pm = (2 \pm i,\ 1 \mp i)$
 
@@ -99,7 +101,7 @@ $$ A\boldsymbol\eta_+ = \begin{pmatrix} -2 & -1 \\ 1 & -2 \end{pmatrix}\begin{pm
 
 Characteristic polynomial: $\lambda^2 - (-4)\lambda + (5) = 0$ has $\operatorname{tr}A = -4 = 2\rho$ and $\det A = 5 = \rho^2 + \omega^2$, hence $\lambda = -2 \pm i\sqrt{1}$, i.e. $\rho \pm i\omega$ with $\rho = -2$, $\omega = 1$.
 
-## Phase 4: Interpretation and checks
+## Interpretation and checks
 
 - The matrix is **not unique** if only the eigenvalues are prescribed, but it is unique once $\boldsymbol\eta_+$ is given (up to the complex scalar multiple that every eigenvector admits: rescaling $\boldsymbol\eta_+$ by $c = c_r + ic_i$ changes $(\mathbf v_1, \mathbf v_2)$ and leaves $A$ unchanged, since $A\bar{\boldsymbol\eta}_+$, $A\boldsymbol\eta_+$ still determine $A$ on the basis $\{\boldsymbol\eta_+, \bar{\boldsymbol\eta}_+\}$ of $\mathbb C^2$).
 - For the three items $\operatorname{tr}A = 6, 0, -4$ and $\det A = 18, 9, 5$ respectively, which are $2\rho$ and $\rho^2 + \omega^2$ as the construction predicts.

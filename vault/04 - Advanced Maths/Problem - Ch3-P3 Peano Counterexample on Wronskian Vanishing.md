@@ -1,13 +1,15 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 3: Second-Order Linear ODEs General Theory and Constant Coefficients"
-origen: "ProblemsCh3.pdf — Exercise 3"
-dificultad: media-alta
+type: problem
+subject: Advanced Maths
+unit: 3
+topic: "Tema 3: Second-Order Linear ODEs General Theory and Constant Coefficients"
+sources: "ProblemsCh3.pdf — Exercise 3"
+difficulty: 3
 tags:
-  - problema-resuelto
-  - wronskiano
+  - solved-problem
+  - wronskian
   - contraejemplo-peano
-  - independencia-lineal
+  - linear-independence
   - analisis-real
 ---
 
@@ -22,7 +24,7 @@ We have seen that, if $x_1(t)$ and $x_2(t)$ are two solutions of a linear homoge
 
 ---
 
-## 📊 1. Identificación de Datos e Hipótesis (Phase 1)
+## 📊 1. Identificación de Datos e Hipótesis
 
 ### Mathematical Setting:
 1. Consider the function $f(t) = t^2 |t|$ defined on all $t \in \mathbb{R}$.
@@ -33,7 +35,7 @@ We have seen that, if $x_1(t)$ and $x_2(t)$ are two solutions of a linear homoge
 
 ---
 
-## 🧠 2. Estrategia y Planteamiento Matemático (Phase 2)
+## 🧠 2. Estrategia y Planteamiento Matemático
 
 ### Part (i) Plan:
 - For $t > 0$: $f(t) = t^3$, standard polynomial differentiation gives $3t^2 = 3t|t|$.
@@ -50,7 +52,7 @@ We have seen that, if $x_1(t)$ and $x_2(t)$ are two solutions of a linear homoge
 
 ---
 
-## 🔢 3. Resolución Matemática Paso a Paso (Phase 3)
+## 🔢 3. Resolución Matemática Paso a Paso
 
 ### Part (i): Derivative of $f(t) = t^2 |t|$
 
@@ -118,7 +120,7 @@ $$ \mathbf{W[f_1, f_2](t) = 0 \quad \forall t \in \mathbb{R}.} \tag{4} $$
 
 ---
 
-## 🎯 4. Resultado Final y Análisis Físico (Phase 4)
+## 🎯 4. Resultado Final y Análisis Físico
 
 ### Master Resolution Summary:
 1. $\mathbf{f'(t) = 3t|t|}$ for all $t \in \mathbb{R}$, rigorously verified at $t = 0$ via the Newton quotient.

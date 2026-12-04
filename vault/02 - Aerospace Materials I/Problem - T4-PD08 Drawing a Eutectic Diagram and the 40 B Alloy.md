@@ -1,8 +1,10 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 4: Phase Diagrams and Solidification"
-origen: "Problems T4_PhaseDiagrams I.pdf, Problem 8"
-dificultad: hard
+type: problem
+subject: Aerospace Materials I
+unit: 4
+topic: "Topic 4: Phase Diagrams and Solidification"
+sources: "Problems T4_PhaseDiagrams I.pdf, Problem 8"
+difficulty: 3
 tags:
   - official-problem
   - solved
@@ -21,7 +23,7 @@ tags:
 
 ---
 
-## 📊 1. Phase 1: Hypotheses and Degrees of Freedom
+## 📊 1. Hypotheses and Degrees of Freedom
 
 ### Hypotheses
 1. **Binary eutectic system** with partial solid solubility: α (rich in A) and β (rich in B) [Session 7 Slide 26].
@@ -41,7 +43,7 @@ tags:
 
 ---
 
-## 🧠 2. Phase 2: Frames and Change of Basis
+## 🧠 2. Frames and Change of Basis
 
 Frame: composition (% B) on the horizontal axis and temperature (°C) on the vertical one. Each boundary is a straight segment, so a composition on it at a temperature $T$ comes from linear interpolation between its two end points; the tie lines are horizontal. No change of basis is needed.
 
@@ -57,7 +59,7 @@ Regions: L above the liquidus; α + L and β + L between liquidus and solidus; �
 
 ---
 
-## 🔢 3. Phase 3: Step-by-Step Derivation
+## 🔢 3. Step-by-Step Derivation
 
 ### b) Phases of the 40 % B alloy
 **450 °C.** The alloy is between the A-side liquidus and the α solidus: **α + L**. On a straight segment from $(0, 700)$ to $(C_1, 400)$ the composition at $T$ is $C = C_1 \dfrac{700 - T}{700 - 400}$:
@@ -89,7 +91,7 @@ The same numbers from the make-up of the eutectic, which is $(80 - 65)/(80 - 25)
 
 ---
 
-## 🔍 4. Phase 4: Units and Limits, with Physical and Dimensional Verification
+## 🔍 4. Units and Limits, with Physical and Dimensional Verification
 
 ### Checks
 - Mass balance at 450 °C: $0.425 \times 20.83 + 0.575 \times 54.17 = 8.85 + 31.15 = 40.0$ % B.

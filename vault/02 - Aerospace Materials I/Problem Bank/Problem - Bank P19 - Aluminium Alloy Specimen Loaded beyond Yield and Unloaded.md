@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 5: loaded bar"
+type: problem
+subject: Aerospace Materials I
+topic: "Unit 5: loaded bar"
 bank_id: P19
 title: "Aluminium alloy specimen loaded beyond yield and unloaded"
 category: mt2_problem
@@ -11,7 +12,7 @@ difficulty: 2
 points: 2.0
 time_minutes: 15
 official: false
-origen: "Problem written for the bank in the style of the final of June 2017 (question 5) in MATERIALS_FINALEXAM_2017_EXTRA.pdf; not an official exercise. Verified with tools/materials_bank/verify_mt2.py"
+sources: "Problem written for the bank in the style of the final of June 2017 (question 5) in MATERIALS_FINALEXAM_2017_EXTRA.pdf; not an official exercise. Verified with tools/materials_bank/verify_mt2.py"
 tags:
   - problem-bank
   - midterm-2

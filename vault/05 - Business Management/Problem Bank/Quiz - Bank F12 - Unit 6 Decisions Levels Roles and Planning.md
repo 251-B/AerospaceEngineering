@@ -1,6 +1,7 @@
 ---
-materia: Business Management
-tema: "Unit 6: the management function, decisions, levels, skills, roles and planning"
+type: quiz
+subject: Business Management
+topic: "Unit 6: the management function, decisions, levels, skills, roles and planning"
 bank_id: F12
 title: "Decisions, levels, roles and planning"
 category: mt2_tf_block
@@ -16,7 +17,7 @@ concepts:
   - u6-planning-steps
   - u6-planning-goal
 difficulty: 2
-origen: "Statements written for the bank in the style of Exercise 4 of BUSINESS_SECONDPARTIAL_2026_EXAMPLES_SOL.pdf; not official exercises. Content from Topic 6, Slides 3-10."
+sources: "Statements written for the bank in the style of Exercise 4 of BUSINESS_SECONDPARTIAL_2026_EXAMPLES_SOL.pdf; not official exercises. Content from Topic 6, Slides 3-10."
 tags:
   - problem-bank
   - midterm-2

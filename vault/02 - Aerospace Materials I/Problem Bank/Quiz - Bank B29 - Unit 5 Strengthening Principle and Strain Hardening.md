@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 5: true values after necking, the strengthening principle, strain hardening and percent cold work"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 5: true values after necking, the strengthening principle, strain hardening and percent cold work"
 bank_id: B29
 title: "The neck, the strengthening principle and strain hardening"
 category: mt2_test_block
@@ -11,7 +12,7 @@ concepts:
   - u5-strain-hardening-mechanism
   - u5-percent-cold-work
 difficulty: 2
-origen: "Includes official exam questions (MATERIALS_SECONDPARTIAL_2019.pdf, Q3; MATERIALS_FINALEXAM_2014_EXTRA.pdf, Q8b) and practice items in the style of Part I of Assessment Test II. Data from Session 11, Slide 38 and Session 12, Slides 2-7."
+sources: "Includes official exam questions (MATERIALS_SECONDPARTIAL_2019.pdf, Q3; MATERIALS_FINALEXAM_2014_EXTRA.pdf, Q8b) and practice items in the style of Part I of Assessment Test II. Data from Session 11, Slide 38 and Session 12, Slides 2-7."
 tags:
   - problem-bank
   - midterm-2

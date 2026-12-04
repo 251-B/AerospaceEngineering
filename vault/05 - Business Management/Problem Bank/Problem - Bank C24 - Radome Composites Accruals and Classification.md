@@ -1,6 +1,7 @@
 ---
-materia: Business Management
-tema: "Topic 3: Financial Management (I) - Financial Statements"
+type: problem
+subject: Business Management
+topic: "Topic 3: Financial Management (I) - Financial Statements"
 bank_id: C24
 title: "Radome Composites: revenues vs collections and current vs non-current items"
 category: short_theory_case
@@ -10,7 +11,7 @@ difficulty: 2
 points: 2.0
 time_minutes: 15
 official: false
-origen: "Practice case written for the problem bank (not an official exercise), based on Topic 3_Financial Management (I).pdf, Slides 7-8 and 12-17"
+sources: "Practice case written for the problem bank (not an official exercise), based on Topic 3_Financial Management (I).pdf, Slides 7-8 and 12-17"
 tags:
   - problem-bank
   - theory-case

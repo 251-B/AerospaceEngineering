@@ -1,8 +1,10 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 4: Phase Diagrams and Solidification"
-origen: "Problems T4_PhaseDiagrams II.pdf, Problem 9"
-dificultad: hard
+type: problem
+subject: Aerospace Materials I
+unit: 4
+topic: "Topic 4: Phase Diagrams and Solidification"
+sources: "Problems T4_PhaseDiagrams II.pdf, Problem 9"
+difficulty: 3
 tags:
   - official-problem
   - solved
@@ -20,7 +22,7 @@ tags:
 
 ---
 
-## 📊 1. Phase 1: Hypotheses and Degrees of Freedom
+## 📊 1. Hypotheses and Degrees of Freedom
 
 1. Equilibrium, Fe-Fe₃C diagram [Session 9 Slide 4].
 2. **Reading of the figure:** at 800 °C the $A_{cm}$ line is at about 1.0 % C (a straight line from (0.76, 727) to (2.14, 1147) gives $0.76 + 73 \times 1.38/420 = 1.00$).
@@ -28,7 +30,7 @@ tags:
 
 ---
 
-## 🧠 2. Phase 2: Frames and Change of Basis
+## 🧠 2. Frames and Change of Basis
 
 Frame: the Fe-Fe₃C diagram (wt% C, °C). Tie lines: 800 °C (γ 1.0 / Fe₃C 6.67), 1147 + ΔT (γ 2.14 / L 4.30), 1146 °C (γ 2.14 / Fe₃C 6.67). The lever rule is solved for $C_0$ in (a) and applied in (b) and (c); microconstituents as in Session 7 Slide 32.
 
@@ -36,7 +38,7 @@ Frame: the Fe-Fe₃C diagram (wt% C, °C). Tie lines: 800 °C (γ 1.0 / Fe₃C 6
 
 ---
 
-## 🔢 3. Phase 3: Step-by-Step Derivation
+## 🔢 3. Step-by-Step Derivation
 
 ### a) Composition
 From the austenite: $W_\gamma = \dfrac{6.67 - C_0}{6.67 - 1.0} = 0.647 \Rightarrow C_0 = 6.67 - W_\gamma\,(6.67 - 1.0) = 6.67 - 0.647 \times 5.67 = 6.67 - 3.668 = 3.00$ % C.
@@ -60,7 +62,7 @@ $$W_{\text{Fe}_3\text{C}}(800) = \frac{3.0 - 1.0}{5.67} = \frac{2.0}{5.67} = 0.3
 
 ---
 
-## 🔍 4. Phase 4: Units and Limits, with Physical and Dimensional Verification
+## 🔍 4. Units and Limits, with Physical and Dimensional Verification
 
 - Ledeburite make-up: $0.190/0.398 = 0.477$ Fe₃C, as in Worked example 14 ✓.
 - At 800 °C: γ $1 - 0.353 = 0.647$ — exactly the 64.7 % of the statement ✓.

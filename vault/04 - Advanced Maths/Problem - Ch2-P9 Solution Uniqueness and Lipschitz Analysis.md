@@ -1,10 +1,12 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 2: First-Order ODEs and Qualitative Dynamics"
-origen: "ProblemsCh2.pdf — Exercise 2.9"
-dificultad: media
+type: problem
+subject: Advanced Maths
+unit: 2
+topic: "Tema 2: First-Order ODEs and Qualitative Dynamics"
+sources: "ProblemsCh2.pdf — Exercise 2.9"
+difficulty: 2
 tags:
-  - problema-resuelto
+  - solved-problem
   - uniqueness
   - lipschitz-continuity
   - picard-theorem
@@ -30,7 +32,7 @@ Which of the following differential equations have unique solutions (at least on
 
 ---
 
-## Phase 1: Classification, Hypotheses and Domain
+## Classification, Hypotheses and Domain
 
 Each equation is autonomous: $\dot{x} = f(x)$ with initial condition $x(0) = x_0 \geq 0$.
 
@@ -46,7 +48,7 @@ Uniqueness criterion used (Robinson, Theorem 6.2): if $f$ and $\partial f/\parti
 
 ---
 
-## Phase 2: Choice of Method and Change of Variables
+## Choice of Method and Change of Variables
 
 Why this method: for each $f$, check where $f$ and $f'$ are continuous. On those sets Theorem 6.2 applies. At any point $x_0 \geq 0$ where it does not apply (here only $x_0 = 0$ in (iii) and (iv), where $f'$ is unbounded), decide uniqueness by constructing two solutions (separation of variables) or by showing that they cannot exist.
 
@@ -58,7 +60,7 @@ The theorem is a sufficient condition only. Where $f'$ is not continuous it says
 
 ---
 
-## Phase 3: Step-by-Step Derivation
+## Step-by-Step Derivation
 
 ### Part (i): $\dot{x} = x(1 - x^2)$
 
@@ -100,7 +102,7 @@ so $x(t) = \left(\frac{1}{\sqrt{1+x_0}} - \frac{t}{2}\right)^{-2} - 1$, which bl
 
 ---
 
-## Phase 4: Verification, Limits and Interpretation
+## Verification, Limits and Interpretation
 
 Summary of the criterion check and numerical cross-checks: for (iii), with $x(t) = (2t/3)^{3/2}$ the residual $\dot{x} - x^{1/3}$ evaluated at $t = 0.7, 1.3, 5$ is of order $10^{-17}$ (rounding); for (iv), sympy gives $T'(x)\,f(x) = 1$ identically; for (ii) and (v) the closed forms give residual $0$ symbolically.
 

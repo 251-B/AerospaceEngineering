@@ -1,15 +1,17 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 3: Second-Order Linear ODEs General Theory and Constant Coefficients"
-origen: "probls_ch3-ii_2627.pdf - Exercise 3"
-dificultad: media
+type: problem
+subject: Advanced Maths
+unit: 3
+topic: "Tema 3: Second-Order Linear ODEs General Theory and Constant Coefficients"
+sources: "probls_ch3-ii_2627.pdf - Exercise 3"
+difficulty: 2
 id: "e3"
 pill: "Forced Oscillations • Resonance • Beats"
 tags:
-  - problema-resuelto
-  - oscilaciones-forzadas
-  - resonancia
-  - pulsaciones
+  - solved-problem
+  - forced-oscillations
+  - resonance
+  - pulsations
 ---
 
 # Problem 3.II.3: Harmonic Oscillator under Periodic Forcing: Beats and Resonance
@@ -24,20 +26,20 @@ $$ \ddot x + \omega^2 x = a\cos\alpha t, $$
 
 where the second term on the left hand side accounts for harmonic oscillations and the right hand side is an external forcing that is periodic in time. Discuss the form of the general solution in terms of the natural frequency of oscillation $\omega$ and the frequency $\alpha$ of the external force.
 
-## Phase 1: Setup and classification
+## Setup and classification
 
 Hypotheses: $\omega > 0$ is the natural angular frequency (rad/s), $\alpha \geq 0$ the forcing frequency and $a$ the forcing amplitude per unit mass (m/s$^2$). The equation is linear, second-order, with constant coefficients and a sinusoidal forcing. Its characteristic polynomial $P(k) = k^2 + \omega^2$ has the imaginary roots $k = \pm i\omega$, so the complementary function is the simple harmonic motion $x_h = c_1\cos\omega t + c_2\sin\omega t$ (Topic 3, Sec. 4.2).
 
 The forcing $a\cos\alpha t$ has exponent $s = \pm i\alpha$. The whole discussion hinges on whether $s$ is a root of $P$, that is, on whether $\alpha = \omega$ (**resonance**) or $\alpha \neq \omega$. Both cases are solved below with the method of undetermined coefficients, then compared.
 
-## Phase 2: Method
+## Method
 
 General solution $x = x_h + x_p$ (Robinson Sec. 14.1). For $x_p$ use the guess table of Topic 3, Sec. 5: $K_1\cos\alpha t + K_2\sin\alpha t$ when $P(i\alpha) \neq 0$ and $t(K_1\cos\omega t + K_2\sin\omega t)$ when $\alpha = \omega$.
 
 > [!info] Method of the class notes [Notes, p. 6]
 > $x = x_H + x_N$ as in the notes, with $x_H = C_1\cos\omega t + C_2\sin\omega t$ (Case 03 with $\rho = 0$). The guess $A\cos\alpha t + B\sin\alpha t$ of the notes works while $\alpha \neq \omega$; when $\alpha = \omega$ the forcing is already in $x_H$ and the notes multiply the guess by $t$, which is the resonant solution.
 
-## Phase 3: Derivation
+## Derivation
 
 ### Case A: $\alpha \neq \omega$ (non-resonant forcing)
 
@@ -182,7 +184,7 @@ which is exactly the resonant solution of Case B: the linear growth is the limit
 ![[attachments/AM-PS/ch3b-e3-beats.svg]]
 *Response of $\ddot x + x = \cos\alpha t$ from rest ($\omega = 1$): beats for $\alpha = 0.85$ (blue, bounded, envelope dashed) and resonance for $\alpha = 1$ (pink, amplitude $t/2$).*
 
-## Phase 4: Interpretation and checks
+## Interpretation and checks
 
 | Frequency ratio | Particular integral | Behaviour of the general solution |
 | :--- | :--- | :--- |

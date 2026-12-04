@@ -46,12 +46,12 @@ def block_note(block="B01", questions=None, unit=5):
     concepts = sorted(set(re.findall(r"- concept_id: (\S+)", "\n".join(questions))))
     return ("---\nmateria: Aerospace Materials I\nbank_id: " + block + '\ntitle: "Demo block"\ncategory: mt2_test_block\n'
             f"unit: {unit}\nconcepts:\n" + "".join(f"  - {c}\n" for c in concepts) +
-            'difficulty: 2\ntags:\n  - problem-bank\norigen: "demo"\n---\n\n# Demo\n\n'
+            'difficulty: 2\ntags:\n  - problem-bank\nsources: "demo"\n---\n\n# Demo\n\n'
             "> [!info] Practice item, not an official exercise\n> Demo.\n\n" + "\n".join(questions))
 
 
 PROBLEM = """---
-materia: Aerospace Materials I
+subject: Aerospace Materials I
 bank_id: P01
 title: "Demo problem"
 category: mt2_problem
@@ -61,7 +61,7 @@ unit: 5
 difficulty: 2
 points: 2.0
 time_minutes: 15
-origen: "demo"
+sources: "demo"
 tags:
   - problem-bank
 ---

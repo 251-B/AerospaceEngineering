@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 5: ductility, percent elongation after failure and percent reduction in area"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 5: ductility, percent elongation after failure and percent reduction in area"
 bank_id: B26
 title: "Ductility: percent elongation and percent reduction in area"
 category: mt2_test_block
@@ -10,7 +11,7 @@ concepts:
   - u5-reduction-in-area
   - u5-ductility-meaning
 difficulty: 2
-origen: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf; not official exercises. Data from Session 11, Slides 16 and 32-33."
+sources: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf; not official exercises. Data from Session 11, Slides 16 and 32-33."
 tags:
   - problem-bank
   - midterm-2

@@ -1,15 +1,17 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 4: Systems of First-Order ODEs and the Phase Plane"
-origen: "probls_ch4-ii_2627.pdf - Exercise 7"
-dificultad: media
+type: problem
+subject: Advanced Maths
+unit: 4
+topic: "Tema 4: Systems of First-Order ODEs and the Phase Plane"
+sources: "probls_ch4-ii_2627.pdf - Exercise 7"
+difficulty: 2
 id: "e7"
 pill: "Nilpotent Matrix • Shear • Line of Equilibria"
 tags:
-  - problema-resuelto
-  - matriz-nilpotente
+  - solved-problem
+  - nilpotent-matrix
   - autovalor-cero
-  - retrato-de-fase
+  - phase-portrait
 ---
 
 # Problem 4.II.7: The Nilpotent Case: Zero as a Repeated Eigenvalue
@@ -26,7 +28,7 @@ $$ \frac{d\tilde x}{dt} = \tilde y \quad\text{and}\quad \frac{d\tilde y}{dt} = 0
 - (ii) Draw the phase diagram in the $(\tilde x, \tilde y)$ and $(x, y)$ planes.
 - (iii) Draw the phase diagram for the equation $\dfrac{d\mathbf x}{dt} = \begin{pmatrix} -1 & 1 \\ -1 & 1 \end{pmatrix}\mathbf x$.
 
-## Phase 1: Setup and hypotheses
+## Setup and hypotheses
 
 $A \neq O$ is $2\times 2$ with the double eigenvalue $0$: $\operatorname{tr}A = 0$, $\det A = 0$, so by Cayley-Hamilton $A^2 = O$ ($A^2 - (\operatorname{tr}A)A + (\det A)I = O$). Since $A \neq O$, $\ker A$ is one-dimensional, spanned by $\mathbf v$: $m_g = 1$ (Topic 4 Sec. 8.4 with $\lambda = 0$, $N = A$).
 
@@ -34,14 +36,14 @@ Why the proposed basis works: take $\mathbf v_2 \notin \operatorname{span}\{\mat
 
 $$ A\mathbf v_1 = \mathbf 0 = 0\cdot\mathbf v_1 + 0\cdot\mathbf v_2, \qquad A\mathbf v_2 = \mathbf v_1 = 1\cdot\mathbf v_1 + 0\cdot\mathbf v_2 \;\Longrightarrow\; Q^{-1}AQ = \begin{pmatrix} 0 & 1 \\ 0 & 0 \end{pmatrix} $$
 
-## Phase 2: Formulation
+## Formulation
 
 With $Q = [\mathbf v_1 \mid \mathbf v_2]$ and $\mathbf x = Q\tilde{\mathbf x} = \tilde x\mathbf v_1 + \tilde y\mathbf v_2$ the canonical system is $\dot{\tilde x} = \tilde y$, $\dot{\tilde y} = 0$ (the Jordan block of Topic 4 Eq. 8.3 with $\lambda = 0$).
 
 > [!info] Method of the class notes [Notes, p. 10]
 > Case 3.2 of the notes with $\lambda = 0$: $\mathbf v_1 = (A - 0I)\mathbf v_2 = A\mathbf v_2$, exactly the change of coordinates of the statement. The solution of the notes becomes $z_2 = C$, $z_1 = Ct + D$ and $\mathbf x = (Ct + D)\mathbf v_1 + C\mathbf v_2$: horizontal lines in the $\tilde{\mathbf x}$-plane, with the line of $\mathbf v_1$ ($C = 0$) made of equilibria.
 
-## Phase 3: Derivation
+## Derivation
 
 ### (i) Solution
 
@@ -110,7 +112,7 @@ Orientation in the $\mathbf x$-plane, from $N\mathbf x = (A - \lambda I)\mathbf 
 ![[attachments/AM-PS/ch4b-e7-iii-x.svg]]
 *Original $(x, y)$-plane (line of equilibria (nilpotent shear)); dashed: the eigenline with $\mathbf v_1 = (-1, -1)$.*
 
-## Phase 4: Interpretation and checks
+## Interpretation and checks
 
 - This is the limit $\lambda \to 0$ of the improper node $J = \begin{pmatrix} \lambda & 1 \\ 0 & \lambda \end{pmatrix}$: the factor $e^{\lambda t}$ disappears and only the shear remains (the origin of the trace-determinant plane): the flow is $\mathbf x(t) = \mathbf x_0 + t\,A\mathbf x_0$ (the series of $e^{At}$ stops after the linear term because $A^2 = O$): in (iii), $\mathbf x(t) = \mathbf x_0 + t(y_0 - x_0)(1, 1)^T$, which matches the direction and speed found.
 - Check at a point: $\mathbf x_0 = (1, 0)$: formula gives $\mathbf x(t) = (1, 0) + t(0 - 1)(1, 1) = (1 - t, -t)$, and the general solution with $c_2 = \tilde y(0) = x_0 - y_0 = 1$, $c_1 = \tilde x(0) = -y_0 = 0$ gives $x = -(0 + t)(1) + 1 = 1 - t$ and $y = -t$. They coincide.

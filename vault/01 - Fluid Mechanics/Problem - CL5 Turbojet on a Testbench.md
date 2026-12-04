@@ -1,14 +1,16 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 3: Conservation Laws"
+type: problem
+subject: Fluid Mechanics
+unit: 3
+topic: "Topic 3: Conservation Laws"
 tags:
-  - problema-examen
-  - leyes-de-conservacion
-  - momento-lineal
-  - energia
+  - exam-problem
+  - conservation-laws
+  - linear-momentum
+  - energy
   - turborreactor
-dificultad: media
-fuente: "sources/cuatrimestre-1/01-fluid-mechanics/unit-03-conservation-laws/problemas/CL5.pdf"
+difficulty: 2
+sources: "sources/cuatrimestre-1/01-fluid-mechanics/unit-03-conservation-laws/problemas/CL5.pdf"
 id: "cl5"
 pill: "CL5: Turbojet"
 tags_html:
@@ -32,7 +34,7 @@ The entrance and exit sections of the turboreactor sketched in the figure of CL5
 
 Source: CL5.pdf (page 1). Notes.pdf, Chapter 3: integral mass balance Eq. 3.10, integral momentum balance Eq. 3.35, integral total energy balance Eq. 3.46, force on a body Eq. 3.32.
 
-## Phase 1: Hypotheses, Data and Unknowns
+## Hypotheses, Data and Unknowns
 
 - Compressible flow; neglect gravity; uniform properties at inlet and outlet; steady on average (the rotating parts make the flow periodic inside, but there is no net accumulation).
 - Perfect gas, $h = \frac{\gamma}{\gamma-1}\frac{p}{\rho}$, as in the class solution. Fuel mass flow neglected (not given), so the same mass flow crosses both sections.
@@ -49,7 +51,7 @@ Source: CL5.pdf (page 1). Notes.pdf, Chapter 3: integral mass balance Eq. 3.10, 
 | $\dot{m} = \rho_1v_1A_1$ | mass flow | kg/s |
 | $p_a$, $\gamma$ | ambient pressure and specific-heat ratio (both introduced in the solution) | Pa, 1 |
 
-## Phase 2: Frames, Control Volume and Surfaces
+## Frames, Control Volume and Surfaces
 
 - Frame fixed to the testbench; $\bar{e}_x$ along the engine axis in the flow direction.
 - Surfaces: $\Sigma_1$ (entrance, $\bar{n} = -\bar{e}_x$), $\Sigma_2$ (exit, $\bar{n} = +\bar{e}_x$), $\Sigma_w$ (fixed walls, $\bar{v} = \bar{v}_c = 0$) and $\Sigma_m$ (surface of the mobile parts, moving with them: $\bar{v} = \bar{v}_c \ne 0$). On $\Sigma_w$ and $\Sigma_m$, $(\bar{v} - \bar{v}_c)\cdot\bar{n} = 0$.
@@ -68,7 +70,7 @@ $$ \boxed{\,\dot{W} = -\int_{\Sigma_m}p\,\bar{n}_{\text{in}}\cdot\bar{v}\,d\sigm
 
 Only $\Sigma_m$ enters $\dot{W}$: $\Sigma_w$ is a fixed surface and does no work. $\dot{W}$ is the power of the gas on the moving solid, so the power done on the gas there is $-\dot{W}$.
 
-## Phase 3: Balances, Surface by Surface
+## Balances, Surface by Surface
 
 **Mass (Notes Eq. 3.10)**
 
@@ -120,7 +122,7 @@ $$ \boxed{\,\dot{m}\left[\left(\frac{\gamma}{\gamma - 1}\frac{p_2}{\rho_2} + \fr
 
 (1), (2) and (3) determine $\rho_2$, $p_2$ and $v_2$.
 
-## Phase 4: Interpretation, Limits and Dimensional Check
+## Interpretation, Limits and Dimensional Check
 
 - (2) is the thrust balance: thrust = change of momentum flux + pressure imbalance on the sections. For $p_1 = p_2 = p_a$, $F = \dot{m}(v_2 - v_1)$.
 - (3): the stagnation enthalpy of the stream rises by the heat added and falls by the work extracted, per unit mass flow.

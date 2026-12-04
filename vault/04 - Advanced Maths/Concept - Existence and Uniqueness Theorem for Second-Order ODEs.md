@@ -1,16 +1,19 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 3: Second-Order Linear ODEs General Theory and Constant Coefficients"
+type: concept
+subject: Advanced Maths
+unit: 3
+topic: "Tema 3: Second-Order Linear ODEs General Theory and Constant Coefficients"
 tags:
-  - teoria
-  - concepto-clave
-  - edos-segundo-orden
-  - existencia-y-unicidad
-  - problema-valor-inicial
-dificultad: media
-fuentes:
+  - theory
+  - key-concept
+  - second-order-odes
+  - existence-uniqueness
+  - initial-value-problem
+difficulty: 2
+sources:
   - "Book ODE's (UC3M Lecture Notes, Chapter 11, J.C. Robinson)"
   - "Lecture Schedule: September 22nd Session"
+summary: "Normalized standard form, global existence and uniqueness for second-order linear IVPs, singular points, and reduction to a first-order 2x2 system."
 ---
 
 # 📖 Teorema de Existencia y Unicidad para EDOs de Segundo Orden
@@ -46,12 +49,9 @@ $$ p(t) \equiv \frac{a_1(t)}{a_2(t)}, \quad q(t) \equiv \frac{a_0(t)}{a_2(t)}, \
 
 ## ⚙️ 2. Physical Motivation: The Second-Order Initial Value Problem
 
-In classical mechanics and aerospace dynamics, Newton's Second Law for a point mass or rigid body asserts that the acceleration $\ddot{x} = \frac{d^2 x}{dt^2}$ is determined by the forces acting on the system:
-
-$$ m \frac{d^2 x}{dt^2} = F\left(t, x, \frac{dx}{dt}\right) $$
-
-For a linear spring-mass-damper oscillator:
-$$ m \ddot{x} + c \dot{x} + k x = F_{\text{ext}}(t) \implies \ddot{x} + \frac{c}{m}\dot{x} + \frac{k}{m}x = \frac{F_{\text{ext}}(t)}{m} \tag{4} $$
+In mechanical oscillators ($m\ddot{x} + c\dot{x} + kx = F_{\text{ext}}(t)$), Newton's second law fixes acceleration, so specifying both initial position and initial velocity defines a well-posed IVP used to determine a unique trajectory:
+$$\boxed{x'' + p(t)x' + q(t)x = f(t), \qquad x(t_0) = x_0, \quad x'(t_0) = y_0}$$
+Course setup and local cube theorem (Robinson Thm. 11.1): [[Topic 3 - Second-Order Linear ODEs General Theory and Constant Coefficients#1. Second-order linear ODEs Notes, p. 5; Robinson, Sec. 11.1|1. Second-order linear ODEs]].
 
 ```mermaid
 flowchart LR
@@ -67,15 +67,6 @@ flowchart LR
     style Law fill:#f1f5f9,stroke:#94a3b8,stroke-width:1px;
     style Trajectory fill:#dcfce7,stroke:#10b981,stroke-width:2px;
 ```
-
-To predict the state of the mechanical system forward and backward in time, knowing the initial position $x(t_0) = x_0$ alone is insufficient; one must also prescribe the initial velocity $x'(t_0) = y_0$. This physical necessity translates mathematically into the **Initial Value Problem (IVP)** for a second-order ODE.
-
-### Definition: Second-Order Initial Value Problem (IVP)
-The IVP consists of finding a twice-differentiable function $x: I \to \mathbb{R}$ satisfying:
-
-$$ \begin{cases} x'' + p(t)x' + q(t)x = f(t) \\ x(t_0) = x_0 \\ x'(t_0) = y_0 \end{cases} \tag{5} $$
-
-for a specified base time $t_0 \in I$ and given initial constants $x_0, y_0 \in \mathbb{R}$.
 
 ---
 

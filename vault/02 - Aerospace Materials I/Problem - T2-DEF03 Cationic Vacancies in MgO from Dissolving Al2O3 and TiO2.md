@@ -1,8 +1,10 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 2: Structure of Materials and Crystalline Defects"
-origen: "Problems T2 defects.pdf, Problem 3"
-dificultad: medium
+type: problem
+subject: Aerospace Materials I
+unit: 2
+topic: "Topic 2: Structure of Materials and Crystalline Defects"
+sources: "Problems T2 defects.pdf, Problem 3"
+difficulty: 2
 tags:
   - official-problem
   - solved
@@ -21,7 +23,7 @@ tags:
 
 ---
 
-## 📊 1. Phase 1: Hypotheses and Degrees of Freedom
+## 📊 1. Hypotheses and Degrees of Freedom
 
 ### Chemical Context:
 The formation of substitutional solid solutions in the ionic ceramic lattice of magnesium oxide ($\text{MgO}$, $\text{NaCl}$-type structure with a cation sublattice of $\text{Mg}^{2+}$ and an anion sublattice of $\text{O}^{2-}$) is studied.
@@ -31,7 +33,7 @@ The formation of substitutional solid solutions in the ionic ceramic lattice of 
 
 ---
 
-## 🧠 2. Phase 2: Frames and Change of Basis
+## 🧠 2. Frames and Change of Basis
 
 Citing slide 22 [Session 4 Slide 22]:
 $$\text{Generation of defects due to solid solution in Ionic solids: } 3\,\text{Mg}^{2+} \longleftrightarrow 2\,\text{Al}^{3+} + 1\,V_{\text{Mg}}$$
@@ -51,7 +53,7 @@ $$\text{Generation of defects due to solid solution in Ionic solids: } 3\,\text{
 
 ---
 
-## 🔢 3. Phase 3: Step-by-Step Derivation
+## 🔢 3. Step-by-Step Derivation
 
 ### 1. Part a: Dissolution of $1\text{ mol}$ of $\text{Al}_2\text{O}_3$ in $99\text{ moles}$ of $\text{MgO}$
 * Moles of cationic vacancies generated:
@@ -71,7 +73,7 @@ $$\text{Generation of defects due to solid solution in Ionic solids: } 3\,\text{
 
 ---
 
-## 🎯 4. Phase 4: Units and Limits
+## 🎯 4. Units and Limits
 
 * **Extrinsic vs Thermal Defects:** Unlike intrinsic thermal vacancies (which depend exponentially on temperature), these vacancies are **extrinsic**: their concentration is strictly fixed by the dopant stoichiometry and remains constant even on cooling to room temperature.
 * **Technological Application:** The deliberate introduction of higher-valence cations ($\text{Al}^{3+}, \text{Ti}^{4+}$) generates an enormous fixed population of cationic vacancies, increasing ionic conductivity and accelerating the solid-state sintering rate of refractory aerospace ceramics by orders of magnitude.

@@ -1,7 +1,9 @@
 ---
-materia: Business Management
-tema: "Topic 3 (II): Financial Management (II) - Accounting Indicators and Investment Decisions"
-fuentes:
+type: topic
+subject: Business Management
+unit: 3
+topic: "Topic 3 (II): Financial Management (II) - Accounting Indicators and Investment Decisions"
+sources:
   - "Topic 3_Financial Management (II).pdf (Prof. Carmen Paz-Aparicio, UC3M), Slides 1-33"
 tags:
   - theory
@@ -9,8 +11,8 @@ tags:
   - business-management
   - roa-roe
   - npv-irr
-dificultad: medium
-prerrequisitos:
+difficulty: 2
+prerequisites:
   - "[[Topic 3 - Financial Management I - Financial Statements]]"
 ---
 

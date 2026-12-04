@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 5: true against engineering values, true stress, true strain and the neck"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 5: true against engineering values, true stress, true strain and the neck"
 bank_id: B28
 title: "True stress and true strain"
 category: mt2_test_block
@@ -11,7 +12,7 @@ concepts:
   - u5-true-strain-calc
   - u5-true-after-necking
 difficulty: 2
-origen: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf; not official exercises. Data from Session 11, Slides 9 and 37-38."
+sources: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf; not official exercises. Data from Session 11, Slides 9 and 37-38."
 tags:
   - problem-bank
   - midterm-2

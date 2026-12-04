@@ -1,14 +1,16 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 4: The Navier-Stokes Equations"
+type: problem
+subject: Fluid Mechanics
+unit: 4
+topic: "Topic 4: The Navier-Stokes Equations"
 tags:
-  - problema-examen
+  - exam-problem
   - navier-stokes
   - cilindro-poroso
-  - succion
-  - conduccion
-dificultad: alta
-fuente: "sources/cuatrimestre-1/01-fluid-mechanics/unit-04-navier-stokes/problemas/NS8.pdf"
+  - suction
+  - conduction
+difficulty: 3
+sources: "sources/cuatrimestre-1/01-fluid-mechanics/unit-04-navier-stokes/problemas/NS8.pdf"
 id: "ns8"
 pill: "NS8: Porous cylinder"
 tags_html:
@@ -21,7 +23,7 @@ tags_html:
 # Problem NS8: Porous Cylinder Moving Axially with Suction
 
 > Official UC3M Navier-Stokes problem collection (Introduction to Fluid Mechanics). Part of [[Topic 4 - The Navier-Stokes Equations]]. Related: [[Concept - Navier-Poisson Constitutive Equation|Navier-Poisson law]], [[Concept - Fourier's Law and Heat Conduction|Fourier's law]], [[Formula Sheet - Topic 3 Conservation Laws|Topic 3 formula sheet]].
-> Method: the statement is transcribed word for word; the solution follows the four phases (setup, frames and field form, step-by-step derivation, interpretation), with continuity and each component of the Navier-Stokes equations simplified term by term and every integration constant fixed with its boundary condition.
+> Method: the statement is transcribed word for word; the solution follows the four steps (setup, frames and field form, step-by-step derivation, interpretation), with continuity and each component of the Navier-Stokes equations simplified term by term and every integration constant fixed with its boundary condition.
 
 ## Statement
 
@@ -48,7 +50,7 @@ Transcribed as printed (exam of Dec 16, 2011). On the sheet, the word "the" afte
 
 Source: NS8.pdf (page 1). Notes.pdf, Chapter 4: continuity Eq. 4.40, momentum Eq. 4.41 and energy Eq. 4.42 in cylindrical coordinates, stress components in cylindrical coordinates.
 
-## Phase 1: Hypotheses, Data and Unknowns
+## Hypotheses, Data and Unknowns
 
 - Steady, axisymmetric flow of a perfect liquid (constant $\rho$, $\mu$, $k$, $c$) around an infinitely long cylinder: the fields depend only on $r$, $\partial/\partial\theta = \partial/\partial z = \partial/\partial t = 0$, with $v_\theta = 0$. Gravity is neglected; no chemical reaction and no radiation; viscous dissipation is neglected in the temperature equation (item 6).
 - The cylinder surface is porous: it entrains liquid with $v_r(R) = -V$, $V > 0$, and moves axially with velocity $U$.
@@ -65,7 +67,7 @@ Source: NS8.pdf (page 1). Notes.pdf, Chapter 4: continuity Eq. 4.40, momentum Eq
 | $T_c$, $T_\infty$ | cylinder and ambient temperatures | K |
 | $r_o$ | initial radius of the fluid particle | m |
 
-## Phase 2: Frames, Field Form and Boundary Conditions
+## Frames, Field Form and Boundary Conditions
 
 - Cylindrical frame $(r,\theta,z)$ with $z$ along the axis in the direction of $U$; the basis $\{\bar{e}_r,\bar{e}_\theta,\bar{e}_z\}$ is orthonormal and right-handed. The liquid occupies $r > R$.
 - Field form: $\bar{v} = v_r(r)\,\bar{e}_r + v_z(r)\,\bar{e}_z$, $p = p(r)$, $T = T(r)$.
@@ -77,7 +79,7 @@ Source: NS8.pdf (page 1). Notes.pdf, Chapter 4: continuity Eq. 4.40, momentum Eq
 | $r \to \infty$ | $v_z \to 0$, $p \to p_\infty$, $T \to T_\infty$ | liquid at rest far away |
 | $r = R$ | $T = T_c$ | uniform temperature of the cylinder |
 
-## Phase 3: Step-by-Step Derivation
+## Step-by-Step Derivation
 
 ### 3.1 Continuity and the radial velocity
 
@@ -165,7 +167,7 @@ The heat flux from the liquid to the cylinder is $\bar{q}\cdot\bar{n}$ with $\ba
 
 $$ \boxed{\,\dot{Q} = 2\pi R\,\rho\,c\,V\,(T_\infty - T_c)\,} \tag{17} $$
 
-## Phase 4: Interpretation, Limits and Dimensional Check
+## Interpretation, Limits and Dimensional Check
 
 - **Physical meaning.** The suction squeezes the momentum and thermal layers against the cylinder: the velocity decays as $r^{-\mathrm{Re}}$ and the temperature excess as $r^{-\mathrm{Pr}\,\mathrm{Re}}$, with the scales $R/\mathrm{Re}$ and $R/(\mathrm{Pr}\,\mathrm{Re})$ close to the wall for $\mathrm{Re} \gg 1$. The thermal layer is thinner than the viscous one when $\mathrm{Pr} > 1$.
 - **Limits.** For $V \to 0$ ($\mathrm{Re} \to 0$) the exponent vanishes and (8) tends to the uniform velocity $U$, which does not decay at infinity: a steady solution that vanishes far away needs the suction. For $U = 0$ there is no axial motion, the force vanishes and (17) remains: the heat is carried by the entrained liquid.

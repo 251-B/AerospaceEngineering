@@ -1,14 +1,16 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 4: The Navier-Stokes Equations"
+type: problem
+subject: Fluid Mechanics
+unit: 4
+topic: "Topic 4: The Navier-Stokes Equations"
 tags:
-  - problema-examen
+  - exam-problem
   - navier-stokes
-  - pelicula-liquida
-  - plano-inclinado
-  - balance-de-energia
-dificultad: media
-fuente: "sources/cuatrimestre-1/01-fluid-mechanics/unit-04-navier-stokes/problemas/NS7.pdf"
+  - liquid-film
+  - inclined-plane
+  - energy-balance
+difficulty: 2
+sources: "sources/cuatrimestre-1/01-fluid-mechanics/unit-04-navier-stokes/problemas/NS7.pdf"
 id: "ns7"
 pill: "NS7: Inclined film"
 tags_html:
@@ -21,7 +23,7 @@ tags_html:
 # Problem NS7: Liquid Film on an Inclined Plane
 
 > Official UC3M Navier-Stokes problem collection (Introduction to Fluid Mechanics). Part of [[Topic 4 - The Navier-Stokes Equations]]. Related: [[Concept - Navier-Poisson Constitutive Equation|Navier-Poisson law]], [[Concept - Fourier's Law and Heat Conduction|Fourier's law]], [[Formula Sheet - Topic 3 Conservation Laws|Topic 3 formula sheet]].
-> Method: the statement is transcribed word for word; the solution follows the four phases (setup, frames and field form, step-by-step derivation, interpretation), with continuity and each component of the Navier-Stokes equations simplified term by term and every integration constant fixed with its boundary condition.
+> Method: the statement is transcribed word for word; the solution follows the four steps (setup, frames and field form, step-by-step derivation, interpretation), with continuity and each component of the Navier-Stokes equations simplified term by term and every integration constant fixed with its boundary condition.
 
 ## Statement
 
@@ -54,7 +56,7 @@ Transcribed as printed, including the markers of the sheet and the spelling "con
 
 Source: NS7.pdf (page 1). Notes.pdf, Chapter 4: continuity Eq. 4.40, momentum Eq. 4.41, energy Eq. 4.42, internal-energy balance Eq. 4.25, total-energy balance Eq. 4.3.
 
-## Phase 1: Hypotheses, Data and Unknowns
+## Hypotheses, Data and Unknowns
 
 - Steady planar flow of a perfect liquid (constant $\rho$, $\mu$, $k$, $c$): equations (4.40)-(4.42).
 - The fields depend only on the distance $y$ to the plane: $\partial/\partial x = 0$ for $v_x$, $v_y$ and $T$. The pressure is determined below.
@@ -70,7 +72,7 @@ Source: NS7.pdf (page 1). Notes.pdf, Chapter 4: continuity Eq. 4.40, momentum Eq
 | $p_a$, $T_w$ | air pressure, wall temperature | Pa, K |
 | $\rho$, $\mu$, $k$, $c$ | liquid properties | kg/m$^3$, Pa s, W/(m K), J/(kg K) |
 
-## Phase 2: Frames, Field Form and Boundary Conditions
+## Frames, Field Form and Boundary Conditions
 
 - Cartesian frame $(x,y,z)$ attached to the plane: $x$ down the slope, $y$ normal to the plane and into the liquid, $z$ out of the plane; the basis is orthonormal and right-handed. Gravity has the components $g_x = g\sin\alpha$, $g_y = -g\cos\alpha$. The frame is rotated by $\alpha$ with respect to the horizontal-vertical frame; the rotation matrix between them is orthogonal with determinant $1$, since $\bar{e}_x = (\cos\alpha, -\sin\alpha)$ and $\bar{e}_y = (\sin\alpha, \cos\alpha)$ in horizontal-vertical components.
 - Field form: $\bar{v} = v_x(y)\,\bar{e}_x + v_y(y)\,\bar{e}_y$, $T = T(y)$, $p = p(x,y)$.
@@ -83,7 +85,7 @@ Source: NS7.pdf (page 1). Notes.pdf, Chapter 4: continuity Eq. 4.40, momentum Eq
 | $y = h$ | $\tau'_{xy} = \mu\,dv_x/dy = 0$ | negligible viscous force of the air |
 | $y = h$ | $dT/dy = 0$ | $k_a \ll k$: adiabatic free surface |
 
-## Phase 3: Step-by-Step Derivation
+## Step-by-Step Derivation
 
 ### 3.1 Continuity
 
@@ -161,7 +163,7 @@ $$ \boxed{\,(\bar{q}\cdot\bar{n})_w = \int_{V_o}\phi_v\,dV = \int_{V_o}\rho\bar{
 
 Equations (10), (11) and (12) confirm it. The work of gravity on the liquid is entirely dissipated by viscosity and leaves through the wall as heat; the kinetic energy of the liquid in $V_o$ does not change.
 
-## Phase 4: Interpretation, Limits and Dimensional Check
+## Interpretation, Limits and Dimensional Check
 
 - **Physical meaning.** The profile (6) is half a parabola: the weight component along the slope is balanced by the shear on the wall, $\tau_w = \rho gh\sin\alpha$, and the pressure is hydrostatic with the normal component of gravity. The wall carries the weight component normal to the plane as pressure.
 - **Limits.** For $\alpha = 0$ the plane is horizontal and nothing drives the flow: $v_x = 0$, no dissipation, no heat flux. For $\alpha = 90^\circ$ (vertical wall) the pressure is uniform and equal to $p_a$ and the shear equals the weight of the layer per unit area. The mean velocity is $\bar{v} = gh^2\sin\alpha/(3\nu)$ (flux $Q = \int_0^hv_x\,dy = gh^3\sin\alpha/(3\nu)$).

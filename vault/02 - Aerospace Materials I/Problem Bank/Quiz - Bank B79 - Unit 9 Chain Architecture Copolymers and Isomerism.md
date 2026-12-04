@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 9: chain architectures (linear, branched, crosslinked, network), homopolymers vs. copolymers (random, alternating, block, graft), chain conformation and cis/trans geometric isomerism"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 9: chain architectures (linear, branched, crosslinked, network), homopolymers vs. copolymers (random, alternating, block, graft), chain conformation and cis/trans geometric isomerism"
 bank_id: B79
 title: "Chain architecture, copolymers and isomerism"
 category: mt3_test_block
@@ -17,7 +18,7 @@ concepts:
   - u9-arch-conformation-coiling
   - u9-copoly-sbr-example
 difficulty: 2
-origen: "Practice items written for the bank in the style of Part I of Assessment Test III. Content from Session 19 Slides 16–17 and 20–22, and Session 20 Slides 5–6, 14–15 and 36."
+sources: "Practice items written for the bank in the style of Part I of Assessment Test III. Content from Session 19 Slides 16–17 and 20–22, and Session 20 Slides 5–6, 14–15 and 36."
 tags:
   - problem-bank
   - midterm-3

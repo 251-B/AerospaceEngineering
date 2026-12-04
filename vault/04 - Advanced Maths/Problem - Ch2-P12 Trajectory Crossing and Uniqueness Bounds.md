@@ -1,10 +1,12 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 2: First-Order ODEs and Qualitative Dynamics"
-origen: "ProblemsCh2.pdf — Exercise 2.12"
-dificultad: media
+type: problem
+subject: Advanced Maths
+unit: 2
+topic: "Tema 2: First-Order ODEs and Qualitative Dynamics"
+sources: "ProblemsCh2.pdf — Exercise 2.12"
+difficulty: 2
 tags:
-  - problema-resuelto
+  - solved-problem
   - uniqueness
   - no-crossing
   - comparison
@@ -28,7 +30,7 @@ Based on the uniqueness theorem, what can you conclude about the solutions in ea
 
 ---
 
-## Phase 1: Classification, Hypotheses and Domain
+## Classification, Hypotheses and Domain
 
 Hypothesis of the theorem: $f$ and $\partial f/\partial y$ are continuous on an open set $\Omega \subseteq \mathbb{R}^2$ containing the graphs of all the solutions considered. Then through every point $(t_*, y_*) \in \Omega$ passes exactly one solution (on its maximal interval of existence).
 
@@ -38,7 +40,7 @@ The function $f$ is not given explicitly, and we only use that the theorem appli
 
 ---
 
-## Phase 2: Choice of Method and Change of Variables
+## Choice of Method and Change of Variables
 
 Why this method: the Intermediate Value Theorem states that a continuous function with no zeros on an interval has constant sign there. Apply it to $u - v$ for two solutions that never meet. The sign at $t = 0$, known from the initial data, then fixes the sign on all of $J$. This gives bounds without knowing $f$.
 
@@ -46,7 +48,7 @@ Why this method: the Intermediate Value Theorem states that a continuous functio
 
 ---
 
-## Phase 3: Step-by-Step Derivation
+## Step-by-Step Derivation
 
 ### Part (i): $y_1 \equiv -2$ and a different solution $y$ with $y(0) = 0$
 
@@ -72,7 +74,7 @@ The solution is trapped between the two given solutions for as long as it exists
 
 ---
 
-## Phase 4: Verification, Limits and Interpretation
+## Verification, Limits and Interpretation
 
 Sanity check of the geometry: in (i), the line $y = -2$ and the curve $y(t)$ with $y(0) = 0$ are separated by a vertical gap $2$ at $t = 0$; the gap is positive for all $t$. In (ii), the vertical gap between $y_1$ and $y_2$ at $t=0$ is $2$ and $y(0) = 0$ lies strictly inside; at $t = 1$ the bounds are $-2 < y(1) < 2$, and at $t = -1$ they are $0 < y(-1) < 2$.
 

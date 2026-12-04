@@ -1,12 +1,13 @@
 ---
+type: source
 subject: "Advanced Maths"
 tags:
   - source
   - problemas
-  - not-referenced
+  - published
 path: "sources/cuatrimestre-1/04-advanced-maths/unit-03-second-order-linear-odes/problemas/probls_ch3_2627.pdf"
 kind: problemas
-status: not-referenced
+status: published
 bytes: 42259
 ---
 
@@ -19,7 +20,7 @@ bytes: 42259
 - **Path:** `sources/cuatrimestre-1/04-advanced-maths/unit-03-second-order-linear-odes/problemas/probls_ch3_2627.pdf`
 - **Kind:** problemas
 - **Size:** 42.3 kB
-- **Status:** not referenced yet: no vault note mentions this file, so its content still has to be extracted
+- **Status:** published in the portal's PDF library (assets/data/sources.js); no vault note cites it yet
 
 ## Referenced by
 

@@ -1,4 +1,5 @@
 ---
+type: source
 subject: "Fluid Mechanics"
 tags:
   - source
@@ -19,8 +20,9 @@ bytes: 410458
 - **Path:** `sources/cuatrimestre-1/01-fluid-mechanics/unit-03-conservation-laws/problemas/CL6.pdf`
 - **Kind:** problemas
 - **Size:** 410.5 kB
-- **Status:** referenced by 1 note(s) below
+- **Status:** referenced by 2 note(s) below
 
 ## Referenced by
 
+- [[00 - Map/Map - Fluid Mechanics]]
 - [[01 - Fluid Mechanics/Problem - CL6 Elbow with Vertical Jet]]

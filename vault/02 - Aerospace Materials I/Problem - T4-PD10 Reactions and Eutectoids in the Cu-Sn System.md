@@ -1,8 +1,10 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 4: Phase Diagrams and Solidification"
-origen: "Problems T4_PhaseDiagrams I.pdf, Problem 10"
-dificultad: hard
+type: problem
+subject: Aerospace Materials I
+unit: 4
+topic: "Topic 4: Phase Diagrams and Solidification"
+sources: "Problems T4_PhaseDiagrams I.pdf, Problem 10"
+difficulty: 3
 tags:
   - official-problem
   - solved
@@ -24,7 +26,7 @@ tags:
 
 ---
 
-## 📊 1. Phase 1: Hypotheses and Degrees of Freedom
+## 📊 1. Hypotheses and Degrees of Freedom
 
 ### Hypotheses
 1. **Equilibrium**, Cu-Sn diagram of the sheet (wt% Sn). Printed values: 798 °C with 13.5, 22 and 25.5 wt% Sn; 755 °C with 30.6; 586 °C with 24.6; 520 °C with 15.8 and 27.0; 415 °C with 59 and 92.4. The rest are **readings of the figure** (±1 wt%).
@@ -43,7 +45,7 @@ tags:
 
 ---
 
-## 🧠 2. Phase 2: Frames and Change of Basis
+## 🧠 2. Frames and Change of Basis
 
 Frame: the Cu-Sn diagram (wt% Sn, °C); all the work is on horizontal lines, so no change of basis is needed.
 
@@ -51,7 +53,7 @@ Frame: the Cu-Sn diagram (wt% Sn, °C); all the work is on horizontal lines, so 
 
 ---
 
-## 🔢 3. Phase 3: Step-by-Step Derivation
+## 🔢 3. Step-by-Step Derivation
 
 ### a) Transformations
 | T | Reaction on cooling | Type |
@@ -85,7 +87,7 @@ $$W_L = \frac{C_0 - C_S}{C_L - C_S} \;\Rightarrow\; C_0 = C_S + W_L\,(C_L - C_S)
 
 ---
 
-## 🔍 4. Phase 4: Units and Limits, with Physical and Dimensional Verification
+## 🔍 4. Units and Limits, with Physical and Dimensional Verification
 
 ### Checks
 - 519 °C: $0.741 \times 15.8 + 0.259 \times 32 = 11.71 + 8.29 = 20.0$ wt% Sn.

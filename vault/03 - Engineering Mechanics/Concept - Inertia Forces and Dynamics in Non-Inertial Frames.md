@@ -1,5 +1,8 @@
 ---
-subject: Mechanics Applied to Aerospace Engineering
+type: concept
+subject: Engineering Mechanics
+unit: 5
+course_title: "Mechanics Applied to Aerospace Engineering"
 topic: 5 - Relative Motion
 concept: Inertia Forces and Dynamics in Non-Inertial Frames
 tags:
@@ -7,11 +10,12 @@ tags:
   - topic-5
   - inertia-forces
   - non-inertial-frames
+summary: "States Newton's second law in a non-inertial frame, the four inertia forces and their potentials, and relative mechanical energy conservation."
 ---
 
 # Concept: Inertia Forces and Dynamics in Non-Inertial Frames
 
-Part of [[Topic 5 - Relative Motion]] (Sections 11–13). Builds on [[Concept - Newton Laws and Equations of Motion]].
+Part of [[Topic 5 - Relative Motion#🧲 11. Relative Dynamics Inertia Forces (Slides 27–28, Notes Sec. 4.9)|11. Relative Dynamics: Inertia Forces]], [[Topic 5 - Relative Motion#⚡ 12. Energy and Potentials in a Non-Inertial Frame (Slides 29–31)|12. Energy and Potentials in a Non-Inertial Frame]], and [[Topic 5 - Relative Motion#📐 13. Method for Relative-Motion Problems|13. Method for Relative-Motion Problems]]. Builds on [[Concept - Newton Laws and Equations of Motion]].
 
 ## 1. Newton's law in a non-inertial frame (Notes Eqs. 4.59–4.63, Slide 27)
 Substituting Notes Eq. 3.27 into $m^P\mathbf{a}_0^P = \mathbf{F}$ and keeping $m^P\mathbf{a}_1^P$ on the left:

@@ -1,10 +1,11 @@
 ---
-subject: "Repository"
+type: tool
+subject: Repository
 tags:
   - repository
   - tool
   - testing
-source: "tools/tests/"
+sources: "tools/tests/"
 ---
 
 # Tool - Test suite
@@ -32,7 +33,7 @@ Fixtures are written into temporary directories. Some tests read real repository
 
 ## When to run
 
-Before closing any task that changed a tool, its configuration or the pages it generates. [[Rules - AGENTS.md]] requires the tests to pass for a task to be closed.
+Before closing any task that changed a tool, its configuration or the pages it generates. [[Rules - AGENTS]] requires the tests to pass for a task to be closed.
 
 ## Related
 

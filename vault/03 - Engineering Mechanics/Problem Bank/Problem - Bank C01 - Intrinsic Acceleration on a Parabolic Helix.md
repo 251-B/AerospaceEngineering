@@ -1,6 +1,7 @@
 ---
-materia: Engineering Mechanics
-tema: "Unit 1: intrinsic kinematics of a 3D trajectory in cylindrical coordinates"
+type: problem
+subject: Engineering Mechanics
+topic: "Unit 1: intrinsic kinematics of a 3D trajectory in cylindrical coordinates"
 bank_id: C01
 title: "Intrinsic acceleration on a parabolic helix: constant angular rate is not constant speed"
 category: conceptual_question
@@ -11,7 +12,7 @@ difficulty: 2
 points: 2.0
 time_minutes: 15
 official: false
-origen: "Question written for the bank in the style of the true/false questions of the final exams (MECHANICS_FINALEXAM_2013 to 2018); not an official exercise. Verified with scripts/mechanics/c01.py"
+sources: "Question written for the bank in the style of the true/false questions of the final exams (MECHANICS_FINALEXAM_2013 to 2018); not an official exercise. Verified with scripts/mechanics/c01.py"
 tags:
   - problem-bank
   - midterm-1

@@ -122,7 +122,7 @@ def parse_note(root, path):
             "room": row["Room"] or None,
             "groups": [g.strip() for g in row["Groups"].split(",")] if row["Groups"] else None,
             "lab": lab, "links": links})
-    return slug, {"name": meta.get("subject"), "source": meta.get("source"), "basis": basis,
+    return slug, {"name": meta.get("subject"), "source": meta.get("sources"), "basis": basis,
                   "termEnd": meta.get("term_end"), "groups": groups, "labGroups": lab_groups,
                   "sessions": sessions}, days_off
 

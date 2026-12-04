@@ -1,23 +1,26 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 4: Systems of First-Order ODEs and the Phase Plane (lecture of Oct 15)"
+type: concept
+subject: Advanced Maths
+unit: 4
+topic: "Tema 4: Systems of First-Order ODEs and the Phase Plane (lecture of Oct 15)"
 tags:
-  - teoria
-  - concepto-clave
-  - sistemas-lineales
+  - theory
+  - key-concept
+  - linear-systems
   - autovalor-repetido
-  - forma-de-jordan
-  - retrato-de-fase
+  - jordan-form
+  - phase-portrait
   - nodo-impropio
   - estrella
-dificultad: alta
-prerrequisitos:
+difficulty: 3
+prerequisites:
   - "[[04 - Advanced Maths/Concept - Planar Systems with Complex Eigenvalues|Planar Systems with Complex Eigenvalues]]"
   - "[[04 - Advanced Maths/Concept - Integrating Factor and First-Order Linear Equations|Integrating Factor and First-Order Linear Equations]]"
   - "Linear algebra (rank, kernel, Cayley-Hamilton)"
-fuentes:
+sources:
   - "Notes.pdf (class notes 'Diff Eq', p. 10), sources/cuatrimestre-1/04-advanced-maths/teoria/Notes.pdf"
   - "Robinson (2004), An Introduction to Ordinary Differential Equations, Ch. 30 (pp. 295-298) and Ch. 31 p. 301"
+summary: "Planar linear systems with a repeated eigenvalue: stars, Jordan chains, improper-node phase portraits, a worked example, and a four-step solution recipe."
 ---
 
 # Planar Systems with a Repeated Eigenvalue
@@ -34,21 +37,19 @@ $\Delta = (\operatorname{tr}A)^2 - 4\det A = 0$, so $\lambda = \tfrac12\operator
 
 ## 2. Subcase 3.1, $m_g = 2$ (two eigenvectors): stars
 
-Subcase 3.1 in the notes: $A = PDP^{-1}$ with $D = \lambda I$ gives $A = \lambda I$; every vector is an eigenvector and $\mathbf x(t) = \mathbf x_0e^{\lambda t}$.
-
+When $A$ has two independent eigenvectors for the repeated eigenvalue $\lambda$, diagonalization collapses to $A = \lambda I$ and every ray through the origin is invariant (used to classify stars):
+$$\boxed{A = \lambda I, \qquad \mathbf x(t) = e^{\lambda t}\mathbf x_0}$$
+Course summary: [[Topic 4 - Systems of Linear ODEs and Phase Portraits#8. Case 3 a repeated eigenvalue Notes, p. 10; Robinson, Ch. 30|8. Case 3: a repeated eigenvalue]].
 
 **Proposition.** $m_g = 2 \Rightarrow A = \lambda I$. *Proof.* With independent eigenvectors $B = [\mathbf v_1 \mid \mathbf v_2]$: $AB = \lambda B \Rightarrow A = \lambda I$ (or: $\ker(A - \lambda I) = \mathbb R^2$).
 
-$\mathbf x(t) = e^{\lambda t}\mathbf x_0$: every line through the origin is invariant; the matrix is $\lambda I$ in every basis, so no separate $\mathbf z$-plane. **Stable star** $\lambda < 0$, **unstable star** $\lambda > 0$ ($\lambda = 0$: $A = O$, all points are equilibria; Exercise 30.5).
+Every line through the origin is invariant; the matrix is $\lambda I$ in every basis, so no separate $\mathbf z$-plane. **Stable star** $\lambda < 0$, **unstable star** $\lambda > 0$ ($\lambda = 0$: $A = O$, all points are equilibria; Exercise 30.5).
 
 ## 3. Subcase 3.2, $m_g = 1$: the construction of the class notes (p. 10)
 
-1. Choose $\mathbf v_2$ independent of the eigenvector $\mathbf v$ and define $\mathbf v_1 = (A - \lambda I)\mathbf v_2$ ($\neq \mathbf 0$, otherwise $\mathbf v_2$ would be a second eigenvector).
-2. Write $\mathbf v_1 = \alpha\mathbf v_2 + \beta\mathbf v$. Then $(A - \lambda I)\mathbf v_1 = \alpha(A - \lambda I)\mathbf v_2 = \alpha\mathbf v_1$, i.e. $(A - (\lambda + \alpha)I)\mathbf v_1 = \mathbf 0$.
-3. The only eigenvalue is $\lambda$, so $\alpha = 0$: $\mathbf v_1 = \beta\mathbf v$ is an eigenvector and $\{\mathbf v_1, \mathbf v_2\}$ a basis.
-4. $(A - \lambda I)\mathbf v_2 = \mathbf v_1$, so $A\mathbf v_2 = \mathbf v_1 + \lambda\mathbf v_2$; with $P = (\mathbf v_1, \mathbf v_2)$, $AP = P\begin{pmatrix}\lambda & 1 \\ 0 & \lambda\end{pmatrix}$.
-5. $\mathbf z = P^{-1}\mathbf x$: $\dot z_1 = \lambda z_1 + z_2$, $\dot z_2 = \lambda z_2$; $z_2 = Ce^{\lambda t}$, $(z_1e^{-\lambda t})' = C$, $z_1 = (Ct + D)e^{\lambda t}$; $\mathbf x = (Ct + D)e^{\lambda t}\mathbf v_1 + Ce^{\lambda t}\mathbf v_2$.
-6. Sketch in $\mathbf z$ from the line $\dot z_1 = 0$, i.e. $z_2 = -\lambda z_1$ (vertical tangents there); in $\mathbf x$ the same picture drawn towards $\mathbf v_1$, the exact shape needs an explicit $A$.
+Choosing any $\mathbf v_2$ independent of the eigenvector $\mathbf v$ and setting $\mathbf v_1 = (A - \lambda I)\mathbf v_2$ puts $A$ in upper-triangular Jordan form, yielding an improper node with vertical tangents on $z_2 = -\lambda z_1$:
+$$\boxed{A = P\begin{pmatrix}\lambda & 1 \\ 0 & \lambda\end{pmatrix}P^{-1}, \qquad \mathbf x(t) = (Ct + D)e^{\lambda t}\mathbf v_1 + Ce^{\lambda t}\mathbf v_2}$$
+Step-by-step class-notes construction: [[Topic 4 - Systems of Linear ODEs and Phase Portraits#8. Case 3 a repeated eigenvalue Notes, p. 10; Robinson, Ch. 30|8. Case 3: a repeated eigenvalue]].
 
 ## 3b. Complement: the eigenvector-first route (the Jordan chain)
 

@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 4: phase diagrams"
+type: problem
+subject: Aerospace Materials I
+topic: "Unit 4: phase diagrams"
 bank_id: P05
 title: "Cooling of a Pb-50 wt% Sn alloy read from the Pb-Sn diagram"
 category: mt2_problem
@@ -11,7 +12,7 @@ difficulty: 2
 points: 3.0
 time_minutes: 30
 official: false
-origen: "Problem written for the bank in the style of Problems T4_PhaseDiagrams I.pdf (Problems 3 and 4) and of question 7 of the test, with the Pb-Sn values of Session 7 Slide 32 and a new alloy (50 wt% Sn) and new temperatures (200 and 100 °C); not an official exercise. Verified with tools/materials_bank/verify_mt2.py"
+sources: "Problem written for the bank in the style of Problems T4_PhaseDiagrams I.pdf (Problems 3 and 4) and of question 7 of the test, with the Pb-Sn values of Session 7 Slide 32 and a new alloy (50 wt% Sn) and new temperatures (200 and 100 °C); not an official exercise. Verified with tools/materials_bank/verify_mt2.py"
 tags:
   - problem-bank
   - midterm-2

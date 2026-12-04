@@ -1,8 +1,10 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 4: Phase Diagrams and Solidification"
-origen: "Problems T4_PhaseDiagrams I.pdf, Problem 9"
-dificultad: hard
+type: problem
+subject: Aerospace Materials I
+unit: 4
+topic: "Topic 4: Phase Diagrams and Solidification"
+sources: "Problems T4_PhaseDiagrams I.pdf, Problem 9"
+difficulty: 3
 tags:
   - official-problem
   - solved
@@ -23,7 +25,7 @@ tags:
 
 ---
 
-## 📊 1. Phase 1: Hypotheses and Degrees of Freedom
+## 📊 1. Hypotheses and Degrees of Freedom
 
 ### Hypotheses
 1. **Equilibrium** and the Al-Ni diagram of the sheet (weight percent nickel). Every composition and temperature below is a **reading of the figure**, to about ±1 wt% and ±10 °C, except the temperatures printed on it (639.9, 854, 1133, ~700, 1638 °C).
@@ -40,7 +42,7 @@ tags:
 
 ---
 
-## 🧠 2. Phase 2: Frames and Change of Basis
+## 🧠 2. Frames and Change of Basis
 
 Frame: the Al-Ni diagram (wt% Ni, °C). Each question is answered on horizontal lines (tie lines and invariant lines), so the work is one-dimensional and no change of basis is needed.
 
@@ -48,7 +50,7 @@ Frame: the Al-Ni diagram (wt% Ni, °C). Each question is answered on horizontal 
 
 ---
 
-## 🔢 3. Phase 3: Step-by-Step Derivation
+## 🔢 3. Step-by-Step Derivation
 
 ### a) Maximum solubilities
 - **Al in solid Ni:** the (Ni) field is widest at its horizontal line near 1385 °C, at about 90 wt% Ni: about **10 wt% Al**.
@@ -81,7 +83,7 @@ The microconstituents keep these amounts on cooling to 400 °C (Al₃Ni has a fi
 
 ---
 
-## 🔍 4. Phase 4: Units and Limits, with Physical and Dimensional Verification
+## 🔍 4. Units and Limits, with Physical and Dimensional Verification
 
 ### Checks
 - Mass balance at 400 °C: $0.537 \times 1 + 0.463 \times 42 = 0.54 + 19.45 = 20.0$ wt% Ni.

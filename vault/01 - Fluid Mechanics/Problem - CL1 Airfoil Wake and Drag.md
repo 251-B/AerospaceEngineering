@@ -1,14 +1,16 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 3: Conservation Laws"
+type: problem
+subject: Fluid Mechanics
+unit: 3
+topic: "Topic 3: Conservation Laws"
 tags:
-  - problema-examen
-  - leyes-de-conservacion
-  - momento-lineal
-  - estela
-  - resistencia
-dificultad: media
-fuente: "sources/cuatrimestre-1/01-fluid-mechanics/unit-03-conservation-laws/problemas/CL1.pdf"
+  - exam-problem
+  - conservation-laws
+  - linear-momentum
+  - wake
+  - drag
+difficulty: 2
+sources: "sources/cuatrimestre-1/01-fluid-mechanics/unit-03-conservation-laws/problemas/CL1.pdf"
 id: "cl1"
 pill: "CL1: Airfoil Wake"
 tags_html:
@@ -32,7 +34,7 @@ The experimental tests of an airfoil in a wind tunnel indicate that the velocity
 
 Source: CL1.pdf (page 1). Notes.pdf, Chapter 3: integral mass balance Eqs. 3.10-3.11, integral momentum balance Eqs. 3.35-3.36, force of the fluid on a body Eq. 3.32.
 
-## Phase 1: Hypotheses, Data and Unknowns
+## Hypotheses, Data and Unknowns
 
 - Steady, planar (everything per unit span), incompressible ($\rho$ constant); neglect $\bar{g}$.
 - Viscous stresses negligible in the wake and on the bounding streamlines; $p - p_\infty \simeq 0$ on the whole outer boundary of the control volume (given). On the airfoil surface pressure and viscous stresses are **not** neglected: they make the drag.
@@ -49,7 +51,7 @@ Source: CL1.pdf (page 1). Notes.pdf, Chapter 3: integral mass balance Eqs. 3.10-
 
 Dimensional check of the unknown: $[\rho U^2 y_0] = (\text{kg/m}^3)(\text{m}^2/\text{s}^2)\,\text{m} = \text{N/m}$, a force per unit length, as required for a planar problem.
 
-## Phase 2: Frames, Control Volume and Surfaces
+## Frames, Control Volume and Surfaces
 
 - Inertial frame fixed to the airfoil and the tunnel; basis $(\bar{e}_x, \bar{e}_y, \bar{e}_z)$ with $\bar{e}_x$ along the stream. The control volume is fixed: $\bar{v}_c = 0$.
 - Surfaces of $\Sigma_c$ (outward normal $\bar{n}$): $\Sigma_1$, far upstream, $|y| < y_{-\infty}$, $\bar{n} = -\bar{e}_x$; $\Sigma_2$, the section $x = x_0$, $|y| < y_0$, $\bar{n} = +\bar{e}_x$; $\Sigma_l$, the two bounding streamlines ($\bar{v}\cdot\bar{n} = 0$); $\Sigma_w$, the airfoil surface ($\bar{n}$ pointing into the airfoil).
@@ -64,7 +66,7 @@ $$ \boxed{\,\bar{F} = \int_{\Sigma_w}(p - p_\infty)\,\bar{n}\,d\sigma - \int_{\S
 
 Hence the $\Sigma_w$ terms of the momentum balance add up to $-\bar{F}$.
 
-## Phase 3: Balances, Surface by Surface
+## Balances, Surface by Surface
 
 **Mass (Notes Eq. 3.11)**
 
@@ -104,7 +106,7 @@ The $\Sigma_2$ momentum entry in detail, with $s = 1 + y/y_0$, $dy = y_0\,ds$ an
 
 For a wake symmetric about $y = 0$ (a symmetric airfoil at zero incidence, as the symmetric profile implies) the $y$ component of the momentum flux through $\Sigma_2$ cancels between the two halves, so $F_y = 0$: no lift.
 
-## Phase 4: Interpretation, Limits and Dimensional Check
+## Interpretation, Limits and Dimensional Check
 
 - The wake carries less mass flux ($\tfrac{3}{2}\rho U y_0$) than the undisturbed stream through the same width ($2\rho U y_0$): the bounding streamlines are pushed outwards, from $y_{-\infty} = \tfrac{3}{4}y_0$ to $y_0$. The momentum deficit left in the wake is the drag.
 - Limit $y_0 \to 0$: no wake, $y_{-\infty} \to 0$ and $D \to 0$ (d'Alembert's paradox for a frictionless attached flow).

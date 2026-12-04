@@ -1,14 +1,16 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 3: Second-Order Linear ODEs General Theory and Constant Coefficients"
-origen: "ProblemsCh3.pdf — Exercise 9"
-dificultad: media
+type: problem
+subject: Advanced Maths
+unit: 3
+topic: "Tema 3: Second-Order Linear ODEs General Theory and Constant Coefficients"
+sources: "ProblemsCh3.pdf — Exercise 9"
+difficulty: 2
 tags:
-  - problema-resuelto
-  - cadena-deslizante
+  - solved-problem
+  - sliding-chain
   - newton-segunda-ley
-  - funciones-hiperbolicas
-  - mecanica-clasica
+  - hyperbolic-functions
+  - classical-mechanics
 ---
 
 # ✏️ Problem 3.9: Falling Chain from Table and Hyperbolic Motion
@@ -21,7 +23,7 @@ A chain of length $\ell = 5\text{ m}$ and mass $m$, with uniform mass density, i
 
 ---
 
-## 📊 1. Identificación de Datos e Hipótesis (Phase 1)
+## 📊 1. Identificación de Datos e Hipótesis
 
 ### Physical Parameters:
 - Total chain length: $\ell = 5\text{ m}$
@@ -38,7 +40,7 @@ A chain of length $\ell = 5\text{ m}$ and mass $m$, with uniform mass density, i
 
 ---
 
-## 🧠 2. Estrategia y Planteamiento Físico-Mecánico (Phase 2)
+## 🧠 2. Estrategia y Planteamiento Físico-Mecánico
 
 ### Plan:
 1. **Newton's Second Law for the System:**
@@ -65,7 +67,7 @@ which gives $C_1 = C_2 = \frac12$ and $x = \frac12(e^{\alpha t} + e^{-\alpha t})
 
 ---
 
-## 🔢 3. Resolución Matemática Paso a Paso (Phase 3)
+## 🔢 3. Resolución Matemática Paso a Paso
 
 ### Step 1: Derivation of the Equation of Motion
 The linear mass density is:
@@ -146,7 +148,7 @@ Substitute the physical values:
 
 ---
 
-## 🎯 4. Resultado Final y Análisis Físico (Phase 4)
+## 🎯 4. Resultado Final y Análisis Físico
 
 ### Master Formulas:
 $$ \boxed{x(t) = \cosh(1.4\,t)\text{ m}} $$

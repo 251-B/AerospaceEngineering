@@ -1,57 +1,25 @@
 ---
+type: concept
+subject: Engineering Mechanics
 title: "Concept: Work and Power of Constraint Forces and Energy Preservation"
-subject: "Mechanics Applied to Aerospace Engineering"
+course_title: "Mechanics Applied to Aerospace Engineering"
 course: "251-14165 (UC3M)"
-ground_truth: "sources/cuatrimestre-1/03-engineering-mechanics/unit-03-constraints-reactions/slides/03_-_Constraints.pdf (Slide 16) & teoria/Notes.pdf (Section 6.4)"
+sources: "sources/cuatrimestre-1/03-engineering-mechanics/unit-03-constraints-reactions/slides/03_-_Constraints.pdf (Slide 16) & teoria/Notes.pdf (Section 6.4)"
 tier: "Atomic Concept Note"
 language: "English"
 tags:
   - concept
   - energy
   - constraint-forces
+summary: "States the zero-work theorem for smooth scleronomic constraints, energy conservation, and the rheonomic and friction exceptions."
 ---
 
 # ⚡ Concept: Work and Power of Constraint Forces and Energy Preservation
 
-## 1. Power of a Constraint Force
-
-The instantaneous power developed by a constraint reaction force $\mathbf{N}$ on a moving particle $P$ is given by the scalar product:
-$$ P_N = \mathbf{N} \cdot \mathbf{v}_0^P \quad [\text{W} = \text{J/s}] $$
-
----
-
-## 2. Stationary (Scleronomic) Constraint Theorem
-
-> [!IMPORTANT]
-> **Cardinal Theorem of Smooth Scleronomic Constraints (Slide 16):**
-> If a smooth constraint is **stationary** (independent of explicit time $t$), the constraint force performs **identically zero power and zero work**:
-> $$ P_N \equiv 0 \quad \text{and} \quad W_N = \int_{t_1}^{t_2} P_N\,dt \equiv 0 $$
-
-### 2.1 Geometric Proof
-1. By definition of a smooth constraint, the reaction force resides in the normal subspace:
-   $$ \mathbf{N} \in V_N $$
-2. For a stationary constraint manifold, the trajectory $\mathbf{r}_0^P(t)$ is confined to the surface or curve for all time. Thus, the velocity vector is strictly tangent:
-   $$ \mathbf{v}_0^P = \frac{d\mathbf{r}_0^P}{dt} \in V_T $$
-3. Since $V_N$ and $V_T$ are mutually orthogonal subspaces ($V_N \perp V_T$):
-   $$ P_N = \mathbf{N} \cdot \mathbf{v}_0^P = 0 \quad \forall t $$
-
-### 2.2 Differential Form Proof (Notes Sec. 6.4)
-For a surface $f(x, y, z) = 0$, the normal reaction is $\mathbf{N} = \lambda\,\nabla f$. The differential work is:
-$$ \delta W_N = \mathbf{N} \cdot d\mathbf{r} = (\lambda\,\nabla f) \cdot d\mathbf{r} = \lambda\left( \frac{\partial f}{\partial x}dx + \frac{\partial f}{\partial y}dy + \frac{\partial f}{\partial z}dz \right) = \lambda\,df $$
-Since the particle is constrained to $f(x, y, z) = 0$ for all time, its total differential along the motion vanishes:
-$$ df \equiv 0 \implies \delta W_N \equiv 0 $$
-
----
-
-## 3. Conservation of Mechanical Energy
-
-Because stationary constraint reaction forces do zero work:
-$$ \frac{dT_0}{dt} = \mathbf{F}_{\text{net}} \cdot \mathbf{v}_0^P = (\mathbf{F}_{\text{applied}} + \mathbf{N}) \cdot \mathbf{v}_0^P = \mathbf{F}_{\text{applied}} \cdot \mathbf{v}_0^P + 0 $$
-If all active applied forces are conservative ($\mathbf{F}_{\text{applied}} = -\nabla V_0$):
-$$ \frac{dT_0}{dt} = -\nabla V_0 \cdot \mathbf{v}_0^P = -\frac{dV_0}{dt} \implies \frac{d(T_0 + V_0)}{dt} = 0 $$
-$$ E_0 = T_0 + V_0 = \text{constant} $$
-
-**Conclusion:** The presence of smooth, stationary constraint forces does not alter the applicability of the **Law of Conservation of Mechanical Energy**.
+## 1. Zero-Work Theorem and Energy Preservation
+For any smooth stationary (scleronomic) constraint, $\mathbf{N} \in V_N$ is orthogonal to $\mathbf{v}_0^P \in V_T$ (equivalently $\delta W_N = \lambda\,df \equiv 0$), so constraint power and work vanish identically and mechanical energy is conserved whenever active applied forces are conservative:
+$$\boxed{P_N = \mathbf{N} \cdot \mathbf{v}_0^P \equiv 0 \implies W_N \equiv 0, \qquad E_0 = T_0 + V_0 = \text{constant}}$$
+Used to justify energy conservation on smooth fixed wires and surfaces; full geometric and differential-form proofs are in [[Topic 3 - Constraints and Reaction Forces#⚡ 5. Power, Work, and Conservation of Mechanical Energy (Slide 16, Notes 6.4)|5. Power, Work, and Conservation of Mechanical Energy]].
 
 ---
 

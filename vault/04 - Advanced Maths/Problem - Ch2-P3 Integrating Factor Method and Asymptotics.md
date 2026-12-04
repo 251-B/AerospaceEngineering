@@ -1,10 +1,12 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 2: First-Order ODEs and Qualitative Dynamics"
-origen: "ProblemsCh2.pdf — Exercise 2.3"
-dificultad: media
+type: problem
+subject: Advanced Maths
+unit: 2
+topic: "Tema 2: First-Order ODEs and Qualitative Dynamics"
+sources: "ProblemsCh2.pdf — Exercise 2.3"
+difficulty: 2
 tags:
-  - problema-resuelto
+  - solved-problem
   - integrating-factor
   - linear-odes
   - integration-by-parts
@@ -32,7 +34,7 @@ Use an integrating factor to solve the following differential equations:
 
 ---
 
-## Phase 1: Classification, Hypotheses and Domain
+## Classification, Hypotheses and Domain
 
 All eight equations are linear first order, so they have the standard form
 
@@ -55,7 +57,7 @@ with the coefficient of the derivative equal to $1$. If $p$ and $q$ are continuo
 
 ---
 
-## Phase 2: Choice of Method and Change of Variables
+## Choice of Method and Change of Variables
 
 Why this method: for a linear equation $\dot{x} + p x = q$ with $p$ continuous, choose $\mu(t) = \exp\left(\int p(t)\,dt\right)$. Since $\mu' = p\mu$, the product rule gives $(\mu x)' = \mu\dot{x} + p\mu x = \mu(\dot{x} + p x) = \mu q$, so the left side is an exact derivative and the equation can be integrated directly. Only continuity of $p$ and $q$ is needed (Robinson, Section 9.2).
 
@@ -71,7 +73,7 @@ This is the formula above with $\mu(t_0) = 1$. Parts (ii), (iv) and (vi) already
 
 ---
 
-## Phase 3: Step-by-Step Derivation
+## Step-by-Step Derivation
 
 ### Part (i): $y' + y/x = x^2$
 
@@ -250,7 +252,7 @@ $$
 
 ---
 
-## Phase 4: Verification, Limits and Interpretation
+## Verification, Limits and Interpretation
 
 Substitution checks (each solution inserted into its equation):
 

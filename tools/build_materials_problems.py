@@ -15,9 +15,8 @@ Per note (same layout as the Topic 4 notes):
     - `# ✏️ Problem: T5-NN — Title` gives the card number and title;
     - `## 📄 Official Statement` is a blockquote: the statement (paragraphs, lists, tables, figure embeds)
       and a last line `*(Solution: ...)*` with the key printed on the sheet (the `.solution-box`);
-    - the four numbered sections (`## ... 1. Title` to `## ... 4. Title`; the older notes write `## ... Phase k`)
-      fill the four solution blocks; `### ` headings become bold paragraphs;
-    - `## ✅ Check against the official solution` closes phase 4 (callouts `> [!warning]` are kept);
+    - the four numbered sections (`## ... 1. Title` to `## ... 4. Title`) fill the four solution blocks; `### ` headings become bold paragraphs;
+    - `## ✅ Check against the official solution` closes the fourth block (callouts `> [!warning]` are kept);
     - `## 🔗 Related Links` is not rendered.
 Figure embeds `![[attachments/T<k>/<name>.svg]]` come from tools/figures/materials_t<k>.py (the SVG files are
 written to vault/attachments/T<k> together with the page). The head, header and footer are those of the
@@ -42,8 +41,8 @@ import source_links as sl  # noqa: E402
 
 VAULT = REPO / "vault" / "02 - Aerospace Materials I"
 SHELL = "subjects/aerospace-materials-1/problemas/topic-4-phase-diagrams.html"
-# Labels shown on the four solution blocks. The notes still use "## ... Phase k" headings to delimit them (internal
-# only): no page shows the word "Phase" (AGENTS.md, "Problem-solving standard").
+# Labels shown on the four solution blocks. The notes delimit them with their numbered headings ("## ... 1. Title");
+# no note and no page shows the word "Phase" (AGENTS.md, "Problem-solving standard").
 PHASES = {1: "Hypotheses &amp; Parameters", 2: "Model &amp; Strategy",
           3: "Step-by-Step Calculation", 4: "Result &amp; Checks"}
 TOPICS = {
@@ -143,9 +142,9 @@ def card(note, figure, cfg):
             stmt.append(line)
     phases = {}
     for k, lines in sec.items():
-        m = re.search(r"Phase (\d)|^\D*?([1-4])\.\s", k)
+        m = re.search(r"^\D*?([1-4])\.\s", k)
         if m:
-            phases[int(m.group(1) or m.group(2))] = list(lines)
+            phases[int(m.group(1))] = list(lines)
     check = next((v for k, v in sec.items() if "Check against" in k), None)
     if sorted(phases) != [1, 2, 3, 4]:
         raise SystemExit(f"{note['name']}: expected phases 1-4, found {sorted(phases)}")

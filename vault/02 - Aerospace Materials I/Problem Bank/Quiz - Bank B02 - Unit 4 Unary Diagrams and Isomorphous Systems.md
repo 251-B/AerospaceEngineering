@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 4: unary diagrams, allotropy of iron, cooling curves and isomorphous systems"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 4: unary diagrams, allotropy of iron, cooling curves and isomorphous systems"
 bank_id: B02
 title: "Unary diagrams and isomorphous systems"
 category: mt2_test_block
@@ -12,7 +13,7 @@ concepts:
   - u4-liquidus-solidus
   - u4-complete-solubility
 difficulty: 1
-origen: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf; not official exercises. Data from Session 7 Slides 3-11 and Session 9 Slide 3."
+sources: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf; not official exercises. Data from Session 7 Slides 3-11 and Session 9 Slide 3."
 tags:
   - problem-bank
   - midterm-2

@@ -1,14 +1,16 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 3: Conservation Laws"
+type: problem
+subject: Fluid Mechanics
+unit: 3
+topic: "Topic 3: Conservation Laws"
 tags:
-  - problema-examen
-  - leyes-de-conservacion
-  - momento-lineal
-  - energia
+  - exam-problem
+  - conservation-laws
+  - linear-momentum
+  - energy
   - cascada
-dificultad: media
-fuente: "sources/cuatrimestre-1/01-fluid-mechanics/unit-03-conservation-laws/problemas/CL4.pdf"
+difficulty: 2
+sources: "sources/cuatrimestre-1/01-fluid-mechanics/unit-03-conservation-laws/problemas/CL4.pdf"
 id: "cl4"
 pill: "CL4: Cascade"
 tags_html:
@@ -32,7 +34,7 @@ A planar uniform stream of air with pressure $p_1$, density $\rho_1$ and velocit
 
 Source: CL4.pdf (page 1). Notes.pdf, Chapter 3: integral mass balance Eq. 3.11, integral momentum balance Eq. 3.36, integral total energy balance Eq. 3.46, force on a body Eq. 3.32.
 
-## Phase 1: Hypotheses, Data and Unknowns
+## Hypotheses, Data and Unknowns
 
 - Steady planar flow through an infinite array of identical aerofoils (pitch $L$), so the flow is periodic in $y$; uniform far upstream (1) and far downstream (2).
 - Neglect $\bar{g}$; aerofoils thermally insulated; compressible fluid. Viscous stresses and heat conduction negligible in the uniform sections.
@@ -47,7 +49,7 @@ Source: CL4.pdf (page 1). Notes.pdf, Chapter 3: integral mass balance Eq. 3.11, 
 | $F_x$, $F_y$ | force on each aerofoil per unit length | N/m |
 | $\gamma$ | specific-heat ratio of the gas (perfect gas, introduced in the solution) | 1 |
 
-## Phase 2: Frames, Control Volume and Surfaces
+## Frames, Control Volume and Surfaces
 
 - Frame fixed to the array; $\bar{e}_x$ along the incoming stream, $\bar{e}_y$ along the array. Fixed control volume, $\bar{v}_c = 0$, one period high.
 - Surfaces: $\Sigma_1$ (far upstream, height $L$, $\bar{n} = -\bar{e}_x$), $\Sigma_2$ (far downstream, height $L$, $\bar{n} = +\bar{e}_x$), $\Sigma_{l1}$ and $\Sigma_{l2}$ (upper and lower stream surfaces, $\bar{v}\cdot\bar{n} = 0$), $\Sigma_w$ (aerofoil surface, $\bar{v} = 0$, insulated).
@@ -60,7 +62,7 @@ Force on each aerofoil (per unit length), with $\bar{n}$ the outward normal of t
 
 $$ \boxed{\,\bar{F} = F_x\bar{e}_x + F_y\bar{e}_y = \int_{\Sigma_w}p\,\bar{n}\,d\sigma - \int_{\Sigma_w}\bar{\bar{\tau}}'\cdot\bar{n}\,d\sigma\,} $$
 
-## Phase 3: Balances, Surface by Surface
+## Balances, Surface by Surface
 
 **Mass (Notes Eq. 3.11)**
 
@@ -113,7 +115,7 @@ $$ \boxed{\,\frac{\gamma}{\gamma - 1}\left(\frac{p_2}{\rho_2} - \frac{p_1}{\rho_
 
 (1) to (4) are four equations for the four unknowns $p_2$, $\rho_2$, $v_{2x}$, $v_{2y}$, which answers the question.
 
-## Phase 4: Interpretation, Limits and Dimensional Check
+## Interpretation, Limits and Dimensional Check
 
 - (3): the transverse force on an aerofoil equals minus the $y$ momentum given to the stream; the flow is deflected opposite to the force. (2) splits the streamwise force into a pressure drop and a momentum change.
 - $\bar{F} = 0$: (1) to (4) are satisfied by state 2 = state 1. Incompressible limit ($\rho_2 = \rho_1$): $v_{2x} = v_{1x}$ and $p_1 - p_2 = F_x/L$.

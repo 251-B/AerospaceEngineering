@@ -1,5 +1,8 @@
 ---
-subject: Mechanics Applied to Aerospace Engineering
+type: concept
+subject: Engineering Mechanics
+unit: 1
+course_title: "Mechanics Applied to Aerospace Engineering"
 topic: 1 - Fundamentals and Particle Kinematics
 tags:
   - theory
@@ -7,10 +10,11 @@ tags:
   - degrees-of-freedom
   - generalized-coordinates
   - constraints
-difficulty: medium
+difficulty: 2
 prerequisites:
   - "Linear Algebra"
   - "Multivariable Calculus"
+summary: "States the configuration degrees-of-freedom counting rule, generalized coordinates, and coordinate-selection pitfalls."
 ---
 
 # 📖 Concept: Configuration Degrees of Freedom, Generalized Coordinates, and Constraints
@@ -31,9 +35,9 @@ In mechanical systems, physical constraints restrict the freedom of motion:
 ---
 
 ## 📐 2. Counting Rule for Degrees of Freedom
-
-For a system of $N$ point particles subject to $k$ independent holonomic (geometric) constraints:
-$$ \text{DOF} = 3N - k $$
+For $N$ point particles subject to $k$ independent holonomic constraints, configuration degrees of freedom equal:
+$$\boxed{\text{DOF} = 3N - k}$$
+Independent **generalized coordinates** $(q_1, \dots, q_n)$ parametrize this $n$-dimensional **configuration space** while automatically satisfying all holonomic constraints; see [[Topic 1 - Kinematics of a Point Particle#🎛️ 7. Degrees of Freedom, Generalized Coordinates, and Constraints|7. Degrees of Freedom, Generalized Coordinates, and Constraints]] and [[Topic 3 - Constraints and Reaction Forces#🧭 1. Introduction to Constraints & Configuration Degrees of Freedom (Slides 3–4, Notes 6.1–6.2)|1. Introduction to Constraints & Configuration Degrees of Freedom]].
 
 | Mechanical System | Space Dimension | Constraint Equations | Configuration DOF | Ideal Generalized Coordinates |
 | :--- | :--- | :--- | :--- | :--- |
@@ -41,13 +45,6 @@ $$ \text{DOF} = 3N - k $$
 | **Particle on a surface** | $\mathbb{R}^3$ ($3$) | $f(x,y,z) = 0$ ($1$) | **2** | Surface parameters $(\alpha, \beta)$ or $\{R, \theta\}$ |
 | **Particle on a wire / curve** | $\mathbb{R}^3$ ($3$) | $f=0, \; g=0$ ($2$) | **1** | Arc length coordinate $s$ or angle $\theta$ |
 | **Free Rigid Body in 3D space** | $\mathbb{R}^3$ | Rigidity condition | **6** | 3 CM position coords $(x_G, y_G, z_G)$ + 3 Euler angles $(\psi, \theta, \phi)$ |
-
----
-
-## 🔍 3. Generalized Coordinates and Configuration Space
-
-* **Generalized Coordinates ($q_1, q_2, \dots, q_n$):** Any set of $n$ independent scalar parameters that uniquely describe the configuration of the mechanical system while automatically fulfilling all holonomic constraints.
-* **Configuration Space:** The $n$-dimensional manifold formed by all permissible values of the generalized coordinates.
 
 ---
 

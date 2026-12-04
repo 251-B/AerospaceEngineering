@@ -1,12 +1,13 @@
 ---
+type: source
 subject: "Advanced Maths"
 tags:
   - source
   - examenes
-  - not-referenced
+  - published
 path: "sources/cuatrimestre-1/04-advanced-maths/examenes/MATHS_FIRSTPARTIAL_2016_PRACTICE.pdf"
 kind: examenes
-status: not-referenced
+status: published
 bytes: 84259
 ---
 
@@ -19,7 +20,7 @@ bytes: 84259
 - **Path:** `sources/cuatrimestre-1/04-advanced-maths/examenes/MATHS_FIRSTPARTIAL_2016_PRACTICE.pdf`
 - **Kind:** examenes
 - **Size:** 84.3 kB
-- **Status:** not referenced yet: no vault note mentions this file, so its content still has to be extracted
+- **Status:** published in the portal's PDF library (assets/data/sources.js); no vault note cites it yet
 
 ## Referenced by
 

@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 7: thermal conductivity and temperature, heat flow, thermal stresses in constrained bodies and thermal shock"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 7: thermal conductivity and temperature, heat flow, thermal stresses in constrained bodies and thermal shock"
 bank_id: B52
 title: "Thermal stresses and thermal shock"
 category: mt2_test_block
@@ -12,7 +13,7 @@ concepts:
   - u7-thermal-shock-gradients
   - u7-thermal-shock-resistance
 difficulty: 2
-origen: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf, including Q1.4 from the June 2017 final exam. Content and data from Session 15, Slides 36, 38, 40, 42 and 45-48."
+sources: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf, including Q1.4 from the June 2017 final exam. Content and data from Session 15, Slides 36, 38, 40, 42 and 45-48."
 tags:
   - problem-bank
   - midterm-2

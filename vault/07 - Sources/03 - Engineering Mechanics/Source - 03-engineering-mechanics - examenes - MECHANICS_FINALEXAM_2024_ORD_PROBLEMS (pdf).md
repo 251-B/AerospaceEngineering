@@ -1,12 +1,13 @@
 ---
+type: source
 subject: "Engineering Mechanics"
 tags:
   - source
   - examenes
-  - not-referenced
+  - published
 path: "sources/cuatrimestre-1/03-engineering-mechanics/examenes/MECHANICS_FINALEXAM_2024_ORD_PROBLEMS.pdf"
 kind: examenes
-status: not-referenced
+status: published
 bytes: 7996742
 ---
 
@@ -19,7 +20,7 @@ bytes: 7996742
 - **Path:** `sources/cuatrimestre-1/03-engineering-mechanics/examenes/MECHANICS_FINALEXAM_2024_ORD_PROBLEMS.pdf`
 - **Kind:** examenes
 - **Size:** 8.0 MB
-- **Status:** not referenced yet: no vault note mentions this file, so its content still has to be extracted
+- **Status:** published in the portal's PDF library (assets/data/sources.js); no vault note cites it yet
 
 ## Referenced by
 

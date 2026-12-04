@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 6: resistivity of metals applied to wires, strengthening strategies, ionic conductors, graphene and conductive polymers"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 6: resistivity of metals applied to wires, strengthening strategies, ionic conductors, graphene and conductive polymers"
 bank_id: B53
 title: "Metallic and ionic conduction applied"
 category: mt2_test_block
@@ -17,7 +18,7 @@ concepts:
   - u6-ionic-metal-temperature
   - u6-polymer-doping-scale
 difficulty: 2
-origen: "Includes Question 5 of MATERIALS_FINALEXAM_2012_EXTRA.pdf alongside practice items in the style of Part I. Content and data from Session 13 Slides 10-23."
+sources: "Includes Question 5 of MATERIALS_FINALEXAM_2012_EXTRA.pdf alongside practice items in the style of Part I. Content and data from Session 13 Slides 10-23."
 tags:
   - problem-bank
   - midterm-2

@@ -3,7 +3,7 @@
 
 Every note in vault/05 - Business Management/Problem Bank/ named "Problem - Bank <ID> - <title>.md" is one bank item:
 Pnn are 4-point Extra Practice problems, Cnn are 2-point short theory cases. The note carries its metadata in the YAML
-frontmatter (bank_id, title, category, archetype or theme, unit, difficulty, points, time_minutes, tags, origen, official,
+frontmatter (bank_id, title, category, archetype or theme, unit, difficulty, points, time_minutes, tags, sources, official,
 page) and its content in "## " sections:
 
     ## Statement                       -> statement_html
@@ -59,7 +59,7 @@ ARCHETYPES = {
     "financing-leverage": "Financing & leverage",
 }
 UNITS = {1: "Topic 1 · The firm", 2: "Topic 2 · Value creation", 3: "Topic 3 · Financial management (I)"}
-REQUIRED = ("bank_id", "title", "category", "unit", "difficulty", "points", "time_minutes", "tags", "origen")
+REQUIRED = ("bank_id", "title", "category", "unit", "difficulty", "points", "time_minutes", "tags", "sources")
 _NAME = re.compile(r"Problem - Bank ([PC]\d{2}) - .+\.md$")
 _SUB = re.compile(r"\(([a-z])\)\s+(.*?)\s*\[(\d+(?:\.\d+)?)\s*pts?\]\s*$")
 _EMBED = re.compile(r"^!\[\[([^\]#|]+)#([^\]|]+)\]\]\s*$")
@@ -216,7 +216,7 @@ def _parse(path, where, meta, body):
         "theme": meta.get("theme") or archetype,
         "unit": meta["unit"], "title": meta["title"], "difficulty": meta["difficulty"], "points": points,
         "time_minutes": meta["time_minutes"], "tags": [t for t in meta["tags"] if t != "problem-bank"],
-        "official": bool(meta.get("official", False)), "source": meta["origen"],
+        "official": bool(meta.get("official", False)), "source": meta["sources"],
         "vault_note": path.relative_to(REPO).as_posix() if path.is_relative_to(REPO) else path.name,
         "page": meta.get("page"),
         "statement_html": None, "setup_html": None, "subquestions": [], "interpretation_html": None,

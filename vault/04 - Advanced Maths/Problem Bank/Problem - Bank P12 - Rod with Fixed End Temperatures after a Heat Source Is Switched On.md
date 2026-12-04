@@ -1,6 +1,7 @@
 ---
-materia: Advanced Maths
-tema: "Unit 6: heat equation with non-homogeneous boundary data"
+type: problem
+subject: Advanced Maths
+topic: "Unit 6: heat equation with non-homogeneous boundary data"
 bank_id: P12
 title: "Heat equation with a constant source and fixed, different end temperatures: steady state, separation of variables for the deviation, series solution and the time constant of the slowest mode"
 category: midterm_2_problem
@@ -11,7 +12,7 @@ difficulty: 2
 points: 5.0
 time_minutes: 45
 official: false
-origen: "Problem written for the bank in the style of MATHS_SECONDPARTIAL_2020_G45_SOL, MATHS_SECONDPARTIAL_2025_G46_SOL; not an official exercise. Verified with scripts/am_bank/p12.py"
+sources: "Problem written for the bank in the style of MATHS_SECONDPARTIAL_2020_G45_SOL, MATHS_SECONDPARTIAL_2025_G46_SOL; not an official exercise. Verified with scripts/am_bank/p12.py"
 tags:
   - problem-bank
   - midterm-2
@@ -43,13 +44,13 @@ with constant diffusivity $k>0$ and constant source $Q>0$ (in K/s).
 
 ## Setup
 
-#### Phase 1. Hypotheses and setup
+#### Hypotheses and setup
 
 - Unknown $u(x,t)$, independent variables $x\in[0,L]$, $t\ge0$. One-dimensional conduction, constant properties, uniform volumetric source.
 - Operator: linear, second order, parabolic; **non-homogeneous** twice: the source $Q$ in the equation and the Dirichlet data $T_A,T_B$ (non-zero). Separation of variables needs homogeneous boundary conditions, so the inhomogeneities are removed first with the steady state.
 - Data: $L$ [m], $k$ [m$^2$/s], $Q$ [K/s], $T_A,T_B$ [°C or K].
 
-#### Phase 2. Canonical formulation
+#### Canonical formulation
 
 $$u_t=k u_{xx}+Q,\quad u(0,t)=T_A,\quad u(L,t)=T_B,\quad u(x,0)=u_0(x)$$
 Split $u(x,t)=u_s(x)+v(x,t)$, where $u_s$ absorbs the source and the boundary data and $v$ solves a homogeneous problem with homogeneous Dirichlet conditions (Haberman Sec. 7.2).
@@ -193,7 +194,7 @@ $\dfrac{32}{\pi^3}e^{-t_{99}/\tau_1}=0.01\Rightarrow t_{99}=\tau_1\ln\dfrac{3200
 
 ## Interpretation
 
-#### Phase 4. Asymptotic and physical checks
+#### Asymptotic and physical checks
 
 - **Limits:** $Q\to0$ gives $u_s=u_0$ and $v\equiv0$: nothing happens, as expected. $t\to\infty$: $u\to u_s$, a parabola above the straight line between $T_A$ and $T_B$; with these numbers its maximum is interior, at $x^*=\dfrac L2+\dfrac{k(T_B-T_A)}{QL}=0.25+0.2=0.45$ m, since $u_s'(x^*)=0$.
 - **Checks:** dimensions: $\dfrac{Q}{k}x^2$ is $\dfrac{\text{K s}^{-1}}{\text{m}^2\text{s}^{-1}}\text{m}^2=$ K; $\tau_1=L^2/k$ is s. Each mode satisfies $v_t=kv_{xx}$ and vanishes at both ends; the series at $t=0$ reproduces $u_0$ (checked numerically in the script).

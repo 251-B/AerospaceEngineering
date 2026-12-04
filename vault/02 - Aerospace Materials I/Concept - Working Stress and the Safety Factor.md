@@ -1,14 +1,17 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 5: Mechanical Properties"
-fuentes: "Session 11 T5 Mechanical properties I.pdf, Slide 29"
+type: concept
+subject: Aerospace Materials I
+unit: 5
+topic: "Topic 5: Mechanical Properties"
+sources: "Session 11 T5 Mechanical properties I.pdf, Slide 29"
 tags:
   - concept
   - working-stress
   - safety-factor
-dificultad: low
-prerrequisitos:
+difficulty: 1
+prerequisites:
   - "[[Concept - Yield Strength and the 0.2 Percent Offset]]"
+summary: "Defines working stress from yield strength and the design safety factor."
 ---
 
 # Concept: Working Stress and the Safety Factor
@@ -24,7 +27,7 @@ prerrequisitos:
 - Slide 29: security factor and working stress.
 
 ## Related
-- [[Topic 5 - Mechanical Properties]] (Section 7.2)
+- [[Topic 5 - Mechanical Properties#7.2 Working stress Session 11 Slide 29|7.2 Working stress]]
 - [[Concept - Yield Strength and the 0.2 Percent Offset]]
 
 **Back to:** [[Topic 5 - Mechanical Properties]]

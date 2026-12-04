@@ -1,8 +1,8 @@
 ---
-subject: Engineering Mechanics
 type: schedule
+subject: Engineering Mechanics
 calendar: engineering-mechanics
-source: sources/cuatrimestre-1/03-engineering-mechanics/schedule/weekly-planning-mechanics_G46.pdf
+sources: sources/cuatrimestre-1/03-engineering-mechanics/schedule/weekly-planning-mechanics_G46.pdf
 basis: plan
 term_end: 2026-12-14
 tags:

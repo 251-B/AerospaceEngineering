@@ -1,6 +1,7 @@
 ---
-materia: Engineering Mechanics
-tema: "Units 2, 3 and 5: a moving constraint, reactions between two bodies and first integrals of a system"
+type: problem
+subject: Engineering Mechanics
+topic: "Units 2, 3 and 5: a moving constraint, reactions between two bodies and first integrals of a system"
 bank_id: P16
 title: "Particle on a free wedge: a moving constraint, the reaction, momentum and energy, and the limit of a massless wedge"
 category: midterm_problem
@@ -11,7 +12,7 @@ difficulty: 2
 points: 10.0
 time_minutes: 60
 official: false
-origen: "Problem written for the bank in the style of the Midterm 1 papers (MECHANICS_FIRSTPARTIAL_2015 to 2019); not an official exercise. Verified with scripts/mechanics/p16.py"
+sources: "Problem written for the bank in the style of the Midterm 1 papers (MECHANICS_FIRSTPARTIAL_2015 to 2019); not an official exercise. Verified with scripts/mechanics/p16.py"
 tags:
   - problem-bank
   - midterm-1

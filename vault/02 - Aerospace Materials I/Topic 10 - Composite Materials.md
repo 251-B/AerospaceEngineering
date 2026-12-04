@@ -1,7 +1,9 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 10: Composite Materials"
-fuentes: "Session 21 T10 Composites I.pdf, Slides 1-43; Session 22 T10 Composites II.pdf, Slides 1-29; Session 23 T10 Composites III.pdf, Slides 1-65"
+type: topic
+subject: Aerospace Materials I
+unit: 10
+topic: "Topic 10: Composite Materials"
+sources: "Session 21 T10 Composites I.pdf, Slides 1-43; Session 22 T10 Composites II.pdf, Slides 1-29; Session 23 T10 Composites III.pdf, Slides 1-65"
 tags:
   - theory
   - topic-moc
@@ -22,8 +24,8 @@ tags:
   - autoclave
   - metal-matrix-composites
   - ceramic-matrix-composites
-dificultad: medium
-prerrequisitos:
+difficulty: 2
+prerequisites:
   - "[[Topic 5 - Mechanical Properties]]"
   - "[[Topic 8 - Ceramic Materials]]"
   - "[[Topic 9 - Polymers]]"

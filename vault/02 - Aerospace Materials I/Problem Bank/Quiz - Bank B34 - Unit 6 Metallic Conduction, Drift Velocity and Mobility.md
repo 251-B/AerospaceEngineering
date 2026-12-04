@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 6: band structure of metals, Ohm's law, drift velocity, mobility and the origin of resistivity"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 6: band structure of metals, Ohm's law, drift velocity, mobility and the origin of resistivity"
 bank_id: B34
 title: "Metallic conduction, drift velocity and mobility"
 category: mt2_test_block
@@ -12,7 +13,7 @@ concepts:
   - u6-drift-velocity-mobility
   - u6-collisions-origin-resistivity
 difficulty: 2
-origen: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf; not official exercises. Content and data from Session 13 Slides 6-13 and 31."
+sources: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf; not official exercises. Content and data from Session 13 Slides 6-13 and 31."
 tags:
   - problem-bank
   - midterm-2

@@ -1,9 +1,11 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 5: Coupled Nonlinear Systems and the Phase Plane"
+type: problem-set
+subject: Advanced Maths
+unit: 5
+topic: "Tema 5: Coupled Nonlinear Systems and the Phase Plane"
 tags:
   - problem-set
-  - problemas-resueltos
+  - solved-problems
 ---
 
 # Problem Set - Chapter 5

@@ -1,6 +1,7 @@
 ---
-materia: Advanced Maths
-tema: "Unit 4: planar linear systems and phase portraits"
+type: problem
+subject: Advanced Maths
+topic: "Unit 4: planar linear systems and phase portraits"
 bank_id: P05
 title: "The system x' = A(a) x with A = (-4, a; 1, 0): type of the origin for every a, the stable node a = -3 with P, P^{-1}, P^{-1}AP, and the stable focus a = -8 in real form with its sense of rotation"
 category: midterm_1_problem
@@ -11,7 +12,7 @@ difficulty: 2
 points: 5.0
 time_minutes: 30
 official: false
-origen: "Problem written for the bank in the style of MATHS_FIRSTPARTIAL_2020_G47_SOL, MATHS_FIRSTPARTIAL_2025_G47_SOL; not an official exercise. Verified with scripts/am_bank/p05.py"
+sources: "Problem written for the bank in the style of MATHS_FIRSTPARTIAL_2020_G47_SOL, MATHS_FIRSTPARTIAL_2025_G47_SOL; not an official exercise. Verified with scripts/am_bank/p05.py"
 tags:
   - problem-bank
   - midterm-1
@@ -37,13 +38,13 @@ The type of the origin changes with $a$. Afterwards two values are studied in de
 
 ## Setup
 
-#### Phase 1. Hypotheses and setup
+#### Hypotheses and setup
 
 - Unknown $\mathbf x(t)\in\mathbb R^2$, $t\in\mathbb R$; parameter $a\in\mathbb R$.
 - Operator: first-order, linear, homogeneous, constant coefficients: solutions exist for all $t$, are unique, and $\mathbf x\equiv\mathbf0$ is always an equilibrium. It is the only one when $\det A\neq0$.
 - The type of $\mathbf 0$ is read from $\tau=\operatorname{tr}A$, $\delta=\det A$ and $\Delta=\tau^2-4\delta$ (**extension**: the $(\tau,\delta,\Delta)$ table is derived from $\lambda^2-\tau\lambda+\delta=0$; Robinson Ch. 31 lists the cases by type of eigenvalue).
 
-#### Phase 2. Canonical formulation
+#### Canonical formulation
 
 $\tau=-4+0=-4$ for every $a$, $\ \delta=(-4)(0)-a\cdot1=-a$, $\ \Delta=16+4a$. With an invertible matrix $P$ of (generalised) eigenvectors, $\mathbf x=P\mathbf z$ turns the system into $\dot{\mathbf z}=(P^{-1}AP)\,\mathbf z$ with $P^{-1}AP$ diagonal, a Jordan block, or the rotation-dilation block $\begin{pmatrix}\rho&\omega\\-\omega&\rho\end{pmatrix}$.
 
@@ -188,7 +189,7 @@ At $(1,0)^T$, $\dot{\mathbf x}=A(1,0)^T=(-4,1)^T$: the velocity on the positive 
 
 ## Interpretation
 
-#### Phase 4. Asymptotic and physical checks
+#### Asymptotic and physical checks
 
 - **Limits:** for every $a<0$ all solutions tend to $\mathbf0$ as $t\to\infty$ (asymptotic stability); for $a=0$ they tend to points of the $x_2$-axis; for $a>0$ only the orbits on the stable eigenline reach the origin. As $a\to-4^\pm$ the node's two eigenlines merge (from $a>-4$) or the spiral's rotation rate $\omega=\sqrt{-4-a}$ goes to $0$ (from $a<-4$): the improper node is the common boundary.
 - **Checks:** $P^{-1}AP$ and $Q^{-1}AQ$ were multiplied out; both IVP solutions satisfy the system and the initial data; $\operatorname{tr}(P^{-1}AP)=-4=\tau$ and $\det(P^{-1}AP)=3=\delta$ for $a=-3$, and the same for $a=-8$ ($-4$ and $8$).

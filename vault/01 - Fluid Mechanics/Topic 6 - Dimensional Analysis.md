@@ -1,14 +1,16 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 6: Dimensional Analysis"
-fuentes:
+type: topic
+subject: Fluid Mechanics
+unit: 6
+topic: "Topic 6: Dimensional Analysis"
+sources:
   - "Notes.pdf (Sánchez & Rodríguez-Rodríguez, UC3M), Chapter 6, pp. 57-71 (PDF pages 66-80)"
 tags:
   - moc-topic
   - fluid-mechanics
   - dimensional-analysis
   - second-year
-dificultad: medium
+difficulty: 2
 ---
 
 # Topic 6: Dimensional Analysis

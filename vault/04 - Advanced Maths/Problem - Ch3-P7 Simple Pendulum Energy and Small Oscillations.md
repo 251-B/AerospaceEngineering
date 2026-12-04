@@ -1,14 +1,16 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 3: Second-Order Linear ODEs General Theory and Constant Coefficients"
-origen: "ProblemsCh3.pdf — Exercise 7"
-dificultad: media
+type: problem
+subject: Advanced Maths
+unit: 3
+topic: "Tema 3: Second-Order Linear ODEs General Theory and Constant Coefficients"
+sources: "ProblemsCh3.pdf — Exercise 7"
+difficulty: 2
 tags:
-  - problema-resuelto
+  - solved-problem
   - pendulo-simple
-  - conservacion-energia
-  - pequenas-oscilaciones
-  - mecanica-lagrangiana
+  - energy-conservation
+  - small-oscillations
+  - lagrangian-mechanics
 ---
 
 # ✏️ Problem 3.7: Simple Pendulum Energy and Small Oscillations
@@ -24,7 +26,7 @@ Consider a so-called simple pendulum whose shaft has length $L$ and negligible m
 
 ---
 
-## 📊 1. Identificación de Datos e Hipótesis (Phase 1)
+## 📊 1. Identificación de Datos e Hipótesis
 
 ### Physical Parameters & Geometry:
 - Shaft length: $L$ (rigid, massless rod).
@@ -38,7 +40,7 @@ Consider a so-called simple pendulum whose shaft has length $L$ and negligible m
 
 ---
 
-## 🧠 2. Estrategia y Planteamiento Físico (Phase 2)
+## 🧠 2. Estrategia y Planteamiento Físico
 
 ### Plan:
 1. **Potential Energy $V(\theta)$:** Compute height relative to the lowest point $y_0 = -L$, setting $V(0) = 0$.
@@ -52,7 +54,7 @@ The small-oscillation equation is $x'' + px' + qx = 0$ with $p = 0$, $q = g/L$: 
 
 ---
 
-## 🔢 3. Resolución Matemática Paso a Paso (Phase 3)
+## 🔢 3. Resolución Matemática Paso a Paso
 
 ### Part (i): Gravitational Potential Energy $V(\theta)$
 With the pivot at the origin $(0, 0)$ and the upward vertical along the positive $y$-axis:
@@ -123,7 +125,7 @@ $$ \mathbf{\omega = \sqrt{\frac{g}{L}}} \quad \left[\text{rad/s}\right], \qquad 
 
 ---
 
-## 🎯 4. Resultado Final y Conclusiones Físicas (Phase 4)
+## 🎯 4. Resultado Final y Conclusiones Físicas
 
 ### Master Equation Summary:
 

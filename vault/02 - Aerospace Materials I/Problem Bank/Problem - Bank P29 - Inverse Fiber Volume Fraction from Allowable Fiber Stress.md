@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 10: composite materials"
+type: problem
+subject: Aerospace Materials I
+topic: "Unit 10: composite materials"
 bank_id: P29
 title: "Inverse fiber volume fraction from allowable fiber stress"
 category: mt3_problem
@@ -11,7 +12,7 @@ difficulty: 3
 points: 5.0
 time_minutes: 30
 official: false
-origen: "Problem written for the bank in the style of the final of January 2016 (question 10) in MATERIALS_FINALEXAM_2016_ORD_SOL.pdf and Problems T10_CompositeMaterials.pdf (Problems 9 and 10); not an official exercise. Verified with tools/materials_bank/verify_mt3.py"
+sources: "Problem written for the bank in the style of the final of January 2016 (question 10) in MATERIALS_FINALEXAM_2016_ORD_SOL.pdf and Problems T10_CompositeMaterials.pdf (Problems 9 and 10); not an official exercise. Verified with tools/materials_bank/verify_mt3.py"
 tags:
   - problem-bank
   - midterm-3

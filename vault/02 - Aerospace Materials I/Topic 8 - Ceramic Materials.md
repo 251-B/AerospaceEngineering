@@ -1,7 +1,9 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 8: Ceramic Materials"
-fuentes: "Session 16 T8 Ceramic materials.pdf, Slides 1-32; Session 18 T8 Processing of ceramic materials.pdf, Slides 1-43"
+type: topic
+subject: Aerospace Materials I
+unit: 8
+topic: "Topic 8: Ceramic Materials"
+sources: "Session 16 T8 Ceramic materials.pdf, Slides 1-32; Session 18 T8 Processing of ceramic materials.pdf, Slides 1-43"
 tags:
   - theory
   - topic-moc
@@ -14,8 +16,8 @@ tags:
   - ceramic-processing
   - sintering
   - thermal-protection
-dificultad: medium
-prerrequisitos:
+difficulty: 2
+prerequisites:
   - "[[Topic 1 - Bonding in Solids and Material Properties]]"
   - "[[Topic 2 - Structure of Materials and Crystalline Defects]]"
   - "[[Topic 5 - Mechanical Properties]]"

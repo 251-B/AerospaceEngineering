@@ -1,14 +1,16 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 4: The Navier-Stokes Equations"
+type: problem
+subject: Fluid Mechanics
+unit: 4
+topic: "Topic 4: The Navier-Stokes Equations"
 tags:
-  - problema-examen
+  - exam-problem
   - navier-stokes
-  - cilindros-coaxiales
+  - coaxial-cylinders
   - par
-  - disipacion-viscosa
-dificultad: media
-fuente: "sources/cuatrimestre-1/01-fluid-mechanics/unit-04-navier-stokes/problemas/NS2.pdf"
+  - viscous-dissipation
+difficulty: 2
+sources: "sources/cuatrimestre-1/01-fluid-mechanics/unit-04-navier-stokes/problemas/NS2.pdf"
 id: "ns2"
 pill: "NS2: Cylinders"
 tags_html:
@@ -21,7 +23,7 @@ tags_html:
 # Problem NS2: Rotating Coaxial Cylinders
 
 > Official UC3M Navier-Stokes problem collection (Introduction to Fluid Mechanics). Part of [[Topic 4 - The Navier-Stokes Equations]]. Related: [[Concept - Navier-Poisson Constitutive Equation|Navier-Poisson law]], [[Concept - Fourier's Law and Heat Conduction|Fourier's law]], [[Formula Sheet - Topic 3 Conservation Laws|Topic 3 formula sheet]].
-> Method: the statement is transcribed word for word; the solution follows the four phases (setup, frames and field form, step-by-step derivation, interpretation), with continuity and each component of the Navier-Stokes equations simplified term by term and every integration constant fixed with its boundary condition.
+> Method: the statement is transcribed word for word; the solution follows the four steps (setup, frames and field form, step-by-step derivation, interpretation), with continuity and each component of the Navier-Stokes equations simplified term by term and every integration constant fixed with its boundary condition.
 
 ## Statement
 
@@ -38,7 +40,7 @@ Consider the steady planar motion of a perfect liquid of density $\rho$, viscosi
 
 Source: NS2.pdf (page 1). Notes.pdf, Chapter 4: continuity Eq. 4.40, perfect-liquid momentum Eq. 4.41 in cylindrical coordinates, energy Eq. 4.42, stress components in cylindrical coordinates.
 
-## Phase 1: Hypotheses, Data and Unknowns
+## Hypotheses, Data and Unknowns
 
 - Steady planar motion ($v_z = 0$, $\partial/\partial z = 0$) of a perfect liquid with constant $\rho$, $\mu$, $k$, $c$: equations (4.40)-(4.42) in cylindrical coordinates.
 - Axisymmetric: $\partial/\partial\theta = 0$ for every variable.
@@ -55,7 +57,7 @@ Source: NS2.pdf (page 1). Notes.pdf, Chapter 4: continuity Eq. 4.40, perfect-liq
 | $\rho$, $\mu$, $k$ | density, viscosity, thermal conductivity | kg/m$^3$, Pa s, W/(m K) |
 | $C_1$, $C_2$ | integration constants of $v_\theta$ | 1/s, m$^2$/s |
 
-## Phase 2: Frames, Field Form and Boundary Conditions
+## Frames, Field Form and Boundary Conditions
 
 - Cylindrical frame $(r,\theta,z)$ centred on the common axis, with $\bar{e}_r$, $\bar{e}_\theta$, $\bar{e}_z$ orthonormal and right-handed ($\bar{e}_r\wedge\bar{e}_\theta = \bar{e}_z$); the frame is attached to the laboratory, which is inertial.
 - Field form: $\bar{v} = v_r(r)\,\bar{e}_r + v_\theta(r)\,\bar{e}_\theta$, $p = p(r)$, $T = T(r)$.
@@ -67,7 +69,7 @@ Source: NS2.pdf (page 1). Notes.pdf, Chapter 4: continuity Eq. 4.40, perfect-liq
 | $r = R_1$ | $T = T_1$ | thermal equilibrium at the wall |
 | $r = R_2$ | $T = T_2$ | thermal equilibrium at the wall |
 
-## Phase 3: Step-by-Step Derivation
+## Step-by-Step Derivation
 
 ### 3.1 Continuity and the radial velocity
 
@@ -169,7 +171,7 @@ $$ \int\phi_v\,dV = 2\pi\int_{R_1}^{R_2}\frac{4\mu C_2^2}{r^4}\,r\,dr = 8\pi\mu 
 
 where $C_2(R_2^2 - R_1^2)/(R_1^2R_2^2) = \Omega_1 - \Omega_2$ from (6) was used. It coincides with (15): the power supplied by the cylinders is dissipated in the liquid and leaves as heat through the two walls.
 
-## Phase 4: Interpretation, Limits and Dimensional Check
+## Interpretation, Limits and Dimensional Check
 
 - **Physical meaning.** $v_\theta = C_1r + C_2/r$ is a rigid rotation (the $C_1r$ term) plus an irrotational vortex (the $C_2/r$ term). Only the vortex part is sheared, with $\tau'_{r\theta} \propto 1/r^2$, so the stress is larger on the inner cylinder.
 - **Limits.** For $\Omega_1 = \Omega_2 = \Omega$ the liquid rotates as a rigid body, $v_\theta = \Omega r$, $C_2 = 0$, the torques and the power vanish and $p - p(R_1) = \rho\Omega^2(r^2 - R_1^2)/2$. For $\Omega_2 = 0$ and $R_2 \to \infty$, $v_\theta = \Omega_1R_1^2/r$ and $\bar{M}_1 = -4\pi\mu\Omega_1R_1^2\,\bar{e}_z$, the viscous torque on a spinning cylinder in an unbounded liquid.

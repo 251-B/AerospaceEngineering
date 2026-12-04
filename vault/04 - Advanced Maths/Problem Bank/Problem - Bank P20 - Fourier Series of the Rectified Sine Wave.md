@@ -1,6 +1,7 @@
 ---
-materia: Advanced Maths
-tema: "Unit 5: Fourier series and their convergence"
+type: problem
+subject: Advanced Maths
+topic: "Unit 5: Fourier series and their convergence"
 bank_id: P20
 title: "Fourier series of the full-wave rectified sine |sin x|: coefficients by product-to-sum formulas, uniform convergence with an error bound, and two numerical series"
 category: final_problem
@@ -11,7 +12,7 @@ difficulty: 2
 points: 2.5
 time_minutes: 50
 official: false
-origen: "Problem written for the bank in the style of MATHS_FINALEXAM_2013_ORD, MATHS_FINALEXAM_2021_ORD_SOL and MATHS_FINALEXAM_2022_ORD_SOL; not an official exercise. Verified with scripts/am_bank/p20.py"
+sources: "Problem written for the bank in the style of MATHS_FINALEXAM_2013_ORD, MATHS_FINALEXAM_2021_ORD_SOL and MATHS_FINALEXAM_2022_ORD_SOL; not an official exercise. Verified with scripts/am_bank/p20.py"
 tags:
   - problem-bank
   - final-exam
@@ -54,13 +55,13 @@ Check the value of $S$ independently with partial fractions.
 
 ## Setup
 
-#### Phase 1. Hypotheses and setup
+#### Hypotheses and setup
 
 - Data: $f(x)=\lvert\sin x\rvert$ on $(-\pi,\pi]$, period $2L=2\pi$ ($L=\pi$).
 - Regularity: $f$ is continuous on $\mathbb R$ (also across $x=\pm\pi$, where $\lvert\sin\pi\rvert=0=\lvert\sin(-\pi)\rvert$), and piecewise smooth: $f'(x)=\cos x$ on $(0,\pi)$ and $-\cos x$ on $(-\pi,0)$, with corners (jumps of $f'$) at $x=k\pi$.
 - Symmetry: $f(-x)=\lvert-\sin x\rvert=f(x)$, so $f$ is **even**. In fact $f$ has period $\pi$, which will kill the odd harmonics.
 
-#### Phase 2. Canonical formulation
+#### Canonical formulation
 
 Even $f$ (Haberman Sec. 3.3): $b_n=0$ and the series is a cosine series with
 
@@ -201,7 +202,7 @@ From the telescoping of (b), Step 3, with $K=0$: the partial sum is $S_K=\sum_{k
 
 ## Interpretation
 
-#### Phase 4. Asymptotic and physical checks
+#### Asymptotic and physical checks
 
 - **Limits:** the coefficients decay like $1/n^2$, the rate expected for a continuous function with a jump in its derivative (a function with jumps would give $1/n$); the mean value $a_0=2/\pi\approx0.637$ is the DC output of the rectifier, the classical result for a full-wave rectifier of unit amplitude.
 - **Checks:** every coefficient by direct integration over $(-\pi,0)$ and $(0,\pi)$ (script, $n\le11$); the series at $x=0.7$ and $x=-2.5$ matches $\lvert\sin x\rvert$; Parseval's identity (extension: $\frac1\pi\int_{-\pi}^{\pi}f^2dx=2a_0^2+\sum a_n^2$ in this convention) gives $\sum\frac{1}{(4k^2-1)^2}=\frac{\pi^2-8}{16}$, also checked. Term-by-term differentiation (Haberman Sec. 3.4) is allowed because $f$ is continuous and periodic: the derived series $\frac8\pi\sum\frac{k\sin2kx}{4k^2-1}$ converges to $f'$, and to $0$ (the average of the jump $\pm1$) at $x=k\pi$.

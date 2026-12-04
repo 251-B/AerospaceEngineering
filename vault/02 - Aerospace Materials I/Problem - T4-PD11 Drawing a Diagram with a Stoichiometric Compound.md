@@ -1,8 +1,10 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 4: Phase Diagrams and Solidification"
-origen: "Problems T4_PhaseDiagrams I.pdf, Problem 11"
-dificultad: hard
+type: problem
+subject: Aerospace Materials I
+unit: 4
+topic: "Topic 4: Phase Diagrams and Solidification"
+sources: "Problems T4_PhaseDiagrams I.pdf, Problem 11"
+difficulty: 3
 tags:
   - official-problem
   - solved
@@ -21,7 +23,7 @@ tags:
 
 ---
 
-## 📊 1. Phase 1: Hypotheses and Degrees of Freedom
+## 📊 1. Hypotheses and Degrees of Freedom
 
 ### Hypotheses
 1. Compositions in **atomic percent of B** (at.% B) on the horizontal axis; straight lines between the given points, as the statement asks.
@@ -44,7 +46,7 @@ tags:
 
 ---
 
-## 🧠 2. Phase 2: Frames and Change of Basis
+## 🧠 2. Frames and Change of Basis
 
 Frame: composition (at.% B) against temperature (°C). The diagram is built from straight segments between the points; no change of basis is involved.
 
@@ -54,7 +56,7 @@ Frame: composition (at.% B) against temperature (°C). The diagram is built from
 
 ---
 
-## 🔢 3. Phase 3: Step-by-Step Derivation
+## 🔢 3. Step-by-Step Derivation
 
 ### The diagram
 
@@ -81,7 +83,7 @@ AB₂ melting at 1000 °C involves only two phases (AB₂ and a liquid of the sa
 
 ---
 
-## 🔍 4. Phase 4: Units and Limits, with Physical and Dimensional Verification
+## 🔍 4. Units and Limits, with Physical and Dimensional Verification
 
 ### Checks
 - Each three-phase line has the middle phase in the right place: at 700 °C the liquid (30) lies **between** the two solids (10 and 66.7), the shape of a eutectic; at 500 °C the new solid β (80) lies between AB₂ (66.7) and L (95), with the liquid at one end, the shape of a peritectic [Session 8 Slide 6].

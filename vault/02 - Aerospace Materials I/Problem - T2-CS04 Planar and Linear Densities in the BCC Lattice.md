@@ -1,8 +1,10 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 2: Structure of Materials and Crystalline Defects"
-origen: "Problems T2_CrystStruct.pdf, Problem 4"
-dificultad: medium
+type: problem
+subject: Aerospace Materials I
+unit: 2
+topic: "Topic 2: Structure of Materials and Crystalline Defects"
+sources: "Problems T2_CrystStruct.pdf, Problem 4"
+difficulty: 2
 tags:
   - official-problem
   - solved
@@ -20,7 +22,7 @@ tags:
 
 ---
 
-## 📊 1. Phase 1: Hypotheses and Degrees of Freedom
+## 📊 1. Hypotheses and Degrees of Freedom
 
 ### Physical Context:
 A Body-Centred Cubic (BCC) lattice with lattice parameter $a$ is studied.
@@ -32,7 +34,7 @@ A Body-Centred Cubic (BCC) lattice with lattice parameter $a$ is studied.
 
 ---
 
-## 🧠 2. Phase 2: Frames and Change of Basis
+## 🧠 2. Frames and Change of Basis
 
 Applying the formal definitions of the course [Session 4 Slides 7-9]:
 * **Planar Density ($\rho_{(hkl)}$):**
@@ -44,7 +46,7 @@ Applying the formal definitions of the course [Session 4 Slides 7-9]:
 
 ---
 
-## 🔢 3. Phase 3: Step-by-Step Derivation
+## 🔢 3. Step-by-Step Derivation
 
 ### 1. Planar Density on the $(100)$ Plane:
 * **Plane geometry:** Outer face of the cube, of dimensions $a \times a$.
@@ -92,7 +94,7 @@ Applying the formal definitions of the course [Session 4 Slides 7-9]:
 
 ---
 
-## 🎯 4. Phase 4: Interpretation and Verification
+## 🎯 4. Interpretation and Verification
 
 ### 1. Ranking of the planes
 Comparing the planar densities obtained in the BCC lattice:

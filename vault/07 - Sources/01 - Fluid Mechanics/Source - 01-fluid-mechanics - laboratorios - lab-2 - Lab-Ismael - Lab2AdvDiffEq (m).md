@@ -1,4 +1,5 @@
 ---
+type: source
 subject: "Fluid Mechanics"
 tags:
   - source
@@ -23,4 +24,4 @@ bytes: 8165
 
 ## Referenced by
 
-- [[01 - Fluid Mechanics/Laboratorio 2 - 1D Advection-Diffusion (FTCS)]]
+- [[01 - Fluid Mechanics/Lab 2 - 1D Advection-Diffusion (FTCS)]]

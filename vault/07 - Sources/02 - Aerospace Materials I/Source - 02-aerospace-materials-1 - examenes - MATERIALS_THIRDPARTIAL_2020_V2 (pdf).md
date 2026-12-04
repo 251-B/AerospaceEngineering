@@ -1,4 +1,5 @@
 ---
+type: source
 subject: "Aerospace Materials I"
 tags:
   - source
@@ -37,5 +38,5 @@ bytes: 17199825
 - [[02 - Aerospace Materials I/Problem Bank/Quiz - Bank B89 - Unit 9 Polymer Processing for Thermoplastics]]
 - [[02 - Aerospace Materials I/Problem Bank/Quiz - Bank B94 - Unit 10 Carbon Aramid and Ceramic Fibers]]
 - [[02 - Aerospace Materials I/Problem Bank/Quiz - Bank B99 - Unit 10 Transverse Isostress and Fracture Curves]]
-- [[02 - Aerospace Materials I/Problem Bank/Rules - Midterm 2 Exam Style Analysis]]
-- [[02 - Aerospace Materials I/Problem Bank/Rules - Midterm 3 Exam Style Analysis]]
+- [[02 - Aerospace Materials I/Problem Bank/Rules - MAT Midterm 2 Exam Style Analysis]]
+- [[02 - Aerospace Materials I/Problem Bank/Rules - MAT Midterm 3 Exam Style Analysis]]

@@ -1,14 +1,16 @@
 ---
-materia: "Advanced Mathematics"
-tema: "Tema 1: Introduction, Modeling and Classification of ODEs"
+type: topic
+subject: Advanced Maths
+unit: 1
+topic: "Tema 1: Introduction, Modeling and Classification of ODEs"
 tags:
-  - guia-tema
+  - topic-guide
   - bloque-1
-  - edos
-  - modelado
-  - clasificacion
-dificultad: media
-fuentes:
+  - odes
+  - modelling
+  - classification
+difficulty: 2
+sources:
   - "Notes.pdf (class notes 'Diff Eq', p. 2), sources/cuatrimestre-1/04-advanced-maths/teoria/Notes.pdf"
   - "Robinson (2004), An Introduction to Ordinary Differential Equations, Ch. 3, Sec. 5.3, Ch. 8"
   - "definition_linear_ODE.pdf (lecture note, Sep 9)"
@@ -185,4 +187,4 @@ In the class notes the IVP and Picard's theorem open p. 3, together with autonom
 ## Navigation
 
 - [[04 - Advanced Maths/Advanced Maths MOC|Advanced Mathematics MOC]]
-- [[00 - Indice Central/Master Index|Central Master Index]]
+- [[00 - Map/Master Index|Central Master Index]]

@@ -1,8 +1,10 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 2: Structure of Materials and Crystalline Defects"
-origen: "Problems T2 defects.pdf, Problem 9"
-dificultad: medium
+type: problem
+subject: Aerospace Materials I
+unit: 2
+topic: "Topic 2: Structure of Materials and Crystalline Defects"
+sources: "Problems T2 defects.pdf, Problem 9"
+difficulty: 2
 tags:
   - official-problem
   - solved
@@ -23,7 +25,7 @@ tags:
 
 ---
 
-## 📊 1. Phase 1: Hypotheses and Degrees of Freedom
+## 📊 1. Hypotheses and Degrees of Freedom
 
 ### Material and Lattice Parameter:
 * Element: Pure tantalum ($\text{Ta}$), a high-density refractory metal.
@@ -36,7 +38,7 @@ tags:
 
 ---
 
-## 🧠 2. Phase 2: Frames and Change of Basis
+## 🧠 2. Frames and Change of Basis
 
 1. **Interplanar Spacing in Cubic Crystals [Session 3 Slide 53]:**
    $$d_{hkl} = \frac{a}{\sqrt{h^2 + k^2 + l^2}}$$
@@ -48,7 +50,7 @@ tags:
 
 ---
 
-## 🔢 3. Phase 3: Step-by-Step Derivation
+## 🔢 3. Step-by-Step Derivation
 
 ### 1. Part a: Real System $(110) / [1\,\bar{1}\,1]$
 * **Interplanar Spacing $d_{(110)}$:**
@@ -69,7 +71,7 @@ tags:
 
 ---
 
-## 🎯 4. Phase 4: Units and Limits
+## 🎯 4. Units and Limits
 
 Comparison of the two systems analysed:
 

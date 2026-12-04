@@ -1,13 +1,16 @@
 ---
-materia: Business Management
-tema: "Topic 1: The Firm - Types and Objectives"
+type: concept
+subject: Business Management
+unit: 1
+topic: "Topic 1: The Firm - Types and Objectives"
 tags:
-  - teoria
-  - concepto-clave
+  - theory
+  - key-concept
   - business-management
-  - economia
-dificultad: baja
-prerrequisitos: []
+  - economics
+difficulty: 1
+prerequisites: []
+summary: "Explains the economic rationale of the firm, factors of production, circular flow of income, and functional areas."
 ---
 
 # 📖 Concept: Economic Nature of the Firm and Circular Flow of Income
@@ -17,29 +20,16 @@ prerrequisitos: []
 ---
 
 ## 🎯 1. Fundamental Economic Rationale & Intuition
-* **The Scarcity Problem:** Human needs and wants are virtually boundless, whereas natural and manufactured resources are strictly finite. Economics investigates how individuals and organized societies allocate scarce productive factors to maximize collective welfare.
-* **The Specialization Catalyst:** As Adam Smith illustrated, the **division of labour** dramatically enhances productivity by allowing workers to specialize in narrow sub-tasks, refining dexterity, eliminating changeover time, and enabling mechanized tool innovations.
-* **Market Coordination vs Hierarchical Coordination:**
-  * Specialization demands coordination.
-  * In pure markets, coordination is achieved spontaneously via the price mechanism (Adam Smith’s "invisible hand").
-  * However, organizing market transactions incurs significant frictions: searching for vendors, negotiating discrete contracts, monitoring performance, and dealing with opportunism (**Transaction Costs**).
-  * The **firm** arises as an alternative coordination mechanism: an authority-based, planned hierarchy where an entrepreneur directs production internally, drastically lowering transaction costs.
+Scarcity of resources and specialization via the division of labour require coordination across economic agents; the firm replaces spontaneous price coordination in the market with planned internal hierarchy whenever it lowers transaction costs. See [[Topic 1 - The Firm - Types and Objectives#1. What a business is Slides 3-4|1. What a business is]] and [[Topic 1 - The Firm - Types and Objectives#3. The nature of business market and enterprise Slide 12|3. The nature of business: market and enterprise]].
+
+* **Transaction Costs (Coasean View):** Organizing market transactions incurs frictions—searching for vendors, negotiating discrete contracts, monitoring performance, and dealing with opportunism—which an authority-based hierarchy avoids internally.
 
 ---
 
 ## 📐 2. The Analytical Framework: Factors of Production & Circular Flow
-
-### Factors of Production (Inputs)
-A firm deploys four classic production factors:
-$$\vec{I} = \{ \text{Land}, \text{Labour}, \text{Capital}, \text{Entrepreneurship} \}$$
-
-1. **Land ($T$):** Natural resources, raw geography, mineral deposits, airspace corridors, physical factory sites.
-2. **Labour ($L$):** Human physical stamina and cognitive expertise dedicated to productive tasks.
-3. **Capital ($K$):** Man-made durable equipment, precision tooling, assembly lines, hangars, and financial liquidity used to produce further wealth.
-4. **Entrepreneurship ($E$):** The managerial vision and risk-bearing capacity required to organize, command, and steer $T, L,$ and $K$.
-
-### The Double Circular Flow of Income
-Economic interaction between **Households** (consumers and owners of production factors) and **Firms** (production units) takes place across two distinct markets:
+A firm combines four classic inputs to produce goods and services for households across the goods market and factor market, generating opposite real (physical) and monetary (financial) flows:
+$$\boxed{\vec{I} = \{ \text{Land } (T),\ \text{Labour } (L),\ \text{Capital } (K),\ \text{Entrepreneurship } (E) \}}$$
+See [[Topic 1 - The Firm - Types and Objectives#1. What a business is Slides 3-4|1. What a business is]] and [[Topic 1 - The Firm - Types and Objectives#2. The circular flow of income Slides 5-11|2. The circular flow of income]].
 
 ```
                               ┌─────────────────────────────────────────┐
@@ -63,29 +53,14 @@ Economic interaction between **Households** (consumers and owners of production 
                               └─────────────────────────────────────────┘
 ```
 
-1. **The Real Flow (Physical Movement):**
-   * Households provide labour, land, and financial savings to firms through factor markets (labour market, capital markets).
-   * Firms convert these inputs into finished goods and commercial services, delivering them to households through goods and services markets.
-2. **The Monetary / Financial Flow (Counter-Current Compensation):**
-   * Firms remunerate households for their factors: paying **wages** to labour, **rents** to land owners, and **interest and dividends** to capital providers.
-   * Households use this factor income to pay **consumption expenditures** to firms for goods and services.
-   * The monetary surplus remaining with firms after remunerating all explicit factors represents **operating profit**.
+* The monetary surplus remaining with firms after remunerating all explicit factors represents **operating profit**.
 
 ---
 
 ## 🔍 3. Business Functional Areas & Cross-Departmental Architecture
+An enterprise coordinates the circular flow through three functional groups—**real** (procurement, operations, marketing/sales, and HR/ERP support), **financial** (financing and investment appraisal), and **management** (planning, organizing, leading, controlling). See [[Topic 1 - The Firm - Types and Objectives#4. Business functional areas Slide 13|4. Business functional areas]] and [[Topic 1 - The Firm - Types and Objectives#5. The management process Slide 14|5. The management process]].
 
-To maintain the circular flow efficiently, an enterprise organizes into three integrated functional areas:
-1. **Real Functions (Value Chain Core):**
-   * *Procurement / Supply Chain:* Sourcing raw inputs at optimal price, quality, and lead times.
-   * *Operations / Manufacturing:* Transforming raw inputs into final aerospace structures or components.
-   * *Marketing & Sales:* Analyzing customer demand, setting prices, organizing global logistics, and driving commercial adoption.
-   * *Support Infrastructure:* Human resources management and enterprise resource planning (ERP) information systems.
-2. **Financial Functions:**
-   * *Fundraising (Financing):* Securing equity capital from investors and debt from credit markets.
-   * *Investment Appraisal:* Evaluating prospective engineering projects to ensure asset return exceeds capital cost ($\text{ROIC} > \text{WACC}$).
-3. **Management Functions:**
-   * Global cross-cutting direction and strategic coordination: planning, organizing, leading, and controlling.
+* **Investment Appraisal Criterion:** Prospective engineering projects must earn a return above the cost of capital: $\boxed{\text{ROIC} > \text{WACC}}$.
 
 ---
 

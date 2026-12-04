@@ -1,10 +1,12 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 2: First-Order ODEs and Qualitative Dynamics"
-origen: "ProblemsCh2.pdf — Exercise 2.16"
-dificultad: alta
+type: problem
+subject: Advanced Maths
+unit: 2
+topic: "Tema 2: First-Order ODEs and Qualitative Dynamics"
+sources: "ProblemsCh2.pdf — Exercise 2.16"
+difficulty: 3
 tags:
-  - problema-resuelto
+  - solved-problem
   - autonomous-odes
   - phase-line
   - pitchfork-bifurcation
@@ -33,7 +35,7 @@ with a general initial condition $x(0) = x_0$.
 
 ---
 
-## Phase 1: Classification, Hypotheses and Domain
+## Classification, Hypotheses and Domain
 
 Autonomous equation $\dot{x} = f(x)$ with $f(x) = x(\kappa^2 - x^2) = \kappa^2 x - x^3$ and parameter $\kappa > 0$. We have
 
@@ -45,7 +47,7 @@ Both $f$ and $f'$ are polynomials, hence continuous on $\mathbb{R}$: the IVP has
 
 ---
 
-## Phase 2: Choice of Method and Change of Variables
+## Choice of Method and Change of Variables
 
 Why these methods: (a) the phase line (sign of $f$ between equilibria) and the no-crossing consequence of uniqueness give the qualitative picture for every $x_0$ without solving; (b) the equation is a Bernoulli equation ($\alpha = 3$, see Problem 2.8), so the substitution $w = x^{-2}$ turns it into a linear equation and gives the exact solution to confirm the qualitative picture and to find timescales.
 
@@ -55,7 +57,7 @@ Change of variables written explicitly: $w = x^{1-\alpha} = x^{-2}$ (valid for $
 
 ---
 
-## Phase 3: Step-by-Step Derivation
+## Step-by-Step Derivation
 
 ### Part (i): stationary solutions
 
@@ -132,7 +134,7 @@ Behavior backward in time (for completeness): the radicand vanishes when $E = x_
 
 ---
 
-## Phase 4: Verification, Limits and Interpretation
+## Verification, Limits and Interpretation
 
 Check the ODE by differentiating the explicit solution. With $D(t) = x_0^2 + (\kappa^2 - x_0^2)e^{-2\kappa^2 t}$: $x = \kappa x_0 D^{-1/2}$, $x' = -\frac12\kappa x_0 D^{-3/2}D'$, and $D' = -2\kappa^2(\kappa^2 - x_0^2)e^{-2\kappa^2 t}$. Also $\kappa^2 - x^2 = \kappa^2 - \frac{\kappa^2 x_0^2}{D} = \frac{\kappa^2(D - x_0^2)}{D} = \frac{\kappa^2(\kappa^2 - x_0^2)e^{-2\kappa^2 t}}{D}$, so $x(\kappa^2 - x^2) = \kappa x_0 D^{-1/2}\cdot\frac{\kappa^2(\kappa^2 - x_0^2)e^{-2\kappa^2 t}}{D}$. This equals $x'$: $-\frac12\kappa x_0 D^{-3/2}\cdot\left(-2\kappa^2(\kappa^2 - x_0^2)e^{-2\kappa^2 t}\right) = \kappa x_0 D^{-3/2}\kappa^2(\kappa^2 - x_0^2)e^{-2\kappa^2 t}$. They agree.
 

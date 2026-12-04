@@ -1,14 +1,16 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 3: Conservation Laws"
+type: problem
+subject: Fluid Mechanics
+unit: 3
+topic: "Topic 3: Conservation Laws"
 tags:
-  - problema-examen
-  - leyes-de-conservacion
-  - momento-angular
-  - energia
-  - secador
-dificultad: media
-fuente: "sources/cuatrimestre-1/01-fluid-mechanics/unit-03-conservation-laws/problemas/CL7.pdf"
+  - exam-problem
+  - conservation-laws
+  - angular-momentum
+  - energy
+  - dryer
+difficulty: 2
+sources: "sources/cuatrimestre-1/01-fluid-mechanics/unit-03-conservation-laws/problemas/CL7.pdf"
 id: "cl7"
 pill: "CL7: Dryer"
 tags_html:
@@ -37,7 +39,7 @@ The axisymmetric industrial dryer of the figure in CL7.pdf is designed to provid
 
 Source: CL7.pdf (page 1). Notes.pdf, Chapter 3: integral mass balance Eq. 3.11, integral momentum balance Eq. 3.35, integral angular momentum balance Eq. 3.38, integral total energy balance Eq. 3.46.
 
-## Phase 1: Hypotheses, Data and Unknowns
+## Hypotheses, Data and Unknowns
 
 - Steady (on average) axisymmetric flow; ideal gas $p = \rho R_gT$, so $h = e + p/\rho = c_pT$; neglect $\bar{g}$; uniform properties at inlet and outlet.
 - Inlet: air taken from the ambient, with $p = p_a$, $T = T_a$, $\rho_a = p_a/(R_gT_a)$ and radial velocity $v_r$ pointing inwards (as in the official solution). Exit: free jet, $p = p_a$, $T = T_s$, $\rho_s = p_a/(R_gT_s)$, velocity $v_z\bar{e}_z + v_\theta\bar{e}_\theta$ uniform over the disc of radius $R$.
@@ -54,7 +56,7 @@ Source: CL7.pdf (page 1). Notes.pdf, Chapter 3: integral mass balance Eq. 3.11, 
 | $T_s$, $T_a$, $p_a$ | exit and ambient temperatures, ambient pressure | K, K, Pa |
 | $\tan\beta = v_\theta/v_z$ | swirl ratio at the exit | 1 |
 
-## Phase 2: Frames, Control Volume and Surfaces
+## Frames, Control Volume and Surfaces
 
 - Frame fixed to the dryer; cylindrical basis $(\bar{e}_r, \bar{e}_\theta, \bar{e}_z)$ with $\bar{e}_z$ along the axis in the jet direction; origin on the axis. By axisymmetry the integrals of the unit vectors over a full turn vanish: with two fixed unit vectors $\bar{e}_x$, $\bar{e}_y$ normal to the axis ($\bar{e}_x\wedge\bar{e}_y = \bar{e}_z$), $\bar{e}_r = \cos\theta\,\bar{e}_x + \sin\theta\,\bar{e}_y$ and $\bar{e}_\theta = -\sin\theta\,\bar{e}_x + \cos\theta\,\bar{e}_y$, so $\int_0^{2\pi}\bar{e}_r\,d\theta = [\sin\theta]_0^{2\pi}\,\bar{e}_x + [-\cos\theta]_0^{2\pi}\,\bar{e}_y = \bar{0}$ and $\int_0^{2\pi}\bar{e}_\theta\,d\theta = [\cos\theta]_0^{2\pi}\,\bar{e}_x + [\sin\theta]_0^{2\pi}\,\bar{e}_y = \bar{0}$.
 - Surfaces: $\Sigma_1$ (radial inlet, area $A$, $\bar{n} = \bar{e}_r$, $\bar{v} = -v_r\bar{e}_r$), $\Sigma_2$ (exit disc, $\bar{n} = \bar{e}_z$), $\Sigma_w$ (fixed casing and resistance, $\bar{v} = 0$) and $\Sigma_m$ (fan blades, $\bar{v} = \bar{v}_c$).
@@ -68,7 +70,7 @@ $$ \boxed{\,\bar{F} = \int_{\Sigma_w,\Sigma_m}\left[(p - p_a)\,\bar{n} - \bar{\b
 
 $$ \boxed{\,\bar{M} = \int_{\Sigma_w,\Sigma_m}\bar{x}\wedge\left[(p - p_a)\,\bar{n} - \bar{\bar{\tau}}'\cdot\bar{n}\right]d\sigma\,} $$
 
-## Phase 3: Balances, Surface by Surface
+## Balances, Surface by Surface
 
 **Mass (Notes Eq. 3.11)**
 
@@ -136,7 +138,7 @@ $$ \boxed{\,\bar{M} = -\rho_sv_zv_\theta\,\frac{2\pi R^3}{3}\,\bar{e}_z = -\frac
 > [!warning] Erratum in the official solution (slip in the boxed result)
 > CL7.pdf writes the momentum balance as $\frac{p_a}{R_gT_s}v_z^2\pi R^2\bar{e}_z = -\bar{F}$ but boxes $\bar{F} = -\frac{p_a}{R_gT_s}v_z^2\bar{e}_z$, without the area $\pi R^2$. That expression has units of pressure, not force; the correct result is (2).
 
-## Phase 4: Interpretation, Limits and Dimensional Check
+## Interpretation, Limits and Dimensional Check
 
 - The radial inflow gives no net momentum (axisymmetry), so the force is the reaction to the jet: magnitude $Gv_z$, direction $-\bar{e}_z$ (opposite to the jet).
 - The swirl gives no force but gives a torque: the fan sets the air rotating, and the air reacts on the dryer with $\bar{M}$ opposite to the swirl. For $\beta = 0$, $v_\theta = 0$ and $\bar{M} = 0$.

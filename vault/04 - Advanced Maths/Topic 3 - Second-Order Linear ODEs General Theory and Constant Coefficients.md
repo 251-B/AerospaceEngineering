@@ -1,15 +1,17 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 3: Second-Order Linear ODEs General Theory and Constant Coefficients"
+type: topic
+subject: Advanced Maths
+unit: 3
+topic: "Tema 3: Second-Order Linear ODEs General Theory and Constant Coefficients"
 tags:
-  - moc-tema
+  - moc-topic
   - advanced-maths
-  - segundo-curso
-  - edos-segundo-orden
-  - coeficientes-constantes
-  - wronskiano
-dificultad: media
-fuentes:
+  - second-year
+  - second-order-odes
+  - constant-coefficients
+  - wronskian
+difficulty: 2
+sources:
   - "Notes.pdf (class notes 'Diff Eq', pp. 5-8), sources/cuatrimestre-1/04-advanced-maths/teoria/Notes.pdf"
   - "Robinson (2004), An Introduction to Ordinary Differential Equations, Ch. 11-18"
   - "Lecture schedule: Sep 22 - Oct 1"
@@ -140,4 +142,4 @@ $$u_2' = \frac{f\,x_1}{W}, \qquad u_1' = -\frac{f\,x_2}{W}, \qquad W = x_1x_2' -
 
 - [[04 - Advanced Maths/Advanced Maths MOC|Advanced Mathematics MOC]]
 - Previous: [[04 - Advanced Maths/Topic 2 - First-Order ODEs and Qualitative Dynamics|Topic 2]]
-- [[00 - Indice Central/Master Index|Central Master Index]]
+- [[00 - Map/Master Index|Central Master Index]]

@@ -1,8 +1,10 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 4: Phase Diagrams and Solidification"
-origen: "Problems T4_PhaseDiagrams II.pdf, Problem 2"
-dificultad: easy
+type: problem
+subject: Aerospace Materials I
+unit: 4
+topic: "Topic 4: Phase Diagrams and Solidification"
+sources: "Problems T4_PhaseDiagrams II.pdf, Problem 2"
+difficulty: 1
 tags:
   - official-problem
   - solved
@@ -20,14 +22,14 @@ tags:
 
 ---
 
-## 📊 1. Phase 1: Hypotheses and Degrees of Freedom
+## 📊 1. Hypotheses and Degrees of Freedom
 
 1. Equilibrium cooling on the Fe-Fe₃C diagram: α 0.022, eutectoid 0.76 % C at 727 °C, Fe₃C 6.67 % C [Session 9 Slide 4].
 2. $C_0 = 0.76$ % C is the **eutectoid composition** [Session 9 Slide 12]: the alloy is austenite down to 727 °C (it touches the eutectoid point only there).
 
 ---
 
-## 🧠 2. Phase 2: Frames and Change of Basis
+## 🧠 2. Frames and Change of Basis
 
 Frame: the Fe-Fe₃C diagram (wt% C, °C), one tie line per temperature; no change of basis. The eutectoid reaction $\gamma\,(0.76) \rightarrow \alpha\,(0.022) + \text{Fe}_3\text{C}\,(6.67)$ turns all the austenite into pearlite at once [Session 9 Slide 10].
 
@@ -35,7 +37,7 @@ Frame: the Fe-Fe₃C diagram (wt% C, °C), one tie line per temperature; no chan
 
 ---
 
-## 🔢 3. Phase 3: Step-by-Step Derivation
+## 🔢 3. Step-by-Step Derivation
 
 ### a) Phases
 **$T_1$ to $T_4$:** austenite, $C_\gamma = 0.76$ % C, $W_\gamma = 1$.
@@ -50,7 +52,7 @@ One microconstituent, **pearlite**, 100 %, with overall composition 0.76 % C; in
 
 ---
 
-## 🔍 4. Phase 4: Units and Limits, with Physical and Dimensional Verification
+## 🔍 4. Units and Limits, with Physical and Dimensional Verification
 
 - Mass balance: $0.889 \times 0.022 + 0.111 \times 6.67 = 0.020 + 0.740 = 0.76$ % C ✓.
 - This is the make-up of every pearlite, the same as Worked example 15 of the theory (Session 9 Slide 13: 89 % and 11 %).

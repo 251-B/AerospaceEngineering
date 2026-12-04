@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 10: ceramic matrix composites (SiC, Al2O3, Si3N4, C-C, ZrB2/HfB2), toughening via debonding, crack deflection, crack bridging and fibre pull-out raising K_IC, and CMC processing (sol-gel, PIP, slurry, liquid-state limits)"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 10: ceramic matrix composites (SiC, Al2O3, Si3N4, C-C, ZrB2/HfB2), toughening via debonding, crack deflection, crack bridging and fibre pull-out raising K_IC, and CMC processing (sol-gel, PIP, slurry, liquid-state limits)"
 bank_id: B103
 title: "Ceramic matrix composites and toughening"
 category: mt3_test_block
@@ -17,7 +18,7 @@ concepts:
   - u10-cmc-slurry-steps
   - u10-cmc-temperature-ranking
 difficulty: 2
-origen: "Questions written for the bank in the style of Part I of MATERIALS_THIRDPARTIAL_2020.pdf, including Q5 of MATERIALS_FINALEXAM_2015_EXTRA.pdf. Content from Session 22 Slide 29 and Session 23 Slides 38-45."
+sources: "Questions written for the bank in the style of Part I of MATERIALS_THIRDPARTIAL_2020.pdf, including Q5 of MATERIALS_FINALEXAM_2015_EXTRA.pdf. Content from Session 22 Slide 29 and Session 23 Slides 38-45."
 tags:
   - problem-bank
   - midterm-3

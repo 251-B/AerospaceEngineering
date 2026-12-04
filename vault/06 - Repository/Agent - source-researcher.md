@@ -1,9 +1,10 @@
 ---
-subject: "Repository"
+type: agent
+subject: Repository
 tags:
   - repository
   - agent
-source: ".claude/agents/source-researcher.md"
+sources: ".claude/agents/source-researcher.md"
 ---
 
 # Agent - source-researcher
@@ -14,7 +15,7 @@ Documentalist and official source extractor. It reads and indexes the course PDF
 
 ## Tools granted
 
-`Read`, `Grep`, `Glob`. It is read-only, which matches its role in [[Rules - AGENTS.md]]. The frontmatter also sets model and effort options, which this note does not reproduce.
+`Read`, `Grep`, `Glob`. It is read-only, which matches its role in [[Rules - AGENTS]]. The frontmatter also sets model and effort options, which this note does not reproduce.
 
 ## Scope
 
@@ -28,4 +29,4 @@ The body limits it to `sources/`. The frontmatter does not restrict paths. The b
 
 ## Related
 
-[[Repository MOC]] · [[Agent - aerospace-pedagogue]] · [[Tool - sources_manifest]] · [[Tool - source_links]] · [[Rules - AGENTS.md]]
+[[Repository MOC]] · [[Agent - aerospace-pedagogue]] · [[Tool - sources_manifest]] · [[Tool - source_links]] · [[Rules - AGENTS]]

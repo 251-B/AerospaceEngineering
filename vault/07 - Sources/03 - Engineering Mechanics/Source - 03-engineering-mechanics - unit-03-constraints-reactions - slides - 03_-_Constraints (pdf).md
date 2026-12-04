@@ -1,4 +1,5 @@
 ---
+type: source
 subject: "Engineering Mechanics"
 tags:
   - source
@@ -31,4 +32,4 @@ bytes: 2981832
 - [[03 - Engineering Mechanics/Concept - Work and Power of Constraint Forces and Energy Preservation]]
 - [[03 - Engineering Mechanics/Formula Sheet - Topic 3 Constraints and Reaction Forces]]
 - [[03 - Engineering Mechanics/Topic 3 - Constraints and Reaction Forces]]
-- [[06 - Repository/Rules - EM Mission Progress]]
+- [[06 - Repository/Log - EM Mission Progress]]

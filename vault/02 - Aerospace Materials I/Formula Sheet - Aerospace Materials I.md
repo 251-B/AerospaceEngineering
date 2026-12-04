@@ -1,6 +1,6 @@
 ---
-materia: "Aerospace Materials I"
-subject: "Aerospace Materials I"
+type: formula-sheet
+subject: Aerospace Materials I
 topic: "Formula sheet and solving compendium, Units 4 to 7"
 tags:
   - formula-sheet

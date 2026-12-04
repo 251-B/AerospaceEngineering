@@ -1,8 +1,10 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 4: Phase Diagrams and Solidification"
-origen: "Problems T4_PhaseDiagrams I.pdf, Problem 1"
-dificultad: medium
+type: problem
+subject: Aerospace Materials I
+unit: 4
+topic: "Topic 4: Phase Diagrams and Solidification"
+sources: "Problems T4_PhaseDiagrams I.pdf, Problem 1"
+difficulty: 2
 tags:
   - official-problem
   - solved
@@ -25,7 +27,7 @@ tags:
 
 ---
 
-## 📊 1. Phase 1: Hypotheses and Degrees of Freedom
+## 📊 1. Hypotheses and Degrees of Freedom
 
 ### Hypotheses
 1. **Equilibrium:** both alloys are at the same temperature, in equilibrium, and both contain α and β only, so both lie in the α + β two-phase region [Session 7 Slide 26].
@@ -43,7 +45,7 @@ tags:
 
 ---
 
-## 🧠 2. Phase 2: Frames and Change of Basis
+## 🧠 2. Frames and Change of Basis
 
 The only frame is the phase diagram itself: composition in % B along the horizontal axis and temperature along the vertical axis. All the work is done on one horizontal line (the tie line at the given temperature), so it is one-dimensional and no change of basis is involved.
 
@@ -57,7 +59,7 @@ Writing it once for each alloy gives two linear equations in $C_\alpha$ and $C_\
 
 ---
 
-## 🔢 3. Phase 3: Step-by-Step Derivation
+## 🔢 3. Step-by-Step Derivation
 
 ### 1. The two equations
 Call $D = C_\beta - C_\alpha$ the length of the tie line. Multiplying the lever rule by $D$:
@@ -85,7 +87,7 @@ $$C_\alpha = C_\beta - D = 95.0 - 83.33 = 11.67 \approx 11.7\ \%\text{B}$$
 
 ---
 
-## 🔍 4. Phase 4: Units and Limits, with Physical and Dimensional Verification
+## 🔍 4. Units and Limits, with Physical and Dimensional Verification
 
 ### Checks
 - **β fractions** (not used in the solution): $W_\beta = \dfrac{C_0 - C_\alpha}{C_\beta - C_\alpha}$ gives $\dfrac{30 - 11.67}{83.33} = 0.22$ and $\dfrac{65 - 11.67}{83.33} = 0.64$, exactly the values of the table.

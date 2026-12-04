@@ -1,4 +1,5 @@
 ---
+type: source
 subject: "Advanced Maths"
 tags:
   - source
@@ -19,7 +20,7 @@ bytes: 1597287
 - **Path:** `sources/cuatrimestre-1/04-advanced-maths/teoria/Notes.pdf`
 - **Kind:** teoria
 - **Size:** 1.6 MB
-- **Status:** referenced by 57 note(s) below
+- **Status:** referenced by 56 note(s) below
 - **Shared name:** the file name is shared with 2 other copy(ies) under `sources/`; a bare mention is credited to the notes of this subject only.
 
 ## Referenced by
@@ -31,7 +32,6 @@ bytes: 1597287
 - [[04 - Advanced Maths/Concept - Integrating Factor and First-Order Linear Equations]]
 - [[04 - Advanced Maths/Concept - Linear Independence of Functions and the Wronskian Determinant]]
 - [[04 - Advanced Maths/Concept - Linear Operator and the Superposition Principle]]
-- [[04 - Advanced Maths/Concept - Linearity and Order of Differential Equations]]
 - [[04 - Advanced Maths/Concept - Logistic Equation and Carrying Capacity]]
 - [[04 - Advanced Maths/Concept - Planar Systems with Complex Eigenvalues]]
 - [[04 - Advanced Maths/Concept - Planar Systems with a Repeated Eigenvalue]]

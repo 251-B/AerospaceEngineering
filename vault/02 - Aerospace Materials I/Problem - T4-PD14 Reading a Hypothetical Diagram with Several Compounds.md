@@ -1,8 +1,10 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 4: Phase Diagrams and Solidification"
-origen: "Problems T4_PhaseDiagrams I.pdf, Problem 14"
-dificultad: hard
+type: problem
+subject: Aerospace Materials I
+unit: 4
+topic: "Topic 4: Phase Diagrams and Solidification"
+sources: "Problems T4_PhaseDiagrams I.pdf, Problem 14"
+difficulty: 3
 tags:
   - official-problem
   - solved
@@ -22,7 +24,7 @@ tags:
 
 ---
 
-## 📊 1. Phase 1: Hypotheses and Degrees of Freedom
+## 📊 1. Hypotheses and Degrees of Freedom
 
 ### Hypotheses
 1. **Equilibrium**; the diagram has no printed values except the axes (wt% B; temperature assumed in °C, since the axis prints no unit), so every number below is a **reading of the figure**, to about ±1 wt% and ±10 °C.
@@ -31,7 +33,7 @@ tags:
 
 ---
 
-## 🧠 2. Phase 2: Frames and Change of Basis
+## 🧠 2. Frames and Change of Basis
 
 Frame: composition (wt% B) against temperature. The diagram is read on horizontal lines, from the top down and from left to right; no change of basis is involved.
 
@@ -39,7 +41,7 @@ Frame: composition (wt% B) against temperature. The diagram is read on horizonta
 
 ---
 
-## 🔢 3. Phase 3: Step-by-Step Derivation
+## 🔢 3. Step-by-Step Derivation
 
 ### a) Phase fields
 | Field | Phases |
@@ -74,7 +76,7 @@ Frame: composition (wt% B) against temperature. The diagram is read on horizonta
 
 ---
 
-## 🔍 4. Phase 4: Units and Limits, with Physical and Dimensional Verification
+## 🔍 4. Units and Limits, with Physical and Dimensional Verification
 
 ### Checks
 - On every eutectic and eutectoid line the parent phase (L or δ) lies **between** the two products; on every peritectic line the product lies between the two reactants, with the liquid at one end [Session 8 Slide 6].

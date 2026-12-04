@@ -1,8 +1,10 @@
 ---
-materia: Business Management
-tema: "Topic 3: Financial Management (I) - Financial Statements"
-origen: "T3_Financial Statements_EXERCISES.pdf, Exercise 1, p. 1"
-dificultad: easy
+type: problem
+subject: Business Management
+unit: 3
+topic: "Topic 3: Financial Management (I) - Financial Statements"
+sources: "T3_Financial Statements_EXERCISES.pdf, Exercise 1, p. 1"
+difficulty: 1
 tags:
   - problem
   - solved
@@ -32,13 +34,13 @@ a) At 31/3, find the income, expenses, collections (cash inflows), payments (cas
 
 b) How does the answer change if only half of the purchased materials had been consumed in manufacturing the units sold?
 
-## Phase 1 — Setup: data and hypotheses
+## Setup: data and hypotheses
 
 **Period:** first quarter (1/01 to 31/03), $\frac{3}{12} = \frac{1}{4}$ of a year. The fixed assets were bought on 31/12 of the previous year, so they are used during the **whole** quarter.
 
 The exercise trains the distinction of [Slide 8]: a **revenue** is recorded when the sale is made, whether or not it is collected; an **expense** when the good or service is received or consumed, whether or not it is paid. Collections and payments are the cash side of the same operations.
 
-## Phase 2 — Frames: classification of every operation
+## Frames: classification of every operation
 
 | Operation | Revenue / expense of Q1 | Collection / payment in Q1 | Pending at 31/3 |
 | :--- | :--- | :--- | :--- |
@@ -48,7 +50,7 @@ The exercise trains the distinction of [Slide 8]: a **revenue** is recorded when
 | Energy | Expense 230 | Payment 0 | Energy payable 230 |
 | Fixed assets | Depreciation 30 | 0 | Net value $2{,}900 - 30$ |
 
-## Phase 3 — Derivation
+## Derivation
 
 ### Step 1. Depreciation of the quarter
 
@@ -89,7 +91,7 @@ Only the material **consumed** is an expense [Slide 8, Slide 10]: $700 / 2 = 350
 
 Payments do not change: the company **paid** for what it **bought** (575 of the 700), regardless of how much it **used**.
 
-## Phase 4 — Interpretation and checks
+## Interpretation and checks
 
 - **Profit is not cash:** in (a) the profit is 520 while the net cash generated is $1{,}615 - 950 = 665$. The difference, $665 - 520 = 145$, is explained item by item: $+30$ (depreciation, an expense without payment) $+75 + 125 + 230$ (expenses not yet paid) $- 315$ (revenue not yet collected) $= 145$.
 - **Part (b)** raises the profit by 350 without any extra cash: unconsumed material is an asset, not an expense.

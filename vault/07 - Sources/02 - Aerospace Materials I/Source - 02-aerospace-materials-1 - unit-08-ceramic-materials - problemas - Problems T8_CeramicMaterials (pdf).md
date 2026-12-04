@@ -1,4 +1,5 @@
 ---
+type: source
 subject: "Aerospace Materials I"
 tags:
   - source
@@ -34,4 +35,4 @@ bytes: 240487
 - [[02 - Aerospace Materials I/Problem Bank/Quiz - Bank B64 - Unit 8 AX Crystal Structures CsCl NaCl and ZnS]]
 - [[02 - Aerospace Materials I/Problem Bank/Quiz - Bank B65 - Unit 8 Fluorite Antifluorite Perovskite and Corundum]]
 - [[02 - Aerospace Materials I/Problem Bank/Quiz - Bank B66 - Unit 8 Crystal Structure Identification and Stoichiometry]]
-- [[02 - Aerospace Materials I/Problem Bank/Rules - Midterm 3 Exam Style Analysis]]
+- [[02 - Aerospace Materials I/Problem Bank/Rules - MAT Midterm 3 Exam Style Analysis]]

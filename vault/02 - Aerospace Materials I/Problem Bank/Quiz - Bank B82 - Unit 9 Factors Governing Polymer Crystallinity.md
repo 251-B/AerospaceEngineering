@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 9: factors governing polymer crystallinity — chain linearity/branching, tacticity, copolymer sequence, monomer simplicity/symmetry, polarity/H-bonding, cooling rate, and molecular weight"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 9: factors governing polymer crystallinity — chain linearity/branching, tacticity, copolymer sequence, monomer simplicity/symmetry, polarity/H-bonding, cooling rate, and molecular weight"
 bank_id: B82
 title: "Factors governing polymer crystallinity"
 category: mt3_test_block
@@ -17,7 +18,7 @@ concepts:
   - u9-crystal-monomer-symmetry-pe-ps
   - u9-crystal-tacticity-cond-isotactic
 difficulty: 2
-origen: "Includes Model B Q5 of MATERIALS_THIRDPARTIAL_2020.pdf and Paper B Q2 of MATERIALS_THIRDPARTIAL_2020_V2.pdf alongside practice adaptations of Problems T9 Q2 and Q7(d). Content from Session 19 Slides 26–27 and 30."
+sources: "Includes Model B Q5 of MATERIALS_THIRDPARTIAL_2020.pdf and Paper B Q2 of MATERIALS_THIRDPARTIAL_2020_V2.pdf alongside practice adaptations of Problems T9 Q2 and Q7(d). Content from Session 19 Slides 26–27 and 30."
 tags:
   - problem-bank
   - midterm-3

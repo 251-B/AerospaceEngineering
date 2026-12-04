@@ -1,6 +1,7 @@
 ---
-materia: Advanced Maths
-tema: "Unit 4: nonlinear planar systems, competing species"
+type: problem
+subject: Advanced Maths
+topic: "Unit 4: nonlinear planar systems, competing species"
 bank_id: P08
 title: "Two competing species with a competition parameter b: equilibria, Jacobians, the threshold b = 4/3 between coexistence and competitive exclusion"
 category: midterm_2_problem
@@ -11,7 +12,7 @@ difficulty: 3
 points: 5.0
 time_minutes: 45
 official: false
-origen: "Problem written for the bank in the style of MATHS_SECONDPARTIAL_2020_G45_SOL and MATHS_SECONDPARTIAL_2025_G47_SOL; not an official exercise. Verified with scripts/am_bank/p08.py"
+sources: "Problem written for the bank in the style of MATHS_SECONDPARTIAL_2020_G45_SOL and MATHS_SECONDPARTIAL_2025_G47_SOL; not an official exercise. Verified with scripts/am_bank/p08.py"
 tags:
   - problem-bank
   - midterm-2
@@ -45,7 +46,7 @@ where $b>0$ is a constant.
 
 ## Setup
 
-#### Phase 1. Hypotheses and setup
+#### Hypotheses and setup
 
 - Unknowns $x(t)$, $y(t)$; independent variable $t\ge0$; the right-hand side is polynomial, hence $C^1$, so solutions exist and are unique (Picard). Autonomous, **nonlinear** (quadratic terms), planar.
 - The axes are invariant: $x=0\Rightarrow x'=0$, $y=0\Rightarrow y'=0$. By uniqueness no orbit crosses them, so the closed first quadrant is invariant (populations stay non-negative).
@@ -58,7 +59,7 @@ where $b>0$ is a constant.
 | $-xy$ in $x'$ | harm to $x$ from encounters with $y$ |
 | $-bxy$ in $y'$ | harm to $y$ from encounters with $x$ |
 
-#### Phase 2. Canonical formulation
+#### Canonical formulation
 
 $\mathbf x'=\mathbf F(\mathbf x)$ with $\mathbf F(x,y)=\big(x(6-2x-y),\ y(4-y-bx)\big)^T$. Near an equilibrium $\mathbf x_0$, $\mathbf u=\mathbf x-\mathbf x_0$ obeys $\mathbf u'\approx D\mathbf F(\mathbf x_0)\,\mathbf u$; when the equilibrium is hyperbolic (no eigenvalue with zero real part) the Hartman-Grobman theorem (Robinson Sec. 32.4.3) says the nonlinear portrait near it is the linear one.
 
@@ -222,7 +223,7 @@ Every orbit with $x(0)>0$ (and any $y(0)\ge0$) tends to $(3,0)$: species $y$ bec
 
 ## Interpretation
 
-#### Phase 4. Asymptotic and physical checks
+#### Asymptotic and physical checks
 
 - **Limits:** $b\to0^+$: $x^*\to1$, $y^*\to4$; $y$ no longer feels $x$, and $x$ settles at $6-2x-4=0$. $b\to\tfrac43^-$: $(x^*,y^*)\to(3,0)$ and $\det D\mathbf F\to0$, the exchange of stability with $(3,0)$ (a transcritical bifurcation, **extension**: a bifurcation where two equilibria cross and swap their stability). For every $b>\tfrac43$ the outcome is that of (d).
 - **Checks:** $\mathbf F=\mathbf 0$ at each equilibrium; triangular Jacobians read directly; $\operatorname{tr}D\mathbf F(x^*,y^*)=-6$ for every $b$; at $b=1$, $\lambda_s+\lambda_f=-6$ and $\lambda_s\lambda_f=9-5=4=\det$. Units: each bracket has units of year$^{-1}$ when the coefficients carry year$^{-1}$ and (thousand individuals)$^{-1}$ year$^{-1}$.

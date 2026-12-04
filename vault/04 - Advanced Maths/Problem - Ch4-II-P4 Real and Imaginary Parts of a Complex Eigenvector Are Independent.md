@@ -1,15 +1,17 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 4: Systems of First-Order ODEs and the Phase Plane"
-origen: "probls_ch4-ii_2627.pdf - Exercise 4"
-dificultad: media
+type: problem
+subject: Advanced Maths
+unit: 4
+topic: "Tema 4: Systems of First-Order ODEs and the Phase Plane"
+sources: "probls_ch4-ii_2627.pdf - Exercise 4"
+difficulty: 2
 id: "e4"
 pill: "Linear Independence • Complex Eigenvectors"
 tags:
-  - problema-resuelto
-  - independencia-lineal
+  - solved-problem
+  - linear-independence
   - autovectores-complejos
-  - demostracion
+  - proof
 ---
 
 # Problem 4.II.4: Real and Imaginary Parts of a Complex Eigenvector Are Independent
@@ -20,18 +22,18 @@ tags:
 
 In the previous chapter we used the result that eigenvectors which correspond to distinct eigenvalues are linearly independent. Use this result to show that the real and imaginary parts of complex eigenvectors are linearly independent.
 
-## Phase 1: Setup and hypotheses
+## Setup and hypotheses
 
 Let $A$ be a real $2\times 2$ matrix with a non-real eigenvalue $\lambda = \rho + i\omega$ ($\omega \neq 0$) and eigenvector $\mathbf v = \mathbf u + i\mathbf w \in \mathbb C^2$, $\mathbf u, \mathbf w \in \mathbb R^2$. To show: $\mathbf u$ and $\mathbf w$ are linearly independent over $\mathbb R$, i.e. $\alpha\mathbf u + \beta\mathbf w = \mathbf 0$ with $\alpha, \beta \in \mathbb R$ implies $\alpha = \beta = 0$.
 
-## Phase 2: Formulation
+## Formulation
 
 Ingredients: (a) $\bar{\mathbf v} = \mathbf u - i\mathbf w$ is an eigenvector for $\bar\lambda$ (conjugate $A\mathbf v = \lambda\mathbf v$ and use $\bar A = A$ since $A$ is real); (b) $\lambda \neq \bar\lambda$ because $\omega \neq 0$; (c) eigenvectors of distinct eigenvalues are linearly independent (over $\mathbb C$) (Topic 4, Appendix B argument).
 
 > [!info] Method of the class notes [Notes, p. 10]
 > Route of the notes: $\mathbf v_1 = \tfrac12(\mathbf v_+ + \mathbf v_-)$ and $\mathbf v_2 = -\tfrac i2(\mathbf v_+ - \mathbf v_-)$, that is $Q = (\mathbf v_1 \mid \mathbf v_2) = PM$ with $P = (\mathbf v_+ \mid \mathbf v_-)$ and $M = \begin{pmatrix} 1/2 & -i/2 \\ 1/2 & i/2 \end{pmatrix}$. $P$ is invertible because $\mathbf v_\pm$ belong to the distinct eigenvalues $\rho \pm i\omega$ ($\omega \neq 0$), and $\det M = \frac{i}{4} + \frac{i}{4} = \frac{i}{2} \neq 0$. So $\det Q = \det P\,\det M \neq 0$ and the real vectors $\mathbf v_1$, $\mathbf v_2$ are independent: the argument below, written with matrices.
 
-## Phase 3: Derivation
+## Derivation
 
 #### Step 1: $\mathbf v$ and $\bar{\mathbf v}$ are independent
 
@@ -53,7 +55,7 @@ By Step 1, $\gamma = \delta = 0$. Using $\frac1i = -i$: $\gamma = \frac{\alpha -
 
 Alternative (Topic 4 Sec. 7.3): if $\mathbf w = k\mathbf u$ (or $\mathbf u = \mathbf 0$), $\mathbf v$ would be a complex multiple of one real vector $\mathbf r$, forcing $A\mathbf r = \lambda\mathbf r$ with $A\mathbf r$ real, so $\lambda$ would be real: contradiction. The two proofs agree; the one above only uses the independence of eigenvectors of distinct eigenvalues, as the exercise requests.
 
-## Phase 4: Interpretation and checks
+## Interpretation and checks
 
 - Consequence: $Q = [\mathbf u \mid \mathbf w]$ is invertible, which is what makes the change of coordinates $\mathbf z = Q^{-1}\mathbf x$ possible for complex eigenvalues (Exercises 3 and 1).
 - Numerical check with the eigenvector of Topic 4 Example 7.1, $\mathbf v = (5, -1 + 3i)^T$: $\mathbf u = (5, -1)^T$, $\mathbf w = (0, 3)^T$, $\det[\mathbf u\ \mathbf w] = 15 \neq 0$.

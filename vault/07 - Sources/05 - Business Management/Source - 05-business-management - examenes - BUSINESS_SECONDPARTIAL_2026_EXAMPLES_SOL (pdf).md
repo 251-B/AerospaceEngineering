@@ -1,4 +1,5 @@
 ---
+type: source
 subject: "Business Management"
 tags:
   - source
@@ -60,4 +61,4 @@ bytes: 467053
 - [[05 - Business Management/Problem Bank/Quiz - Bank F13 - Unit 6 Organizing People and Control]]
 - [[05 - Business Management/Problem Bank/Quiz - Bank F14 - Unit 7 Sources of Innovation and Creativity]]
 - [[05 - Business Management/Problem Bank/Quiz - Bank F15 - Unit 7 Trajectories Diffusion and Learning Effects]]
-- [[05 - Business Management/Problem Bank/Rules - Midterm 2 Exam Style Analysis]]
+- [[05 - Business Management/Problem Bank/Rules - BM Midterm 2 Exam Style Analysis]]

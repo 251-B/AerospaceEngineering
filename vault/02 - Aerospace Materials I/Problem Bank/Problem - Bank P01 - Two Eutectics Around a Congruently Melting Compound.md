@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 4: phase diagrams"
+type: problem
+subject: Aerospace Materials I
+topic: "Unit 4: phase diagrams"
 bank_id: P01
 title: "Two eutectics around a congruently melting compound in a hypothetical A-B system"
 category: mt2_problem
@@ -11,7 +12,7 @@ difficulty: 2
 points: 3.0
 time_minutes: 30
 official: false
-origen: "Problem written for the bank in the style of Part II of MATERIALS_SECONDPARTIAL_2019.pdf (Ni-Nb, p. 4) and of the final of January 2017, question 4 (Ag-Sn, MATERIALS_FINALEXAM_2017_ORD.pdf, pp. 2-3); hypothetical system, not an official exercise. Verified with tools/materials_bank/verify_mt2.py"
+sources: "Problem written for the bank in the style of Part II of MATERIALS_SECONDPARTIAL_2019.pdf (Ni-Nb, p. 4) and of the final of January 2017, question 4 (Ag-Sn, MATERIALS_FINALEXAM_2017_ORD.pdf, pp. 2-3); hypothetical system, not an official exercise. Verified with tools/materials_bank/verify_mt2.py"
 tags:
   - problem-bank
   - midterm-2

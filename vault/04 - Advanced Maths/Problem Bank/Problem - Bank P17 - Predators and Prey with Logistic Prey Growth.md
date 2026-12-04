@@ -1,6 +1,7 @@
 ---
-materia: Advanced Maths
-tema: "Unit 4: nonlinear systems, linearisation and stability"
+type: problem
+subject: Advanced Maths
+topic: "Unit 4: nonlinear systems, linearisation and stability"
 bank_id: P17
 title: "Predators and prey with logistic prey growth: equilibria, Jacobians, the focus-node threshold of the coexistence point and the long-time outcome"
 category: final_problem
@@ -11,7 +12,7 @@ difficulty: 2
 points: 2.5
 time_minutes: 50
 official: false
-origen: "Problem written for the bank in the style of MATHS_FINALEXAM_2013_EXTRA, MATHS_FINALEXAM_2016_ORD_A and MATHS_FINALEXAM_2022_ORD_SOL; not an official exercise. Verified with scripts/am_bank/p17.py"
+sources: "Problem written for the bank in the style of MATHS_FINALEXAM_2013_EXTRA, MATHS_FINALEXAM_2016_ORD_A and MATHS_FINALEXAM_2022_ORD_SOL; not an official exercise. Verified with scripts/am_bank/p17.py"
 tags:
   - problem-bank
   - final-exam
@@ -45,7 +46,7 @@ where the parameter $a$, with $0<a<1$, is the death rate of the predator measure
 
 ## Setup
 
-#### Phase 1. Hypotheses and setup
+#### Hypotheses and setup
 
 - Unknowns $x(t)$, $y(t)$, independent variable $t\ge 0$; state space the closed quadrant $x\ge0$, $y\ge0$ (densities).
 - Autonomous, nonlinear (quadratic) planar system $\dot{\mathbf x}=\mathbf f(\mathbf x)$ with $\mathbf f$ polynomial, hence $\mathbf f$ and $D\mathbf f$ are continuous: the existence and uniqueness theorem for systems (Robinson Thm 25.2) gives one solution through each point, and orbits cannot cross.
@@ -58,7 +59,7 @@ where the parameter $a$, with $0<a<1$, is the death rate of the predator measure
 | $a$ | predator death rate / conversion rate | $0<a<1$ |
 | $b=1-a$ | predator density at coexistence | $0<b<1$ |
 
-#### Phase 2. Canonical formulation
+#### Canonical formulation
 
 $$
 \dot{\mathbf x}=\mathbf f(\mathbf x),\qquad \mathbf f(x,y)=\begin{pmatrix}x-x^2-xy\\ xy-ay\end{pmatrix}.
@@ -252,7 +253,7 @@ $V$ decreases strictly except where $x=a$. On the line $x=a$ away from $E^*$, $\
 
 ## Interpretation
 
-#### Phase 4. Asymptotic and physical checks
+#### Asymptotic and physical checks
 
 - **Limits:** $a\to0^+$: $E^*\to(0,1)$, trace $\to0$, weakly damped oscillations (close to a centre). $a\to1^-$: $E^*\to E_1=(1,0)$ and the eigenvalue $1-a$ of $E_1$ tends to $0$: the two equilibria merge (transcritical bifurcation, extension). For all $a\in(0,1)$, $t\to\infty$ gives $(x,y)\to(a,1-a)$.
 - **Checks:** $\mathbf f(a,1-a)=\big(a(1-a-(1-a)),\,(1-a)(a-a)\big)=\mathbf 0$; $\operatorname{tr}$ and $\det$ match sums and products of the eigenvalues in both cases; $P^{-1}J^*P$ is diagonal; numerical integration from $(0.2,0.2)$ ends at $E^*$ for $a=\tfrac12$ and $a=\tfrac9{11}$ (script). The model is dimensionless, so no units appear.

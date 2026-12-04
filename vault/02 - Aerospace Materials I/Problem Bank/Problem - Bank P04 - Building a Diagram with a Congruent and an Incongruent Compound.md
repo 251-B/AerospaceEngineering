@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 4: phase diagrams"
+type: problem
+subject: Aerospace Materials I
+topic: "Unit 4: phase diagrams"
 bank_id: P04
 title: "Building a G-H diagram with a congruent and an incongruent compound from a table of equilibria"
 category: mt2_problem
@@ -11,7 +12,7 @@ difficulty: 3
 points: 3.0
 time_minutes: 30
 official: false
-origen: "Problem written for the bank in the style of the final of June 2014, question 3 (building a diagram from a list of features, MATERIALS_FINALEXAM_COMPILATION_2013-2017.pdf, p. 21), of Problems T4_PhaseDiagrams I.pdf, Problem 11, and of the Part II problem of MATERIALS_SECONDPARTIAL_2019.pdf (Ni-Nb); hypothetical system, not an official exercise. Verified with tools/materials_bank/verify_mt2.py"
+sources: "Problem written for the bank in the style of the final of June 2014, question 3 (building a diagram from a list of features, MATERIALS_FINALEXAM_COMPILATION_2013-2017.pdf, p. 21), of Problems T4_PhaseDiagrams I.pdf, Problem 11, and of the Part II problem of MATERIALS_SECONDPARTIAL_2019.pdf (Ni-Nb); hypothetical system, not an official exercise. Verified with tools/materials_bank/verify_mt2.py"
 tags:
   - problem-bank
   - midterm-2

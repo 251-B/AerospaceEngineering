@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 4: phase diagrams"
+type: problem
+subject: Aerospace Materials I
+topic: "Unit 4: phase diagrams"
 bank_id: P02
 title: "Alloy composition from the eutectic fraction in an M-N system with an incongruent compound (at%)"
 category: mt2_problem
@@ -11,7 +12,7 @@ difficulty: 3
 points: 3.0
 time_minutes: 30
 official: false
-origen: "Problem written for the bank in the style of the final of January 2014, question 1 (Al-Ni in at%, MATERIALS_FINALEXAM_COMPILATION_2013-2017.pdf, pp. 4 and 12-13) and of the 2017 extraordinary final (composition worked backwards from a microstructure); hypothetical system, not an official exercise. Verified with tools/materials_bank/verify_mt2.py"
+sources: "Problem written for the bank in the style of the final of January 2014, question 1 (Al-Ni in at%, MATERIALS_FINALEXAM_COMPILATION_2013-2017.pdf, pp. 4 and 12-13) and of the 2017 extraordinary final (composition worked backwards from a microstructure); hypothetical system, not an official exercise. Verified with tools/materials_bank/verify_mt2.py"
 tags:
   - problem-bank
   - midterm-2

@@ -1,16 +1,19 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 2: First-Order ODEs and Qualitative Dynamics"
+type: concept
+subject: Advanced Maths
+unit: 2
+topic: "Tema 2: First-Order ODEs and Qualitative Dynamics"
 tags:
-  - teoria
-  - concepto-clave
-  - integracion-directa
-  - ecuaciones-separables
+  - theory
+  - key-concept
+  - direct-integration
+  - separable-equations
   - blow-up
   - integral-gaussiana
-dificultad: media
-prerrequisitos:
+difficulty: 2
+prerequisites:
   - "Calculus I (Fundamental Theorem of Calculus, Integration Techniques)"
+summary: "Direct quadrature, separation of variables via the chain rule, Gaussian error-function integrals, and nonlinear blow-up thresholds."
 ---
 
 # 📖 Métodos de Integración Directa y Ecuaciones Separables
@@ -46,19 +49,9 @@ flowchart TD
 ```
 
 #### Rigorous Chain Rule Justification:
-Physicists frequently write $\frac{1}{h(y)} dy = g(x) dx$ and integrate both sides. Mathematically, this differential notation is justified rigorously by the **chain rule**:
-1. Suppose $h(y) \neq 0$ on an interval $J \subset \mathbb{R}$. Divide $(3)$ by $h(y)$:
-   $$ \frac{1}{h(y(x))} \frac{dy}{dx} = g(x) \tag{4} $$
-2. Let $H(y)$ be an antiderivative of $\frac{1}{h(y)}$, so that $\frac{dH}{dy} = \frac{1}{h(y)}$.
-3. By the chain rule:
-   $$ \frac{d}{dx} \left[ H(y(x)) \right] = \frac{dH}{dy} \frac{dy}{dx} = \frac{1}{h(y(x))} \frac{dy}{dx} $$
-4. Therefore, equation $(4)$ is equivalent to:
-   $$ \frac{d}{dx} \left[ H(y(x)) \right] = g(x) $$
-5. Integrating with respect to $x$ across $[x_0, x]$:
-   $$ \int_{x_0}^x \frac{d}{ds}\left[ H(y(s)) \right] \, ds = \int_{x_0}^x g(s) \, ds $$
-   $$ H(y(x)) - H(y(x_0)) = \int_{x_0}^x g(s) \, ds $$
-6. By change of variables in the left-hand integral ($u = y(s), du = y'(s) ds$):
-   $$ \int_{y_0}^{y(x)} \frac{1}{h(u)} \, du = \int_{x_0}^x g(s) \, ds \tag{5} $$
+When $h(y) \neq 0$ (Picard guarantees non-equilibrium solutions never cross zeros of $h$), dividing by $h(y)$ and applying the chain rule to an antiderivative $H'(y) = 1/h(y)$ turns the ODE into two quadratures, used whenever the right-hand side factors as $g(x)h(y)$:
+$$\boxed{\int_{y_0}^{y(x)} \frac{1}{h(u)} \, du = \int_{x_0}^x g(s) \, ds}$$
+Full proof and worked examples: [[Topic 2 - First-Order ODEs and Qualitative Dynamics#6. Explicit solutions (1) separable equations Notes, p. 3; Robinson, Ch. 8|6. Explicit solutions (1): separable equations]].
 
 ---
 

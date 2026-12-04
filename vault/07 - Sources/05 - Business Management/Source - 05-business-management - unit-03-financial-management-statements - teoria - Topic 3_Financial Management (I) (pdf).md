@@ -1,4 +1,5 @@
 ---
+type: source
 subject: "Business Management"
 tags:
   - source
@@ -24,7 +25,7 @@ bytes: 1491095
 ## Referenced by
 
 - [[05 - Business Management/Concept - Method to Build the Income Statement and Balance Sheet]]
-- [[05 - Business Management/Formulario - Business Management and Financial Analysis]]
+- [[05 - Business Management/Formula Sheet - Business Management and Financial Analysis]]
 - [[05 - Business Management/Problem Bank/Problem - Bank C20 - Rotorline Economic and Financial Structure]]
 - [[05 - Business Management/Problem Bank/Problem - Bank C21 - Nacelle Works Mapping its Sources of Financing]]
 - [[05 - Business Management/Problem Bank/Problem - Bank C22 - Talon Avionics Dividend or Self-Financing]]
@@ -32,5 +33,5 @@ bytes: 1491095
 - [[05 - Business Management/Problem Bank/Problem - Bank C24 - Radome Composites Accruals and Classification]]
 - [[05 - Business Management/Problem Bank/Problem - Bank P15 - CAESA Financing an Expansion with a Loan or New Shares]]
 - [[05 - Business Management/Problem Bank/Problem - Bank P16 - HESECA Statements from a Summary of Ledger Accounts]]
-- [[05 - Business Management/Problem Bank/Rules - Midterm 2 Exam Style Analysis]]
+- [[05 - Business Management/Problem Bank/Rules - BM Midterm 2 Exam Style Analysis]]
 - [[05 - Business Management/Topic 3 - Financial Management I - Financial Statements]]

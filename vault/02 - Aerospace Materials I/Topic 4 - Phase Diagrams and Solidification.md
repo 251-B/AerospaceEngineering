@@ -1,7 +1,9 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 4: Phase Diagrams and Solidification"
-fuentes: "Session 7 T4 Phase diagrams I_2025.pdf, Slides 1-32; Session 8 T4 Phase diagrams II.pdf, Slides 1-17; Session 9 T4 Phase diagrams III.pdf, Slides 1-23; Session 10 T4 Phase diagrams IV.pdf, Slides 1-8"
+type: topic
+subject: Aerospace Materials I
+unit: 4
+topic: "Topic 4: Phase Diagrams and Solidification"
+sources: "Session 7 T4 Phase diagrams I_2025.pdf, Slides 1-32; Session 8 T4 Phase diagrams II.pdf, Slides 1-17; Session 9 T4 Phase diagrams III.pdf, Slides 1-23; Session 10 T4 Phase diagrams IV.pdf, Slides 1-8"
 tags:
   - theory
   - topic-moc
@@ -15,8 +17,8 @@ tags:
   - steels
   - ceramic-phase-diagrams
   - ternary-diagrams
-dificultad: medium
-prerrequisitos:
+difficulty: 2
+prerequisites:
   - "[[Topic 2 - Structure of Materials and Crystalline Defects]]"
   - "[[Topic 3 - Diffusion in Solids and Mass Transport]]"
 ---

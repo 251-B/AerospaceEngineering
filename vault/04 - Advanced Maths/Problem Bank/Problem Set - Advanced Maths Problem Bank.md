@@ -1,6 +1,7 @@
 ---
-materia: "Advanced Maths"
-tema: "Exam-style problem bank for the two midterms and the final"
+type: problem-set
+subject: Advanced Maths
+topic: "Exam-style problem bank for the two midterms and the final"
 tags:
   - problem-set
   - problem-bank
@@ -8,7 +9,7 @@ tags:
 
 # Problem Set - Advanced Maths Problem Bank
 
-> 22 exam-style problems written for the portal (not official exercises), each solved with the four phases of the repository and checked with SymPy (`scripts/am_bank/pnn.py`). They imitate the structure of the official papers analysed in [[Exam Analysis - Official Papers 2011-2025]]. Hub: [[Advanced Maths MOC]]. Builder: [[Tool - build_maths_bank]]. Web: `subjects/advanced-maths/extra-problems/` and the Exam simulator.
+> 22 exam-style problems written for the portal (not official exercises), each solved in the lecturer's order of the repository (setup, one block per part, interpretation and checks) and checked with SymPy (`scripts/am_bank/pnn.py`). They imitate the structure of the official papers analysed in [[Exam Analysis - Official Papers 2011-2025]]. Hub: [[Advanced Maths MOC]]. Builder: [[Tool - build_maths_bank]]. Web: `subjects/advanced-maths/extra-problems/` and the Exam simulator.
 
 ## First partial (Midterm 1), 5 points each
 

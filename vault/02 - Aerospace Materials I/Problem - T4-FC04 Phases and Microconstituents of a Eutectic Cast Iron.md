@@ -1,8 +1,10 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 4: Phase Diagrams and Solidification"
-origen: "Problems T4_PhaseDiagrams II.pdf, Problem 4"
-dificultad: medium
+type: problem
+subject: Aerospace Materials I
+unit: 4
+topic: "Topic 4: Phase Diagrams and Solidification"
+sources: "Problems T4_PhaseDiagrams II.pdf, Problem 4"
+difficulty: 2
 tags:
   - official-problem
   - solved
@@ -20,14 +22,14 @@ tags:
 
 ---
 
-## 📊 1. Phase 1: Hypotheses and Degrees of Freedom
+## 📊 1. Hypotheses and Degrees of Freedom
 
 1. Equilibrium cooling, Fe-Fe₃C diagram [Session 9 Slide 4]; $C_0 = 4.3$ % C is the **eutectic composition**: the alloy is liquid down to 1147 °C and then becomes 100 % **ledeburite**, $L \rightarrow \gamma\,(2.14) + \text{Fe}_3\text{C}\,(6.67)$ [Session 9 Slide 10].
 2. **Reading of the figure:** $A_{cm}$ at 900 °C ≈ 1.3 % C (as in Problem FC03).
 
 ---
 
-## 🧠 2. Phase 2: Frames and Change of Basis
+## 🧠 2. Frames and Change of Basis
 
 Frame: the Fe-Fe₃C diagram (wt% C, °C); one tie line per temperature. Below 1147 °C the alloy stays in γ + Fe₃C, and the γ of the ledeburite loses carbon along $A_{cm}$ (more cementite precipitates), until at 727 °C it becomes pearlite ("transformed ledeburite", Session 9 Slide 11).
 
@@ -35,7 +37,7 @@ Frame: the Fe-Fe₃C diagram (wt% C, °C); one tie line per temperature. Below 1
 
 ---
 
-## 🔢 3. Phase 3: Step-by-Step Derivation
+## 🔢 3. Step-by-Step Derivation
 
 ### a) Phases
 **$T_1$:** liquid, 4.3 % C, $W_L = 1$.
@@ -60,7 +62,7 @@ $$W_\alpha = \frac{6.67 - 4.3}{6.67 - 0.022} = \frac{2.37}{6.648} = 0.356 \qquad
 
 ---
 
-## 🔍 4. Phase 4: Units and Limits, with Physical and Dimensional Verification
+## 🔍 4. Units and Limits, with Physical and Dimensional Verification
 
 - Mass balance at $T_2$: $0.523 \times 2.14 + 0.477 \times 6.67 = 1.12 + 3.18 = 4.30$ % C ✓.
 - The amount of cementite only grows on cooling (0.477 → 0.559 → 0.599 → 0.644), because the solubility of C in the iron phase only falls.

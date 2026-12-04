@@ -1,5 +1,7 @@
 ---
-subject: Mechanics Applied to Aerospace Engineering
+type: lab
+subject: Engineering Mechanics
+course_title: "Mechanics Applied to Aerospace Engineering"
 topic: Laboratory 2 - Particle on Oscillating Loop
 course_code: "251-14165"
 tags:
@@ -10,7 +12,7 @@ tags:
   - centrifugal-force
   - phase-portrait
   - linearization
-difficulty: hard
+difficulty: 3
 sources:
   - "sources/cuatrimestre-1/03-engineering-mechanics/laboratorios/general-instructions/mechanics_labs.pdf"
   - "sources/cuatrimestre-1/03-engineering-mechanics/problemas/Problems.pdf"
@@ -21,7 +23,7 @@ sources:
 
 > **Primary Course Reference:** *Mechanics Applied to Aerospace Engineering (MAAE) — UC3M*
 > **Source Document:** [[Source - 03-engineering-mechanics - laboratorios - general-instructions - mechanics_labs (pdf)|mechanics_labs.pdf]] (pp. 17–19)
-> **Same system as an official exercise:** Problem 34 of `Problems.pdf`, solved step by step in [[Solution Set - Topic 5 Relative Motion]] (statement in [[Problem Set - Topic 5 Relative Motion]]). The lab adds the numerical work (items 4 to 9); the equations below agree with that official key.
+> **Same system as an official exercise:** Problem 34 of `Problems.pdf`, solved step by step in [[Problem - EM-34 Particle on a Circular Wire in an Oscillating Vertical Plane|Problem 34]] (statement and solution in the same note). The lab adds the numerical work (items 4 to 9); the equations below agree with that official key.
 > **Theoretical Prerequisites:** [[Topic 5 - Relative Motion]], [[Concept - Inertia Forces and Dynamics in Non-Inertial Frames]], [[Concept - The Simple Pendulum Nonlinear Dynamics and Linearization]]
 > **Navigation:** [[Lab - Guidelines and Scientific Report Standards|Guidelines]] | [[Engineering Mechanics MOC|Mechanics MOC]]
 

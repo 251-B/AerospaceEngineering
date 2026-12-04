@@ -1,8 +1,10 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 4: Phase Diagrams and Solidification"
-origen: "Problems T4_PhaseDiagrams I.pdf, Problem 7"
-dificultad: medium
+type: problem
+subject: Aerospace Materials I
+unit: 4
+topic: "Topic 4: Phase Diagrams and Solidification"
+sources: "Problems T4_PhaseDiagrams I.pdf, Problem 7"
+difficulty: 2
 tags:
   - official-problem
   - solved
@@ -21,7 +23,7 @@ tags:
 
 ---
 
-## 📊 1. Phase 1: Hypotheses and Degrees of Freedom
+## 📊 1. Hypotheses and Degrees of Freedom
 
 ### Hypotheses
 1. **Equilibrium cooling**, Ag-Cu diagram of the problem sheet (p. 2): eutectic 28.1 wt% Cu at 779.1 °C ≈ 780 °C; α = (Ag) of 8.8 and β = (Cu) of 92 wt% Cu.
@@ -37,7 +39,7 @@ tags:
 
 ---
 
-## 🧠 2. Phase 2: Frames and Change of Basis
+## 🧠 2. Frames and Change of Basis
 
 Frame: the Ag-Cu diagram (wt% Cu, °C), one tie line per temperature; no change of basis. Lever rule for the phases [Session 7 Slide 16] and for the microconstituents (short tie line from α to the eutectic liquid) [Session 7 Slide 32].
 
@@ -45,7 +47,7 @@ Frame: the Ag-Cu diagram (wt% Cu, °C), one tie line per temperature; no change 
 
 ---
 
-## 🔢 3. Phase 3: Step-by-Step Derivation
+## 🔢 3. Step-by-Step Derivation
 
 ### a) Phases
 **$T_1 = 900$ °C.** Liquid, $C_L = 10$ wt% Cu, $W_L = 1$.
@@ -71,7 +73,7 @@ $$W_{\alpha,E} = W_\alpha(T_3) - W_{\alpha p} = 0.986 - 0.938 = 0.048 \qquad W_{
 
 ---
 
-## 🔍 4. Phase 4: Units and Limits, with Physical and Dimensional Verification
+## 🔍 4. Units and Limits, with Physical and Dimensional Verification
 
 ### Checks
 - $W_{\alpha,E} + W_{\beta,E} = 0.048 + 0.014 = 0.062 = W_E$; inside the eutectic α is $0.048/0.062 = 0.77$, as in Problem 5.

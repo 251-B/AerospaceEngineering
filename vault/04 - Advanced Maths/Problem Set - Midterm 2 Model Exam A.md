@@ -1,8 +1,9 @@
 ---
-materia: "Advanced Maths"
-tema: "Second midterm model exam A: nonlinear systems, Fourier series, Sturm-Liouville"
-origen: "Practice paper written for the portal (not an official exam); structure predicted in Exam Analysis - Midterm 2 Prediction 2026-27"
-dificultad: media
+type: problem-set
+subject: Advanced Maths
+topic: "Second midterm model exam A: nonlinear systems, Fourier series, Sturm-Liouville"
+sources: "Practice paper written for the portal (not an official exam); structure predicted in Exam Analysis - Midterm 2 Prediction 2026-27"
+difficulty: 2
 tags:
   - model-exam
   - midterm-2

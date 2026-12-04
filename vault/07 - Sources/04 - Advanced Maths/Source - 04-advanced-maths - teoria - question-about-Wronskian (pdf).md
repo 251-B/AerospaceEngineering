@@ -1,12 +1,13 @@
 ---
+type: source
 subject: "Advanced Maths"
 tags:
   - source
   - teoria
-  - not-referenced
+  - published
 path: "sources/cuatrimestre-1/04-advanced-maths/teoria/question-about-Wronskian.pdf"
 kind: teoria
-status: not-referenced
+status: published
 bytes: 29595
 ---
 
@@ -19,7 +20,7 @@ bytes: 29595
 - **Path:** `sources/cuatrimestre-1/04-advanced-maths/teoria/question-about-Wronskian.pdf`
 - **Kind:** teoria
 - **Size:** 29.6 kB
-- **Status:** not referenced yet: no vault note mentions this file, so its content still has to be extracted
+- **Status:** published in the portal's PDF library (assets/data/sources.js); no vault note cites it yet
 
 ## Referenced by
 

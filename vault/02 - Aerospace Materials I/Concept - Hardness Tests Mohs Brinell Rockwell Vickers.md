@@ -1,7 +1,9 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 5: Mechanical Properties"
-fuentes: "Session 12 T5 Mechanical properties II.pdf, Slides 15-29"
+type: concept
+subject: Aerospace Materials I
+unit: 5
+topic: "Topic 5: Mechanical Properties"
+sources: "Session 12 T5 Mechanical properties II.pdf, Slides 15-29"
 tags:
   - concept
   - hardness
@@ -10,8 +12,9 @@ tags:
   - rockwell
   - vickers
   - knoop
-dificultad: medium
-prerrequisitos: []
+difficulty: 2
+prerequisites: []
+summary: "Compares Mohs, Brinell, Rockwell, Vickers, and Knoop hardness tests, their governing formulas, and testing precautions."
 ---
 
 # Concept: Hardness Tests (Mohs, Brinell, Rockwell, Vickers, Knoop)
@@ -33,7 +36,7 @@ prerrequisitos: []
 - Slide 28: precautions and typical values. Slide 30: hardness and tensile strength.
 
 ## Related
-- [[Topic 5 - Mechanical Properties]] (Sections 15-20)
+- [[Topic 5 - Mechanical Properties#15. Hardness definition and methods Session 12 Slides 15-17|15. Hardness: definition and methods]], [[Topic 5 - Mechanical Properties#16. Brinell hardness Session 12 Slides 18-20|16. Brinell hardness]], [[Topic 5 - Mechanical Properties#17. Rockwell hardness Session 12 Slides 21-24|17. Rockwell hardness]], [[Topic 5 - Mechanical Properties#18. Vickers and Knoop hardness Session 12 Slides 25-27, 29|18. Vickers and Knoop hardness]], [[Topic 5 - Mechanical Properties#19. Hardness tests precautions and typical values Session 12 Slide 28|19. Hardness tests: precautions and typical values]], and [[Topic 5 - Mechanical Properties#20. Hardness and tensile strength Session 12 Slide 30|20. Hardness and tensile strength]]
 - [[Concept - Compression Impact Bending and Torsion Tests]]
 
 **Back to:** [[Topic 5 - Mechanical Properties]]

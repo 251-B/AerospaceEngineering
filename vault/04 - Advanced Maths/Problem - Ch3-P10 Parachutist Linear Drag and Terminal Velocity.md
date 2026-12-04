@@ -1,14 +1,16 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 3: Second-Order Linear ODEs General Theory and Constant Coefficients"
-origen: "ProblemsCh3.pdf — Exercise 10"
-dificultad: baja-media
+type: problem
+subject: Advanced Maths
+unit: 3
+topic: "Tema 3: Second-Order Linear ODEs General Theory and Constant Coefficients"
+sources: "ProblemsCh3.pdf — Exercise 10"
+difficulty: 2
 tags:
-  - problema-resuelto
+  - solved-problem
   - paracaidista
-  - resistencia-lineal
-  - velocidad-terminal
-  - dinamica-atmosferica
+  - linear-drag
+  - terminal-velocity
+  - atmospheric-dynamics
 ---
 
 # ✏️ Problem 3.10: Parachutist Linear Drag and Terminal Velocity
@@ -20,7 +22,7 @@ Write down an ODE to describe the motion of the parachutist, and determine the t
 
 ---
 
-## 📊 1. Identificación de Datos e Hipótesis (Phase 1)
+## 📊 1. Identificación de Datos e Hipótesis
 
 ### Physical Parameters:
 - Total system mass (jumper + parachute + gear): $m > 0$ [$\text{kg}$]
@@ -37,7 +39,7 @@ Write down an ODE to describe the motion of the parachutist, and determine the t
 
 ---
 
-## 🧠 2. Estrategia y Planteamiento Físico (Phase 2)
+## 🧠 2. Estrategia y Planteamiento Físico
 
 ### Plan:
 1. **Newton's Second Law Formulation:**
@@ -60,7 +62,7 @@ Position, as a second-order equation (p. 6): $x'' + \frac{c}{m}x' = g$, $x = x_H
 
 ---
 
-## 🔢 3. Resolución Matemática Paso a Paso (Phase 3)
+## 🔢 3. Resolución Matemática Paso a Paso
 
 ### Step 1: Formulation of the Ordinary Differential Equation
 Applying Newton's second law along the downward vertical axis:
@@ -133,7 +135,7 @@ $$ v(t) = \frac{mg}{c} \left( \frac{c}{m}t - \frac{c^2}{2m^2}t^2 + \dots \right)
 
 ---
 
-## 🎯 4. Resultado Final y Síntesis Aeroespacial (Phase 4)
+## 🎯 4. Resultado Final y Síntesis Aeroespacial
 
 ### Master Formulas:
 $$ \boxed{\frac{dv}{dt} + \frac{c}{m}v = g, \quad v(0) = 0} $$

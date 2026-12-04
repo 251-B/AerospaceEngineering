@@ -1,10 +1,12 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 2: First-Order ODEs and Qualitative Dynamics"
-origen: "ProblemsCh2.pdf — Exercise 2.4"
-dificultad: media
+type: problem
+subject: Advanced Maths
+unit: 2
+topic: "Tema 2: First-Order ODEs and Qualitative Dynamics"
+sources: "ProblemsCh2.pdf — Exercise 2.4"
+difficulty: 2
 tags:
-  - problema-resuelto
+  - solved-problem
   - exact-equations
   - potential-function
   - implicit-solutions
@@ -27,7 +29,7 @@ Check that the following equations are exact and solve them.
 
 ---
 
-## Phase 1: Classification, Hypotheses and Domain
+## Classification, Hypotheses and Domain
 
 Each equation is written in the form
 
@@ -52,7 +54,7 @@ $$
 
 ---
 
-## Phase 2: Choice of Method and Change of Variables
+## Choice of Method and Change of Variables
 
 Why this method: if the exactness criterion $M_y = N_x$ holds, a potential $F$ exists and the solution curves are the level sets $F = C$, so no integrating factor or substitution is needed.
 
@@ -69,7 +71,7 @@ The construction is steps (b) to (d) above, with the notes' $\varphi(y)$ in plac
 
 ---
 
-## Phase 3: Step-by-Step Derivation
+## Step-by-Step Derivation
 
 ### Part (i): $M = 2xy - \sec^2 x$, $N = x^2 + 2y$
 
@@ -143,7 +145,7 @@ $$
 
 ---
 
-## Phase 4: Verification, Limits and Interpretation
+## Verification, Limits and Interpretation
 
 Check $F_x = M$ and $F_y = N$ for each potential:
 

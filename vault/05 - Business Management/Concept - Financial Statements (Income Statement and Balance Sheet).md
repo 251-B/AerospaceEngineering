@@ -1,13 +1,16 @@
 ---
-materia: Business Management
-tema: "Topic 3: Financial Management (I) - Financial Statements"
+type: concept
+subject: Business Management
+unit: 3
+topic: "Topic 3: Financial Management (I) - Financial Statements"
 tags:
-  - teoria
-  - concepto-clave
+  - theory
+  - key-concept
   - business-management
-  - contabilidad
-dificultad: media
-prerrequisitos: []
+  - accounting
+difficulty: 2
+prerequisites: []
+summary: "Summarises accrual versus cash accounting, the multi-step income statement, the balance sheet identity, depreciation, and retained earnings."
 ---
 
 # 📖 Concept: Financial Statements — Income Statement (P&L) and Balance Sheet
@@ -17,14 +20,7 @@ prerrequisitos: []
 ---
 
 ## 🎯 1. Fundamental Accounting Principles
-
-Corporate accounting is governed by two complementary viewpoints:
-1. **The Accrual Principle (Principio de Devengo):**
-   * Revenues and expenses are recorded when economic value is created or consumed, **regardless of when cash is physically collected or disbursed**.
-   * *Sale on Credit:* Recognized immediately as **Sales Revenue** in the Income Statement, creating an **Account Receivable** asset on the Balance Sheet.
-   * *Depreciation:* Recognized as an annual **Operating Expense** to match the wear of long-term assets over their useful life, even though no cash leaves the firm in that year.
-2. **The Cash Flow Viewpoint (Principio de Caja):**
-   * Records only actual physical transfers of liquid money (**Cash Inflows / Collections** and **Cash Outflows / Payments**).
+The **accrual principle** (*Principio de Devengo*) records revenues and expenses when economic value is created or consumed (including credit sales and non-cash depreciation), whereas the **cash basis** (*Principio de Caja*) tracks actual money inflows and outflows. Used to separate accounting profit from liquidity; see [[Topic 3 - Financial Management I - Financial Statements#4. The income statement Slides 7-8|4. The income statement]].
 
 ```
 ┌───────────────────────────────────────┬───────────────────────────────────────┐
@@ -40,10 +36,12 @@ Corporate accounting is governed by two complementary viewpoints:
 ---
 
 ## 📊 2. The Income Statement (Profit & Loss — P&L)
+The extended income statement steps from Net Sales through Gross Profit, Operating Profit (EBIT), and Earnings Before Taxes (EBT) to Net Income, which is then split between dividends and retained earnings. Full line-item definitions are in [[Topic 3 - Financial Management I - Financial Statements#5. The income statement extended format Slides 9-11|5. The income statement: extended format]].
 
-The Income Statement details operational efficiency and profitability over a fiscal period.
+* **Cost of Goods Sold (COGS):**
+  $$\boxed{\text{COGS} = \text{Initial Inventory} + \text{Purchases} - \text{Ending Inventory}}$$
 
-### Extended Multi-Step Architecture:
+### Worked Multi-Step Numerical Example:
 
 $$\begin{array}{llr}
 & \text{Gross Sales Revenue} & 2,002.00 \\
@@ -68,19 +66,12 @@ $$\begin{array}{llr}
 & \text{Retention: Retained Earnings to Equity } (50\%) & 42.38
 \end{array}$$
 
-#### Key Subtotals and Definitions:
-* **Cost of Goods Sold (COGS):** Direct materials and inventory consumed to manufacture products sold:
-  $$\text{COGS} = \text{Initial Inventory} + \text{Purchases} - \text{Ending Inventory}$$
-* **EBIT (Earnings Before Interest and Taxes):** Pure operating performance independent of financial structure and tax jurisdictions.
-* **EBT (Earnings Before Taxes):** Profit after deducting debt servicing costs ($I = \text{Interest Expense}$).
-* **Net Income:** Final residual earnings attributable to equity owners.
-
 ---
 
 ## ⚖️ 3. The Balance Sheet
-
-The Balance Sheet exhibits the fundamental identity:
-$$\mathbf{\text{Total Assets}} \equiv \mathbf{\text{Total Liabilities}} + \mathbf{\text{Total Stockholders' Equity}}$$
+At a given closing instant, the balance sheet pairs economic resources (**Assets**) against their funding sources (**Liabilities** and **Stockholders' Equity**):
+$$\boxed{\text{Total Assets} \equiv \text{Total Liabilities} + \text{Total Stockholders' Equity}}$$
+See [[Topic 3 - Financial Management I - Financial Statements#6. The balance sheet Slides 12-13|6. The balance sheet]] and [[Topic 3 - Financial Management I - Financial Statements#7. Classes of assets, liabilities and equity Slides 14-17|7. Classes of assets, liabilities and equity]].
 
 ```
 ┌───────────────────────────────────────┬───────────────────────────────────────┐

@@ -1,9 +1,10 @@
 ---
-subject: "Repository"
+type: moc
+subject: Repository
 tags:
   - repository
   - moc
-source:
+sources:
   - "AGENTS.md"
   - "CLAUDE.md"
   - "GEMINI.md"
@@ -22,10 +23,10 @@ Map of content for the repository's own tooling, agents and rules. The study con
 
 | Note | Kind | Purpose |
 | :--- | :--- | :--- |
-| [[Rules - AGENTS.md]] | Rules | Shared rules for every agent: architecture, web and problem standards, review gates and git. |
-| [[Rules - CLAUDE.md]] | Rules | Claude Code framework: triggering pipeline, decision matrix, subagents and agent teams. |
-| [[Rules - GEMINI.md]] | Rules | Gemini session setup, NotebookLM scope and subagent definitions. |
-| [[Rules - EM Mission Progress]] | Rules | Progress log of the Engineering Mechanics mission: milestones, inventory, blockers and conflicts with the brief. |
+| [[Rules - AGENTS]] | Rules | Shared rules for every agent: architecture, web and problem standards, review gates and git. |
+| [[Rules - CLAUDE]] | Rules | Claude Code framework: triggering pipeline, decision matrix, subagents and agent teams. |
+| [[Rules - GEMINI]] | Rules | Gemini session setup, NotebookLM scope and subagent definitions. |
+| [[Log - EM Mission Progress]] | Rules | Progress log of the Engineering Mechanics mission: milestones, inventory, blockers and conflicts with the brief. |
 | [[Agent - aerospace-pedagogue]] | Agent | Writes theory from first principles, cited to the sources. |
 | [[Agent - problem-step-mentor]] | Agent | Enforces the problem-solving standard (lecturer's order, silent checklist) on problem solutions. |
 | [[Agent - source-researcher]] | Agent | Read-only extraction of formulas and statements from `sources/`. |
@@ -62,14 +63,14 @@ Map of content for the repository's own tooling, agents and rules. The study con
 
 ## Closing gate
 
-From [[Rules - AGENTS.md]]: 0 errors from vault_lint and audit_portal, a clean render_check on every edited page, a passing `build_pdfs --check`, and passing tests.
+From [[Rules - AGENTS]]: 0 errors from vault_lint and audit_portal, a clean render_check on every edited page, a passing `build_pdfs --check`, and passing tests.
 
 ## Business Management run order
 
-build_topic_pages, then build_problem_pages, then source_links, then build_pdfs. This order is set in [[Rules - AGENTS.md]].
+build_topic_pages, then build_problem_pages, then source_links, then build_pdfs. This order is set in [[Rules - AGENTS]].
 
 ## Observations
 
 - [[Agent - aerospace-pedagogue]] and [[Agent - problem-step-mentor]] describe writing tasks but are granted only read tools.
-- [[Agent - subject-web-builder]] names typefaces that differ from [[Rules - AGENTS.md]].
+- [[Agent - subject-web-builder]] names typefaces that differ from [[Rules - AGENTS]].
 - Not covered here: `.codex/agents/`, `.agents/skills/` and `.claude/skills/`.

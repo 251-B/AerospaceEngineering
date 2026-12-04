@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 4: isomorphous systems, cooling curves and the Gibbs phase rule"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 4: isomorphous systems, cooling curves and the Gibbs phase rule"
 bank_id: B03
 title: "Isomorphous systems and the Gibbs phase rule"
 category: mt2_test_block
@@ -14,7 +15,7 @@ concepts:
   - u4-gibbs-invariant
   - u4-cooling-curves
 difficulty: 1
-origen: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf; not official exercises. Data from Session 7 Slides 8-13, 23 and 27 and Session 10 Slide 2."
+sources: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf; not official exercises. Data from Session 7 Slides 8-13, 23 and 27 and Session 10 Slide 2."
 tags:
   - problem-bank
   - midterm-2

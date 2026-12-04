@@ -1,8 +1,10 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 2: Structure of Materials and Crystalline Defects"
-origen: "Problems T2 defects.pdf, Problem 11"
-dificultad: medium
+type: problem
+subject: Aerospace Materials I
+unit: 2
+topic: "Topic 2: Structure of Materials and Crystalline Defects"
+sources: "Problems T2 defects.pdf, Problem 11"
+difficulty: 2
 tags:
   - official-problem
   - solved
@@ -22,7 +24,7 @@ tags:
 
 ---
 
-## 📊 1. Phase 1: Hypotheses and Degrees of Freedom
+## 📊 1. Hypotheses and Degrees of Freedom
 
 ### Input Data:
 * Material: Pure copper ($\text{Cu}$, FCC lattice with $n = 4\text{ átomos/celda}$).
@@ -33,7 +35,7 @@ tags:
 
 ---
 
-## 🧠 2. Phase 2: Frames and Change of Basis
+## 🧠 2. Frames and Change of Basis
 
 1. **Total Number of Lattice Sites per Unit Volume ($N$):**
    In an FCC cubic unit cell of volume $V_C = a^3$ there are $4$ equivalent lattice points [Session 4 Slide 7]:
@@ -44,7 +46,7 @@ tags:
 
 ---
 
-## 🔢 3. Phase 3: Step-by-Step Derivation
+## 🔢 3. Step-by-Step Derivation
 
 ### 1. Number of Lattice Positions ($N$):
 * Volume of the cubic unit cell:
@@ -71,7 +73,7 @@ $$n_v = 4.9796 \times 10^{19} \approx \mathbf{4.98 \times 10^{19}\text{ vacancie
 
 ---
 
-## 🎯 4. Phase 4: Units and Limits
+## 🎯 4. Units and Limits
 
 * **Macroscopic Magnitude:** Although the percentage fraction seems small ($0.059\%$), a single cubic centimetre of copper heated to $1080^\circ\text{C}$ holds the enormous quantity of almost **$50$ quintillion vacancies** ($4.98 \times 10^{19}\text{ vacantes}$).
 * **Role in Diffusion and Creep:** This colossal vacancy density allows copper atoms to jump continuously into adjacent empty positions at frequencies of the order of $10^{10}\text{ jumps/s}$, which explains why at temperatures above $0.5\, T_m$ metals undergo thermal creep deformation and dislocations can climb (*dislocation climb*), bypassing obstacles.

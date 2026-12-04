@@ -1,7 +1,9 @@
 ---
-materia: Business Management
-tema: "Topic 5: Marketing and Sales Management"
-origen: "Elasticity exercises STATEMENTS.pdf (6 exercises) and PED Exercises SOL.pdf"
+type: problem-set
+subject: Business Management
+unit: 5
+topic: "Topic 5: Marketing and Sales Management"
+sources: "Elasticity exercises STATEMENTS.pdf (6 exercises) and PED Exercises SOL.pdf"
 tags:
   - problem-set
   - business-management

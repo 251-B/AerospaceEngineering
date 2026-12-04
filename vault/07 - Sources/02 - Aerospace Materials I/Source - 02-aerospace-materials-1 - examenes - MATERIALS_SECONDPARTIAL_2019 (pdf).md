@@ -1,4 +1,5 @@
 ---
+type: source
 subject: "Aerospace Materials I"
 tags:
   - source
@@ -81,4 +82,4 @@ bytes: 2646391
 - [[02 - Aerospace Materials I/Problem Bank/Quiz - Bank B60 - Unit 7 Loop Factors Curie and Neel Temperatures and Superconductors]]
 - [[02 - Aerospace Materials I/Problem Bank/Quiz - Bank B61 - Unit 7 Superconductor Applications Heat Capacity and Thermal Expansion]]
 - [[02 - Aerospace Materials I/Problem Bank/Quiz - Bank B62 - Unit 7 Thermal Conduction Thermocouples Stresses and Thermal Shock]]
-- [[02 - Aerospace Materials I/Problem Bank/Rules - Midterm 2 Exam Style Analysis]]
+- [[02 - Aerospace Materials I/Problem Bank/Rules - MAT Midterm 2 Exam Style Analysis]]

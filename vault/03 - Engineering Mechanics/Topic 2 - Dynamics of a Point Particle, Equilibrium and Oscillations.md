@@ -1,5 +1,8 @@
 ---
-subject: Mechanics Applied to Aerospace Engineering
+type: topic
+subject: Engineering Mechanics
+unit: 2
+course_title: "Mechanics Applied to Aerospace Engineering"
 topic: 2 - Point Particle Dynamics
 course_code: "251-14165"
 tags:
@@ -10,7 +13,7 @@ tags:
   - energy-conservation
   - stability
   - simple-pendulum
-difficulty: medium-high
+difficulty: 3
 prerequisites:
   - "Topic 1 - Fundamentals and Particle Kinematics"
   - "Calculus I & II"
@@ -289,7 +292,7 @@ $$ F(x) = -\frac{dV_0}{dx} \approx -\left.\frac{d^2V_0}{dx^2}\right|_{x_*}(x - x
 ## 🧮 10. Benchmark Case Study: The Simple Pendulum (Slide 23 & Notes Sec. 4.7)
 
 > **Pedagogical Audit (`problem_step_mentor`):**  
-> We solve the classical Simple Pendulum following the 4-phase methodology, citing `Notes.pdf` Section 4.7 and avoiding all algebraic omissions.
+> We solve the classical Simple Pendulum following the lecturer's order for Engineering Mechanics, citing `Notes.pdf` Section 4.7 and avoiding all algebraic omissions.
 
 ### Problem Statement
 A point particle of mass $m$ is suspended from a fixed pivot $O$ by a massless, rigid, inextensible rod of length $\ell$, subject to uniform downward gravity $\mathbf{g} = -g\mathbf{j}_0$. Analyze its kinematics, dynamic force balance, energy conservation, equilibrium stability, and small-amplitude oscillation.

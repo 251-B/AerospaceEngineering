@@ -1,6 +1,7 @@
 ---
-materia: Business Management
-tema: "Unit 5: strategic and operative marketing, segmentation, product range, distribution and price elasticity"
+type: quiz
+subject: Business Management
+topic: "Unit 5: strategic and operative marketing, segmentation, product range, distribution and price elasticity"
 bank_id: F03
 title: "Marketing concepts, the marketing mix and elasticity"
 category: mt2_tf_block
@@ -17,7 +18,7 @@ concepts:
   - u5-cross-elasticity
   - u5-agents-brokers
 difficulty: 2
-origen: "Statements written for the bank in the style of Exercise 4 of BUSINESS_SECONDPARTIAL_2026_EXAMPLES_SOL.pdf; not official exercises. Content from Topic 5, Slides 5-8, 12, 19, 24 and 35, topic 5.2.2.pdf, pp. 2-5, and Examples PDF, Exercise 2."
+sources: "Statements written for the bank in the style of Exercise 4 of BUSINESS_SECONDPARTIAL_2026_EXAMPLES_SOL.pdf; not official exercises. Content from Topic 5, Slides 5-8, 12, 19, 24 and 35, topic 5.2.2.pdf, pp. 2-5, and Examples PDF, Exercise 2."
 tags:
   - problem-bank
   - midterm-2

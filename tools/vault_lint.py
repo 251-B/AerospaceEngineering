@@ -3,7 +3,7 @@
 
 Checks:
     no-frontmatter         (error) note has no YAML frontmatter
-    frontmatter-keys       (warn)  frontmatter lacks tags or subject/materia
+    frontmatter-keys       (error) frontmatter breaks the schema of tools/vault_schema.py (type, subject, tags; no legacy keys)
     backticked-wikilink    (error, fixable) `[[Note]]` is rendered as code, not as a link
     text-ampersand         (error, fixable) '&' inside \\text{...} breaks KaTeX tables
     broken-wikilink        (error) [[target]] matches no note or attachment (case-insensitive)
@@ -27,6 +27,7 @@ import re
 import sys
 
 from audit_portal import FileIndex, Finding
+import vault_schema
 
 CHECKS = ("no-frontmatter", "frontmatter-keys", "backticked-wikilink", "text-ampersand",
           "broken-wikilink", "dangling-source-path", "spanish-note")
@@ -145,12 +146,8 @@ def lint(vault, repo_root=None):
         if not fm:
             findings.append(Finding("no-frontmatter", "error", rel, 1, "note has no YAML frontmatter"))
         else:
-            keys = set(re.findall(r"^([A-Za-z_][\w-]*)\s*:", fm.group(1), re.M))
-            missing = [label for label, ok in (("tags", "tags" in keys),
-                                               ("subject/materia", bool(keys & {"subject", "materia"}))) if not ok]
-            if missing:
-                findings.append(Finding("frontmatter-keys", "warn", rel, 1,
-                                        f"frontmatter lacks: {', '.join(missing)}"))
+            for problem in vault_schema.problems(text, rel):
+                findings.append(Finding("frontmatter-keys", "error", rel, 1, problem))
 
         for m in _BACKTICKED.finditer(masked):
             findings.append(Finding("backticked-wikilink", "error", rel, line_of(masked, m.start()),

@@ -1,8 +1,10 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 3: Diffusion in Solids and Mass Transport"
-origen: "Problems T3_Diffusion.pdf, Problem 2"
-dificultad: medium
+type: problem
+subject: Aerospace Materials I
+unit: 3
+topic: "Topic 3: Diffusion in Solids and Mass Transport"
+sources: "Problems T3_Diffusion.pdf, Problem 2"
+difficulty: 2
 tags:
   - official-problem
   - solved
@@ -20,7 +22,7 @@ tags:
 
 ---
 
-## 📊 1. Phase 1: Hypotheses and Degrees of Freedom
+## 📊 1. Hypotheses and Degrees of Freedom
 
 ### Physical Hypotheses:
 1. **Arrhenius behaviour:** The diffusivity of aluminium in silicon follows the Arrhenius law $D = D_0 e^{-E_D/RT}$ in the temperature range of interest [Session 5 Slide 26].
@@ -35,7 +37,7 @@ tags:
 
 ---
 
-## 🧠 2. Phase 2: Frames and Change of Basis
+## 🧠 2. Frames and Change of Basis
 
 The temperature dependence of diffusivity in solids is formulated through the Arrhenius equation [Session 5 Slide 26]:
 
@@ -52,7 +54,7 @@ $$D = D_0 \exp\left(-\frac{E_D}{RT}\right)$$
 
 ---
 
-## 🔢 3. Phase 3: Step-by-Step Derivation
+## 🔢 3. Step-by-Step Derivation
 
 ### 1. Diffusivity Ratio:
 We evaluate the quotient between the pre-exponential factor $D_0$ and the target coefficient $D$:
@@ -89,7 +91,7 @@ $$T = 1565.74 - 273.15 = \mathbf{1292.59^\circ\text{C}} \approx \mathbf{1293^\ci
 
 ---
 
-## 🔍 4. Phase 4: Units and Limits, with Physical and Dimensional Verification
+## 🔍 4. Units and Limits, with Physical and Dimensional Verification
 
 ### Dimensional Analysis:
 $$[T] = \frac{[E_D]}{[R] \cdot [\text{adimensional}]} = \frac{\text{cal/mol}}{(\text{cal/mol}\cdot\text{K})} = \text{K} \quad \checkmark$$

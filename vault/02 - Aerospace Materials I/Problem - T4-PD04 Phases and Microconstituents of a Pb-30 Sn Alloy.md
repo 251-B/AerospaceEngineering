@@ -1,8 +1,10 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 4: Phase Diagrams and Solidification"
-origen: "Problems T4_PhaseDiagrams I.pdf, Problem 4"
-dificultad: medium
+type: problem
+subject: Aerospace Materials I
+unit: 4
+topic: "Topic 4: Phase Diagrams and Solidification"
+sources: "Problems T4_PhaseDiagrams I.pdf, Problem 4"
+difficulty: 2
 tags:
   - official-problem
   - solved
@@ -21,7 +23,7 @@ tags:
 
 ---
 
-## 📊 1. Phase 1: Hypotheses and Degrees of Freedom
+## 📊 1. Hypotheses and Degrees of Freedom
 
 ### Hypotheses
 1. **Equilibrium cooling**, Pb-Sn diagram of the problem sheet (p. 1): eutectic at 61.9 wt% Sn and 183 °C; α of 19.2 and β of 97.5 wt% Sn at 183 °C.
@@ -38,7 +40,7 @@ tags:
 
 ---
 
-## 🧠 2. Phase 2: Frames and Change of Basis
+## 🧠 2. Frames and Change of Basis
 
 Frame: the Pb-Sn diagram (wt% Sn, °C); one horizontal tie line per temperature, so no change of basis is needed.
 
@@ -48,7 +50,7 @@ Frame: the Pb-Sn diagram (wt% Sn, °C); one horizontal tie line per temperature,
 
 ---
 
-## 🔢 3. Phase 3: Step-by-Step Derivation
+## 🔢 3. Step-by-Step Derivation
 
 ### a) Phases
 **$T_1 = 250$ °C.** α + L; tie line from 12 to 36 (length 24):
@@ -80,7 +82,7 @@ $$W_{\alpha,E} = W_\alpha(T_3) - W_{\alpha'} = 0.862 - 0.747 = 0.115 \qquad W_{\
 
 ---
 
-## 🔍 4. Phase 4: Units and Limits, with Physical and Dimensional Verification
+## 🔍 4. Units and Limits, with Physical and Dimensional Verification
 
 ### Agreement between (a) and (b)
 - $W_{\alpha,E} + W_{\beta,E} = 0.115 + 0.138 = 0.253 = W_E$.

@@ -1,8 +1,10 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 9: Polymers"
-origen: "Problems T9_Polymers.pdf, Problem 9"
-dificultad: medium
+type: problem
+subject: Aerospace Materials I
+unit: 9
+topic: "Topic 9: Polymers"
+sources: "Problems T9_Polymers.pdf, Problem 9"
+difficulty: 2
 badge: "Two samples · crystalline and amorphous densities"
 tags:
   - official-problem

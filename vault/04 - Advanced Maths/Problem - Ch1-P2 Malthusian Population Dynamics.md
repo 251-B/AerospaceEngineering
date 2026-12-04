@@ -1,14 +1,16 @@
 ---
-materia: "Advanced Mathematics"
-tema: "Tema 1: Introduction, Modeling and Classification of ODEs"
-origen: "ProblemsCh1.pdf — Exercise 1.2"
-dificultad: baja
+type: problem
+subject: Advanced Maths
+unit: 1
+topic: "Tema 1: Introduction, Modeling and Classification of ODEs"
+sources: "ProblemsCh1.pdf — Exercise 1.2"
+difficulty: 1
 tags:
-  - problema-resuelto
+  - solved-problem
   - malthus
-  - edos-separables
-  - dinamica-poblaciones
-  - tiempo-duplicacion
+  - separable-odes
+  - population-dynamics
+  - doubling-time
 ---
 
 # ✏️ Problem 1.2: Malthusian Population Dynamics
@@ -23,7 +25,7 @@ Let $x(t)$ be the population of a certain species as a function of time, and sup
 
 ---
 
-## 📊 1. Identificación de Datos e Hipótesis (Phase 1)
+## 📊 1. Identificación de Datos e Hipótesis
 
 ### Variables and Parameters:
 * **Independent variable:** Time $t$ $[T]$ (e.g., seconds, hours, or years).
@@ -38,7 +40,7 @@ Let $x(t)$ be the population of a certain species as a function of time, and sup
 
 ---
 
-## 🧠 2. Estrategia y Planteamiento Físico (Phase 2)
+## 🧠 2. Estrategia y Planteamiento Físico
 
 1. **Part (i):** Translate the verbal statement *"rate of change is proportional to the existing population"* directly into differential calculus:
    $$ \frac{dx}{dt} \propto x(t) \implies \frac{dx}{dt} = k x(t) $$
@@ -47,7 +49,7 @@ Let $x(t)$ be the population of a certain species as a function of time, and sup
 
 ---
 
-## 🔢 3. Resolución Matemática Paso a Paso (Phase 3)
+## 🔢 3. Resolución Matemática Paso a Paso
 
 ### Part (i): Formulation of the Differential Equation
 The verbal hypothesis states that the instantaneous rate of change $\frac{dx}{dt}$ is proportional to $x(t)$ with proportionality factor $k$:
@@ -108,7 +110,7 @@ $$ \mathbf{t_d = \frac{\ln(2)}{k}} \tag{4} $$
 
 ---
 
-## 🎯 4. Resultado Final y Análisis Físico (Phase 4)
+## 🎯 4. Resultado Final y Análisis Físico
 
 ### Final Answers:
 * **(i) Differential Equation:**

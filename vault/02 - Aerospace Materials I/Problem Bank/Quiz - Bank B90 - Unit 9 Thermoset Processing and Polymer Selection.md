@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 9: thermoset processing (compression, transfer, casting, foam molding), cost-volume trade-offs, polymer selection and tensile strength comparisons"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 9: thermoset processing (compression, transfer, casting, foam molding), cost-volume trade-offs, polymer selection and tensile strength comparisons"
 bank_id: B90
 title: "Thermoset processing and polymer selection"
 category: mt3_test_block
@@ -17,7 +18,7 @@ concepts:
   - u9-polymer-selection-wear-strength
   - u9-polymer-strength-crosslink-density
 difficulty: 2
-origen: "Questions written for the bank in the style of Part I of MATERIALS_THIRDPARTIAL_2020.pdf, including 2020 Model B Q7 and 2015 EXTRA Q1. Content from Session 19 Slide 43 and Session 20 Slides 17, 28, 31 and 33-36."
+sources: "Questions written for the bank in the style of Part I of MATERIALS_THIRDPARTIAL_2020.pdf, including 2020 Model B Q7 and 2015 EXTRA Q1. Content from Session 19 Slide 43 and Session 20 Slides 17, 28, 31 and 33-36."
 tags:
   - problem-bank
   - midterm-3

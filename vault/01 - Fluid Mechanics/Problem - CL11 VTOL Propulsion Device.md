@@ -1,14 +1,16 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 3: Conservation Laws"
+type: problem
+subject: Fluid Mechanics
+unit: 3
+topic: "Topic 3: Conservation Laws"
 tags:
-  - problema-examen
-  - leyes-de-conservacion
-  - momento-lineal
-  - energia
+  - exam-problem
+  - conservation-laws
+  - linear-momentum
+  - energy
   - vtol
-dificultad: media
-fuente: "sources/cuatrimestre-1/01-fluid-mechanics/unit-03-conservation-laws/problemas/CL11.pdf"
+difficulty: 2
+sources: "sources/cuatrimestre-1/01-fluid-mechanics/unit-03-conservation-laws/problemas/CL11.pdf"
 id: "cl11"
 pill: "CL11: VTOL Engine"
 tags_html:
@@ -39,7 +41,7 @@ With the above simplifications, write the equations that determine the values of
 
 Source: CL11.pdf (page 1). Notes.pdf: integral mass balance Eq. 3.10, integral momentum balance Eq. 3.35, integral total energy balance Eq. 3.46, Bernoulli's equation Eq. 4.17.
 
-## Phase 1: Hypotheses, Data and Unknowns
+## Hypotheses, Data and Unknowns
 
 - Steady (on average); neglect $\bar{g}$; uniform properties at $i$ and $e$; perfect gas, $h = \frac{\gamma}{\gamma-1}\frac{p}{\rho}$; ambient air at rest at $p_a$ around the casing.
 - Inlet: $\rho_i = \rho_a$ (constant density upstream) and Bernoulli from the still air to the inlet. Exit: free jet at $p_a$, density $\rho_e$.
@@ -55,7 +57,7 @@ Source: CL11.pdf (page 1). Notes.pdf: integral mass balance Eq. 3.10, integral m
 | $\dot{W}$, $\dot{Q}$ | power and heat given to the air | W |
 | $p_a$, $\rho_a$, $Mg$, $\gamma$ | ambient pressure and density, weight of the aircraft, specific-heat ratio | Pa, kg/m$^3$, N, 1 |
 
-## Phase 2: Frames, Control Volume and Surfaces
+## Frames, Control Volume and Surfaces
 
 - Frame fixed to the hovering aircraft (inertial while hovering); $\bar{e}_x$ horizontal, $\bar{e}_y$ vertical upwards.
 - Surfaces: $\Sigma_i$ (intake, $\bar{n} = +\bar{e}_x$, $\bar{v} = -U_i\bar{e}_x$), $\Sigma_e$ (exit, $\bar{n} = \bar{v}_e/U_e$), $\Sigma_w$ (fixed walls) and $\Sigma_m$ (mobile blades).
@@ -65,7 +67,7 @@ Source: CL11.pdf (page 1). Notes.pdf: integral mass balance Eq. 3.10, integral m
 
 $$ \boxed{\,\bar{F} = F_x\bar{e}_x + F_y\bar{e}_y = \int_{\Sigma_w,\Sigma_m}\left[(p - p_a)\,\bar{n} - \bar{\bar{\tau}}'\cdot\bar{n}\right]d\sigma\,}\qquad(\text{force of the air on the engine}) $$
 
-## Phase 3: Balances, Surface by Surface
+## Balances, Surface by Surface
 
 **Mass (Notes Eq. 3.10)**
 
@@ -120,7 +122,7 @@ $$ \boxed{\,\rho_aU_iA_i\left[\left(\frac{\gamma}{\gamma - 1}\frac{p_a}{\rho_e} 
 
 (1) to (5) are five equations for $U_i$, $U_e$, $p_i$, $\rho_e$ and $\alpha$, which answers the question.
 
-## Phase 4: Interpretation, Limits and Dimensional Check
+## Interpretation, Limits and Dimensional Check
 
 - (3) says that the backward component of the jet momentum must cancel the intake momentum plus the suction force at the intake: because the intake is at a lower pressure than ambient (2), only half of $\rho_aU_i^2A_i$ has to be balanced.
 - (4): the lift is the vertical momentum flux of the jet. For $\alpha \to 0$ (vertical jet), (3) would require $U_i \to 0$: the intake momentum could not be balanced, so a hovering engine with a horizontal intake needs $\alpha > 0$.

@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 5: slip of dislocations, the direction of slip and the slip systems"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 5: slip of dislocations, the direction of slip and the slip systems"
 bank_id: B22
 title: "Slip, dislocations and slip systems"
 category: mt2_test_block
@@ -10,7 +11,7 @@ concepts:
   - u5-slip-direction-packing
   - u5-slip-systems-structures
 difficulty: 2
-origen: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf; not official exercises. Data from Session 11, Slides 23-25 and Session 12, Slides 2-3."
+sources: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf; not official exercises. Data from Session 11, Slides 23-25 and Session 12, Slides 2-3."
 tags:
   - problem-bank
   - midterm-2

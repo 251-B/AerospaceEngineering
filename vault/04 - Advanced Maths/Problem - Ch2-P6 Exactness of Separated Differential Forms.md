@@ -1,10 +1,12 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 2: First-Order ODEs and Qualitative Dynamics"
-origen: "ProblemsCh2.pdf — Exercise 2.6"
-dificultad: baja
+type: problem
+subject: Advanced Maths
+unit: 2
+topic: "Tema 2: First-Order ODEs and Qualitative Dynamics"
+sources: "ProblemsCh2.pdf — Exercise 2.6"
+difficulty: 1
 tags:
-  - problema-resuelto
+  - solved-problem
   - exact-equations
   - separable-equations
   - potential-function
@@ -32,7 +34,7 @@ is exact, and find its solution in terms of integrals of $f$ and $g$. Hence find
 
 ---
 
-## Phase 1: Classification, Hypotheses and Domain
+## Classification, Hypotheses and Domain
 
 General form: $M(x,y) + N(x,y)\,y' = 0$ with $M = f(x)$ depending on $x$ only and $N = g(y)$ depending on $y$ only. Assume $f$ continuous on an interval $I_x$ and $g$ continuous on an interval $I_y$, so that $M$ and $N$ are continuous on the rectangle $\Omega = I_x \times I_y$ (a simply connected set).
 
@@ -41,7 +43,7 @@ General form: $M(x,y) + N(x,y)\,y' = 0$ with $M = f(x)$ depending on $x$ only an
 
 ---
 
-## Phase 2: Choice of Method and Change of Variables
+## Choice of Method and Change of Variables
 
 Why this method: the exactness criterion $M_y = N_x$ (Robinson, Section 10.1) is the hypothesis for a potential function $F$ with $F_x = M$, $F_y = N$ to exist on $\Omega$. Here both partial derivatives are trivial, so the criterion can be checked at once, and the potential can be constructed by integrating each variable separately.
 
@@ -51,7 +53,7 @@ Construction: integrate $F_x = f(x)$ in $x$, then fix the $y$-dependent integrat
 
 ---
 
-## Phase 3: Step-by-Step Derivation
+## Step-by-Step Derivation
 
 ### General case
 
@@ -113,7 +115,7 @@ $$
 
 ---
 
-## Phase 4: Verification, Limits and Interpretation
+## Verification, Limits and Interpretation
 
 Check by implicit differentiation:
 

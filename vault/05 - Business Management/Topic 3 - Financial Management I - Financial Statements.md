@@ -1,7 +1,9 @@
 ---
-materia: Business Management
-tema: "Topic 3: Financial Management (I) - Financial Statements"
-fuentes:
+type: topic
+subject: Business Management
+unit: 3
+topic: "Topic 3: Financial Management (I) - Financial Statements"
+sources:
   - "Topic 3_Financial Management (I).pdf (Prof. Carmen Paz-Aparicio, UC3M), Slides 1-37"
 tags:
   - theory
@@ -9,8 +11,8 @@ tags:
   - business-management
   - financial-statements
   - capital-structure
-dificultad: medium
-prerrequisitos:
+difficulty: 2
+prerequisites:
   - "[[Topic 2 - Value Creation - Environment and Competitive Advantage]]"
 ---
 
@@ -248,4 +250,4 @@ where $K_{EQ}$ is the cost of equity and $K_L$ the cost of liabilities, weighted
 
 **Back to:** [[Business Management MOC]]
 
-**Related notes:** [[Concept - Financial Statements (Income Statement and Balance Sheet)]] · [[Concept - Capital Structure, Financial Leverage and WACC]] · [[Concept - Method to Build the Income Statement and Balance Sheet]] · [[Formulario - Business Management and Financial Analysis]] · Solved problems: [[Problem - T3 Exercise 1 - Accrual vs Cash Basis and Linear Depreciation]] · [[Problem - T3 Exercise 2 - JUGA SA Opening Balance Sheet]] · [[Problem - T3 Exercise 3 - Libbys Company Balance Sheet Classification]] · [[Problem - T3 Exercise 4 - Hawkins Partners Income Statement and Inventories]] · [[Problem - T3 Exercise 5 - Corporate Income Statement, Taxes and Dividends]] · [[Problem - T3 Exercise 6 - Company X Full Cycle Balance Sheet and Uncalled Capital]] · [[Problem - T3 Extra 1 - Circonsa Balance Sheet and Income Statement]] · [[Problem - T3 Extra 2 - Infopymes Full Cycle Financial Statements and ROA ROE]] · [[Problem - T3 Extra 3 - Wifinet Internet Provider Accounting Cycle and Dividends]] · [[Problem - T3 Extra 4 - Cemed Mediterranean Pottery Manufacturing and Supplier Discount]] · Previous: [[Topic 2 - Value Creation - Environment and Competitive Advantage]]
+**Related notes:** [[Concept - Financial Statements (Income Statement and Balance Sheet)]] · [[Concept - Capital Structure, Financial Leverage and WACC]] · [[Concept - Method to Build the Income Statement and Balance Sheet]] · [[Formula Sheet - Business Management and Financial Analysis]] · Solved problems: [[Problem - T3 Exercise 1 - Accrual vs Cash Basis and Linear Depreciation]] · [[Problem - T3 Exercise 2 - JUGA SA Opening Balance Sheet]] · [[Problem - T3 Exercise 3 - Libbys Company Balance Sheet Classification]] · [[Problem - T3 Exercise 4 - Hawkins Partners Income Statement and Inventories]] · [[Problem - T3 Exercise 5 - Corporate Income Statement, Taxes and Dividends]] · [[Problem - T3 Exercise 6 - Company X Full Cycle Balance Sheet and Uncalled Capital]] · [[Problem - T3 Extra 1 - Circonsa Balance Sheet and Income Statement]] · [[Problem - T3 Extra 2 - Infopymes Full Cycle Financial Statements and ROA ROE]] · [[Problem - T3 Extra 3 - Wifinet Internet Provider Accounting Cycle and Dividends]] · [[Problem - T3 Extra 4 - Cemed Mediterranean Pottery Manufacturing and Supplier Discount]] · Previous: [[Topic 2 - Value Creation - Environment and Competitive Advantage]]

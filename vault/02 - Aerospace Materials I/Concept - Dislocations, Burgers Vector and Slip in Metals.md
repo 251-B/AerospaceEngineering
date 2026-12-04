@@ -1,22 +1,25 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 2: Structure of Materials and Crystalline Defects"
-fuentes: "Session 4 T2 Structure of Materials II_2025.pdf, Slides 26-37"
+type: concept
+subject: Aerospace Materials I
+unit: 2
+topic: "Topic 2: Structure of Materials and Crystalline Defects"
+sources: "Session 4 T2 Structure of Materials II_2025.pdf, Slides 26-37"
 tags:
   - theory
   - key-concept
   - dislocations
   - burgers-vector
   - slip
-dificultad: medium
-prerrequisitos: []
+difficulty: 2
+prerequisites: []
+summary: "Summarises edge, screw, and mixed dislocations, the Burgers vector, dislocation energy, and slip systems in metals."
 ---
 
 # 📖 Concept: Dislocations, Burgers Vector and Slip in Metals
 
 > **Key idea in one sentence:** dislocations are line defects whose movement under small forces produces the plastic deformation of metals.
 
-Full explanation: [[Topic 2 - Structure of Materials and Crystalline Defects]].
+Full explanation: [[Topic 2 - Structure of Materials and Crystalline Defects#19. Linear defects dislocations Session 4 Slides 26-37|19. Linear defects: dislocations]].
 
 ## 1. Types [Session 4 Slides 26-32]
 | | Edge (Taylor) | Screw (Burgers) |

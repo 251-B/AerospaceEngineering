@@ -1,4 +1,5 @@
 ---
+type: source
 subject: "Business Management"
 tags:
   - source
@@ -23,4 +24,4 @@ bytes: 867504
 
 ## Referenced by
 
-- [[05 - Business Management/Practica 2 - Business Environment and Porter 5 Forces Analysis]]
+- [[05 - Business Management/Practical 2 - Business Environment and Porter 5 Forces Analysis]]

@@ -1,13 +1,15 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 5: Hydrostatics"
+type: problem
+subject: Fluid Mechanics
+unit: 5
+topic: "Topic 5: Hydrostatics"
 tags:
-  - problema-examen
-  - hidrostatica
-  - flotacion
+  - exam-problem
+  - hydrostatics
+  - flotation
   - arquimedes
-dificultad: baja
-fuente: "sources/cuatrimestre-1/01-fluid-mechanics/unit-05-hydrostatics/problemas/fluid_statics_1.pdf"
+difficulty: 1
+sources: "sources/cuatrimestre-1/01-fluid-mechanics/unit-05-hydrostatics/problemas/fluid_statics_1.pdf"
 id: "fs1"
 pill: "FS1: Melting ice cube"
 sheets:

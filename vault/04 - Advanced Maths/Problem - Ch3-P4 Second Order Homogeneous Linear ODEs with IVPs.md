@@ -1,14 +1,16 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 3: Second-Order Linear ODEs General Theory and Constant Coefficients"
-origen: "ProblemsCh3.pdf — Exercise 4"
-dificultad: media
+type: problem
+subject: Advanced Maths
+unit: 3
+topic: "Tema 3: Second-Order Linear ODEs General Theory and Constant Coefficients"
+sources: "ProblemsCh3.pdf — Exercise 4"
+difficulty: 2
 tags:
-  - problema-resuelto
-  - coeficientes-constantes
-  - ecuacion-caracteristica
+  - solved-problem
+  - constant-coefficients
+  - characteristic-equation
   - pvi-segundo-orden
-  - oscilaciones
+  - oscillations
 ---
 
 # ✏️ Problem 3.4: Second-Order Homogeneous Linear ODEs with IVPs
@@ -35,7 +37,7 @@ Find the general solution of the following differential equations, and then the 
 
 ---
 
-## 📊 1. Identificación de Datos e Hipótesis (Phase 1)
+## 📊 1. Identificación de Datos e Hipótesis
 
 ### Mathematical Form:
 Every equation in this problem sheet is a second-order linear homogeneous ordinary differential equation with real, constant coefficients:
@@ -47,7 +49,7 @@ By the Existence and Uniqueness Theorem for linear ODEs (global form; local vers
 
 ---
 
-## 🧠 2. Estrategia y Método de Resolución (Phase 2)
+## 🧠 2. Estrategia y Método de Resolución
 
 ### Universal 4-Step Procedure:
 1. **Characteristic (Auxiliary) Polynomial:**
@@ -73,7 +75,7 @@ a system whose determinant is the Wronskian $W(0) \neq 0$, so every item has exa
 
 ---
 
-## 🔢 3. Resolución Matemática Paso a Paso (Phase 3)
+## 🔢 3. Resolución Matemática Paso a Paso
 
 ### Subproblem (i): $\ddot{x} - 3\dot{x} + 2x = 0, \quad x(0) = 2, \; \dot{x}(0) = 6$
 * Characteristic equation: $r^2 - 3r + 2 = 0 \implies (r - 1)(r - 2) = 0$.
@@ -308,7 +310,7 @@ a system whose determinant is the Wronskian $W(0) \neq 0$, so every item has exa
 
 ---
 
-## 🎯 4. Resultado Final y Análisis Comparativo (Phase 4)
+## 🎯 4. Resultado Final y Análisis Comparativo
 
 ### Master IVP Solution Summary Table:
 

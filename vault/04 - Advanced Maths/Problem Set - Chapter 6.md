@@ -1,9 +1,11 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 6: The Heat Equation, Sturm-Liouville Problems and Fourier Series"
+type: problem-set
+subject: Advanced Maths
+unit: 6
+topic: "Tema 6: The Heat Equation, Sturm-Liouville Problems and Fourier Series"
 tags:
   - problem-set
-  - problemas-resueltos
+  - solved-problems
 ---
 
 # Problem Set - Chapter 6

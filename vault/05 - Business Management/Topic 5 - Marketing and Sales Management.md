@@ -1,7 +1,9 @@
 ---
-materia: Business Management
-tema: "Topic 5: Marketing and Sales Management"
-fuentes:
+type: topic
+subject: Business Management
+unit: 5
+topic: "Topic 5: Marketing and Sales Management"
+sources:
   - "Topic 5_ Marketing _ Sales Management (I+II).pdf (Prof. Carmen Paz-Aparicio, UC3M), Slides 1-37"
   - "topic 5.2.2.pdf (Price Elasticity of Demand, Miguel Recio, UC3M), pp. 1-5"
 tags:
@@ -10,8 +12,8 @@ tags:
   - business-management
   - marketing
   - elasticity
-dificultad: medium
-prerrequisitos:
+difficulty: 2
+prerequisites:
   - "[[Topic 2 - Value Creation - Environment and Competitive Advantage]]"
   - "[[Topic 4 - The Production Function]]"
 ---

@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 8: mechanical properties of ceramics, porosity, tension vs compression, three-point bending MOR and Weibull scatter"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 8: mechanical properties of ceramics, porosity, tension vs compression, three-point bending MOR and Weibull scatter"
 bank_id: B70
 title: "Ceramic mechanical properties and porosity"
 category: mt3_test_block
@@ -15,7 +16,7 @@ concepts:
   - u8-mech-three-point-bending
   - u8-weibull-scatter
 difficulty: 2
-origen: "Includes official exam items from MATERIALS_THIRDPARTIAL_2020_V2.pdf (Paper B, Q4), MATERIALS_FINALEXAM_2012_EXTRA.pdf (Q7), and MATERIALS_FINALEXAM_2014_EXTRA.pdf (Q4); remaining items written for the bank in the style of Part I of Assessment Test III. Content from Session 16, Slides 2-3 and 16-20."
+sources: "Includes official exam items from MATERIALS_THIRDPARTIAL_2020_V2.pdf (Paper B, Q4), MATERIALS_FINALEXAM_2012_EXTRA.pdf (Q7), and MATERIALS_FINALEXAM_2014_EXTRA.pdf (Q4); remaining items written for the bank in the style of Part I of Assessment Test III. Content from Session 16, Slides 2-3 and 16-20."
 tags:
   - problem-bank
   - midterm-3

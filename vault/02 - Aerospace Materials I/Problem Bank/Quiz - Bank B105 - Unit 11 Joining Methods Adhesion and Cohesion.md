@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 11: structural joining families, adhesion versus cohesion, wetting and surface energy"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 11: structural joining families, adhesion versus cohesion, wetting and surface energy"
 bank_id: B105
 title: "Joining Methods, Adhesion and Cohesion"
 category: mt3_test_block
@@ -17,7 +18,7 @@ concepts:
   - u11-wetting-surface-energy
   - u11-wetting-states-spread
 difficulty: 1
-origen: "Questions written for the bank in the style of Part I of Assessment Test III; not official exercises. Content from Session 24, Slides 2-4, 9 and 21."
+sources: "Questions written for the bank in the style of Part I of Assessment Test III; not official exercises. Content from Session 24, Slides 2-4, 9 and 21."
 tags:
   - problem-bank
   - midterm-3

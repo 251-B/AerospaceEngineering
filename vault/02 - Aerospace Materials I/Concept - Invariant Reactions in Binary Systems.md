@@ -1,7 +1,9 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 4: Phase Diagrams and Solidification"
-fuentes: "Session 8 T4 Phase diagrams II.pdf, Slides 6-12"
+type: concept
+subject: Aerospace Materials I
+unit: 4
+topic: "Topic 4: Phase Diagrams and Solidification"
+sources: "Session 8 T4 Phase diagrams II.pdf, Slides 6-12"
 tags:
   - theory
   - key-concept
@@ -10,17 +12,18 @@ tags:
   - peritectic
   - peritectoid
   - monotectic
-dificultad: medium
-prerrequisitos:
+difficulty: 2
+prerequisites:
   - "[[Concept - Gibbs Phase Rule]]"
   - "[[Concept - Binary Eutectic Systems and Microconstituents]]"
+summary: "Summarises the five binary invariant reactions on cooling, their slide examples, and non-equilibrium peritectic encasement."
 ---
 
 # 📖 Concept: Invariant Reactions in Binary Systems
 
 > **Key idea in one sentence:** three phases of a binary system can coexist only at one temperature and with fixed compositions, and there the system undergoes one of five invariant reactions.
 
-Full explanation: [[Topic 4 - Phase Diagrams and Solidification]].
+Full explanation: [[Topic 4 - Phase Diagrams and Solidification#10. Invariant reactions Session 8 Slides 6-12|10. Invariant reactions]].
 
 ## The five reactions on cooling [Session 8 Slide 6]
 | Reaction | Equation | Example in the slides |

@@ -1,14 +1,16 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 4: The Navier-Stokes Equations"
+type: problem
+subject: Fluid Mechanics
+unit: 4
+topic: "Topic 4: The Navier-Stokes Equations"
 tags:
-  - problema-examen
+  - exam-problem
   - navier-stokes
-  - simetria-esferica
-  - presion
-  - potencia
-dificultad: media
-fuente: "sources/cuatrimestre-1/01-fluid-mechanics/unit-04-navier-stokes/problemas/NS3.pdf"
+  - spherical-symmetry
+  - pressure
+  - power
+difficulty: 2
+sources: "sources/cuatrimestre-1/01-fluid-mechanics/unit-04-navier-stokes/problemas/NS3.pdf"
 id: "ns3"
 pill: "NS3: Balloon"
 tags_html:
@@ -21,7 +23,7 @@ tags_html:
 # Problem NS3: Spherical Balloon of Variable Radius
 
 > Official UC3M Navier-Stokes problem collection (Introduction to Fluid Mechanics). Part of [[Topic 4 - The Navier-Stokes Equations]]. Related: [[Concept - Navier-Poisson Constitutive Equation|Navier-Poisson law]], [[Concept - Fourier's Law and Heat Conduction|Fourier's law]], [[Formula Sheet - Topic 3 Conservation Laws|Topic 3 formula sheet]].
-> Method: the statement is transcribed word for word; the solution follows the four phases (setup, frames and field form, step-by-step derivation, interpretation), with continuity and each component of the Navier-Stokes equations simplified term by term and every integration constant fixed with its boundary condition.
+> Method: the statement is transcribed word for word; the solution follows the four steps (setup, frames and field form, step-by-step derivation, interpretation), with continuity and each component of the Navier-Stokes equations simplified term by term and every integration constant fixed with its boundary condition.
 
 ## Statement
 
@@ -33,7 +35,7 @@ The sheet carries no printed figure; the handwritten solution sketches the ballo
 
 Source: NS3.pdf (page 1). Notes.pdf, Chapter 4: continuity Eq. 4.40, momentum Eq. 4.41 in spherical coordinates, mechanical-energy balance Eq. 4.24, viscous dissipation $\phi_v$ in spherical coordinates.
 
-## Phase 1: Hypotheses, Data and Unknowns
+## Hypotheses, Data and Unknowns
 
 - Incompressible liquid with constant $\rho$ and $\mu$; equations (4.40) and (4.41) in spherical coordinates $(r,\theta,\phi)$.
 - Spherical symmetry: $\bar{v} = v_r(r,t)\,\bar{e}_r$, $v_\theta = v_\phi = 0$, and $\partial/\partial\theta = \partial/\partial\phi = 0$.
@@ -49,7 +51,7 @@ Source: NS3.pdf (page 1). Notes.pdf, Chapter 4: continuity Eq. 4.40, momentum Eq
 | $p_\infty$ | pressure far from the balloon | Pa |
 | $\dot{W}$ | power delivered to the liquid by the balloon | W |
 
-## Phase 2: Frames, Field Form and Boundary Conditions
+## Frames, Field Form and Boundary Conditions
 
 - Spherical frame $(r,\theta,\phi)$ centred on the balloon centre, which stays fixed; $\bar{e}_r$ points away from the centre.
 - Field form: $\bar{v} = v_r(r,t)\,\bar{e}_r$, $p = p(r,t)$.
@@ -63,7 +65,7 @@ Source: NS3.pdf (page 1). Notes.pdf, Chapter 4: continuity Eq. 4.40, momentum Eq
 | $r \to \infty$ | $v_r \to 0$ | liquid at rest far from the balloon |
 | $r \to \infty$ | $p \to p_\infty$ | statement |
 
-## Phase 3: Step-by-Step Derivation
+## Step-by-Step Derivation
 
 ### 3.1 Continuity and the radial velocity
 
@@ -143,7 +145,7 @@ $$ \boxed{\,\dot{W} = p_\infty\frac{dV_b}{dt} + \frac{dE_k}{dt} + \Phi\,} \tag{1
 
 The work supplied by the balloon increases the kinetic energy of the liquid, displaces the ambient pressure $p_\infty$ and is partly converted into internal energy by viscous dissipation. This agrees with the mechanical energy balance (Notes.pdf, Eq. 4.24) applied to the liquid volume between the balloon and a distant material sphere.
 
-## Phase 4: Interpretation, Limits and Dimensional Check
+## Interpretation, Limits and Dimensional Check
 
 - **Physical meaning.** The velocity decays as $1/r^2$ because the volume flux $4\pi r^2v_r$ through every sphere equals the rate of volume growth of the balloon. The motion is irrotational, so viscosity does not enter the pressure field (6); it appears only in the boundary traction (8) and the power (10).
 - **Limits.** For $r \to \infty$, $v_r \to 0$ and $p \to p_\infty$. For a balloon at constant radius ($\dot{R} = 0$) every term vanishes: no flow, $p = p_\infty$ and no power. For a constant inflation rate ($\ddot{R} = 0$) the pressure is above $p_\infty$ near the balloon, by the amount $\rho\dot{R}^2(3/2)$ at $r = R$.

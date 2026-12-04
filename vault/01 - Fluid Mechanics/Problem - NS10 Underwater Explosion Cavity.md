@@ -1,14 +1,16 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 4: The Navier-Stokes Equations"
+type: problem
+subject: Fluid Mechanics
+unit: 4
+topic: "Topic 4: The Navier-Stokes Equations"
 tags:
-  - problema-examen
+  - exam-problem
   - navier-stokes
-  - cavidad-esferica
-  - adimensionalizacion
-  - ecuacion-diferencial
-dificultad: alta
-fuente: "sources/cuatrimestre-1/01-fluid-mechanics/unit-04-navier-stokes/problemas/NS10.pdf"
+  - spherical-cavity
+  - nondimensionalization
+  - differential-equation
+difficulty: 3
+sources: "sources/cuatrimestre-1/01-fluid-mechanics/unit-04-navier-stokes/problemas/NS10.pdf"
 id: "ns10"
 pill: "NS10: Cavity"
 tags_html:
@@ -21,7 +23,7 @@ tags_html:
 # Problem NS10: Underwater Explosion Cavity
 
 > Official UC3M Navier-Stokes problem collection (Introduction to Fluid Mechanics). Part of [[Topic 4 - The Navier-Stokes Equations]]. Related: [[Concept - Navier-Poisson Constitutive Equation|Navier-Poisson law]], [[Concept - Fourier's Law and Heat Conduction|Fourier's law]], [[Formula Sheet - Topic 3 Conservation Laws|Topic 3 formula sheet]].
-> Method: the statement is transcribed word for word; the solution follows the four phases (setup, frames and field form, step-by-step derivation, interpretation), with continuity and each component of the Navier-Stokes equations simplified term by term and every integration constant fixed with its boundary condition.
+> Method: the statement is transcribed word for word; the solution follows the four steps (setup, frames and field form, step-by-step derivation, interpretation), with continuity and each component of the Navier-Stokes equations simplified term by term and every integration constant fixed with its boundary condition.
 
 ## Statement
 
@@ -51,7 +53,7 @@ The sheet is headed "INTRODUCTION TO FLUID MECHANICS, Dec 18, 2012, PROBLEM 2 (1
 
 Source: NS10.pdf (page 1 of 3: statement; pages 2 and 3: handwritten solution). Notes.pdf, Chapter 4: continuity Eq. 4.40, momentum Eq. 4.41 in spherical coordinates, stress components in spherical coordinates.
 
-## Phase 1: Hypotheses, Data and Unknowns
+## Hypotheses, Data and Unknowns
 
 - Incompressible liquid with constant $\rho$ and $\mu$, spherically symmetric flow $\bar{v} = v_r(r,t)\,\bar{e}_r$ in $r > R_c(t)$, gravity neglected. Equations (4.40) and (4.41) in spherical coordinates.
 - The cavity gas pressure is neglected compared with $p_\infty$: the liquid has no traction applied at the cavity wall (null stress). The liquid is at rest and at $p_\infty$ far away.
@@ -66,7 +68,7 @@ Source: NS10.pdf (page 1 of 3: statement; pages 2 and 3: handwritten solution). 
 | $\mathrm{Re} = \rho V_0R_0/\mu$, $\Lambda = p_\infty/(\rho V_0^2)$ | dimensionless parameters | 1 |
 | $R = R_c/R_0$, $\tau = tV_0/R_0$ | dimensionless radius and time | 1 |
 
-## Phase 2: Frames, Field Form and Boundary Conditions
+## Frames, Field Form and Boundary Conditions
 
 - Spherical frame $(r,\theta,\phi)$ centred on the cavity centre, fixed; the liquid occupies $r > R_c(t)$. The basis is orthonormal and right-handed.
 - Field form: $\bar{v} = v_r(r,t)\,\bar{e}_r$, $p = p(r,t)$.
@@ -81,7 +83,7 @@ Source: NS10.pdf (page 1 of 3: statement; pages 2 and 3: handwritten solution). 
 | $r = R_c(t)$ | $\bar{\bar{\tau}}\cdot\bar{n} = 0$, $\bar{n} = \bar{e}_r$ | cavity pressure neglected, no traction |
 | $t = 0$ | $R_c = R_0$, $\dot{R}_c = V_0$ | statement |
 
-## Phase 3: Step-by-Step Derivation
+## Step-by-Step Derivation
 
 ### 3.1 Velocity and irrotationality (item 1)
 
@@ -182,7 +184,7 @@ $$ R(\tau) \simeq \exp\left(-\frac{\Lambda\,\mathrm{Re}}{4}\,\tau\right) \tag{19
 
 It is not possible to satisfy both initial conditions: a first-order ODE admits only one, and (19) has $R'(0) = -\Lambda\mathrm{Re}/4 \neq 1$. The approximation is valid only after an initial transient, of duration of the order of $\mathrm{Re}$ in $\tau$, during which the inertial terms $R\,R'' + \tfrac{3}{2}R'^2$ cannot be neglected and the initial velocity is dissipated by viscosity. In this limit the ambient pressure $p_\infty$ crushes the cavity, which then collapses exponentially instead of expanding.
 
-## Phase 4: Interpretation, Limits and Dimensional Check
+## Interpretation, Limits and Dimensional Check
 
 - **Physical meaning.** (6) is the Rayleigh equation for the cavity with the viscous correction (8): the cavity decelerates because of the ambient pressure $p_\infty$ (term $\Lambda$) and the viscous normal stress (term $4/(\mathrm{Re}\,R)$). For $\mathrm{Re} \to \infty$ the cavity stops at $R_{\max}$ and then collapses; for $\mathrm{Re} \to 0$ viscosity dominates.
 - **Limits.** For $\Lambda \to 0$ the right-hand side of (13) is $R^{-3/2}$ with no stopping point: the cavity expands for ever in the inviscid, pressureless case. For $\Lambda \to \infty$, $R_{\max} \to 1$: the cavity cannot expand.

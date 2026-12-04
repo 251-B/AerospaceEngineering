@@ -1,6 +1,7 @@
 ---
-materia: Advanced Maths
-tema: "Unit 4: linear systems and phase portraits"
+type: problem
+subject: Advanced Maths
+topic: "Unit 4: linear systems and phase portraits"
 bank_id: P18
 title: "Damped mass-spring as a first-order system: the origin in the trace-determinant plane as the damping grows, and the critically damped motion through a generalised eigenvector"
 category: final_problem
@@ -11,7 +12,7 @@ difficulty: 2
 points: 2.5
 time_minutes: 50
 official: false
-origen: "Problem written for the bank in the style of MATHS_FINALEXAM_2012_ORD, MATHS_FINALEXAM_2016_PRACTICE and MATHS_FINALEXAM_2024_ORD; not an official exercise. Verified with scripts/am_bank/p18.py"
+sources: "Problem written for the bank in the style of MATHS_FINALEXAM_2012_ORD, MATHS_FINALEXAM_2016_PRACTICE and MATHS_FINALEXAM_2024_ORD; not an official exercise. Verified with scripts/am_bank/p18.py"
 tags:
   - problem-bank
   - final-exam
@@ -41,7 +42,7 @@ $$
 
 ## Setup
 
-#### Phase 1. Hypotheses and setup
+#### Hypotheses and setup
 
 - Unknown $x(t)$ (m), independent variable $t\ge0$ (s). Linear, homogeneous, constant coefficients, second order; $m,k>0$, $c\ge0$.
 - Units: $c/m$ and $\sqrt{k/m}$ are s$^{-1}$; $k/m$ is s$^{-2}$. Eigenvalues are rates in s$^{-1}$.
@@ -55,7 +56,7 @@ $$
 | $x(0)$ | $1$ | m |
 | $v(0)$ | $v_0$ | m/s |
 
-#### Phase 2. Canonical formulation
+#### Canonical formulation
 
 With $x_1=x$, $x_2=v=\dot x$ (Robinson Sec. 25.1): $\dot x_1=x_2$ and, dividing the equation by $m$, $\dot x_2=-\frac km x_1-\frac cm x_2$:
 
@@ -192,7 +193,7 @@ Degenerate stable node (Robinson Ch. 30): the only straight-line orbits lie on t
 
 ## Interpretation
 
-#### Phase 4. Asymptotic and physical checks
+#### Asymptotic and physical checks
 
 - **Limits:** $t\to\infty$: $\mathbf X\to\mathbf 0$ for all $c>0$ (all eigenvalues have negative real part). Decay rate of the slowest mode, $\min\lvert\operatorname{Re}\lambda\rvert$: $c/(2m)$ below critical, $2$ s$^{-1}$ at $c=4$, and $\frac{c-\sqrt{c^2-16}}{2}\to0$ as $c\to\infty$ (very strong damping is slow). Critical damping gives the fastest return without oscillation. $c\to0$: focus $\to$ centre.
 - **Checks:** dimensions: $c_{cr}=2\sqrt{mk}$ has $\sqrt{\text{kg}\cdot\text{N/m}}=\sqrt{\text{kg}^2\text{s}^{-2}}=$ kg/s = N s/m; $t^*=-1/(v_0+2)$: the $2$ is $2$ s$^{-1}\cdot1$ m, so $v_0+2$ is in m/s and $t^*=x(0)/\lvert v_0+2\rvert$ in s. Substitution of $x(t)$ in the ODE and of $\mathbf X$ in $\dot{\mathbf X}=A\mathbf X$ (script); $P^{-1}AP=J$.

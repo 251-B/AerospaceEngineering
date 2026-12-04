@@ -1,15 +1,17 @@
 ---
-materia: Fluid Mechanics
-tema: "Tema 2: Flow Kinematics"
+type: problem
+subject: Fluid Mechanics
+unit: 2
+topic: "Tema 2: Flow Kinematics"
 tags:
-  - problema-examen
-  - cinematica
+  - exam-problem
+  - kinematics
   - couette
-  - deformacion
-  - vorticidad
-  - circulacion
-dificultad: media
-fuente: "sources/cuatrimestre-1/01-fluid-mechanics/unit-02-flow-kinematics/problemas/K2.pdf"
+  - deformation
+  - vorticity
+  - circulation
+difficulty: 2
+sources: "sources/cuatrimestre-1/01-fluid-mechanics/unit-02-flow-kinematics/problemas/K2.pdf"
 ---
 
 # Problem K2: Plane Couette Flow, Rotation and Strain
@@ -29,7 +31,7 @@ Consider the steady flow of a liquid confined between two parallel planar walls 
 
 Source: K2.pdf (page 1). Notes.pdf, Chapter 2: trajectories Eq. (2.12), stream lines Eq. (2.21), circulation and Stokes theorem Eqs. (2.29)-(2.33), velocity gradient and its decomposition Eqs. (2.46)-(2.52), principal directions Eqs. (2.54)-(2.55), square element Eqs. (2.56)-(2.61), expansion rate Eqs. (2.62)-(2.63).
 
-## Phase 1: Hypotheses, Degrees of Freedom and Data
+## Hypotheses, Degrees of Freedom and Data
 
 - Planar, steady, unidirectional flow: $\mathbf{v} = (Uy/H)\,\mathbf{e}_x$, with $v_y = v_z = 0$. The velocity depends on one coordinate only ($y$), so there is a single spatial degree of freedom; the time derivative of the field vanishes.
 - The domain is $0 \le y \le H$ (liquid between the walls); the bottom wall ($y=0$) is at rest and the top wall ($y=H$) moves with velocity $U$, so the no-slip condition is satisfied at both walls.
@@ -43,13 +45,13 @@ Source: K2.pdf (page 1). Notes.pdf, Chapter 2: trajectories Eq. (2.12), stream l
 | $dl$ | side of the fluid element | m |
 | $U/H$ | shear rate | s$^{-1}$ |
 
-## Phase 2: Coordinates, Frames and Changes of Variable
+## Coordinates, Frames and Changes of Variable
 
 - Inertial laboratory frame, Cartesian basis $(\mathbf{e}_x, \mathbf{e}_y, \mathbf{e}_z)$, $\mathbf{e}_z = \mathbf{e}_x \wedge \mathbf{e}_y$ (out of the plane of the motion). The bottom wall defines the frame at rest.
 - Convention for the velocity gradient (Notes, after Eq. 2.26): $(\nabla\mathbf{v})_{ij} = \partial v_j/\partial x_i$, so that the change of the velocity across a small material segment $d\mathbf{x}$ is the row vector times the matrix, $d\mathbf{v} = d\mathbf{x}\cdot\nabla\mathbf{v}$ (Eq. 2.46).
 - The principal axes of strain are obtained from a change of basis: the eigenvectors of the symmetric tensor $\bar{\bar{T}}_d$ give a rotated basis $(\mathbf{n}_1, \mathbf{n}_2)$ at $\pm 45^\circ$ to $(\mathbf{e}_x,\mathbf{e}_y)$ (part 5). The change-of-basis matrix has the vectors $\mathbf{n}_1$ and $\mathbf{n}_2$ as columns.
 
-## Phase 3: Step-by-Step Derivation
+## Step-by-Step Derivation
 
 ### 3.1 Streamlines and trajectories
 
@@ -115,7 +117,7 @@ Decomposition of the same motion (Eq. 2.51 and 2.60-2.61), side by side:
 
 So the distortion is the combined result of a rigid rotation with angular velocity $\Omega_z = -U/2H$ (angle $-(U/2H)\,dt$) and a shear strain with strain rate $\dot\gamma = \partial_x v_y + \partial_y v_x = U/H$, which is the rate at which the angle between the sides decreases (Notes, after Eq. 2.61).
 
-## Phase 4: Interpretation, Limits and Dimensional Check
+## Interpretation, Limits and Dimensional Check
 
 - Physical picture: layers slide over each other with uniform shear rate $U/H$; rotation and strain contribute equally, $\omega_z = -\dot\gamma$, so that $\lvert\Omega_z\rvert = \dot\gamma/2$. The principal strain axes are at $\pm 45^\circ$, as in any simple shear.
 - Limits: $U \to 0$ gives rest ($\boldsymbol{\omega}$, $\bar{\bar{T}}_d$ and $\Gamma$ vanish); $H \to \infty$ at fixed $U$ gives vanishing shear rate. For $h \to 0$, $\Gamma \to 0$ linearly and $\Gamma/(hL) = -U/H = \omega_z$, which is Eq. (2.33): the circulation per unit area equals the normal component of the vorticity.

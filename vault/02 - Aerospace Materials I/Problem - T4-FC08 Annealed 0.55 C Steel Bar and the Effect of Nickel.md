@@ -1,8 +1,10 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 4: Phase Diagrams and Solidification"
-origen: "Problems T4_PhaseDiagrams II.pdf, Problem 8"
-dificultad: medium
+type: problem
+subject: Aerospace Materials I
+unit: 4
+topic: "Topic 4: Phase Diagrams and Solidification"
+sources: "Problems T4_PhaseDiagrams II.pdf, Problem 8"
+difficulty: 2
 tags:
   - official-problem
   - solved
@@ -20,7 +22,7 @@ tags:
 
 ---
 
-## 📊 1. Phase 1: Hypotheses and Degrees of Freedom
+## 📊 1. Hypotheses and Degrees of Freedom
 
 1. **Annealed** means slowly cooled: equilibrium structure, Fe-Fe₃C diagram [Session 9 Slide 4].
 2. $C_0 = 0.55 < 0.76$: hypoeutectoid; at 726 °C (just below 727 °C) the structure is proeutectoid ferrite + pearlite [Session 9 Slide 14].
@@ -29,7 +31,7 @@ tags:
 
 ---
 
-## 🧠 2. Phase 2: Frames and Change of Basis
+## 🧠 2. Frames and Change of Basis
 
 Frame: the Fe-Fe₃C diagram (wt% C, °C); tie lines just above 727 °C (α 0.022 / γ 0.76, for the proeutectoid ferrite) and below it (α 0.022 / Fe₃C 6.67, for the phases). Masses are fractions times 5 kg.
 
@@ -37,7 +39,7 @@ Frame: the Fe-Fe₃C diagram (wt% C, °C); tie lines just above 727 °C (α 0.02
 
 ---
 
-## 🔢 3. Phase 3: Step-by-Step Derivation
+## 🔢 3. Step-by-Step Derivation
 
 ### a) At 726 °C
 $$W_{\alpha'} = \frac{0.76 - 0.55}{0.76 - 0.022} = \frac{0.21}{0.738} = 0.285 \;\Rightarrow\; m_{\alpha'} = 0.285 \times 5 = 1.42\ \text{kg}$$
@@ -54,7 +56,7 @@ Ni is a **γ-stabilising element**: it displaces the eutectoid point to **lower 
 
 ---
 
-## 🔍 4. Phase 4: Units and Limits, with Physical and Dimensional Verification
+## 🔍 4. Units and Limits, with Physical and Dimensional Verification
 
 - Mass check: $1.42 + 3.58 = 5.00$ kg; $4.60 + 0.40 = 5.00$ kg; pearlite $3.18 + 0.40 = 3.58$ kg ✓.
 - Carbon, with the unrounded masses $m_{\text{Fe}_3\text{C}} = 0.0794 \times 5 = 0.397$ kg and $m_\alpha = 4.603$ kg: $0.397 \times 0.0667 + 4.603 \times 0.00022 = 0.02649 + 0.00101 = 0.0275$ kg C $= 0.55\,\%$ of 5 kg ✓.

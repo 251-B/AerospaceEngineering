@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 5: tensile test"
+type: problem
+subject: Aerospace Materials I
+topic: "Unit 5: tensile test"
 bank_id: P15
 title: "Resilience and true stress of a steel read from its stress-strain curve"
 category: mt2_problem
@@ -11,7 +12,7 @@ difficulty: 2
 points: 2.0
 time_minutes: 15
 official: false
-origen: "Problem written for the bank in the style of the final of January 2014 (question 2, parts b and d: modulus of resilience, true stress and true strain at a given engineering stress) and of the curves of June 2015 (question 3 d) in MATERIALS_FINALEXAM_COMPILATION_2013-2017.pdf; not an official exercise. Verified with tools/materials_bank/verify_mt2.py"
+sources: "Problem written for the bank in the style of the final of January 2014 (question 2, parts b and d: modulus of resilience, true stress and true strain at a given engineering stress) and of the curves of June 2015 (question 3 d) in MATERIALS_FINALEXAM_COMPILATION_2013-2017.pdf; not an official exercise. Verified with tools/materials_bank/verify_mt2.py"
 tags:
   - problem-bank
   - midterm-2

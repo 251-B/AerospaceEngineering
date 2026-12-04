@@ -1,10 +1,12 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 2: First-Order ODEs and Qualitative Dynamics"
-origen: "ProblemsCh2.pdf — Exercise 2.7"
-dificultad: media
+type: problem
+subject: Advanced Maths
+unit: 2
+topic: "Tema 2: First-Order ODEs and Qualitative Dynamics"
+sources: "ProblemsCh2.pdf — Exercise 2.7"
+difficulty: 2
 tags:
-  - problema-resuelto
+  - solved-problem
   - change-of-variables
   - bernoulli-equation
   - integrating-factor
@@ -29,7 +31,7 @@ Make the change of variable $z(x) = y(x)^2$ and find the solution.
 
 ---
 
-## Phase 1: Classification, Hypotheses and Domain
+## Classification, Hypotheses and Domain
 
 Right-hand side: $f(x,y) = y + x/y$. It is continuous for $y \neq 0$, and $\partial f/\partial y = 1 - x/y^2$ is continuous for $y \neq 0$. The initial point $(0,1)$ lies in the region $y > 0$, so Theorem 6.2 gives a unique local solution. The line $y = 0$ is excluded from the domain, so the solution cannot cross it: while it exists it keeps the sign of $y(0) = 1$, that is $y(x) > 0$.
 
@@ -37,7 +39,7 @@ The equation is non-linear in $y$ because of the term $x\,y^{-1}$. It has Bernou
 
 ---
 
-## Phase 2: Choice of Method and Change of Variables
+## Choice of Method and Change of Variables
 
 Why this substitution: multiplying the equation by $y$ gives $y\,y' = y^2 + x$, and the left side is $\frac{1}{2}\frac{d}{dx}(y^2)$. In terms of $z = y^2$ the right side $y^2 + x = z + x$ is linear, so the problem becomes a linear first-order equation, solvable with an integrating factor.
 
@@ -47,7 +49,7 @@ Change of variables written explicitly: $z = y^2$, $\ z' = 2y\,y'$ (chain rule),
 
 ---
 
-## Phase 3: Step-by-Step Derivation
+## Step-by-Step Derivation
 
 ### Step 1: transform the equation
 
@@ -107,7 +109,7 @@ So $z(x) \geq \frac12\ln 3 > 0$ for every real $x$: the solution never reaches $
 
 ---
 
-## Phase 4: Verification, Limits and Interpretation
+## Verification, Limits and Interpretation
 
 Substitute back into the original equation. Differentiate $y = \sqrt{z}$: $y' = \dfrac{z'}{2y} = \dfrac{3e^{2x} - 1}{2y}$. The right-hand side is
 

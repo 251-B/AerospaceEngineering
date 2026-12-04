@@ -1,6 +1,7 @@
 ---
-materia: Business Management
-tema: "Topic 3: Financial Management (I) - Financial Statements"
+type: problem
+subject: Business Management
+topic: "Topic 3: Financial Management (I) - Financial Statements"
 bank_id: C22
 title: "Talon Avionics: pay a dividend or keep the profit?"
 category: short_theory_case
@@ -10,7 +11,7 @@ difficulty: 2
 points: 2.0
 time_minutes: 15
 official: false
-origen: "Practice case written for the problem bank (not an official exercise), based on Topic 3_Financial Management (I).pdf, Slides 23-26 and 37"
+sources: "Practice case written for the problem bank (not an official exercise), based on Topic 3_Financial Management (I).pdf, Slides 23-26 and 37"
 tags:
   - problem-bank
   - theory-case

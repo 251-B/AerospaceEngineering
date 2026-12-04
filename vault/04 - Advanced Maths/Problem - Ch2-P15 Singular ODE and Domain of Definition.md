@@ -1,10 +1,12 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 2: First-Order ODEs and Qualitative Dynamics"
-origen: "ProblemsCh2.pdf — Exercise 2.15"
-dificultad: media
+type: problem
+subject: Advanced Maths
+unit: 2
+topic: "Tema 2: First-Order ODEs and Qualitative Dynamics"
+sources: "ProblemsCh2.pdf — Exercise 2.15"
+difficulty: 2
 tags:
-  - problema-resuelto
+  - solved-problem
   - singular-odes
   - separable-equations
   - non-uniqueness
@@ -29,7 +31,7 @@ Compute the general solution and show that there are two solutions such that $y(
 
 ---
 
-## Phase 1: Classification, Hypotheses and Domain
+## Classification, Hypotheses and Domain
 
 Right-hand side $f(y,t) = (2y+1)/t$. It is continuous, together with $\partial f/\partial y = 2/t$, on each of the half-planes $t > 0$ and $t < 0$, but it is not defined on the line $t = 0$. So the equation is singular at $t = 0$; any solution of the differential equation in the usual sense is defined on $t > 0$ or on $t < 0$ separately. On each half-plane Theorem 6.2 gives a unique solution through every point.
 
@@ -37,7 +39,7 @@ Equilibrium on $t \neq 0$: $2y + 1 = 0$, i.e. $y \equiv -\frac12$.
 
 ---
 
-## Phase 2: Choice of Method and Change of Variables
+## Choice of Method and Change of Variables
 
 Why this method: the equation is separable ($g(t) = 1/t$, $h(y) = 2y+1$) and also linear. We solve it by separation of variables on each half-line $t \neq 0$, and use the integrating-factor method as an independent check. Then we study what happens at $t = 0$, where the hypotheses of the uniqueness theorem fail.
 
@@ -49,7 +51,7 @@ Picard's theorem of the notes needs the right side $F(t, y) = \frac{2y + 1}{t}$ 
 
 ---
 
-## Phase 3: Step-by-Step Derivation
+## Step-by-Step Derivation
 
 ### General solution by separation of variables
 
@@ -87,7 +89,7 @@ Conversely, no solution can have $y(0) = y_0 \neq -\frac12$: from $2y + 1 = C t^
 
 ---
 
-## Phase 4: Verification, Limits and Interpretation
+## Verification, Limits and Interpretation
 
 Substitution check: for $y = -\frac12 + k\,t^2$, $y' = 2kt$, and $\frac{2y+1}{t} = \frac{2kt^2}{t} = 2kt$. Equal for $t \neq 0$.
 

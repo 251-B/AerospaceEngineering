@@ -1,6 +1,7 @@
 ---
-materia: Business Management
-tema: "Unit 3: investment selection (NPV, IRR, payback, Fisher's rate, cost of capital)"
+type: quiz
+subject: Business Management
+topic: "Unit 3: investment selection (NPV, IRR, payback, Fisher's rate, cost of capital)"
 bank_id: B01
 title: "NPV, IRR, payback and the cost of capital"
 category: mt2_mcq_block
@@ -17,7 +18,7 @@ concepts:
   - u3-ranking-conflict
   - u3-cost-of-equity
 difficulty: 2
-origen: "Questions written for the bank as a practice format of the portal (the examples PDF has no multiple-choice part); not official exercises. Content from 3_II_NPV IRR.pdf and its solutions (Exercises 3 to 9), Exercises 5 and 6 of BUSINESS_SECONDPARTIAL_2026_EXAMPLES_SOL.pdf and Topic 3, Slide 37."
+sources: "Questions written for the bank as a practice format of the portal (the examples PDF has no multiple-choice part); not official exercises. Content from 3_II_NPV IRR.pdf and its solutions (Exercises 3 to 9), Exercises 5 and 6 of BUSINESS_SECONDPARTIAL_2026_EXAMPLES_SOL.pdf and Topic 3, Slide 37."
 tags:
   - problem-bank
   - midterm-2

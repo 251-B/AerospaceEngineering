@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 5: tensile test"
+type: problem
+subject: Aerospace Materials I
+topic: "Unit 5: tensile test"
 bank_id: P14
 title: "Ductility and true fracture stress of an aluminium alloy from the broken specimen"
 category: mt2_problem
@@ -11,7 +12,7 @@ difficulty: 2
 points: 2.0
 time_minutes: 15
 official: false
-origen: "Problem written for the bank in the style of the finals of January 2013 (question 7, parts d and e) and January 2014 (question 2, parts c and d) in MATERIALS_FINALEXAM_COMPILATION_2013-2017.pdf; not an official exercise. Verified with tools/materials_bank/verify_mt2.py"
+sources: "Problem written for the bank in the style of the finals of January 2013 (question 7, parts d and e) and January 2014 (question 2, parts c and d) in MATERIALS_FINALEXAM_COMPILATION_2013-2017.pdf; not an official exercise. Verified with tools/materials_bank/verify_mt2.py"
 tags:
   - problem-bank
   - midterm-2

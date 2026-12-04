@@ -1,8 +1,10 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 2: Structure of Materials and Crystalline Defects"
-origen: "Problems T2 defects.pdf, Problem 1"
-dificultad: medium
+type: problem
+subject: Aerospace Materials I
+unit: 2
+topic: "Topic 2: Structure of Materials and Crystalline Defects"
+sources: "Problems T2 defects.pdf, Problem 1"
+difficulty: 2
 tags:
   - official-problem
   - solved
@@ -20,7 +22,7 @@ tags:
 
 ---
 
-## 📊 1. Phase 1: Hypotheses and Degrees of Freedom
+## 📊 1. Hypotheses and Degrees of Freedom
 
 ### Input Data:
 * Material: Pure aluminium ($\text{Al}$, FCC lattice).
@@ -32,7 +34,7 @@ tags:
 
 ---
 
-## 🧠 2. Phase 2: Frames and Change of Basis
+## 🧠 2. Frames and Change of Basis
 
 The thermodynamic equilibrium concentration of vacancies in a metallic lattice follows the Boltzmann distribution [Session 4 Slide 16]:
 
@@ -50,7 +52,7 @@ where $\Delta H_v$ is the enthalpy of formation of one mole of vacancies in the 
 
 ---
 
-## 🔢 3. Phase 3: Step-by-Step Derivation
+## 🔢 3. Step-by-Step Derivation
 
 ### 1. Formation Enthalpy ($\Delta H_v$):
 * Natural logarithm of the initial fraction:
@@ -74,7 +76,7 @@ where $\Delta H_v$ is the enthalpy of formation of one mole of vacancies in the 
 
 ---
 
-## 🎯 4. Phase 4: Units and Limits
+## 🎯 4. Units and Limits
 
 * **Exponential Thermal Increase:** Going from $400^\circ\text{C}$ to $660^\circ\text{C}$ ($\Delta T = 260^\circ\text{C}$), the vacancy concentration is multiplied by a factor of:
   $$\frac{4.49 \times 10^{-4}}{2.29 \times 10^{-5}} \approx \mathbf{19.6\text{ veces}}$$

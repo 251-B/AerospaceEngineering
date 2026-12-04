@@ -1,6 +1,7 @@
 ---
-materia: Business Management
-tema: "Unit 4: the production system, types of production, Just in Time, plant layouts and production planning"
+type: quiz
+subject: Business Management
+topic: "Unit 4: the production system, types of production, Just in Time, plant layouts and production planning"
 bank_id: F08
 title: "Production systems, layouts and planning"
 category: mt2_tf_block
@@ -17,7 +18,7 @@ concepts:
   - u4-fixed-layout
   - u4-planning-control-process
 difficulty: 2
-origen: "Statements written for the bank in the style of Exercise 4 of BUSINESS_SECONDPARTIAL_2026_EXAMPLES_SOL.pdf; not official exercises. Content from Topic 4, Slides 3, 4, 7, 11, 12, 15, 18, 19, 23, 24, 26 and 28."
+sources: "Statements written for the bank in the style of Exercise 4 of BUSINESS_SECONDPARTIAL_2026_EXAMPLES_SOL.pdf; not official exercises. Content from Topic 4, Slides 3, 4, 7, 11, 12, 15, 18, 19, 23, 24, 26 and 28."
 tags:
   - problem-bank
   - midterm-2

@@ -1,10 +1,11 @@
 ---
-subject: "Repository"
+type: tool
+subject: Repository
 tags:
   - repository
   - tool
   - web
-source: "tools/audit_portal.py"
+sources: "tools/audit_portal.py"
 ---
 
 # Tool - audit_portal

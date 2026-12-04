@@ -1,7 +1,9 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 5: Mechanical Properties"
-fuentes: "Session 11 T5 Mechanical properties I.pdf, Slides 1-39; Session 12 T5 Mechanical properties II.pdf, Slides 1-30"
+type: topic
+subject: Aerospace Materials I
+unit: 5
+topic: "Topic 5: Mechanical Properties"
+sources: "Session 11 T5 Mechanical properties I.pdf, Slides 1-39; Session 12 T5 Mechanical properties II.pdf, Slides 1-30"
 tags:
   - theory
   - topic-moc
@@ -15,8 +17,8 @@ tags:
   - true-stress
   - strengthening
   - hardness
-dificultad: medium
-prerrequisitos:
+difficulty: 2
+prerequisites:
   - "[[Topic 1 - Bonding in Solids and Material Properties]]"
   - "[[Topic 2 - Structure of Materials and Crystalline Defects]]"
 ---

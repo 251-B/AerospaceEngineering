@@ -15,6 +15,14 @@
  */
 window.AE_UPDATES = [
   {
+    "id": "2026-12-04-materials-mt3-pdfs",
+    "date": "2026-12-04",
+    "tag": "Aerospace Materials I",
+    "title": "Midterm 3 practice pages now download as PDF",
+    "text": "The Midterm 3 test blocks and problems of the Extra problems section now have working PDF buttons. Advanced Maths practice solutions also drop the old step numbering.",
+    "link": "subjects/aerospace-materials-1/extra-problems/index.html"
+  },
+  {
     "id": "2026-12-02-stellar-view-switch",
     "date": "2026-12-02",
     "tag": "Portal",

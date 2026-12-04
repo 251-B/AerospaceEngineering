@@ -1,4 +1,5 @@
 ---
+type: source
 subject: "General"
 tags:
   - source

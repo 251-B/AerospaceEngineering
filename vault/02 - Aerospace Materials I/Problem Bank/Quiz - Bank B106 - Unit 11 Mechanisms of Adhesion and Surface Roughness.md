@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 11: mechanisms of adhesion, primary versus secondary interfacial bonds and surface roughness optimum"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 11: mechanisms of adhesion, primary versus secondary interfacial bonds and surface roughness optimum"
 bank_id: B106
 title: "Mechanisms of Adhesion and Surface Roughness"
 category: mt3_test_block
@@ -17,7 +18,7 @@ concepts:
   - u11-mech-roughness-optimum-voids
   - u11-mech-adsorption-wetting-link
 difficulty: 2
-origen: "Questions written for the bank in the style of Part I of Assessment Test III; not official exercises. Content from Session 24, Slides 5-9."
+sources: "Questions written for the bank in the style of Part I of Assessment Test III; not official exercises. Content from Session 24, Slides 5-9."
 tags:
   - problem-bank
   - midterm-3

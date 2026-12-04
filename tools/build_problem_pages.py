@@ -39,8 +39,6 @@ STD_PAGE = "subjects/business-management/problemas/topic-3-financial-statements.
 T4_PAGE = "subjects/business-management/problemas/topic-4-break-even-leverage.html"
 T5_PAGE = "subjects/business-management/problemas/topic-5-price-elasticity.html"
 NPV_PAGE = "subjects/business-management/problemas/topic-3-npv-irr.html"
-# The notes still delimit their blocks with "## Phase N — ..." headings; the page shows the heading without that prefix
-NO_PHASE = re.compile(r"^Phase \d+[a-z]?\s*(?:[—:–-]\s*)?")
 
 PAGES = {
     STD_PAGE: (False, [
@@ -140,7 +138,7 @@ def card(note, card_id, tag, figure=None):
     parts = sections(md)
     statement = render(parts[0][1], figure)
     phases = "\n".join(
-        f'        <div class="phase-block">\n          <h3 class="phase-title">{bt.inline(NO_PHASE.sub("", t))}</h3>\n{render(b, figure)}\n        </div>'
+        f'        <div class="phase-block">\n          <h3 class="phase-title">{bt.inline(t)}</h3>\n{render(b, figure)}\n        </div>'
         for t, b in parts[1:])
     return f'''      <section class="problem-box" id="{card_id}">
         <span class="problem-tag">{html.escape(tag)}</span>

@@ -1,4 +1,5 @@
 ---
+type: source
 subject: "Business Management"
 tags:
   - source
@@ -24,7 +25,7 @@ bytes: 217846
 ## Referenced by
 
 - [[05 - Business Management/Concept - Method to Build the Income Statement and Balance Sheet]]
-- [[05 - Business Management/Formulario - Business Management and Financial Analysis]]
+- [[05 - Business Management/Formula Sheet - Business Management and Financial Analysis]]
 - [[05 - Business Management/Problem - T3 Exercise 1 - Accrual vs Cash Basis and Linear Depreciation]]
 - [[05 - Business Management/Problem - T3 Exercise 2 - JUGA SA Opening Balance Sheet]]
 - [[05 - Business Management/Problem - T3 Exercise 3 - Libbys Company Balance Sheet Classification]]

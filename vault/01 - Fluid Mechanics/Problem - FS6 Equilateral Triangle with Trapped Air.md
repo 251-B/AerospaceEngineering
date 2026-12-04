@@ -1,13 +1,15 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 5: Hydrostatics"
+type: problem
+subject: Fluid Mechanics
+unit: 5
+topic: "Topic 5: Hydrostatics"
 tags:
-  - problema-examen
-  - hidrostatica
-  - flotacion
-  - gas-atrapado
-dificultad: alta
-fuente: "sources/cuatrimestre-1/01-fluid-mechanics/unit-05-hydrostatics/problemas/fluid_statics_6.pdf"
+  - exam-problem
+  - hydrostatics
+  - flotation
+  - trapped-gas
+difficulty: 3
+sources: "sources/cuatrimestre-1/01-fluid-mechanics/unit-05-hydrostatics/problemas/fluid_statics_6.pdf"
 id: "fs6"
 pill: "FS6: Floating triangle"
 sheets:

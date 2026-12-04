@@ -1,14 +1,16 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 3: Conservation Laws"
+type: problem
+subject: Fluid Mechanics
+unit: 3
+topic: "Topic 3: Conservation Laws"
 tags:
-  - problema-examen
-  - leyes-de-conservacion
-  - momento-lineal
-  - chorro
+  - exam-problem
+  - conservation-laws
+  - linear-momentum
+  - jet
   - bernoulli
-dificultad: media
-fuente: "sources/cuatrimestre-1/01-fluid-mechanics/unit-03-conservation-laws/problemas/CL8.pdf"
+difficulty: 2
+sources: "sources/cuatrimestre-1/01-fluid-mechanics/unit-03-conservation-laws/problemas/CL8.pdf"
 id: "cl8"
 pill: "CL8: Jet on Orifice"
 tags_html:
@@ -36,7 +38,7 @@ A circular water jet of diameter $D_j$ and velocity $V_j$ impinges perpendicular
 
 Source: CL8.pdf (page 1). Notes.pdf: Bernoulli's equation Eq. 4.17 (Chapter 4), integral mass balance Eq. 3.11, integral momentum balance Eq. 3.36.
 
-## Phase 1: Hypotheses, Data and Unknowns
+## Hypotheses, Data and Unknowns
 
 - Steady, incompressible, frictionless (viscosity negligible); neglect $\bar{g}$ (buoyancy-free).
 - Free jets surrounded by the ambient air at $p_a$. In each jet away from the wall the streamlines are straight and parallel (aligned), so the pressure does not vary across them: $p = p_a$ inside the incoming jet, the secondary jet and the wall jet (official solution).
@@ -49,7 +51,7 @@ Source: CL8.pdf (page 1). Notes.pdf: Bernoulli's equation Eq. 4.17 (Chapter 4), 
 | $V_r$, $h(r)$ | wall-jet velocity and thickness | m/s, m |
 | $\bar{F}_w$ | force of the jet on the wall | N |
 
-## Phase 2: Frames, Control Volume and Surfaces
+## Frames, Control Volume and Surfaces
 
 - Frame fixed to the wall; $\bar{e}_x$ along the jet axis (towards the wall); cylindrical coordinate $r$ on the wall, with two fixed unit vectors $\bar{e}_y$, $\bar{e}_z$ normal to $\bar{e}_x$, $\bar{e}_r = \cos\theta\,\bar{e}_y + \sin\theta\,\bar{e}_z$ and $\int_0^{2\pi}\bar{e}_r\,d\theta = [\sin\theta]_0^{2\pi}\,\bar{e}_y + [-\cos\theta]_0^{2\pi}\,\bar{e}_z = \bar{0}$.
 - Fixed control volume around the water: $\Sigma_j$ (section of the incoming jet, $\bar{n} = -\bar{e}_x$), $\Sigma_s$ (section of the secondary jet beyond the orifice, $\bar{n} = +\bar{e}_x$), $\Sigma_r$ (cylinder of radius $r$ across the wall jet, $\bar{n} = \bar{e}_r$, height $h$), $\Sigma_a$ (free surfaces, $p = p_a$, $\bar{v}\cdot\bar{n} = 0$) and $\Sigma_w$ (wetted wall).
@@ -61,7 +63,7 @@ Force of the water (and of the ambient air on the dry side) on the wall:
 
 $$ \boxed{\,\bar{F}_w = \int_{\Sigma_w}(p - p_a)\,\bar{n}\,d\sigma - \int_{\Sigma_w}\bar{\bar{\tau}}'\cdot\bar{n}\,d\sigma\,} $$
 
-## Phase 3: Bernoulli and Balances, Surface by Surface
+## Bernoulli and Balances, Surface by Surface
 
 ### 3.1 Velocities: Bernoulli along a streamline
 
@@ -104,7 +106,7 @@ Boxed $\Sigma_w$ terms: $-\bar{F}_w$. With (1), $V_s = V_j$.
 
 $$ \left(\rho V_j^2\frac{\pi D_s^2}{4} - \rho V_j^2\frac{\pi D_j^2}{4}\right)\bar{e}_x = -\bar{F}_w \;\Longrightarrow\; \boxed{\,\bar{F}_w = \rho V_j^2\,\frac{\pi}{4}\left(D_j^2 - D_s^2\right)\bar{e}_x\,} \tag{3} $$
 
-## Phase 4: Interpretation, Limits and Dimensional Check
+## Interpretation, Limits and Dimensional Check
 
 - Only the part of the jet stopped by the wall (the annulus between $D_s$ and $D_j$) pushes on it; the secondary jet keeps its momentum. For $D_s \to 0$, $\bar{F}_w \to \rho V_j^2\pi D_j^2/4$, the force of a jet on a flat plate; for $D_s \to D_j$ the jet passes through and $\bar{F}_w \to 0$, $h \to 0$.
 - $h \propto 1/r$: the wall jet thins as it spreads, keeping the flow rate $2\pi rhV_j$ constant.

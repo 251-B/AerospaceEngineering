@@ -1,22 +1,25 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 1: Bonding in Solids"
-fuentes: "Session 2 T1 Bonding_2025.pdf, Slides 29-35"
+type: concept
+subject: Aerospace Materials I
+unit: 1
+topic: "Topic 1: Bonding in Solids"
+sources: "Session 2 T1 Bonding_2025.pdf, Slides 29-35"
 tags:
   - theory
   - key-concept
   - secondary-bonding
   - van-der-waals
   - hydrogen-bond
-dificultad: medium
-prerrequisitos: []
+difficulty: 2
+prerequisites: []
+summary: "Summarises van der Waals permanent and fluctuating dipole interactions, hydrogen bonding, and their effect on boiling points."
 ---
 
 # 📖 Concept: Intermolecular Forces and Secondary Bonds
 
 > **Key idea in one sentence:** secondary (van der Waals) bonds are weak attractions between electric dipoles, which appear when the electron charge of an atom or molecule is distributed asymmetrically.
 
-Full explanation: [[Topic 1 - Bonding in Solids and Material Properties]].
+Full explanation: [[Topic 1 - Bonding in Solids and Material Properties#5. Secondary bonding intermolecular forces Slides 29-35|5. Secondary bonding: intermolecular forces]].
 
 ## 1. Primary vs secondary [Slides 29-30]
 - Primary bonds are strong: ionic 150-370, covalent 125-300, metallic 25-200 kcal/mol.

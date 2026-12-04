@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 8: ceramic crystal structures"
+type: problem
+subject: Aerospace Materials I
+topic: "Unit 8: ceramic crystal structures"
 bank_id: P32
 title: "Fluorite oxide unit cell from crystallographic planes"
 category: mt3_problem
@@ -11,7 +12,7 @@ difficulty: 3
 points: 5.0
 time_minutes: 35
 official: false
-origen: "Problem written for the bank in the style of the final of January 2016 (question 8) in MATERIALS_FINALEXAM_2016_ORD_SOL.pdf and Problems T8 (problem 4); not an official exercise. Verified with tools/materials_bank/verify_mt3.py"
+sources: "Problem written for the bank in the style of the final of January 2016 (question 8) in MATERIALS_FINALEXAM_2016_ORD_SOL.pdf and Problems T8 (problem 4); not an official exercise. Verified with tools/materials_bank/verify_mt3.py"
 tags:
   - problem-bank
   - midterm-3

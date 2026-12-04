@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 6: n-type and p-type semiconductors, donor and acceptor levels, majority and minority carriers, conductivity with complete ionisation"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 6: n-type and p-type semiconductors, donor and acceptor levels, majority and minority carriers, conductivity with complete ionisation"
 bank_id: B39
 title: "Extrinsic semiconductors, dopants and carriers"
 category: mt2_test_block
@@ -11,7 +12,7 @@ concepts:
   - u6-majority-carriers
   - u6-n-type-conductivity-calc
 difficulty: 2
-origen: "Includes Question 6b of MATERIALS_FINALEXAM_2015_ORD.pdf alongside practice items in the style of Part I. Content and data from Session 13 Slides 28, 31 and 35-38."
+sources: "Includes Question 6b of MATERIALS_FINALEXAM_2015_ORD.pdf alongside practice items in the style of Part I. Content and data from Session 13 Slides 28, 31 and 35-38."
 tags:
   - problem-bank
   - midterm-2

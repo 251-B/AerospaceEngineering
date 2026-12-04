@@ -1,6 +1,7 @@
 ---
-materia: Business Management
-tema: "Unit 4: cost structure, break-even point, operating leverage and price elasticity"
+type: problem
+subject: Business Management
+topic: "Unit 4: cost structure, break-even point, operating leverage and price elasticity"
 bank_id: M08
 title: "Orbis Sensors: cost structure from two months, break-even, leverage and a price cut"
 category: mt2_problem
@@ -11,7 +12,7 @@ difficulty: 2
 points: 2.5
 time_minutes: 22
 official: false
-origen: "Problem written for the bank in the style of Exercise 1 of BUSINESS_SECONDPARTIAL_2026_EXAMPLES_SOL.pdf and of Exercise 5 of BEP  OL Statements  Solutions.pdf; not an official exercise. Method: Topic 4, Slides 37-43; Topic 5, Slide 17 and topic 5.2.2.pdf, pp. 2-3."
+sources: "Problem written for the bank in the style of Exercise 1 of BUSINESS_SECONDPARTIAL_2026_EXAMPLES_SOL.pdf and of Exercise 5 of BEP  OL Statements  Solutions.pdf; not an official exercise. Method: Topic 4, Slides 37-43; Topic 5, Slide 17 and topic 5.2.2.pdf, pp. 2-3."
 tags:
   - problem-bank
   - midterm-2

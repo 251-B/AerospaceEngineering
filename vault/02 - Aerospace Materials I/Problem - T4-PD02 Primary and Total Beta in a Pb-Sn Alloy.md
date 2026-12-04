@@ -1,8 +1,10 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 4: Phase Diagrams and Solidification"
-origen: "Problems T4_PhaseDiagrams I.pdf, Problem 2"
-dificultad: medium
+type: problem
+subject: Aerospace Materials I
+unit: 4
+topic: "Topic 4: Phase Diagrams and Solidification"
+sources: "Problems T4_PhaseDiagrams I.pdf, Problem 2"
+difficulty: 2
 tags:
   - official-problem
   - solved
@@ -21,7 +23,7 @@ tags:
 
 ---
 
-## 📊 1. Phase 1: Hypotheses and Degrees of Freedom
+## 📊 1. Hypotheses and Degrees of Freedom
 
 ### Hypotheses
 1. **Equilibrium cooling** with the Pb-Sn diagram of the problem sheet (Problems T4_PhaseDiagrams I.pdf, p. 1): eutectic at $C_e = 61.9$ wt% Sn and 183 °C; at 183 °C the α limit is $C_\alpha = 19.2$ wt% Sn and the β limit $C_\beta = 97.5$ wt% Sn.
@@ -41,7 +43,7 @@ tags:
 
 ---
 
-## 🧠 2. Phase 2: Frames and Change of Basis
+## 🧠 2. Frames and Change of Basis
 
 The frame is the Pb-Sn diagram, composition in wt% Sn and temperature in °C; the work is on the horizontal tie lines just above and just below 183 °C, so it is one-dimensional and no change of basis is needed.
 
@@ -51,7 +53,7 @@ The frame is the Pb-Sn diagram, composition in wt% Sn and temperature in °C; th
 
 ---
 
-## 🔢 3. Phase 3: Step-by-Step Derivation
+## 🔢 3. Step-by-Step Derivation
 
 ### 1. Mass fraction of primary β
 
@@ -80,7 +82,7 @@ Both conditions are met by the same alloy: **yes**, it is possible, with a Pb-90
 
 ---
 
-## 🔍 4. Phase 4: Units and Limits, with Physical and Dimensional Verification
+## 🔍 4. Units and Limits, with Physical and Dimensional Verification
 
 ### Checks
 - **Eutectic part:** mass of eutectic $= 2.8 - 2.21 = 0.59$ kg; β inside it $= 2.53 - 2.21 = 0.32$ kg, a fraction $0.32 / 0.59 = 0.54$. The eutectic of the sheet diagram has $W_{\beta,e} = (61.9 - 19.2)/(97.5 - 19.2) = 42.7/78.3 = 0.545$ of β, and $0.545 \times 0.59 = 0.32$ kg: consistent.

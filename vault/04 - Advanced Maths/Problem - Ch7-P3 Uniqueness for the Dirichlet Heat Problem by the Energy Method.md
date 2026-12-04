@@ -1,12 +1,14 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 7: Heat, Wave and Laplace Equations"
-origen: "probls_ch7_2627.pdf - Exercise 3"
-dificultad: media
+type: problem
+subject: Advanced Maths
+unit: 7
+topic: "Tema 7: Heat, Wave and Laplace Equations"
+sources: "probls_ch7_2627.pdf - Exercise 3"
+difficulty: 2
 id: "e3"
 pill: "Uniqueness by energy"
 tags:
-  - problema-resuelto
+  - solved-problem
   - heat-equation
   - uniqueness
   - energy-method

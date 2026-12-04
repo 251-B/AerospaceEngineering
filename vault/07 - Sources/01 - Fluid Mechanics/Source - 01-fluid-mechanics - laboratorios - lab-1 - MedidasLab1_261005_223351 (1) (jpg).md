@@ -1,4 +1,5 @@
 ---
+type: source
 subject: "Fluid Mechanics"
 tags:
   - source
@@ -23,4 +24,4 @@ bytes: 197474
 
 ## Referenced by
 
-- [[01 - Fluid Mechanics/Laboratorio 1 - Jet Impact on Surfaces]]
+- [[01 - Fluid Mechanics/Lab 1 - Jet Impact on Surfaces]]

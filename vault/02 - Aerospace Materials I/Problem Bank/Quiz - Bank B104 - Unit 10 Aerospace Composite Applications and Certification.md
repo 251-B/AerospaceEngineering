@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 10: civil and military aircraft composite applications, rotorcraft, satellites, Space Shuttle RCC, building-block certification pyramid, impact delamination, lightning protection and moisture knockdown"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 10: civil and military aircraft composite applications, rotorcraft, satellites, Space Shuttle RCC, building-block certification pyramid, impact delamination, lightning protection and moisture knockdown"
 bank_id: B104
 title: "Aerospace composite applications and certification"
 category: mt3_test_block
@@ -17,7 +18,7 @@ concepts:
   - u10-cert-lightning-moisture
   - u10-aero-airframe-part-count
 difficulty: 2
-origen: "Questions written for the bank in the style of Part I of MATERIALS_THIRDPARTIAL_2020.pdf, including Model B Q10 (2020). Content from Session 21 Slides 15 and 41, Session 22 Slides 2-3 and 10, and Session 23 Slides 46-61."
+sources: "Questions written for the bank in the style of Part I of MATERIALS_THIRDPARTIAL_2020.pdf, including Model B Q10 (2020). Content from Session 21 Slides 15 and 41, Session 22 Slides 2-3 and 10, and Session 23 Slides 46-61."
 tags:
   - problem-bank
   - midterm-3

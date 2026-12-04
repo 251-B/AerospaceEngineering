@@ -1,4 +1,5 @@
 ---
+type: source
 subject: "Aerospace Materials I"
 tags:
   - source
@@ -28,4 +29,4 @@ bytes: 483571
 - [[02 - Aerospace Materials I/Problem Bank/Quiz - Bank B40 - Unit 6 Dopant Levels and Extrinsic Conductivity with Temperature]]
 - [[02 - Aerospace Materials I/Problem Bank/Quiz - Bank B44 - Unit 7 Types of Magnetism and Dipole Arrangements]]
 - [[02 - Aerospace Materials I/Problem Bank/Quiz - Bank B50 - Unit 7 Thermal Expansion]]
-- [[02 - Aerospace Materials I/Problem Bank/Rules - Midterm 2 Exam Style Analysis]]
+- [[02 - Aerospace Materials I/Problem Bank/Rules - MAT Midterm 2 Exam Style Analysis]]

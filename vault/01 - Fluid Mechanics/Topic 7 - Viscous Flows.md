@@ -1,14 +1,16 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 7: Viscous Flows"
-fuentes:
+type: topic
+subject: Fluid Mechanics
+unit: 7
+topic: "Topic 7: Viscous Flows"
+sources:
   - "Notes.pdf (Sánchez & Rodríguez-Rodríguez, UC3M), Chapter 7, pp. 73-89 (PDF pages 82-98)"
 tags:
   - moc-topic
   - fluid-mechanics
   - viscous-flows
   - second-year
-dificultad: medium
+difficulty: 2
 ---
 
 # Topic 7: Viscous Flows

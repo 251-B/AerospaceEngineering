@@ -1,4 +1,5 @@
 ---
+type: source
 subject: "Advanced Maths"
 tags:
   - source
@@ -19,10 +20,11 @@ bytes: 47137
 - **Path:** `sources/cuatrimestre-1/04-advanced-maths/unit-06-heat-wave-laplace/problemas/probls_ch7_2627.pdf`
 - **Kind:** problemas
 - **Size:** 47.1 kB
-- **Status:** referenced by 21 note(s) below
+- **Status:** referenced by 22 note(s) below
 
 ## Referenced by
 
+- [[00 - Map/Map - Advanced Maths]]
 - [[04 - Advanced Maths/Advanced Maths MOC]]
 - [[04 - Advanced Maths/Problem - Ch7-P1 Equilibrium Temperature Distributions of a Rod]]
 - [[04 - Advanced Maths/Problem - Ch7-P10 Laplace Equation on a Rectangle with Neumann Data]]

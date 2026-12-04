@@ -1,6 +1,7 @@
 ---
-materia: Advanced Maths
-tema: "Unit 4: nonlinear systems, conservative second-order equations"
+type: problem
+subject: Advanced Maths
+topic: "Unit 4: nonlinear systems, conservative second-order equations"
 bank_id: P09
 title: "Conservative double-well oscillator x'' = 4x - x^3: linearisation, first integral, true centres, the figure-eight separatrix and the orbit types by energy"
 category: midterm_2_problem
@@ -11,7 +12,7 @@ difficulty: 2
 points: 5.0
 time_minutes: 45
 official: false
-origen: "Problem written for the bank in the style of MATHS_SECONDPARTIAL_2020_G46_SOL and MATHS_SECONDPARTIAL_2025_G46_SOL; not an official exercise. Verified with scripts/am_bank/p09.py"
+sources: "Problem written for the bank in the style of MATHS_SECONDPARTIAL_2020_G46_SOL and MATHS_SECONDPARTIAL_2025_G46_SOL; not an official exercise. Verified with scripts/am_bank/p09.py"
 tags:
   - problem-bank
   - midterm-2
@@ -43,13 +44,13 @@ $$x''=4x-x^3.$$
 
 ## Setup
 
-#### Phase 1. Hypotheses and setup
+#### Hypotheses and setup
 
 - Unknown $x(t)$, $t\in\mathbb R$. Second-order, autonomous, **nonlinear** (cubic term), no damping. The right-hand side is $C^1$, so solutions exist and are unique (Picard).
 - The force does not depend on $x'$: the system is conservative (Robinson Sec. 34.1), and the energy will organise the whole portrait.
 - Symmetries: the force is odd, so $V$ is even and the portrait is symmetric under $x\mapsto-x$; replacing $(y,t)$ by $(-y,-t)$ leaves the equation unchanged, so the portrait is symmetric under $y\mapsto-y$ with arrows reversed.
 
-#### Phase 2. Canonical formulation
+#### Canonical formulation
 
 $$x'=y,\qquad y'=4x-x^3=-V'(x),\qquad V(x)=\frac{x^4}{4}-2x^2.$$
 
@@ -199,7 +200,7 @@ Inside each loop of the figure eight there is a family of nested clockwise ovals
 
 ## Interpretation
 
-#### Phase 4. Asymptotic and physical checks
+#### Asymptotic and physical checks
 
 - **Limits:** $E\to-4^+$: small ellipses $4(x-2)^2+\tfrac12y^2=E+4$, period $\to\pi/\sqrt2$ (the linear value). $E\to0$: the period grows without bound (the orbit lingers near the saddle). $E\to\infty$: $V\approx x^4/4$ dominates and the amplitude grows like $(4E)^{1/4}$.
 - **Checks:** $dE/dt=0$ identically; the separatrix leaves the origin with slopes $\pm2$, matching the saddle eigenvectors; the homoclinic solution has $E=0$ and maximum speed $2\sqrt2$, matching the height of the loop. Dimensions, if $x$ is in metres and $t$ in seconds: the coefficients 4 and 1 carry s$^{-2}$ and m$^{-2}$s$^{-2}$, and $E$ is an energy per unit mass, m$^2$s$^{-2}$.

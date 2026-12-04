@@ -1,17 +1,20 @@
 ---
-materia: "Advanced Mathematics"
-tema: "Tema 1: Introduction, Modeling and Classification of ODEs"
+type: concept
+subject: Advanced Maths
+unit: 1
+topic: "Tema 1: Introduction, Modeling and Classification of ODEs"
 tags:
-  - teoria
-  - concepto-clave
+  - theory
+  - key-concept
   - pvi
   - picard-lindelof
-  - existencia-unicidad
+  - existence-uniqueness
   - lipschitz
-dificultad: alta
-prerrequisitos:
+difficulty: 3
+prerequisites:
   - "Calculus I (Mean Value Theorem, integration)"
   - "Mathematical Analysis (Metric spaces, Banach fixed-point theorem)"
+summary: "Hadamard well-posedness, Volterra/Picard iteration, the Picard-Lindelöf uniqueness criterion, and non-Lipschitz or blow-up pathologies."
 ---
 
 # 📖 Well-Posed Problems and Picard-Lindelöf Theorem
@@ -83,11 +86,9 @@ $$ I = [t_0 - h, t_0 + h], \quad \text{where } h = \min\left( a, \, \frac{b}{M} 
 
 (Note: this rectangle form is the standard Picard-Lindelöf refinement, not the statement of Robinson's Theorem 6.2; it is an extension.)
 
-> [!NOTE] Official form of the theorem (Book ODE's, Definition 6.1 and Theorem 6.2, p. 40)
-> A **solution** of the IVP on an open interval $I \ni t_0$ is a differentiable function $x(t)$ on $I$ with $x(t_0)=x_0$ and $\dot x = f(x,t)$ for all $t \in I$. **Theorem 6.2:** if $f(x,t)$ and $\partial f/\partial x$ are continuous for $a<x<b$ and $c<t<d$, then for every $x_0 \in (a,b)$ and $t_0 \in (c,d)$ the IVP has a unique solution on some open interval $I$ containing $t_0$. The theorem gives no information on the size of $I$. Footnote 1 (p. 40): it suffices that $f$ be Lipschitz in $x$, i.e. $|f(x,t)-f(y,t)| \le L|x-y|$; every $C^1$ function is locally Lipschitz, but not conversely (for example $|x|$). A bound $|\partial f/\partial y| \le L$ implies Lipschitz in $y$ on a rectangle or strip, by the mean value theorem.
-
-> [!NOTE] Maximal interval of existence (Book ODE's, Section 6.3, pp. 41-42)
-> The **maximal interval of existence** is the largest open interval containing $t_0$ on which the solution can be defined. For $\dot x = x^2$, $x(0)=x_0>0$, the solution $x = 1/(x_0^{-1}-t)$ has maximal interval $(-\infty, x_0^{-1})$; at the right endpoint $x \to +\infty$ (finite-time blow-up). A solution is global only if its maximal interval is $\mathbb{R}$.
+For the official course statement (Definition 6.1 and Theorem 6.2 on an open rectangle) and the maximal interval of existence—used to verify local uniqueness without computing $h$ explicitly:
+$$\boxed{f, \frac{\partial f}{\partial y} \text{ continuous near } (x_0, y_0) \implies \exists\, h > 0 \text{ with a unique solution on } |x - x_0| < h}$$
+See [[Topic 2 - First-Order ODEs and Qualitative Dynamics#2. Picard's theorem Notes, p. 3; Robinson, Thm 6.2, p. 40|2. Picard's theorem]] and [[Topic 2 - First-Order ODEs and Qualitative Dynamics#3. Complement when the theorem fails Robinson, Secs. 6.1, 6.3|3. Complement: when the theorem fails]].
 
 
 ```mermaid
@@ -121,21 +122,10 @@ $$ \begin{cases} \dfrac{dy}{dt} = y^{1/3} \\ y(0) = 0 \end{cases} $$
 ---
 
 ### Pathology 2: Finite-Time Blow-Up (Local vs. Global Existence)
-Consider the initial value problem:
-$$ \begin{cases} \dfrac{dy}{dt} = y^2 \\ y(0) = y_0 > 0 \end{cases} $$
-1. **Check Continuity and Lipschitz:**
-   $$ f(t, y) = y^2, \quad \frac{\partial f}{\partial y} = 2y $$
-   Both are smooth and polynomial on any compact set. Picard-Lindelöf guarantees that a **unique local solution exists** in an interval $[0, h)$.
-2. **Analytical Solution:**
-   $$ \int \frac{dy}{y^2} = \int dt \implies -\frac{1}{y} = t + C $$
-   Imposing $y(0) = y_0$:
-   $$ -\frac{1}{y_0} = C \implies -\frac{1}{y} = t - \frac{1}{y_0} = \frac{y_0 t - 1}{y_0} $$
-   Inverting both sides:
-   $$ y(t) = \frac{y_0}{1 - y_0 t} $$
-3. **Blow-Up Singularity:**
-   As $t \to \left(\frac{1}{y_0}\right)^-$, the denominator approaches $0$, so:
-   $$ \lim_{t \to (1/y_0)^-} y(t) = +\infty $$
-   The solution ceases to exist at the finite time $T^* = \frac{1}{y_0}$.
+
+Even when $f(t, y) = y^2$ is smooth everywhere (so Picard guarantees a unique local solution), the nonlinear IVP $y' = y^2$, $y(0) = y_0 > 0$ escapes to $+\infty$ in finite time $T^* = 1/y_0$, illustrating why Picard's guarantee is strictly local for nonlinear ODEs:
+$$\boxed{y(t) = \frac{y_0}{1 - y_0 t}, \qquad I_{\max} = \left(-\infty, \frac{1}{y_0}\right)}$$
+Full derivation: [[Topic 2 - First-Order ODEs and Qualitative Dynamics#Example F — Finite-time blow-up: $x' = x^2$, $x(0) = x_0 > 0$ (Book, Example 8.1, p. 60; Section 6.3, pp. 41-42)]].
 
 > [!CAUTION] Local vs. Global Existence
 > Picard's theorem provides **local** existence on $[t_0 - h, t_0 + h]$. For a linear equation $y' + p(t)y = q(t)$, the solution exists globally across any interval where $p(t)$ and $q(t)$ are continuous. For **nonlinear equations**, smooth velocity fields can cause solutions to escape to infinity in finite time (blow-up).

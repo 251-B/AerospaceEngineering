@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 11: environmental degradation, temperature and Tg effects, CTE mismatch, moisture attack, corrosion and UV/O2 ageing"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 11: environmental degradation, temperature and Tg effects, CTE mismatch, moisture attack, corrosion and UV/O2 ageing"
 bank_id: B112
 title: "Environmental Degradation and Durability"
 category: mt3_test_block
@@ -17,7 +18,7 @@ concepts:
   - u11-degradation-uv-oxidation-ageing
   - u11-degradation-evaluation-criteria
 difficulty: 2
-origen: "Questions written for the bank in the style of Part I of Assessment Test III; not official exercises. Content from Session 24, Slides 32-34."
+sources: "Questions written for the bank in the style of Part I of Assessment Test III; not official exercises. Content from Session 24, Slides 32-34."
 tags:
   - problem-bank
   - midterm-3

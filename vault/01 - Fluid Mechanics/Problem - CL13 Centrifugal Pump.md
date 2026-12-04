@@ -1,14 +1,16 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 3: Conservation Laws"
+type: problem
+subject: Fluid Mechanics
+unit: 3
+topic: "Topic 3: Conservation Laws"
 tags:
-  - problema-examen
-  - leyes-de-conservacion
-  - momento-angular
-  - energia
+  - exam-problem
+  - conservation-laws
+  - angular-momentum
+  - energy
   - bomba
-dificultad: media
-fuente: "sources/cuatrimestre-1/01-fluid-mechanics/unit-03-conservation-laws/problemas/CL13.pdf"
+difficulty: 2
+sources: "sources/cuatrimestre-1/01-fluid-mechanics/unit-03-conservation-laws/problemas/CL13.pdf"
 id: "cl13"
 pill: "CL13: Centrifugal Pump"
 tags_html:
@@ -39,7 +41,7 @@ Note: besides the water density $\rho$ and the ambient pressure $p_a$, the follo
 
 Source: CL13.pdf (page 1, exam of Jan 10, 2012). Notes.pdf, Chapter 3: integral mass balance Eq. 3.10, integral momentum balance Eq. 3.35, integral angular momentum balance Eq. 3.38, integral total energy balance Eq. 3.46.
 
-## Phase 1: Hypotheses, Data and Unknowns
+## Hypotheses, Data and Unknowns
 
 - Steady (on average), incompressible water; neglect $\bar{g}$; equal temperature at entrance and exit ($e_s = e_o$); insulated walls; uniform properties at both sections.
 - The outer casing is surrounded by air at $p_a$ (gauge pressure $p - p_a$ in the force).
@@ -52,7 +54,7 @@ Source: CL13.pdf (page 1, exam of Jan 10, 2012). Notes.pdf, Chapter 3: integral 
 | $V_s$, $\alpha$, $p_s$ | exit velocity, angle, pressure | m/s, rad, Pa |
 | $\dot{W}$ | power given to the water by the blades | W |
 
-## Phase 2: Frames, Control Volume and Surfaces
+## Frames, Control Volume and Surfaces
 
 - Frame fixed to the casing; $\bar{e}_x$ along the axis (inlet flow direction); cylindrical basis $(\bar{e}_r, \bar{e}_\theta)$ around $\bar{e}_x$ with $\bar{e}_r\wedge\bar{e}_\theta = \bar{e}_x$; origin on the axis in the exit plane. Over a full turn the integrals of the unit vectors vanish: with two fixed unit vectors $\bar{e}_y$, $\bar{e}_z$ normal to $\bar{e}_x$ ($\bar{e}_y\wedge\bar{e}_z = \bar{e}_x$), $\bar{e}_r = \cos\theta\,\bar{e}_y + \sin\theta\,\bar{e}_z$ and $\bar{e}_\theta = -\sin\theta\,\bar{e}_y + \cos\theta\,\bar{e}_z$, so $\int_0^{2\pi}\bar{e}_r\,d\theta = [\sin\theta]_0^{2\pi}\,\bar{e}_y + [-\cos\theta]_0^{2\pi}\,\bar{e}_z = \bar{0}$ and $\int_0^{2\pi}\bar{e}_\theta\,d\theta = [\cos\theta]_0^{2\pi}\,\bar{e}_y + [\sin\theta]_0^{2\pi}\,\bar{e}_z = \bar{0}$.
 - Surfaces: $\Sigma_o$ (inlet disc, $\bar{n} = -\bar{e}_x$), $\Sigma_s$ (lateral exit cylinder, radius $D/2$, width $h$, $\bar{n} = \bar{e}_r$, $\bar{v} = V_s\sin\alpha\,\bar{e}_r + V_s\cos\alpha\,\bar{e}_\theta$), $\Sigma_w$ (fixed casing) and $\Sigma_b$ (rotating blades).
@@ -64,7 +66,7 @@ $$ \boxed{\,\bar{F} = \int_{\Sigma_w,\Sigma_b}\left[(p - p_a)\,\bar{n} - \bar{\b
 
 $$ \boxed{\bar{M} = \int_{\Sigma_w,\Sigma_b}\bar{x}\wedge\left[(p - p_a)\,\bar{n} - \bar{\bar{\tau}}'\cdot\bar{n}\right]d\sigma\,} $$
 
-## Phase 3: Balances, Surface by Surface
+## Balances, Surface by Surface
 
 **Mass (Notes Eq. 3.10)**
 
@@ -129,7 +131,7 @@ Boxed $\Sigma_b$ terms: the power $\dot{W}$ of the blades. With $e_s = e_o$ and 
 
 $$ \boxed{\,\dot{W} = \rho V_o\frac{\pi D_o^2}{4}\left[\left(\frac{p_s}{\rho} + \frac{V_s^2}{2}\right) - \left(\frac{p_o}{\rho} + \frac{V_o^2}{2}\right)\right]\,} \tag{4} $$
 
-## Phase 4: Interpretation, Limits and Dimensional Check
+## Interpretation, Limits and Dimensional Check
 
 - (3) is the reaction to the angular momentum given to the water: the blades give the water the swirl $V_s\cos\alpha$ at radius $D/2$, and the water acts on the pump with the opposite torque (Euler's turbomachinery relation; the motor must supply it).
 - (4): the ideal power raises the total pressure $p + \tfrac{1}{2}\rho V^2$ of the water flow rate $\dot{m}/\rho$.

@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 8: glass viscosity reference points, cooling rate effect on Tg, float glass and forming, thermal tempering, optical fibres, Space Shuttle TPS and gas turbine YSZ TBC"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 8: glass viscosity reference points, cooling rate effect on Tg, float glass and forming, thermal tempering, optical fibres, Space Shuttle TPS and gas turbine YSZ TBC"
 bank_id: B76
 title: "Glass processing, tempering and aerospace ceramics"
 category: mt3_test_block
@@ -14,7 +15,7 @@ concepts:
   - u8-tps-shuttle-tiles
   - u8-tbc-turbine-ysz
 difficulty: 2
-origen: "Questions written for the bank in the style of Part I of Assessment Test III; not official exercises. Content from Session 18, Slides 30-41 and Session 16, Slide 21."
+sources: "Questions written for the bank in the style of Part I of Assessment Test III; not official exercises. Content from Session 18, Slides 30-41 and Session 16, Slide 21."
 tags:
   - problem-bank
   - midterm-3

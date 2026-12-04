@@ -1,17 +1,19 @@
 ---
-materia: "Advanced Maths"
-tema: "Topic 5: Coupled Nonlinear Systems and the Phase Plane"
+type: topic
+subject: Advanced Maths
+unit: 5
+topic: "Topic 5: Coupled Nonlinear Systems and the Phase Plane"
 tags:
-  - moc-tema
+  - moc-topic
   - advanced-maths
-  - segundo-curso
+  - second-year
   - nonlinear-systems
   - phase-plane
   - stability
   - linearization
   - pendulum
-dificultad: alta
-fuentes:
+difficulty: 3
+sources:
   - "Notes03-05-Nov_v2.pdf (pp. 1-17), sources/cuatrimestre-1/04-advanced-maths/unit-04-systems-of-odes/teoria/Notes03-05-Nov_v2.pdf"
   - "Solved_exer_nonlinear_system.pdf (pp. 1-5), sources/cuatrimestre-1/04-advanced-maths/unit-04-systems-of-odes/problemas/Solved_exer_nonlinear_system.pdf"
   - "Robinson (2004), An Introduction to Ordinary Differential Equations, Ch. 31-35"

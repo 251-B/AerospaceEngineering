@@ -1,4 +1,5 @@
 ---
+type: source
 subject: "Aerospace Materials I"
 tags:
   - source
@@ -32,5 +33,5 @@ bytes: 827847
 - [[02 - Aerospace Materials I/Problem Bank/Quiz - Bank B67 - Unit 8 Covalent Ceramics and Carbon Allotropes]]
 - [[02 - Aerospace Materials I/Problem Bank/Quiz - Bank B75 - Unit 8 Drying Debinding and Sintering of Ceramics]]
 - [[02 - Aerospace Materials I/Problem Bank/Quiz - Bank B85 - Unit 9 Structural Factors Controlling Tg and Tm]]
-- [[02 - Aerospace Materials I/Problem Bank/Rules - Midterm 2 Exam Style Analysis]]
-- [[02 - Aerospace Materials I/Problem Bank/Rules - Midterm 3 Exam Style Analysis]]
+- [[02 - Aerospace Materials I/Problem Bank/Rules - MAT Midterm 2 Exam Style Analysis]]
+- [[02 - Aerospace Materials I/Problem Bank/Rules - MAT Midterm 3 Exam Style Analysis]]

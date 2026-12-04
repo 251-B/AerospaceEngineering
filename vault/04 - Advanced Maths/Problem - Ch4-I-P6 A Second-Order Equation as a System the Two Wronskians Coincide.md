@@ -1,15 +1,17 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 4: Systems of First-Order ODEs and the Phase Plane"
-origen: "probls_ch4-i_2627_v2.pdf - Exercise 6"
-dificultad: media
+type: problem
+subject: Advanced Maths
+unit: 4
+topic: "Tema 4: Systems of First-Order ODEs and the Phase Plane"
+sources: "probls_ch4-i_2627_v2.pdf - Exercise 6"
+difficulty: 2
 id: "e6"
 pill: "Second Order to System • Wronskian • Abel"
 tags:
-  - problema-resuelto
-  - wronskiano
-  - sistemas
-  - identidad-de-abel
+  - solved-problem
+  - wronskian
+  - systems
+  - abel-identity
 ---
 
 # Problem 4.I.6: A Second-Order Equation as a System: the Two Wronskians Coincide
@@ -24,11 +26,11 @@ $$ \begin{cases} x = x_1(t) \\ y = y_1(t) \end{cases} \quad\text{and}\quad \begi
 
 are the corresponding solutions of the system, then the Wronskian as defined in this chapter coincides with the definition that we had before for second order ODEs.
 
-## Phase 1: Setup
+## Setup
 
 $p, q$ continuous on an interval $I$. Two definitions to compare: the scalar Wronskian $W_2[x_1, x_2] = x_1x_2' - x_2x_1'$ (Topic 3 Sec. 2.1) and the Wronskian of vector solutions $W_{sys} = \det[\mathbf x_1\ \mathbf x_2]$ (Topic 4 Sec. 3).
 
-## Phase 2: Formulation: the system
+## Formulation: the system
 
 Introduce $y = x'$ (Robinson Sec. 25.1: $x_1 \to x$, $x_2 \to x'$). Then $x' = y$ and, from the ODE, $y' = x'' = -p\,x' - q\,x = -q\,x - p\,y$:
 
@@ -39,7 +41,7 @@ This has the form (1) with $a_1 = 0$, $b_1 = 1$, $a_2 = -q$, $b_2 = -p$ (continu
 > [!info] Method of the class notes [Notes, p. 9]
 > This is the important point of the notes with $x_1 = x$ and $x_2 = \dot x$ (here $y$), applied to $x'' + px' + qx = 0$: $A = \begin{pmatrix} 0 & 1 \\ -q & -p \end{pmatrix}$. The Wronskian of the system, $\det\begin{pmatrix} x_1 & x_2 \\ y_1 & y_2 \end{pmatrix} = x_1y_2 - x_2y_1$ with $y_j = x_j'$, is then the Wronskian $x_1x_2' - x_2x_1'$ of the notes for second-order equations (p. 5).
 
-## Phase 3: Derivation
+## Derivation
 
 The corresponding solutions of the system are $\mathbf x_1 = (x_1, x_1')^T$ and $\mathbf x_2 = (x_2, x_2')^T$, so $y_j = x_j'$. Their system Wronskian is
 
@@ -51,7 +53,7 @@ The two definitions coincide identically. $\blacksquare$
 
 Exercise 3 applied to this system ($a_1 + b_2 = 0 + (-p) = -p$) gives $\dot W = -pW$, i.e. $W(t) = W(t_0)\exp\left(-\int_{t_0}^{t}p\right)$, which is Abel's identity of Topic 3 (Robinson Exercise 11.2). Direct check from the scalar definition: $W_2' = x_1'x_2' + x_1x_2'' - x_2'x_1' - x_2x_1'' = x_1x_2'' - x_2x_1'' = x_1(-px_2' - qx_2) - x_2(-px_1' - qx_1) = -p(x_1x_2' - x_2x_1') = -pW_2$, the same equation.
 
-## Phase 4: Interpretation and checks
+## Interpretation and checks
 
 - Therefore all the theory of systems (non-vanishing Wronskian $\Leftrightarrow$ independence, general solution, dichotomy) contains the scalar results of Topic 3 as the special case $A = \begin{pmatrix} 0 & 1 \\ -q & -p \end{pmatrix}$; the notation $\mathbf x(t_0) = (x(t_0), \dot x(t_0))$ for the initial data is the same pair as in Theorem 11.1.
 - Example: $\ddot x + x = 0$, $x_1 = \cos t$, $x_2 = \sin t$: $W_2 = \cos^2t + \sin^2t = 1$ and $W_{sys} = \begin{vmatrix} \cos t & \sin t \\ -\sin t & \cos t \end{vmatrix} = 1$; $p = 0$ so $W$ is constant, as Abel/Liouville predict.

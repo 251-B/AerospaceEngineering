@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 11: joint stress states, peel versus shear, overlap geometry and thermal expansion compatibility"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 11: joint stress states, peel versus shear, overlap geometry and thermal expansion compatibility"
 bank_id: B109
 title: "Joint Design and Stress States"
 category: mt3_test_block
@@ -17,7 +18,7 @@ concepts:
   - u11-design-cte-selection
   - u11-design-overlap-length-numeric
 difficulty: 2
-origen: "Questions written for the bank in the style of Part I of Assessment Test III, including Q4B of the January 2013 and Q10 of the January 2017 final exams. Content from Session 24, Slides 17-20 and 28."
+sources: "Questions written for the bank in the style of Part I of Assessment Test III, including Q4B of the January 2013 and Q10 of the January 2017 final exams. Content from Session 24, Slides 17-20 and 28."
 tags:
   - problem-bank
   - midterm-3

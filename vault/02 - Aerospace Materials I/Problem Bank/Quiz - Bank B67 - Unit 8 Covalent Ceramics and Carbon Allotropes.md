@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 8: covalent ceramics (diamond, SiC, Si3N4), graphite anisotropy, directional covalent bonds vs ionic bonding and hardness"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 8: covalent ceramics (diamond, SiC, Si3N4), graphite anisotropy, directional covalent bonds vs ionic bonding and hardness"
 bank_id: B67
 title: "Covalent ceramics and carbon allotropes"
 category: mt3_test_block
@@ -14,7 +15,7 @@ concepts:
   - u8-graphite-anisotropy
   - u8-covalent-ceramics-ordering
 difficulty: 2
-origen: "Includes Question 7.2 of MATERIALS_FINALEXAM_2017_ORD.pdf (p. 4) alongside practice items in the style of Part I of Assessment Test III. Content from Session 16 Slides 5, 9, 15, and 16, Session 4 Slides 49-50, and Session 13 Slide 21."
+sources: "Includes Question 7.2 of MATERIALS_FINALEXAM_2017_ORD.pdf (p. 4) alongside practice items in the style of Part I of Assessment Test III. Content from Session 16 Slides 5, 9, 15, and 16, Session 4 Slides 49-50, and Session 13 Slide 21."
 tags:
   - problem-bank
   - midterm-3

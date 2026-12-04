@@ -1,14 +1,16 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 4: Systems of First-Order ODEs and the Phase Plane"
-origen: "probls_ch4-i_2627_v2.pdf - Exercise 11"
-dificultad: media
+type: problem
+subject: Advanced Maths
+unit: 4
+topic: "Tema 4: Systems of First-Order ODEs and the Phase Plane"
+sources: "probls_ch4-i_2627_v2.pdf - Exercise 11"
+difficulty: 2
 id: "e11"
 pill: "Zero Eigenvalue • Line of Equilibria • Parallel Orbits"
 tags:
-  - problema-resuelto
+  - solved-problem
   - autovalor-cero
-  - retrato-de-fase
+  - phase-portrait
   - equilibrios
 ---
 
@@ -24,11 +26,11 @@ Suppose that $A$ has eigenvalues $\lambda_1 = 0$, $\lambda_2 \neq 0$, with eigen
 - (ii) After changing to a coordinate system $\tilde{\mathbf x}$ referred to the eigenvectors, we obtain $\dfrac{d\tilde{\mathbf x}}{dt} = \begin{pmatrix} 0 & 0 \\ 0 & \lambda_2 \end{pmatrix}\tilde{\mathbf x}$. By solving these equations draw the phase portrait in the $\tilde{\mathbf x}$ system, and sketch the phase portrait for the original coordinates $\mathbf x$.
 - (iii) Draw the phase portrait for the equation $\dfrac{d\mathbf x}{dt} = \begin{pmatrix} -2 & 2 \\ 1 & -1 \end{pmatrix}\mathbf x$.
 
-## Phase 1: Setup and hypotheses
+## Setup and hypotheses
 
 $A$ is $2\times 2$ real with eigenvalues $0$ and $\lambda_2 \neq 0$ (both real: $\lambda_1 = 0$ is real and $\lambda_2 = \operatorname{tr}A$ is real because $A$ is real; being distinct, they have independent eigenvectors; $\det A = 0$). $A\mathbf v_1 = \mathbf 0$, $A\mathbf v_2 = \lambda_2\mathbf v_2$. Because $\det A = 0$ the origin is **not** an isolated equilibrium: every point of $\ker A = \operatorname{span}\{\mathbf v_1\}$ is an equilibrium ($A\mathbf x = \mathbf 0$).
 
-## Phase 2: Formulation
+## Formulation
 
 Use the general result for distinct eigenvalues, $\mathbf x = c_1e^{\lambda_1t}\mathbf v_1 + c_2e^{\lambda_2t}\mathbf v_2$ (Robinson Eq. 28.1), valid whenever the eigenvalues differ, in particular if one of them is $0$; and $Q = [\mathbf v_1\ \mathbf v_2]$, $\mathbf z = Q^{-1}\mathbf x$.
 
@@ -37,7 +39,7 @@ Use the general result for distinct eigenvalues, $\mathbf x = c_1e^{\lambda_1t}\
 >
 > Reading of the handwriting: the notes write $\mathbf x(t) = C_2\mathbf v_2e^{\lambda_2t}$, which drops the line of equilibria $C_1\mathbf v_1$. The general solution needs both terms, since it must match any $\mathbf x(0)$.
 
-## Phase 3: Derivation
+## Derivation
 
 ### (i) General solution
 
@@ -161,7 +163,7 @@ Every point of the line through $\mathbf v_1 = (1, 1)$ is an equilibrium, becaus
 ![[attachments/AM-PS/ch4a-e11-iii-x.svg]]
 *Original $(x, y)$-plane: equilibria on the line through $(1, 1)$ (green); trajectories parallel to $(2, -1)$, towards that line.*
 
-## Phase 4: Interpretation and checks
+## Interpretation and checks
 
 - (iii): $\operatorname{tr}A = -3$ and $\det A = (-2)(-1) - 2\cdot 1 = 0$, so the eigenvalues are $0$ and $-3$: the general solution is $\mathbf x = c_1(1, 1)^T + c_2e^{-3t}(2, -1)^T$, every orbit converges to the equilibrium $c_1(1, 1)^T$, i.e. $\mathbf x(t) \to \mathbf x_\infty$ on the line $y = x$ along the direction $(2, -1)$.
 - Explicit limit for $\mathbf x(0) = (x_0, y_0)$: $\mathbf x_\infty = c_1(1, 1)^T$ with $c_1 = (x_0 + 2y_0)/3$ (from $Q^{-1}$ computed above, first row $(\tfrac13, \tfrac23)$). Example: $\mathbf x(0) = (2, -1)$ gives $c_1 = 0$ and the orbit is the line $\mathbf x = e^{-3t}(2, -1)$ going to the origin.

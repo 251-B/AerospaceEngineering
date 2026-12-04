@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 5: Young's modulus and bonding, moduli of material families, non-linear elasticity, compression and bend tests"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 5: Young's modulus and bonding, moduli of material families, non-linear elasticity, compression and bend tests"
 bank_id: B19
 title: "Young's modulus, bonding, families of materials and non-linear elasticity"
 category: mt2_test_block
@@ -12,7 +13,7 @@ concepts:
   - u5-compression-test
   - u5-bend-test
 difficulty: 2
-origen: "Includes official exam statement (MATERIALS_FINALEXAM_2016_ORD_SOL.pdf, Q1.4) and practice items in the style of Part I of Assessment Test II. Data from Session 11, Slides 5-6 and 13-17."
+sources: "Includes official exam statement (MATERIALS_FINALEXAM_2016_ORD_SOL.pdf, Q1.4) and practice items in the style of Part I of Assessment Test II. Data from Session 11, Slides 5-6 and 13-17."
 tags:
   - problem-bank
   - midterm-2

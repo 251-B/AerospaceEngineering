@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 4: the Fe-Fe3C diagram, its phases and invariant reactions"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 4: the Fe-Fe3C diagram, its phases and invariant reactions"
 bank_id: B13
 title: "The Fe-Fe3C diagram"
 category: mt2_test_block
@@ -12,7 +13,7 @@ concepts:
   - u4-fec-carbon-solubility
   - u4-fec-ranges
 difficulty: 2
-origen: "Includes official exam statements from Q2(a) of MATERIALS_FINALEXAM_2015_EXTRA.pdf (p. 3); other questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf. Data from Session 9 Slides 4-12 (eutectoid 727 °C: 0.022, 0.76, 6.67 wt% C; eutectic 1147 °C: 2.14, 4.30 wt% C; peritectic 1493 °C)."
+sources: "Includes official exam statements from Q2(a) of MATERIALS_FINALEXAM_2015_EXTRA.pdf (p. 3); other questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf. Data from Session 9 Slides 4-12 (eutectoid 727 °C: 0.022, 0.76, 6.67 wt% C; eutectic 1147 °C: 2.14, 4.30 wt% C; peritectic 1493 °C)."
 tags:
   - problem-bank
   - midterm-2

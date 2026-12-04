@@ -1,6 +1,7 @@
 ---
-materia: Business Management
-tema: "Unit 3: investment selection (cash-flow profiles, timing of flows, payback, capitalization)"
+type: quiz
+subject: Business Management
+topic: "Unit 3: investment selection (cash-flow profiles, timing of flows, payback, capitalization)"
 bank_id: F06
 title: "Cash-flow profiles, timing of flows and payback"
 category: mt2_tf_block
@@ -17,7 +18,7 @@ concepts:
   - u3-capitalization-compound
   - u3-constant-financial-structure
 difficulty: 2
-origen: "Statements written for the bank in the style of Exercise 4 of BUSINESS_SECONDPARTIAL_2026_EXAMPLES_SOL.pdf; not official exercises. Content from 3_II_NPV IRR.pdf and its solutions (Exercises 1, 2, 3, 5 and 9) and Exercises 5 and 6 of the examples PDF."
+sources: "Statements written for the bank in the style of Exercise 4 of BUSINESS_SECONDPARTIAL_2026_EXAMPLES_SOL.pdf; not official exercises. Content from 3_II_NPV IRR.pdf and its solutions (Exercises 1, 2, 3, 5 and 9) and Exercises 5 and 6 of the examples PDF."
 tags:
   - problem-bank
   - midterm-2

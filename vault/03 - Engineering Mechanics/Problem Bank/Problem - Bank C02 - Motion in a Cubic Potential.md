@@ -1,6 +1,7 @@
 ---
-materia: Engineering Mechanics
-tema: "Unit 2: one-dimensional motion from the energy diagram"
+type: problem
+subject: Engineering Mechanics
+topic: "Unit 2: one-dimensional motion from the energy diagram"
 bank_id: C02
 title: "Motion in a cubic potential: a separatrix that is never crossed and an asymmetric well"
 category: conceptual_question
@@ -11,7 +12,7 @@ difficulty: 2
 points: 2.0
 time_minutes: 15
 official: false
-origen: "Question written for the bank in the style of the true/false questions of the final exams (MECHANICS_FINALEXAM_2015, 2016 and 2018); not an official exercise. Verified with scripts/mechanics/c02.py"
+sources: "Question written for the bank in the style of the true/false questions of the final exams (MECHANICS_FINALEXAM_2015, 2016 and 2018); not an official exercise. Verified with scripts/mechanics/c02.py"
 tags:
   - problem-bank
   - midterm-1

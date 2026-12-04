@@ -1,8 +1,10 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 2: Structure of Materials and Crystalline Defects"
-origen: "Problems T2 defects.pdf, Problem 4"
-dificultad: medium
+type: problem
+subject: Aerospace Materials I
+unit: 2
+topic: "Topic 2: Structure of Materials and Crystalline Defects"
+sources: "Problems T2 defects.pdf, Problem 4"
+difficulty: 2
 tags:
   - official-problem
   - solved
@@ -27,7 +29,7 @@ tags:
 
 ---
 
-## 📊 1. Phase 1: Hypotheses and Degrees of Freedom
+## 📊 1. Hypotheses and Degrees of Freedom
 
 ### Solvent Matrix:
 * **Iron ($\alpha\text{-Fe}$):**
@@ -47,7 +49,7 @@ Hypotheses: substitutional solid solution of each element in iron with the BCC s
 
 ---
 
-## 🧠 2. Phase 2: Frames and Change of Basis
+## 🧠 2. Frames and Change of Basis
 
 Solid solubility in substitutional solutions is governed by the **4 Hume-Rothery rules** [Session 4 Slide 23]:
 
@@ -59,7 +61,7 @@ Solid solubility in substitutional solutions is governed by the **4 Hume-Rothery
 
 ---
 
-## 🔢 3. Phase 3: Step-by-Step Comparative Evaluation of the Criteria
+## 🔢 3. Step-by-Step Comparative Evaluation of the Criteria
 
 ### 1. Size criterion (radius mismatch)
 With $\Delta R = \dfrac{|R_{\text{solute}} - R_{\text{Fe}}|}{R_{\text{Fe}}}\times 100\%$ and $R_{\text{Fe}} = 0.124\text{ nm}$ [Session 4 Slide 23]:
@@ -105,7 +107,7 @@ This agrees with the official solution ($\text{Mo} > \text{Ni} > \text{Mn}$).
 
 ---
 
-## 🎯 4. Phase 4: Units and Limits, with Conclusion
+## 🎯 4. Units and Limits, with Conclusion
 
 1. **Dimensional check:** $\Delta R$ is a ratio of two lengths, $[\Delta R] = \text{m}/\text{m} = 1$, so it can be computed in nm without converting to m: $\frac{1.2\times10^{-11}\text{ m}}{1.24\times10^{-10}\text{ m}} = 0.0968$, the same as $\frac{0.012\text{ nm}}{0.124\text{ nm}}$. Electronegativity differences are dimensionless (Pauling scale).
 2. **Weighting of the rules:** the Hume-Rothery rules give conditions, not a formula [Session 4 Slide 23]: when one or more conditions fail the solubility is partial, and even when all are met total solubility is not guaranteed. The ranking above therefore rests on the order of importance used here (structure first, then size); with that order the result is unique, because Mo is the only solute that matches the lattice and the Ni/Mn tie in electronegativity and valence is broken by size.

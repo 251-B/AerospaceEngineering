@@ -1,6 +1,7 @@
 ---
-materia: Business Management
-tema: "Unit 3: investment selection (NPV, IRR, payback, Fisher's rate, cost of capital)"
+type: quiz
+subject: Business Management
+topic: "Unit 3: investment selection (NPV, IRR, payback, Fisher's rate, cost of capital)"
 bank_id: F01
 title: "Investment selection criteria and the cost of capital"
 category: mt2_tf_block
@@ -17,7 +18,7 @@ concepts:
   - u3-npv-rate-sensitivity
   - u3-fisher-rate-zero
 difficulty: 2
-origen: "Statements written for the bank in the style of Exercise 4 of BUSINESS_SECONDPARTIAL_2026_EXAMPLES_SOL.pdf; not official exercises. Content from 3_II_NPV IRR.pdf and its solutions (Exercises 3 to 9), Exercises 5 and 6 of the examples PDF and Topic 3, Slide 37."
+sources: "Statements written for the bank in the style of Exercise 4 of BUSINESS_SECONDPARTIAL_2026_EXAMPLES_SOL.pdf; not official exercises. Content from 3_II_NPV IRR.pdf and its solutions (Exercises 3 to 9), Exercises 5 and 6 of the examples PDF and Topic 3, Slide 37."
 tags:
   - problem-bank
   - midterm-2

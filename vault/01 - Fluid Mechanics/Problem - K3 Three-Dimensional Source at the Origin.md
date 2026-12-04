@@ -1,15 +1,17 @@
 ---
-materia: Fluid Mechanics
-tema: "Tema 2: Flow Kinematics"
+type: problem
+subject: Fluid Mechanics
+unit: 2
+topic: "Tema 2: Flow Kinematics"
 tags:
-  - problema-examen
-  - cinematica
-  - fuente-puntual
-  - esfericas
-  - linea-fluida
-  - tubo-corriente
-dificultad: media
-fuente: "sources/cuatrimestre-1/01-fluid-mechanics/unit-02-flow-kinematics/problemas/K3.pdf"
+  - exam-problem
+  - kinematics
+  - point-source
+  - spherical-coordinates
+  - fluid-line
+  - stream-tube
+difficulty: 2
+sources: "sources/cuatrimestre-1/01-fluid-mechanics/unit-02-flow-kinematics/problemas/K3.pdf"
 ---
 
 # Problem K3: Three-Dimensional Point Source at the Origin
@@ -29,7 +31,7 @@ A three-dimensional fluid source placed at the origin induces a radial motion gi
 
 Source: K3.pdf (page 1). Notes.pdf, Chapter 2: spherical coordinates and scale factors (Fig. 2.1, Eqs. 2.3-2.7), trajectories Eq. (2.12), fluid lines and surfaces Eqs. (2.16)-(2.20), stream lines and stream tubes Eq. (2.21), observer dependence of steadiness (text before Eq. 2.11), convective flux Eqs. (2.35)-(2.38).
 
-## Phase 1: Hypotheses, Degrees of Freedom and Data
+## Hypotheses, Degrees of Freedom and Data
 
 - Spherically symmetric, purely radial flow: $\mathbf{v} = \dfrac{Q(t)}{4\pi r^2}\mathbf{e}_r$ for $r > 0$. The field depends on $r$ and $t$ only. The point $r = 0$ is the source and is excluded from the domain.
 - $Q(t)$ is the volume flux emitted by the source (volume per unit time) and is a given function of time, so the flow is unsteady in general.
@@ -44,14 +46,14 @@ Source: K3.pdf (page 1). Notes.pdf, Chapter 2: spherical coordinates and scale f
 | $\theta, \phi$ | polar angle (from $+z$) and azimuth | rad |
 | $U$ | speed of the observer along $x$ | m/s |
 
-## Phase 2: Coordinates, Frames and Changes of Variable
+## Coordinates, Frames and Changes of Variable
 
 - Spherical coordinates $(r,\theta,\phi)$ with polar axis $z$ and scale factors $(1, r, r\sin\theta)$ (Notes, Section on coordinate systems): $x = r\sin\theta\cos\phi$, $y = r\sin\theta\sin\phi$, $z = r\cos\theta$, $r = (x^2+y^2+z^2)^{1/2}$.
 - Basis change used in part 5: $\mathbf{e}_r = (x\,\mathbf{e}_x + y\,\mathbf{e}_y + z\,\mathbf{e}_z)/r$.
 - Frames: the laboratory frame $S$ (source at rest at the origin) for parts 1-5; for part 6 an inertial frame $S'$ moving with constant velocity $U\mathbf{e}_x$ relative to $S$, with axes parallel and coincident origins at $t=0$, so $x' = x - Ut$, $y' = y$, $z' = z$ and $\mathbf{v}' = \mathbf{v} - U\mathbf{e}_x$ (Galilean change of observer; no inertial terms because $S'$ is not accelerated, cf. Eq. 2.28).
 - Lagrangian labels: initial position $(r_0, \theta_0, \phi_0)$.
 
-## Phase 3: Step-by-Step Derivation
+## Step-by-Step Derivation
 
 ### 3.1 Streamlines, trajectories and paths
 
@@ -141,7 +143,7 @@ equivalently the ODE system $dx'/v'_x = dy'/v'_y = dz'/v'_z$ at frozen $t$. On t
 > [!warning] Unfinished official solution
 > K3.pdf stops at part 6 with the note "to be continued" and writes $v'_x = \frac{Q}{4\pi}\frac{x}{(x^2+y^2+z^2)^{3/2}} - U$ with unshifted coordinates. That expression is correct only if the source moves together with the observer (source at $x' = 0$), which is a different, steady problem (a point source in a uniform stream, a half-body of revolution for constant $Q$). For a source fixed in the laboratory, the source sits at $x' = -Ut$ and the field is the shifted, unsteady one derived above.
 
-## Phase 4: Interpretation, Limits and Dimensional Check
+## Interpretation, Limits and Dimensional Check
 
 - Mass conservation: $\nabla\cdot\mathbf{v} = r^{-2}\,\partial_r\!\left(r^2v_r\right) = r^{-2}\,\partial_r\!\left[Q/4\pi\right] = 0$ for $r > 0$, and the flux through any sphere centred at the source is $4\pi r^2 v_r = Q$, independent of $r$ (the whole emitted flux). The fluid surface of 3.2 and the equation $\tfrac{4\pi}{3}(r^3-R^3) = q$ express the same fact.
 - Late-time behaviour: for constant $Q$, $r \simeq (3Qt/4\pi)^{1/3}$, so the radial speed $dr/dt = Q/(4\pi r^2) \propto t^{-2/3}$ decays; for $t \to 0$ and $r_0 > 0$, $r \to r_0$.

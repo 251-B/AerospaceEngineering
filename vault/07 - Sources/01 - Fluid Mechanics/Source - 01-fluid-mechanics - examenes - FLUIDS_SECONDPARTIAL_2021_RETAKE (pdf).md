@@ -1,12 +1,13 @@
 ---
+type: source
 subject: "Fluid Mechanics"
 tags:
   - source
   - examenes
-  - not-referenced
+  - published
 path: "sources/cuatrimestre-1/01-fluid-mechanics/examenes/FLUIDS_SECONDPARTIAL_2021_RETAKE.pdf"
 kind: examenes
-status: not-referenced
+status: published
 bytes: 549544
 ---
 
@@ -19,7 +20,7 @@ bytes: 549544
 - **Path:** `sources/cuatrimestre-1/01-fluid-mechanics/examenes/FLUIDS_SECONDPARTIAL_2021_RETAKE.pdf`
 - **Kind:** examenes
 - **Size:** 549.5 kB
-- **Status:** not referenced yet: no vault note mentions this file, so its content still has to be extracted
+- **Status:** published in the portal's PDF library (assets/data/sources.js); no vault note cites it yet
 
 ## Referenced by
 

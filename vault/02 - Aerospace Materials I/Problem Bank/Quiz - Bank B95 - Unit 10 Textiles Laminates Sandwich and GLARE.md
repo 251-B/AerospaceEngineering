@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 10: woven fabrics (UND, BID, weave patterns), non-crimp fabrics (NCFs), 3D preforms, symmetric and quasi-isotropic laminates, sandwich panels and GLARE fibre-metal laminate"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 10: woven fabrics (UND, BID, weave patterns), non-crimp fabrics (NCFs), 3D preforms, symmetric and quasi-isotropic laminates, sandwich panels and GLARE fibre-metal laminate"
 bank_id: B95
 title: "Textiles, laminates, sandwich panels and GLARE"
 category: mt3_test_block
@@ -17,7 +18,7 @@ concepts:
   - u10-glare-substitution-advantages
   - u10-sandwich-bending-stiffness
 difficulty: 2
-origen: "Includes Q4 of MATERIALS_FINALEXAM_2015_ORD.pdf alongside practice items in the style of Part I. Content and data from Session 21 Slides 31-33 and 35-39 and Session 23 Slides 48 and 51."
+sources: "Includes Q4 of MATERIALS_FINALEXAM_2015_ORD.pdf alongside practice items in the style of Part I. Content and data from Session 21 Slides 31-33 and 35-39 and Session 23 Slides 48 and 51."
 tags:
   - problem-bank
   - midterm-3

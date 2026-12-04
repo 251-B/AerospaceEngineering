@@ -1,8 +1,10 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 9: Polymers"
-origen: "Problems T9_Polymers.pdf, Problem 1"
-dificultad: easy
+type: problem
+subject: Aerospace Materials I
+unit: 9
+topic: "Topic 9: Polymers"
+sources: "Problems T9_Polymers.pdf, Problem 1"
+difficulty: 1
 badge: "Degree of polymerization · chains per gram"
 tags:
   - official-problem

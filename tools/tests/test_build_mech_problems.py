@@ -324,11 +324,19 @@ class PageTests(unittest.TestCase):
         self.addCleanup(lambda: setattr_all(self.saved))
 
     def notes(self, topic, sims=True):
+        """Two per-problem notes (RB-02 listed first on purpose: the order of the index is the card order) and the index."""
         name = g.SET_NAMES[topic]
-        (g.VAULT / f"Problem Set - {name}.md").write_text(
-            "## 📌 Problem RB-01: A\n\nText.\n\n* **(a)** Q.\n\n## 📌 Problem RB-02: B\n\nText.\n", encoding="utf-8")
-        (g.VAULT / f"Solution Set - {name}.md").write_text(
-            f"## Problem RB-01: A\n{V4}\n\n## Problem RB-02: B\n{V4}\n\n" + (SimulatorTests.OK + "\n" if sims else ""), encoding="utf-8")
+        (g.VAULT / "Problems").mkdir(exist_ok=True)
+        stmts = {"RB-02": "\nText.\n", "RB-01": "\nText.\n\n* **(a)** Q.\n"}
+        sols = {"RB-01": f"\n{V4}", "RB-02": f"\n{V4}\n\n" + (SimulatorTests.OK if sims else "")}
+        for code, title in (("RB-01", "A"), ("RB-02", "B")):
+            fm = (f'---\ntype: problem\nunit: {topic}\nid: {code.lower()}\ntitle: "Problem {code}: {title}"\n'
+                  f'heading_statement: "\U0001F4CC Problem {code}: {title}"\nheading_solution: "Problem {code}: {title}"\n---\n')
+            (g.VAULT / "Problems" / f"Problem - EM-{code.replace('-', '')} {title}.md").write_text(
+                fm + f"# Problem {code}: {title}\n\n## Statement\n{stmts[code]}\n\n## Solution\n{sols[code]}\n", encoding="utf-8")
+        index = "---\ntitle: index\n---\n\n## Problems\n\n- [[Problem - EM-RB02 B|Problem RB-02: B]]\n- [[Problem - EM-RB01 A|Problem RB-01: A]]\n"
+        (g.VAULT / f"Problem Set - {name}.md").write_text(index, encoding="utf-8")
+        (g.VAULT / f"Solution Set - {name}.md").write_text(index, encoding="utf-8")
 
     def meta(self):
         return {"rb-01": {"topic": 6, "title": "A", "badge": "x", "source_note": "", "structure": 4, "group": "B", "badges": ["In-Class Session 2"]},

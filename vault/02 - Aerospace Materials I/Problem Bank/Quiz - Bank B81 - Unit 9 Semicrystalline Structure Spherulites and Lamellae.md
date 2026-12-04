@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 9: semicrystalline vs. amorphous polymers, chain-folded lamellae, amorphous tie chains, spherulites, why polymers cannot reach 100% crystallinity, and the density-crystallinity equation"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 9: semicrystalline vs. amorphous polymers, chain-folded lamellae, amorphous tie chains, spherulites, why polymers cannot reach 100% crystallinity, and the density-crystallinity equation"
 bank_id: B81
 title: "Semicrystalline structure, spherulites and lamellae"
 category: mt3_test_block
@@ -17,7 +18,7 @@ concepts:
   - u9-crystal-anisotropy-crystallization
   - u9-spherulite-crystallization-temperature
 difficulty: 2
-origen: "Includes Question 8(b) of MATERIALS_FINALEXAM_2016_EXTRA_SOL.pdf alongside practice items in the style of Part I of Assessment Test III. Content from Session 19 Slides 23–26 and Problems T9 Q6 and Q9."
+sources: "Includes Question 8(b) of MATERIALS_FINALEXAM_2016_EXTRA_SOL.pdf alongside practice items in the style of Part I of Assessment Test III. Content from Session 19 Slides 23–26 and Problems T9 Q6 and Q9."
 tags:
   - problem-bank
   - midterm-3

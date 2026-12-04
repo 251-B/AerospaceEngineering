@@ -1,15 +1,17 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 2: First-Order ODEs and Qualitative Dynamics"
+type: concept
+subject: Advanced Maths
+unit: 2
+topic: "Tema 2: First-Order ODEs and Qualitative Dynamics"
 tags:
-  - teoria
-  - concepto-clave
-  - sustituciones-no-lineales
-  - ecuacion-bernoulli
-  - ecuaciones-homogeneas
-  - linealizacion
-dificultad: media
-prerrequisitos:
+  - theory
+  - key-concept
+  - nonlinear-substitutions
+  - bernoulli-equation
+  - homogeneous-equations
+  - linearization
+difficulty: 2
+prerequisites:
   - "Calculus I (Chain rule, Power rule derivatives)"
   - "[[04 - Advanced Maths/Concept - Integrating Factor and First-Order Linear Equations|Integrating Factor Method]]"
 ---

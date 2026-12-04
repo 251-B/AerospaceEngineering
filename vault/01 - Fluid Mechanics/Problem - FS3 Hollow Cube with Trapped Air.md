@@ -1,13 +1,15 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 5: Hydrostatics"
+type: problem
+subject: Fluid Mechanics
+unit: 5
+topic: "Topic 5: Hydrostatics"
 tags:
-  - problema-examen
-  - hidrostatica
-  - flotacion
-  - gas-atrapado
-dificultad: media
-fuente: "sources/cuatrimestre-1/01-fluid-mechanics/unit-05-hydrostatics/problemas/fluid_statics_3.pdf"
+  - exam-problem
+  - hydrostatics
+  - flotation
+  - trapped-gas
+difficulty: 2
+sources: "sources/cuatrimestre-1/01-fluid-mechanics/unit-05-hydrostatics/problemas/fluid_statics_3.pdf"
 id: "fs3"
 pill: "FS3: Hollow cube"
 sheets:

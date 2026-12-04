@@ -1,10 +1,11 @@
 ---
-subject: "Repository"
+type: tool
+subject: Repository
 tags:
   - repository
   - tool
   - generator
-source: "tools/fluids_ns/build.py"
+sources: "tools/fluids_ns/build.py"
 ---
 
 # Tool - fluids_ns
@@ -29,7 +30,7 @@ Without `--check`, the tool rewrites the notes in their canonical layout, the pa
 
 ## When to run
 
-After editing a problem note or the figure module. Then run [[Tool - build_nav]], [[Tool - source_links]] and [[Tool - build_pdfs]], and the gates of [[Rules - AGENTS.md]].
+After editing a problem note or the figure module. Then run [[Tool - build_nav]], [[Tool - source_links]] and [[Tool - build_pdfs]], and the gates of [[Rules - AGENTS]].
 
 ## Related
 

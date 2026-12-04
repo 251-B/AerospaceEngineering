@@ -1,14 +1,16 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 4: The Navier-Stokes Equations"
+type: problem
+subject: Fluid Mechanics
+unit: 4
+topic: "Topic 4: The Navier-Stokes Equations"
 tags:
-  - problema-examen
+  - exam-problem
   - navier-stokes
-  - viscosidad-variable
-  - flujo-de-poiseuille
+  - variable-viscosity
+  - poiseuille-flow
   - temperatura
-dificultad: alta
-fuente: "sources/cuatrimestre-1/01-fluid-mechanics/unit-04-navier-stokes/problemas/NS16.pdf"
+difficulty: 3
+sources: "sources/cuatrimestre-1/01-fluid-mechanics/unit-04-navier-stokes/problemas/NS16.pdf"
 id: "ns16"
 pill: "NS16: Variable viscosity"
 tags_html:
@@ -21,7 +23,7 @@ tags_html:
 # Problem NS16: Channel Flow with Temperature-Dependent Viscosity
 
 > Official UC3M Navier-Stokes problem collection (Introduction to Fluid Mechanics). Part of [[Topic 4 - The Navier-Stokes Equations]]. Related: [[Concept - Navier-Poisson Constitutive Equation|Navier-Poisson law]], [[Concept - Fourier's Law and Heat Conduction|Fourier's law]], [[Formula Sheet - Topic 3 Conservation Laws|Topic 3 formula sheet]].
-> Method: the statement is transcribed word for word; the solution follows the four phases (setup, frames and field form, step-by-step derivation, interpretation), with continuity and each component of the Navier-Stokes equations simplified term by term and every integration constant fixed with its boundary condition.
+> Method: the statement is transcribed word for word; the solution follows the four steps (setup, frames and field form, step-by-step derivation, interpretation), with continuity and each component of the Navier-Stokes equations simplified term by term and every integration constant fixed with its boundary condition.
 
 ## Statement
 
@@ -54,7 +56,7 @@ The sheet is headed "FLUID MECHANICS I, 24-01-2020, PROBLEM 1 (10 POINTS). Time:
 
 Source: NS16.pdf (page 1 of 2: statement; page 2: handwritten solution). Notes.pdf, Chapter 4: continuity Eq. 4.7, momentum Eq. 4.10, energy Eq. 4.34, reduced pressure Eq. 4.13, Navier-Poisson law (Eq. 4.36) with variable $\mu$.
 
-## Phase 1: Hypotheses, Data and Unknowns
+## Hypotheses, Data and Unknowns
 
 - Steady, two-dimensional flow of an incompressible fluid with constant $\rho$, $c$, $k$ and the viscosity $\mu(T)$ of (1), between two fixed infinite walls at $y = 0$ ($T = T_0$) and $y = h$ ($T = 2T_0$). The velocity and the temperature depend only on $y$.
 - The walls are impermeable and at rest: $u = v = 0$ at both. No chemical reaction and no radiation.
@@ -69,7 +71,7 @@ Source: NS16.pdf (page 1 of 2: statement; page 2: handwritten solution). Notes.p
 | $P$ | reduced pressure $p + \rho U$ | Pa |
 | $\xi = y/h$ | dimensionless distance to the lower wall | 1 |
 
-## Phase 2: Frames, Field Form and Boundary Conditions
+## Frames, Field Form and Boundary Conditions
 
 - Cartesian frame $(x,y,z)$: $x$ parallel to the walls, $y$ perpendicular to them and upward from the lower wall, $z$ spanwise; the basis is orthonormal and right-handed.
 - Field form: $\bar{v} = u(y)\,\bar{e}_x + v(y)\,\bar{e}_y$, $T = T(y)$, $P = P(x,y)$.
@@ -79,7 +81,7 @@ Source: NS16.pdf (page 1 of 2: statement; page 2: handwritten solution). Notes.p
 | $y = 0$ | $u = 0$, $v = 0$, $T = T_0$ | lower wall at rest |
 | $y = h$ | $u = 0$, $v = 0$, $T = 2T_0$ | upper wall at rest |
 
-## Phase 3: Step-by-Step Derivation
+## Step-by-Step Derivation
 
 ### 3.1 Vertical velocity (item 1)
 
@@ -147,7 +149,7 @@ $$ y = 0:\ T = T_0,\ u = 0; \qquad y = h:\ T = 2T_0,\ u = 0 \tag{14} $$
 
 Equation (6) and the argument of item 4 still hold ($v = 0$, $P = P(x)$ with $dP/dx$ constant) because they do not depend on how $\mu$ varies with $y$. The two equations (13) are coupled and nonlinear: a more complex system that must be solved numerically.
 
-## Phase 4: Interpretation, Limits and Dimensional Check
+## Interpretation, Limits and Dimensional Check
 
 - **Physical meaning.** The temperature rises linearly from $T_0$ to $2T_0$ and the viscosity grows by the factor $2^{3/2} \simeq 2.83$ towards the hot wall. The liquid is therefore less viscous (faster) near the cold wall and the velocity maximum is displaced towards the cold wall, away from the centre of the channel.
 - **Limits.** For constant viscosity ($\mu = \mu_0$) the profile would be the symmetric parabola $u = (1/(2\mu_0))(dP/dx)(y^2 - hy)$, with its maximum at $y = h/2$. The sign of (12): since $(s - 1) \geq 0$ and $(s - \sqrt{2}) \leq 0$, $u \geq 0$ for $dP/dx < 0$ (flow towards $+x$), as it must be. The profile vanishes at $s = 1$ ($y = 0$) and at $s = \sqrt{2}$ ($y = h$).

@@ -1,5 +1,8 @@
 ---
-subject: Mechanics Applied to Aerospace Engineering
+type: concept
+subject: Engineering Mechanics
+unit: 2
+course_title: "Mechanics Applied to Aerospace Engineering"
 topic: 2 - Point Particle Dynamics
 concept: Equilibrium Configurations and Stability Criteria
 tags:
@@ -8,15 +11,15 @@ tags:
   - stability
   - potential-wells
   - lyapunov
+summary: "States equilibrium conditions, the formal Lyapunov stability inequalities, and the 1D potential second-derivative stability criterion."
 ---
 
 # Concept: Equilibrium Configurations and Stability Criteria
 
 ## 1. Definition of Equilibrium Configuration
-A position $\mathbf{r}_*$ is an **equilibrium configuration** if a particle released at $\mathbf{r}_*$ with zero velocity remains permanently at rest:
-$$ \mathbf{a}_0^P = \mathbf{0} \iff \sum \mathbf{F}(\mathbf{r}_*) = \mathbf{0} $$
-For a conservative system, equilibrium points correspond to the critical points of the potential function:
-$$ \nabla V_0(\mathbf{r}_*) = \mathbf{0} \quad \left( \text{in 1D: } \left.\frac{dV_0}{dx}\right|_{x_*} = 0 \right) $$
+An equilibrium configuration $\mathbf{r}_*$ has zero net force (a critical point of the potential energy):
+$$\boxed{\sum \mathbf{F}(\mathbf{r}_*) = \mathbf{0} \iff \nabla V_0(\mathbf{r}_*) = \mathbf{0}}$$
+Used to locate rest configurations; see [[Topic 2 - Dynamics of a Point Particle, Equilibrium and Oscillations#🎯 9. Equilibrium Configurations and Stability Criteria (Slides 21–22)|9. Equilibrium Configurations and Stability Criteria]].
 
 ---
 
@@ -28,14 +31,6 @@ Otherwise, the equilibrium configuration is **unstable**.
 ---
 
 ## 3. Second-Derivative Curvature Criterion in 1D
-Expanding the potential $V_0(x)$ in a Taylor series about $x_*$:
-$$ F(x) = -\frac{dV_0}{dx} \approx -\left.\frac{d^2V_0}{dx^2}\right|_{x_*}(x - x_*) $$
-
-* **Stable Equilibrium ($\frac{d^2V_0}{dx^2}\big|_{x_*} > 0$):**
-  * Local minimum of $V_0(x)$ (bottom of a potential well).
-  * Linearized restoring force $F \approx -k(x - x_*)$ producing oscillations about $x_*$.
-* **Unstable Equilibrium ($\frac{d^2V_0}{dx^2}\big|_{x_*} < 0$):**
-  * Local maximum of $V_0(x)$ (crest of a potential hill).
-  * Linearized repulsive force $F \approx +k(x - x_*)$ driving the particle away from $x_*$.
-* **Neutral Equilibrium ($\frac{d^2V_0}{dx^2}\big|_{x_*} = 0$):**
-  * Inflection point or flat plateau; requires evaluating higher-order derivatives.
+Taylor-expanding $V_0(x)$ about $x_*$ yields $F(x) \approx -V_0''(x_*)(x - x_*)$, classifying stability by potential curvature ($> 0$ stable minimum, $< 0$ unstable maximum, $= 0$ neutral/higher-order):
+$$\boxed{\left.\frac{d^2V_0}{dx^2}\right|_{x_*} > 0 \implies \text{stable}, \qquad \left.\frac{d^2V_0}{dx^2}\right|_{x_*} < 0 \implies \text{unstable}}$$
+Used to classify 1D equilibria; full derivation in [[Topic 2 - Dynamics of a Point Particle, Equilibrium and Oscillations#🎯 9. Equilibrium Configurations and Stability Criteria (Slides 21–22)|9. Equilibrium Configurations and Stability Criteria]].

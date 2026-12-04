@@ -1,6 +1,7 @@
 ---
-materia: Advanced Maths
-tema: "Unit 4: linear systems with complex eigenvalues"
+type: problem
+subject: Advanced Maths
+topic: "Unit 4: linear systems with complex eigenvalues"
 bank_id: P06
 title: "Inverse problem: rebuild the matrix of a spiral sink from one real solution, solve an IVP and measure the decay per turn"
 category: midterm_1_problem
@@ -11,7 +12,7 @@ difficulty: 2
 points: 5.0
 time_minutes: 30
 official: false
-origen: "Problem written for the bank in the style of MATHS_FIRSTPARTIAL_2020_G45_SOL and MATHS_FIRSTPARTIAL_2021_G45_SOL; not an official exercise. Verified with scripts/am_bank/p06.py"
+sources: "Problem written for the bank in the style of MATHS_FIRSTPARTIAL_2020_G45_SOL and MATHS_FIRSTPARTIAL_2021_G45_SOL; not an official exercise. Verified with scripts/am_bank/p06.py"
 tags:
   - problem-bank
   - midterm-1
@@ -43,7 +44,7 @@ $$\mathbf x_1(t)=e^{-t}\begin{pmatrix}\cos 2t-\sin 2t\\ \cos 2t-2\sin 2t\end{pma
 
 ## Setup
 
-#### Phase 1. Hypotheses and setup
+#### Hypotheses and setup
 
 - Unknowns: the four real entries of $A$; then the solutions $\mathbf x(t)\in\mathbb R^2$, $t\in\mathbb R$.
 - Operator: first-order, linear, homogeneous, constant coefficients, planar. Solutions exist for all $t$ and are unique for given $\mathbf x(0)$ (existence and uniqueness for linear systems).
@@ -56,7 +57,7 @@ $$\mathbf x_1(t)=e^{-t}\begin{pmatrix}\cos 2t-\sin 2t\\ \cos 2t-2\sin 2t\end{pma
 | $\mathbf x_1(\pi/4)$ | $e^{-\pi/4}(-1,-2)^T$ |
 | Initial condition (b) | $\mathbf x(0)=(1,0)^T$ |
 
-#### Phase 2. Canonical formulation
+#### Canonical formulation
 
 Matrix form $\mathbf x'=A\mathbf x$. The target canonical form ("frame" of the problem) is $\mathbf z'=J\mathbf z$ with $\mathbf x=P\mathbf z$, $P=[\mathbf u\mid\mathbf w]$ and $J=\begin{pmatrix}\rho&\omega\\-\omega&\rho\end{pmatrix}$, so that $A=PJP^{-1}$.
 
@@ -229,7 +230,7 @@ $\frac{d}{dt}\lvert\mathbf x\rvert^2=2\mathbf x^TA\mathbf x=2(-7x^2+4xy-10xy+5y^
 
 ## Interpretation
 
-#### Phase 4. Asymptotic and physical checks
+#### Asymptotic and physical checks
 
 - **Limits:** $t\to+\infty$: $\mathbf x\to\mathbf 0$ like $e^{-t}$; $t\to-\infty$: the spirals grow without bound. If $\rho$ were $0$ the trajectories would be the closed ellipses $V=\text{const}$ (a centre); here they cut those ellipses inwards.
 - **Checks:** $A\mathbf x_1=\mathbf x_1'$ for all $t$; $\operatorname{tr}A=2\rho$, $\det A=\rho^2+\omega^2$; $P^{-1}AP=J$; the IVP solution satisfies the system and $\mathbf x(0)=(1,0)^T$; Abel: $W(t)=e^{-2t}$.

@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 8: colloidal stabilization, slip casting, pressure slip casting, tape casting (doctor blade), extrusion, injection moulding and ceramic additive manufacturing"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 8: colloidal stabilization, slip casting, pressure slip casting, tape casting (doctor blade), extrusion, injection moulding and ceramic additive manufacturing"
 bank_id: B74
 title: "Colloidal shaping, slip, tape, extrusion and injection"
 category: mt3_test_block
@@ -13,7 +14,7 @@ concepts:
   - u8-shaping-extrusion
   - u8-shaping-additive
 difficulty: 2
-origen: "Includes official exam items from MATERIALS_THIRDPARTIAL_2020.pdf (Model B, Q3) and MATERIALS_THIRDPARTIAL_2020_V2.pdf (Paper B, Q7); remaining items written for the bank in the style of Part I of Assessment Test III. Content from Session 18, Slides 9 and 14-22."
+sources: "Includes official exam items from MATERIALS_THIRDPARTIAL_2020.pdf (Model B, Q3) and MATERIALS_THIRDPARTIAL_2020_V2.pdf (Paper B, Q7); remaining items written for the bank in the style of Part I of Assessment Test III. Content from Session 18, Slides 9 and 14-22."
 tags:
   - problem-bank
   - midterm-3

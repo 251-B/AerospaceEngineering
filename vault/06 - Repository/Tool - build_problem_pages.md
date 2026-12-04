@@ -1,10 +1,11 @@
 ---
-subject: "Repository"
+type: tool
+subject: Repository
 tags:
   - repository
   - tool
   - generator
-source: "tools/build_problem_pages.py"
+sources: "tools/build_problem_pages.py"
 ---
 
 # Tool - build_problem_pages
@@ -24,7 +25,7 @@ It reads the vault notes and the current pages, keeping their existing head and 
 ## When to run
 
 - After editing a Business Management Topic 3 problem note. The note is edited, never the page.
-- Order: after build_topic_pages and before source_links and build_pdfs (see [[Rules - AGENTS.md]]).
+- Order: after build_topic_pages and before source_links and build_pdfs (see [[Rules - AGENTS]]).
 
 ## Related
 

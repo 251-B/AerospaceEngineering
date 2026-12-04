@@ -1,8 +1,10 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 3: Diffusion in Solids and Mass Transport"
-origen: "Problems T3_Diffusion.pdf, Problem 6; Session 5 Slide 35"
-dificultad: medium
+type: problem
+subject: Aerospace Materials I
+unit: 3
+topic: "Topic 3: Diffusion in Solids and Mass Transport"
+sources: "Problems T3_Diffusion.pdf, Problem 6; Session 5 Slide 35"
+difficulty: 2
 tags:
   - official-problem
   - solved
@@ -21,7 +23,7 @@ tags:
 
 ---
 
-## 📊 1. Phase 1: Hypotheses and Degrees of Freedom
+## 📊 1. Hypotheses and Degrees of Freedom
 
 ### Physical Hypotheses:
 1. **Pure Steady-State Regime:** Since the partial pressures of gaseous hydrogen on both sides of the palladium ($\text{Pd}$) membrane are kept constant and invariant in time, constant concentrations are established on both faces, giving rise to a steady state in which the diffusive flux $J$ is uniform and constant at any section of the thickness: $\partial C / \partial t = 0$ and $\partial J / \partial t = 0$ [Session 5 Slides 16, 35].
@@ -38,7 +40,7 @@ tags:
 
 ---
 
-## 🧠 2. Phase 2: Frames and Change of Basis
+## 🧠 2. Frames and Change of Basis
 
 The transport rate of hydrogen atoms through the membrane is quantified by the **diffusive flux density** ($J$), formally defined as the mass that diffuses per unit area and per unit time [Session 5 Slide 15]:
 
@@ -58,7 +60,7 @@ $$J = -D \frac{\Delta C}{\Delta x} = -D \left(\frac{C_2 - C_1}{\Delta x}\right) 
 
 ---
 
-## 🔢 3. Phase 3: Step-by-Step Derivation
+## 🔢 3. Step-by-Step Derivation
 
 ### 1. Diffusive Flux Density ($J$):
 * Hourly mass flow rate per unit area:
@@ -92,7 +94,7 @@ $$\Delta x = 5.0 \times 10^{-3}\text{ m} \times 1000\text{ mm/m} = \mathbf{5\tex
 
 ---
 
-## 🔍 4. Phase 4: Units and Limits, with Physical and Dimensional Verification
+## 🔍 4. Units and Limits, with Physical and Dimensional Verification
 
 ### Dimensional Analysis:
 $$[\Delta x] = \frac{[D] \cdot [\Delta C]}{[J]} = \frac{(\text{m}^2/\text{s}) \cdot (\text{kg/m}^3)}{\text{kg}/(\text{m}^2\cdot\text{s})} = \frac{\text{kg}/(\text{m}\cdot\text{s})}{\text{kg}/(\text{m}^2\cdot\text{s})} = \text{m} \quad \checkmark$$

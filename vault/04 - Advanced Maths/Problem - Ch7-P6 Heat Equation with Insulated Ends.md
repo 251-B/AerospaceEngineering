@@ -1,12 +1,14 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 7: Heat, Wave and Laplace Equations"
-origen: "probls_ch7_2627.pdf - Exercise 6"
-dificultad: media
+type: problem
+subject: Advanced Maths
+unit: 7
+topic: "Tema 7: Heat, Wave and Laplace Equations"
+sources: "probls_ch7_2627.pdf - Exercise 6"
+difficulty: 2
 id: "e6"
 pill: "Neumann heat series"
 tags:
-  - problema-resuelto
+  - solved-problem
   - heat-equation
   - separation-of-variables
   - fourier-cosine-series

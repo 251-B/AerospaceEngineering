@@ -1,17 +1,20 @@
 ---
-materia: "Advanced Mathematics"
-tema: "Tema 1: Introduction, Modeling and Classification of ODEs"
+type: concept
+subject: Advanced Maths
+unit: 1
+topic: "Tema 1: Introduction, Modeling and Classification of ODEs"
 tags:
-  - teoria
-  - concepto-clave
-  - ecuacion-logistica
-  - capacidad-de-carga
-  - fracciones-parciales
+  - theory
+  - key-concept
+  - logistic-equation
+  - load-capacity
+  - partial-fractions
   - retrato-fase-1d
-dificultad: media
-prerrequisitos:
+difficulty: 2
+prerequisites:
   - "Calculus I (Technique of Partial Fractions, Limits)"
   - "[[04 - Advanced Maths/Concept - First-Order Physical Models|First-Order Physical Models (Malthusian model)]]"
+summary: "Verhulst logistic growth model, its qualitative phase-line stability, closed-form partial-fraction solution, and Malthusian saturation limit."
 ---
 
 # 📖 Logistic Equation and Carrying Capacity
@@ -43,18 +46,9 @@ $$ \frac{dp}{dt} = k p \left( 1 - \frac{p}{M} \right) = k p - \frac{k}{M} p^2 \t
 
 ## 🧭 2. Phase-Line Qualitative Dynamics
 
-The equilibria (critical points) satisfy $\frac{dp}{dt} = 0$:
-$$ f(p) = k p \left( 1 - \frac{p}{M} \right) = 0 \implies p = 0 \quad \text{or} \quad p = M $$
-
-To evaluate their linear stability, compute the derivative of the vector field:
-$$ f'(p) = \frac{d}{dp}\left[ kp - \frac{k}{M} p^2 \right] = k - \frac{2k}{M} p $$
-
-1. **At $p = 0$ (Extinction state):**
-   $$ f'(0) = k > 0 \implies \mathbf{\text{Unstable Node (Repellor)}} $$
-   Any perturbation with $p > 0$ grows away from zero.
-2. **At $p = M$ (Carrying Capacity state):**
-   $$ f'(M) = k - 2k = -k < 0 \implies \mathbf{\text{Asymptotically Stable Node (Attractor)}} $$
-   Any initial state $p_0 > 0$ is drawn toward $M$.
+Setting $f(p) = kp(1 - p/M) = 0$ gives two stationary points whose stability is determined by $f'(p) = k - \frac{2k}{M}p$, used to sketch the sigmoidal saturation (inflection at $p = M/2$) without integrating:
+$$\boxed{p = 0 \text{ unstable } (f'(0) = k > 0), \qquad p = M \text{ stable } (f'(M) = -k < 0)}$$
+Full qualitative analysis: [[Topic 2 - First-Order ODEs and Qualitative Dynamics#4. Autonomous first-order ODEs and stationary points Notes, p. 3; Robinson, Secs. 7.1-7.3|4. Autonomous first-order ODEs and stationary points]].
 
 ```mermaid
 stateDiagram-v2
@@ -72,62 +66,18 @@ stateDiagram-v2
 
 ## 🔢 3. Rigorous Analytical Derivation via Partial Fractions
 
-Let the initial condition be $p(t_0) = p_0 > 0$ with $p_0 \neq M$.
-
-### Step 1: Separation of Variables
-$$ \frac{dp}{dt} = \frac{k}{M} p (M - p) \implies \frac{dp}{p (M - p)} = \frac{k}{M} \, dt \tag{3} $$
-
-### Step 2: Partial Fraction Decomposition
-Express the integrand as:
-$$ \frac{1}{p (M - p)} = \frac{A}{p} + \frac{B}{M - p} $$
-Multiplying both sides by the common denominator $p(M - p)$:
-$$ 1 = A(M - p) + B p $$
-* Setting $p = 0$:
-  $$ 1 = A(M - 0) \implies A = \frac{1}{M} $$
-* Setting $p = M$:
-  $$ 1 = B(M) \implies B = \frac{1}{M} $$
-
-Substituting $A$ and $B$ back into $(3)$:
-$$ \frac{1}{M} \left( \frac{1}{p} + \frac{1}{M - p} \right) dp = \frac{k}{M} \, dt $$
-Multiplying both sides by $M$:
-$$ \left( \frac{1}{p} + \frac{1}{M - p} \right) dp = k \, dt \tag{4} $$
-
-### Step 3: Exact Integration
-Integrate equation $(4)$ from initial state $(t_0, p_0)$ to $(t, p)$:
-$$ \int_{p_0}^p \left( \frac{1}{u} + \frac{1}{M - u} \right) du = \int_{t_0}^t k \, ds $$
-Recall that $\int \frac{1}{M - u} \, du = -\ln|M - u|$:
-$$ \left[ \ln|u| - \ln|M - u| \right]_{p_0}^p = k(t - t_0) $$
-$$ \left[ \ln\left| \frac{u}{M - u} \right| \right]_{p_0}^p = k(t - t_0) $$
-$$ \ln\left| \frac{p}{M - p} \right| - \ln\left| \frac{p_0}{M - p_0} \right| = k(t - t_0) $$
-Combining logarithms via quotient rule:
-$$ \ln\left| \frac{p(M - p_0)}{p_0(M - p)} \right| = k(t - t_0) \tag{5} $$
-
-### Step 4: Exponentiation and Algebraic Inversion
-Exponentiate both sides of $(5)$:
-$$ \frac{p(M - p_0)}{(M - p) p_0} = e^{k(t - t_0)} $$
-Multiply both sides by $(M - p) p_0$:
-$$ p(M - p_0) = p_0 (M - p) e^{k(t - t_0)} = M p_0 e^{k(t - t_0)} - p p_0 e^{k(t - t_0)} $$
-Collect terms containing $p$:
-$$ p(M - p_0) + p p_0 e^{k(t - t_0)} = M p_0 e^{k(t - t_0)} $$
-$$ p \left[ (M - p_0) + p_0 e^{k(t - t_0)} \right] = M p_0 e^{k(t - t_0)} $$
-Isolating $p(t)$:
-$$ p(t) = \frac{M p_0 e^{k(t - t_0)}}{(M - p_0) + p_0 e^{k(t - t_0)}} $$
-Divide both numerator and denominator by $e^{k(t - t_0)}$:
-$$ \mathbf{p(t) = \frac{M p_0}{p_0 + (M - p_0) e^{-k(t - t_0)}}} \tag{6} $$
+Separating variables on $\frac{dp}{dt} = kp(1 - p/M)$ with $p(t_0) = p_0 > 0$ ($p_0 \neq M$) and splitting $\frac{1}{p(1 - p/M)} = \frac{1}{p} + \frac{1}{M - p}$ gives the closed-form logistic solution used whenever an explicit population value $p(t)$ is needed:
+$$\boxed{p(t) = \frac{M p_0}{p_0 + (M - p_0) e^{-k(t - t_0)}}}$$
+Step-by-step partial-fraction integration and algebraic inversion: [[Topic 2 - First-Order ODEs and Qualitative Dynamics#6. Explicit solutions (1) separable equations Notes, p. 3; Robinson, Ch. 8|6. Explicit solutions (1): separable equations]].
 
 ---
 
 ## 🎯 4. Asymptotic Analysis & The Malthusian Limit
 
-### Asymptotic Limit as $t \to \infty$
-Since $k > 0$, the exponential term decays to zero:
-$$ \lim_{t \to \infty} e^{-k(t - t_0)} = 0 $$
-Substituting into $(6)$:
-$$ \lim_{t \to \infty} p(t) = \frac{M p_0}{p_0 + (M - p_0) \cdot 0} = \frac{M p_0}{p_0} = \mathbf{M} $$
-Regardless of the initial positive population $p_0 > 0$, the population approaches carrying capacity $M$.
+For any $p_0 > 0$ and $k > 0$, $e^{-k(t-t_0)} \to 0$ as $t \to \infty$, giving $\boxed{\lim_{t\to\infty} p(t) = M}$ (see [[Topic 2 - First-Order ODEs and Qualitative Dynamics#6. Explicit solutions (1) separable equations Notes, p. 3; Robinson, Ch. 8|6. Explicit solutions (1): separable equations]]).
 
 ### Recovery of the Malthusian Limit as $M \to \infty$
-Rearrange equation $(6)$ by dividing numerator and denominator by $M$:
+Rearrange the logistic solution above by dividing numerator and denominator by $M$:
 $$ p(t) = \frac{p_0}{\frac{p_0}{M} + \left( 1 - \frac{p_0}{M} \right) e^{-k(t - t_0)}} $$
 Now take the mathematical limit as the environmental constraints vanish ($M \to \infty$):
 $$ \lim_{M \to \infty} \frac{p_0}{M} = 0 $$

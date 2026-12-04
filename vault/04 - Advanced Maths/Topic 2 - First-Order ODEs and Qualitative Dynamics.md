@@ -1,14 +1,16 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 2: First-Order ODEs and Qualitative Dynamics"
+type: topic
+subject: Advanced Maths
+unit: 2
+topic: "Tema 2: First-Order ODEs and Qualitative Dynamics"
 tags:
-  - moc-tema
+  - moc-topic
   - advanced-maths
-  - segundo-curso
-  - edos-primer-orden
-  - dinamica-cualitativa
-dificultad: media
-fuentes:
+  - second-year
+  - first-order-odes
+  - qualitative-dynamics
+difficulty: 2
+sources:
   - "Notes.pdf (class notes 'Diff Eq', pp. 3-4), sources/cuatrimestre-1/04-advanced-maths/teoria/Notes.pdf"
   - "Robinson (2004), An Introduction to Ordinary Differential Equations, Ch. 6-10"
   - "ProblemsCh2.pdf (Department of Mathematics, UC3M)"
@@ -158,7 +160,7 @@ Every problem from Sheet 2 is developed in 4 exhaustive phases with zero omitted
 | **[[04 - Advanced Maths/Problem - Ch2-P5 Integrating Factor for Non-Exact Equations|Problem 2.5]]** | Integrating Factor for Non-Exact Equations | Finding $\mu(x) = x$ via $\frac{1}{N}(M_y - N_x) = \frac{1}{x}$ | Exact potential $x^3 y + \frac{1}{2} x^2 y^2 = C$ |
 | **[[04 - Advanced Maths/Problem - Ch2-P6 Exactness of Separated Differential Forms|Problem 2.6]]** | Exactness of Separated Differential Forms | Proof that $f(x) + g(y)y' = 0$ is always exact; 2 applications | $V(x) + y^2 = C$; $\ln y - a y + 2\ln x - bx = C$ |
 | **[[04 - Advanced Maths/Problem - Ch2-P7 Nonlinear Change of Variables|Problem 2.7]]** | Nonlinear Change of Variables | Substitution $z = y^2$ for $y' = y + x/y$, $y(0)=1$ | $y(x) = \sqrt{\frac{3}{2}e^{2x} - x - \frac{1}{2}}$ |
-| **[[04 - Advanced Maths/Problem - Ch2-P8 General Bernoulli Equation Reduction|Problem 2.8]]** | General Bernoulli Equation Reduction | General reduction $z = y^{1-\alpha}$; study of $\alpha = 0, 1$ | $z' + (1-\alpha)a(x)z = (1-\alpha)b(x)$ |
+| **[[04 - Advanced Maths/Problem - Ch2-P8 General Bernoulli Equation Reduction|Problem 2.8]]** | General Bernoulli Equation Reduction | General reduction $z = y^{1-\alpha}$; study of $\alpha = 0, 1$ | $z' - (1-\alpha)a(x)z = (1-\alpha)b(x)$ |
 | **[[04 - Advanced Maths/Problem - Ch2-P9 Solution Uniqueness and Lipschitz Analysis|Problem 2.9]]** | Solution Uniqueness & Lipschitz Analysis | Testing Lipschitz continuity at $x=0$ for 5 powers of $x$ | Non-unique: $x^{1/3}, x^{1/2}(1+x)^2$; Unique: $x(1-x^2), x^3, (1+x)^{3/2}$ |
 | **[[04 - Advanced Maths/Problem - Ch2-P10 Uniqueness via Integrating Transformation|Problem 2.10]]** | Uniqueness via Integrating Transformation | Energy transform $z(t) = y(t)\exp(\int p)$ without Picard | $z'(t) \equiv 0 \implies y(t) = y_0 \exp(-\int p)$, trivial if $y_0=0$ |
 | **[[04 - Advanced Maths/Problem - Ch2-P11 Invariance of Solution Ratios in Linear ODEs|Problem 2.11]]** | Invariance of Solution Ratios in Linear ODEs | Quotient rule on $\frac{d}{dt}\left(\frac{y_1}{y_2}\right) = 0$ | Proves linear solutions are constant scalar multiples |
@@ -219,4 +221,4 @@ The denominator vanishes at $T = x_0^{-1}$; equivalently $T = \int_{x_0}^{\infty
 ## Navigation
 * **Upward Navigation:** [[04 - Advanced Maths/Advanced Maths MOC|Advanced Mathematics MOC]]
 * **Previous Unit:** [[04 - Advanced Maths/Topic 1 - Introduction, Modeling and Classification of ODEs|Tema 1: Introduction, Modeling and Classification]]
-* **Root Index:** [[00 - Indice Central/Master Index|Central Master Index]]
+* **Root Index:** [[00 - Map/Master Index|Central Master Index]]

@@ -2,7 +2,7 @@
 
 Called by tools/build_problem_bank.py, which writes one bank for both midterms (subjects/business-management/data/
 problems.json and problems.js). The notes live in vault/05 - Business Management/Problem Bank/ next to the Midterm 1
-notes; their format and the rules enforced here are in "Rules - Midterm 2 Exam Style Analysis.md" of that folder:
+notes; their format and the rules enforced here are in "Rules - BM Midterm 2 Exam Style Analysis.md" of that folder:
 
 * "Quiz - Bank Fnn - Unit N <theme>.md": a block of ten True/False statements ("## Fnn.k <title>", "- id: Fnn-Sk",
   "- concept_id: uN-...", the statement, "### Answer" T or F, "### Reasoning", "### Source").
@@ -61,7 +61,7 @@ ASKS = tuple(a for a in mb.ASKS if a != "figure-reading")
 QUOTA_TF, QUOTA_MC, QUOTA_PROBLEMS = 24, 20, 3       # per unit, per unit, per archetype (Rules note, section 2)
 MAX_TF_PER_CONCEPT, MAX_MC_PER_CONCEPT = 3, 4
 SIM_FAIL, SIM_WARN = mb.SIM_FAIL, mb.SIM_WARN
-QUIZ_REQUIRED = ("bank_id", "title", "category", "unit", "concepts", "difficulty", "tags", "origen")
+QUIZ_REQUIRED = ("bank_id", "title", "category", "unit", "concepts", "difficulty", "tags", "sources")
 _QUIZ_NAME = re.compile(r"Quiz - Bank ([BF]\d{2}) - .+\.md$")
 _PROB_NAME = re.compile(r"Problem - Bank (M\d{2}) - .+\.md$")
 _THEAD = re.compile(r"([BF])(\d{2})\.(\d{1,2})\s+(.+)$")
@@ -154,7 +154,7 @@ def parse_quiz_note(path):
     if listed != used:
         raise BankError(f"{where}: frontmatter concepts and the items' concept_id differ: {sorted(listed ^ used)}")
     return {"id": block_id, "kind": kind, "unit": meta["unit"], "title": meta["title"], "difficulty": meta["difficulty"],
-            "tags": [t for t in meta["tags"] if t != "problem-bank"], "source": meta["origen"], "vault_note": _rel(path),
+            "tags": [t for t in meta["tags"] if t != "problem-bank"], "source": meta["sources"], "vault_note": _rel(path),
             "figures": figs.used, "questions": questions}
 
 
@@ -344,7 +344,7 @@ def parse_problem_note(path):
         "id": meta["bank_id"], "category": PROB_CAT, "archetype": meta["archetype"], "theme": meta["archetype"],
         "level": meta["level"], "unit": meta["unit"], "title": meta["title"], "difficulty": meta["difficulty"],
         "points": PROBLEM_POINTS, "time_minutes": meta["time_minutes"],
-        "tags": [t for t in meta["tags"] if t != "problem-bank"], "official": False, "source": meta["origen"],
+        "tags": [t for t in meta["tags"] if t != "problem-bank"], "official": False, "source": meta["sources"],
         "vault_note": _rel(path), "statement_html": None, "setup_html": None, "subquestions": [],
         "interpretation_html": None, "figures": [], "verify": [],
     }

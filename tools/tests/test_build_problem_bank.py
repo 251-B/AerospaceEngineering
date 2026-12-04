@@ -11,7 +11,7 @@ sys.path.insert(0, str(TOOLS))
 import build_problem_bank as bpb  # noqa: E402
 
 PROBLEM = """---
-materia: Business Management
+subject: Business Management
 bank_id: P99
 title: "Demo"
 category: extra_practice_problem
@@ -20,7 +20,7 @@ unit: 3
 difficulty: 2
 points: 4.0
 time_minutes: 30
-origen: "test"
+sources: "test"
 tags:
   - problem-bank
   - demo
@@ -73,7 +73,7 @@ Assets = liabilities + equity.
 """
 
 CASE = """---
-materia: Business Management
+subject: Business Management
 bank_id: C99
 title: "Demo case"
 category: short_theory_case
@@ -82,7 +82,7 @@ unit: 1
 difficulty: 1
 points: 2.0
 time_minutes: 15
-origen: "test"
+sources: "test"
 tags:
   - problem-bank
 ---
@@ -136,7 +136,7 @@ class BankTests(unittest.TestCase):
             self.build({"Problem - Bank P99 - Demo.md": PROBLEM.replace("{total}", "100").replace("[2.5 pts]", "[2.0 pts]")})
 
     def test_european_number_format_is_checked(self):
-        eu = PROBLEM.replace("origen: \"test\"", "origen: \"test\"\nnumber_format: eu").replace("**100**", "**1.500,50**")
+        eu = PROBLEM.replace("sources: \"test\"", "sources: \"test\"\nnumber_format: eu").replace("**100**", "**1.500,50**")
         self.build({"Problem - Bank P99 - Demo.md": eu.replace("{total}", "1.500,50")})
         with self.assertRaisesRegex(bpb.BankError, "does not balance"):
             self.build({"Problem - Bank P99 - Demo.md": eu.replace("{total}", "1.500,05")})

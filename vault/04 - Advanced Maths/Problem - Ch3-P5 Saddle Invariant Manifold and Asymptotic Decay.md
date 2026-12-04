@@ -1,14 +1,16 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 3: Second-Order Linear ODEs General Theory and Constant Coefficients"
-origen: "ProblemsCh3.pdf — Exercise 5"
-dificultad: media
+type: problem
+subject: Advanced Maths
+unit: 3
+topic: "Tema 3: Second-Order Linear ODEs General Theory and Constant Coefficients"
+sources: "ProblemsCh3.pdf — Exercise 5"
+difficulty: 2
 tags:
-  - problema-resuelto
-  - punto-de-silla
-  - variedad-invariante
-  - plano-de-fases
-  - estabilidad-asintotica
+  - solved-problem
+  - saddle-point
+  - invariant-manifold
+  - phase-plane
+  - asymptotic-stability
 ---
 
 # ✏️ Problem 3.5: Saddle Invariant Manifold and Asymptotic Decay
@@ -22,7 +24,7 @@ Find the relationship between $x_0$ and $y_0$ that ensures this.
 
 ---
 
-## 📊 1. Identificación de Datos e Hipótesis (Phase 1)
+## 📊 1. Identificación de Datos e Hipótesis
 
 ### Mathematical Parameters:
 - Characteristic roots of a second-order linear ODE:
@@ -36,7 +38,7 @@ Find the relationship between $x_0$ and $y_0$ that ensures this.
 
 ---
 
-## 🧠 2. Estrategia y Planteamiento Físico-Geométrico (Phase 2)
+## 🧠 2. Estrategia y Planteamiento Físico-Geométrico
 
 ### Plan:
 1. **Differentiate the solution:** Obtain $\dot{x}(t)$ in terms of $A$, $B$, $k_1$, and $k_2$.
@@ -56,7 +58,7 @@ Cramer's rule gives $A = \frac{-k_2x_0 - y_0}{-k_1 - k_2} = \frac{k_2x_0 + y_0}{
 
 ---
 
-## 🔢 3. Resolución Matemática Paso a Paso (Phase 3)
+## 🔢 3. Resolución Matemática Paso a Paso
 
 ### Step 1: Differentiation of the General Trajectory
 Given:
@@ -112,7 +114,7 @@ $$ \mathbf{y_0 = -k_2 x_0} \tag{6} $$
 
 ---
 
-## 🎯 4. Resultado Final y Análisis Físico (Phase 4)
+## 🎯 4. Resultado Final y Análisis Físico
 
 ### Master Condition:
 $$ \boxed{y_0 = -k_2 x_0 \iff \dot{x}(0) = -k_2 x(0)} $$

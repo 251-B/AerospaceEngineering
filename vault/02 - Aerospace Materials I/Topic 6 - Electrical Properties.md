@@ -1,7 +1,9 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 6: Electrical Properties"
-fuentes: "Session 13 T6 Electrical properties.pdf, Slides 1-60"
+type: topic
+subject: Aerospace Materials I
+unit: 6
+topic: "Topic 6: Electrical Properties"
+sources: "Session 13 T6 Electrical properties.pdf, Slides 1-60"
 tags:
   - theory
   - topic-moc
@@ -14,8 +16,8 @@ tags:
   - dielectrics
   - ferroelectrics
   - piezoelectrics
-dificultad: medium
-prerrequisitos:
+difficulty: 2
+prerequisites:
   - "[[Topic 1 - Bonding in Solids and Material Properties]]"
   - "[[Topic 2 - Structure of Materials and Crystalline Defects]]"
   - "[[Topic 5 - Mechanical Properties]]"

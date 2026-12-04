@@ -1,12 +1,14 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 7: Heat, Wave and Laplace Equations"
-origen: "probls_ch7_2627.pdf - Exercise 16"
-dificultad: media
+type: problem
+subject: Advanced Maths
+unit: 7
+topic: "Tema 7: Heat, Wave and Laplace Equations"
+sources: "probls_ch7_2627.pdf - Exercise 16"
+difficulty: 2
 id: "e16"
 pill: "Rectangular membrane"
 tags:
-  - problema-resuelto
+  - solved-problem
   - wave-equation
   - separation-of-variables
   - double-fourier-series

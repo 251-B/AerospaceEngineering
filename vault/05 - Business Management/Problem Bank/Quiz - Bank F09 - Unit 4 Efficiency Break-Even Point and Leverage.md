@@ -1,6 +1,7 @@
 ---
-materia: Business Management
-tema: "Unit 4: control of efficiency, productivity, break-even point, operating leverage and margin of safety"
+type: quiz
+subject: Business Management
+topic: "Unit 4: control of efficiency, productivity, break-even point, operating leverage and margin of safety"
 bank_id: F09
 title: "Efficiency, break-even point and leverage"
 category: mt2_tf_block
@@ -17,7 +18,7 @@ concepts:
   - u4-margin-of-safety
   - u4-ol-from-bep
 difficulty: 2
-origen: "Statements written for the bank in the style of Exercise 4 of BUSINESS_SECONDPARTIAL_2026_EXAMPLES_SOL.pdf; not official exercises. Content from Topic 4, Slides 33 to 43."
+sources: "Statements written for the bank in the style of Exercise 4 of BUSINESS_SECONDPARTIAL_2026_EXAMPLES_SOL.pdf; not official exercises. Content from Topic 4, Slides 33 to 43."
 tags:
   - problem-bank
   - midterm-2

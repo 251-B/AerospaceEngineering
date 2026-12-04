@@ -1,6 +1,7 @@
 ---
-materia: Business Management
-tema: "Topics 1-7: Problem Bank for the Midterm 1 and Midterm 2 simulators"
+type: problem-set
+subject: Business Management
+topic: "Topics 1-7: Problem Bank for the Midterm 1 and Midterm 2 simulators"
 tags:
   - problem-bank
   - problem-set
@@ -92,7 +93,7 @@ The bank behind the Extra problems page (1st Midterm: Theory and Problems) and t
 <!-- MT2-INDEX:START -->
 ## 2nd Midterm (Topics 3 Part II to 7)
 
-Bank of the second partial: True/False blocks (`Quiz - Bank Fnn`), multiple-choice blocks (`Quiz - Bank Bnn`) and problems and cases of 2.5 points (`Problem - Bank Mnn`), all practice items written for the portal. Format and rules: [[Rules - Midterm 2 Exam Style Analysis]]. Structure of the simulated exam: `subjects/business-management/data/exam-blueprint-midterm-2.json`; pages `midterm-2-tf.html`, `midterm-2-test.html` and `midterm-2-problems.html` of the Extra problems section.
+Bank of the second partial: True/False blocks (`Quiz - Bank Fnn`), multiple-choice blocks (`Quiz - Bank Bnn`) and problems and cases of 2.5 points (`Problem - Bank Mnn`), all practice items written for the portal. Format and rules: [[Rules - BM Midterm 2 Exam Style Analysis]]. Structure of the simulated exam: `subjects/business-management/data/exam-blueprint-midterm-2.json`; pages `midterm-2-tf.html`, `midterm-2-test.html` and `midterm-2-problems.html` of the Extra problems section.
 
 ### True/False blocks (ten statements each)
 

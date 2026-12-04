@@ -1,15 +1,17 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 3: Diffusion in Solids and Mass Transport"
-fuentes: "Session 5 T3  Difussion_2025.pdf, Slides 1-35"
+type: topic
+subject: Aerospace Materials I
+unit: 3
+topic: "Topic 3: Diffusion in Solids and Mass Transport"
+sources: "Session 5 T3  Difussion_2025.pdf, Slides 1-35"
 tags:
   - theory
   - topic-moc
   - diffusion
   - ficks-laws
   - arrhenius
-dificultad: medium
-prerrequisitos:
+difficulty: 2
+prerequisites:
   - "[[Topic 2 - Structure of Materials and Crystalline Defects]]"
 ---
 

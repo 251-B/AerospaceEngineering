@@ -1,14 +1,16 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 3: Conservation Laws"
+type: problem
+subject: Fluid Mechanics
+unit: 3
+topic: "Topic 3: Conservation Laws"
 tags:
-  - problema-examen
-  - leyes-de-conservacion
-  - momento-lineal
+  - exam-problem
+  - conservation-laws
+  - linear-momentum
   - resalto
   - bore
-dificultad: media
-fuente: "sources/cuatrimestre-1/01-fluid-mechanics/unit-03-conservation-laws/problemas/CL2.pdf"
+difficulty: 2
+sources: "sources/cuatrimestre-1/01-fluid-mechanics/unit-03-conservation-laws/problemas/CL2.pdf"
 id: "cl2"
 pill: "CL2: Bore"
 tags_html:
@@ -32,7 +34,7 @@ The bore sketched in the figure of CL2.pdf moves under the action of gravity wit
 
 Source: CL2.pdf (page 1). Notes.pdf, Chapter 3: integral mass balance Eqs. 3.10-3.11, integral momentum balance Eqs. 3.35-3.36.
 
-## Phase 1: Hypotheses, Data and Unknowns
+## Hypotheses, Data and Unknowns
 
 - Planar flow (per unit width) of an incompressible liquid of density $\rho$, with gravity $\bar{g} = -g\,\bar{e}_z$ (here gravity is **not** neglected: it drives the bore).
 - The bore advances towards $-\bar{e}_x$ with constant velocity $U$ over the stagnant layer $h_0$; behind it the layer $h_1$ moves with $-U_1\bar{e}_x$. Far from the front the velocity is uniform and horizontal and the free surface is flat at $p = p_a$.
@@ -47,7 +49,7 @@ Source: CL2.pdf (page 1). Notes.pdf, Chapter 3: integral mass balance Eqs. 3.10-
 | $F = U^2/(gh_0)$ | Froude number of the bore | 1 |
 | $\rho$, $g$, $p_a$ | water density, gravitational acceleration, ambient pressure | kg/m$^3$, m/s$^2$, Pa |
 
-## Phase 2: Frames, Control Volume and Surfaces
+## Frames, Control Volume and Surfaces
 
 - Laboratory frame $L$, with $z$ measured from the bottom: unsteady flow, because the front moves.
 - Frame of the bore $B$, moving with $-U\bar{e}_x$ relative to $L$. It is inertial (constant velocity), so the balances keep their form, and the flow is steady in it. Velocities: $\bar{v}_B = \bar{v}_L + U\bar{e}_x$, so the water ahead has $U\bar{e}_x$ and the water behind $(U - U_1)\bar{e}_x$.
@@ -56,7 +58,7 @@ Source: CL2.pdf (page 1). Notes.pdf, Chapter 3: integral mass balance Eqs. 3.10-
 ![[attachments/FM-T3/cl2-cv.svg]]
 *Control volumes of the solution: (1) the column of width $\Delta x$ between the height $z$ and the free surface ($\Sigma_{bot}$, $\Sigma_{top}$, $\Sigma_{side}$), which gives the hydrostatic pressure; (2) in the frame of the bore, $\Sigma_0$ (ahead, velocity $U$), $\Sigma_1$ (behind, $U - U_1$), the bottom $\Sigma_b$ and the free surface $\Sigma_s$, with the outward normals*
 
-## Phase 3: Balances, Surface by Surface
+## Balances, Surface by Surface
 
 ### 3.1 Preliminary: hydrostatic pressure in the uniform regions
 
@@ -131,7 +133,7 @@ $$ \boxed{\,\frac{U_1}{U} = 1 - \frac{2}{s - 1} = \frac{\sqrt{1 + 8F} - 3}{\sqrt
 > [!warning] Erratum in the official solution (reading of the handwriting)
 > CL2.pdf gives $h_1/h_0 = \tfrac{1}{2}(\sqrt{1+8F} - 1)$, as in (4). For the velocity it gives, as legible in the scan, $U_1/U = \tfrac{3}{2}\left(\tfrac{1}{3}\sqrt{1+8F} - 1\right) = (\sqrt{1+8F} - 3)/2 = r - 1$. This contradicts its own continuity equation (2), which requires $U_1/U = (r - 1)/r$; the two coincide only for $r = 1$. Check: (2) gives $(U - U_1)h_1 = Uh_0 > 0$, hence $U_1 < U$, whereas $r - 1 > 1$ for $F > 3$ (for $F = 4$, $r - 1 = 1.3723$ against $U_1/U = 0.5785$ from (5)). The computed value is kept.
 
-## Phase 4: Interpretation, Limits and Dimensional Check
+## Interpretation, Limits and Dimensional Check
 
 - A bore exists only for $F > 1$: $r > 1 \iff s > 3 \iff F > 1$. $F$ compares the speed of the front with the shallow-water wave speed $\sqrt{gh_0}$.
 - Weak bore, $F = 1 + \epsilon$: $r \approx 1 + \tfrac{2}{3}\epsilon$ and $U_1/U \approx \tfrac{2}{3}\epsilon \to 0$ (an infinitesimal gravity wave travelling at $\sqrt{gh_0}$).

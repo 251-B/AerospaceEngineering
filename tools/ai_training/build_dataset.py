@@ -5,7 +5,7 @@ Extracts and sanitises verified UC3M Aerospace Engineering training datasets acr
 subjects (strictly excluding laboratory files), aligned 1-to-1 with AGENTS.md and ask-ai.js:
 
   1. problem_solve     : individual solved problems + paired Engineering Mechanics
-                         Problem Set <-> Solution Set (51 official problems)
+                         statement <-> solution (the per-problem notes of Engineering Mechanics, 93 official problems)
   2. socratic_multiturn: multi-turn Socratic dialogues built from hand-written
                          Hint / Checkpoint / Solution triplets (never leaks hidden solution)
   3. quiz_mcq_tutor    : ~620 Aerospace Materials I MCQs with right + wrong option diagnostics
@@ -233,7 +233,7 @@ def extract_bank_problem_socratic(body, slug, unit, rel, title):
 
 
 def extract_mechanics_paired_sets(vault):
-    """Pair Engineering Mechanics Problem Set - Topic N with Solution Set - Topic N (51 official problems)."""
+    """Pair the statement and the solution of every Engineering Mechanics problem note (Problems/Problem - EM-*, 93 official problems)."""
     records = []
     mech_dir = vault / "03 - Engineering Mechanics"
     if not mech_dir.is_dir():
@@ -246,25 +246,25 @@ def extract_mechanics_paired_sets(vault):
         p_path = prob_files.get(unit)
         if not p_path:
             continue
-        p_body = parse_frontmatter(p_path.read_text(encoding="utf-8", errors="replace"))[1]
-        s_body = parse_frontmatter(s_path.read_text(encoding="utf-8", errors="replace"))[1]
-
-        def split_by_prob(text):
-            out = {}
-            ms = list(_PROB_NUM_RE.finditer(text))
-            for idx, m in enumerate(ms):
-                prefix = (m.group(1) or "").upper()
-                num = int(m.group(2))
-                key = f"{prefix}{num:02d}"
-                end = ms[idx + 1].start() if idx + 1 < len(ms) else len(text)
-                out[key] = (sanitise_text(m.group(3).lstrip(":-— ")), sanitise_text(text[m.end():end]))
-            return out
-
-        probs = split_by_prob(p_body)
-        sols = split_by_prob(s_body)
-        rel = s_path.relative_to(vault).as_posix()
+        # one note per problem (Problems/Problem - EM-NN ...): "## Statement" and "## Solution" sections, the heading
+        # lines of the old Set notes in the frontmatter keys heading_statement / heading_solution
+        probs, sols, note_rel = {}, {}, {}
+        for n_path in sorted((mech_dir / "Problems").glob("Problem - EM-*.md")):
+            n_meta, n_body = parse_frontmatter(n_path.read_text(encoding="utf-8", errors="replace"))
+            if infer_unit(n_path.stem, n_meta) != unit:
+                continue
+            a = n_body.index("\n## Statement\n") + len("\n## Statement\n")
+            b = n_body.index("\n\n## Solution\n", a)
+            hs = _PROB_NUM_RE.match("## " + n_meta["heading_statement"])
+            hl = _PROB_NUM_RE.match("## " + n_meta["heading_solution"])
+            key = f"{(hs.group(1) or '').upper()}{int(hs.group(2)):02d}"
+            probs[key] = (sanitise_text(hs.group(3).lstrip(":-— ")), sanitise_text(n_body[a:b]))
+            sols[key] = (sanitise_text(hl.group(3).lstrip(":-— ")), sanitise_text(n_body[b + len("\n\n## Solution\n"):]))
+            note_rel[key] = n_path.relative_to(vault).as_posix()
+        set_rel = s_path.relative_to(vault).as_posix()   # the group key keeps the Set note, so the train/eval split does not move
 
         for key, (ptitle, stmt) in sorted(probs.items()):
+            rel = note_rel[key]
             if key not in sols:
                 continue
             stitle, sol = sols[key]
@@ -273,7 +273,7 @@ def extract_mechanics_paired_sets(vault):
             if not (katex_balanced(stmt) and katex_balanced(sol)):
                 continue
             label = ptitle or stitle or f"Problem {key}"
-            group_key = f"{rel}::Problem-{key}"
+            group_key = f"{set_rel}::Problem-{key}"
             records.append({
                 "id": f"mech-official-t{unit}-p{key.lower()}",
                 "task": "problem_solve",
@@ -396,7 +396,7 @@ def build_all():
     records = []
     skipped = collections.Counter()
 
-    # 1. Paired Engineering Mechanics official Problem Sets <-> Solution Sets
+    # 1. Engineering Mechanics official problems: statement <-> solution of each per-problem note
     records.extend(extract_mechanics_paired_sets(vault))
 
     # 2. Walk all 5 subject folders
@@ -411,6 +411,8 @@ def build_all():
                 continue
             if stem.startswith(("Problem Set -", "Solution Set -", "Rules -")):
                 continue
+            if rel.startswith("03 - Engineering Mechanics/Problems/"):
+                continue   # paired by extract_mechanics_paired_sets
 
             raw = md.read_text(encoding="utf-8", errors="replace")
             meta, body = parse_frontmatter(raw)

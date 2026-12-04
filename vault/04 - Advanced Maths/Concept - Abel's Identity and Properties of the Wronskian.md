@@ -1,17 +1,20 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 3: Second-Order Linear ODEs General Theory and Constant Coefficients"
+type: concept
+subject: Advanced Maths
+unit: 3
+topic: "Tema 3: Second-Order Linear ODEs General Theory and Constant Coefficients"
 tags:
-  - teoria
-  - concepto-clave
-  - identidad-abel
-  - teorema-liouville
-  - wronskiano
-  - reduccion-de-orden
-dificultad: media
-fuentes:
+  - theory
+  - key-concept
+  - abel-identity
+  - liouville-theorem
+  - wronskian
+  - reduction-of-order
+difficulty: 2
+sources:
   - "Book ODE's (UC3M Lecture Notes, Chapter 11, J.C. Robinson)"
   - "Lecture Schedule: September 22nd Session"
+summary: "Abel's identity for the Wronskian of a second-order linear ODE, its non-circular proof, the zero/non-zero dichotomy, and d'Alembert reduction of order."
 ---
 
 # 📖 Identidad de Abel y Propiedades del Wronskiano
@@ -22,11 +25,9 @@ fuentes:
 
 ## 🎯 1. Statement and Derivation of Abel's Theorem
 
-Consider two arbitrary solutions $x_1(t)$ and $x_2(t)$ to the normalized second-order linear homogeneous ODE on an open interval $I \subseteq \mathbb{R}$:
-
-$$ x'' + p(t)x' + q(t)x = 0 \tag{1} $$
-
-where $p(t)$ and $q(t)$ are continuous functions on $I$.
+For any two solutions $x_1, x_2$ of $x'' + p(t)x' + q(t)x = 0$ with continuous $p, q$ on $I$, differentiating $W = x_1 x_2' - x_2 x_1'$ and substituting $x_j'' = -px_j' - qx_j$ yields $W' = -p(t)W$, used to evaluate $W(t)$ without knowing $x_1, x_2$ and to prove the zero/non-zero dichotomy:
+$$\boxed{\frac{dW}{dt} = -p(t)W(t), \qquad W(t) = W(t_0)\exp\!\left(-\int_{t_0}^t p(s)\,ds\right)}$$
+Course derivation of $W' = -pW$ and note on the class-notes sign slip: [[Topic 3 - Second-Order Linear ODEs General Theory and Constant Coefficients#3. The Wronskian Notes, p. 5; Robinson, Sec. 11.4, Ex. 11.2|3. The Wronskian]].
 
 ```mermaid
 flowchart TD
@@ -38,58 +39,12 @@ flowchart TD
     Factor --> Int["Integrate: W(t) = W(t₀) exp( -∫ p(s) ds ) (Abel's Identity)"]
 ```
 
-### Abel's Theorem (Abel's Identity; cf. Robinson, Exercise 11.2)
-Let $x_1(t)$ and $x_2(t)$ be solutions of $x'' + p(t)x' + q(t)x = 0$ on $I$. Then their Wronskian $W(t) = W[x_1, x_2](t)$ satisfies the first-order linear differential equation:
-
-$$ \mathbf{\frac{dW}{dt} = -p(t) W(t)} \tag{2} $$
-
-Consequently, for any fixed base point $t_0 \in I$:
-
-$$ \mathbf{W(t) = W(t_0) \exp\left( -\int_{t_0}^t p(s) \, ds \right)} \tag{3} $$
-
----
-
-## 📐 2. Rigorous Proof of Abel's Identity
-
-Recall the definition of the Wronskian determinant:
-$$ W(t) = x_1(t) x_2'(t) - x_2(t) x_1'(t) \tag{4} $$
-
-### Step 1: Differentiate the Wronskian
-Differentiating equation $(4)$ with respect to $t$ using the product rule:
-$$ \begin{aligned}
-\frac{dW}{dt} &= \frac{d}{dt}\left[ x_1(t) x_2'(t) \right] - \frac{d}{dt}\left[ x_2(t) x_1'(t) \right] \\
-&= \left( x_1'(t) x_2'(t) + x_1(t) x_2''(t) \right) - \left( x_2'(t) x_1'(t) + x_2(t) x_1''(t) \right)
-\end{aligned} $$
-
-Notice that the cross terms $x_1'(t) x_2'(t)$ and $x_2'(t) x_1'(t)$ cancel out completely:
-$$ \frac{dW}{dt} = x_1(t) x_2''(t) - x_2(t) x_1''(t) \tag{5} $$
-
-### Step 2: Use the Differential Equation
-Since both $x_1(t)$ and $x_2(t)$ are solutions to equation $(1)$, their second derivatives satisfy:
-$$ x_1''(t) = -p(t) x_1'(t) - q(t) x_1(t) \tag{6} $$
-$$ x_2''(t) = -p(t) x_2'(t) - q(t) x_2(t) \tag{7} $$
-
-Substitute equations $(6)$ and $(7)$ into $(5)$:
-$$ \begin{aligned}
-\frac{dW}{dt} &= x_1(t) \left[ -p(t) x_2'(t) - q(t) x_2(t) \right] - x_2(t) \left[ -p(t) x_1'(t) - q(t) x_1(t) \right] \\
-&= -p(t) x_1(t) x_2'(t) - q(t) x_1(t) x_2(t) + p(t) x_2(t) x_1'(t) + q(t) x_1(t) x_2(t)
-\end{aligned} $$
-
-The terms involving $q(t)$ cancel identically:
-$$ -q(t) x_1(t) x_2(t) + q(t) x_1(t) x_2(t) = 0 $$
-
-Leaving:
-$$ \frac{dW}{dt} = -p(t) \left[ x_1(t) x_2'(t) - x_2(t) x_1'(t) \right] $$
-
-Recognizing the bracketed term as $W(t)$:
-$$ \frac{dW}{dt} = -p(t) W(t) $$
-
-### Step 3: Solve with an Integrating Factor
-Equation $(2)$ is a first-order linear ODE for $W(t)$. We do **not** divide by $W$: $W$ may vanish, and the dichotomy of Section 3 is deduced from the result, so separating variables would be circular. Define
+### Non-Circular Integration Step (Integrating Factor)
+Equation $W' = -p(t)W$ is a first-order linear ODE for $W(t)$. We do **not** divide by $W$: $W$ may vanish, and the dichotomy of Section 3 is deduced from the result, so separating variables would be circular. Define
 $$ \mu(t) = \exp\left( \int_{t_0}^t p(s) \, ds \right) $$
 By the Fundamental Theorem of Calculus ($p$ continuous) and the chain rule $\frac{d}{dt}e^{u(t)} = e^{u(t)}u'(t)$ with $u(t) = \int_{t_0}^t p(s)\,ds$:
 $$ \mu'(t) = p(t)\,\mu(t), \qquad \mu(t_0) = e^{0} = 1, \qquad \mu(t) > 0 $$
-By the product rule and equation $(2)$:
+By the product rule and $W' = -p(t)W$:
 $$ \frac{d}{dt}\left[ \mu(t) W(t) \right] = \mu' W + \mu W' = p\mu W - p\mu W = 0 $$
 Integrating from $t_0$ to $t$ (Barrow's rule):
 $$ \mu(t) W(t) - \mu(t_0) W(t_0) = \int_{t_0}^t 0 \, ds = 0 \implies \mu(t) W(t) = W(t_0) $$
@@ -100,7 +55,9 @@ $$ W(t) = \frac{W(t_0)}{\mu(t)} = W(t_0) \exp\left( -\int_{t_0}^t p(s) \, ds \ri
 
 ## 🛡️ 3. The Fundamental Dichotomy of the Wronskian
 
-A profound and essential consequence of Abel's identity is the **Dichotomy Principle**:
+Because $\exp\left(-\int_{t_0}^t p(s)\,ds\right) > 0$ everywhere on $I$, checking $W$ at any single point $t_0 \in I$ determines independence globally (used to avoid evaluating $W(t)$ for all $t$):
+$$\boxed{W(t_0) \neq 0 \iff W(t) \neq 0\ \forall t \in I, \qquad W(t_0) = 0 \iff W(t) \equiv 0\ \text{on } I}$$
+See [[Topic 3 - Second-Order Linear ODEs General Theory and Constant Coefficients#3. The Wronskian Notes, p. 5; Robinson, Sec. 11.4, Ex. 11.2|3. The Wronskian]].
 
 ```mermaid
 stateDiagram-v2
@@ -117,15 +74,6 @@ stateDiagram-v2
     NonZero --> AllNonZero
     Zero --> AllZero
 ```
-
-### Corollary (The Wronskian Dichotomy)
-Because the exponential function is strictly positive for all real exponents:
-$$ \exp\left( -\int_{t_0}^t p(s) \, ds \right) > 0 \quad \forall t \in I $$
-the value of $W(t)$ is controlled entirely by the scalar factor $W(t_0)$:
-1. **Case 1: $W(t_0) \neq 0$**  
-   Then $W(t) \neq 0$ for **every** $t \in I$. The solutions $x_1$ and $x_2$ are linearly independent across the entire interval $I$.
-2. **Case 2: $W(t_0) = 0$**  
-   Then $W(t) = 0$ for **every** $t \in I$. The solutions $x_1$ and $x_2$ are linearly dependent across the entire interval $I$.
 
 > [!IMPORTANT] The "Never Crosses Zero" Rule
 > The Wronskian of two solutions to a linear ODE $x'' + p(t)x' + q(t)x = 0$ with continuous coefficients **can NEVER change sign or cross zero**. It is either strictly positive, strictly negative, or identically zero on the whole domain.

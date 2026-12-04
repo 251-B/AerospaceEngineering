@@ -1,17 +1,20 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 3: Second-Order Linear ODEs General Theory and Constant Coefficients"
+type: concept
+subject: Advanced Maths
+unit: 3
+topic: "Tema 3: Second-Order Linear ODEs General Theory and Constant Coefficients"
 tags:
-  - teoria
-  - concepto-clave
-  - operador-lineal
-  - principio-superposicion
+  - theory
+  - key-concept
+  - linear-operator
+  - superposition-principle
   - algebra-lineal
   - espacio-vectorial
-dificultad: media
-fuentes:
+difficulty: 2
+sources:
   - "Book ODE's (UC3M Lecture Notes, Chapter 11, J.C. Robinson)"
   - "Lecture Schedule: September 22nd Session"
+summary: "Second-order linear differential operator, superposition for homogeneous and multi-forcing equations, kernel subspace structure, and affine general solution."
 ---
 
 # 📖 Operador Lineal y Principio de Superposición
@@ -43,9 +46,11 @@ $$ L[x] = f \tag{3} $$
 
 ---
 
-## 📐 2. Formal Proof of Linearity
+## 📐 2. Linearity and the Superposition Principle
 
-An operator $L$ is said to be **linear** if it preserves vector addition and scalar multiplication.
+Because differentiation is linear, $L[x] = x'' + p(t)x' + q(t)x$ preserves linear combinations, so any linear combination of two solutions of $L[x] = 0$ is again a solution (used to build the general homogeneous solution from two basis functions):
+$$\boxed{L[\alpha x_1 + \beta x_2] = \alpha L[x_1] + \beta L[x_2], \qquad L[x_1] = L[x_2] = 0 \implies L[c_1 x_1 + c_2 x_2] = 0}$$
+Full proof of operator linearity and homogeneous superposition: [[Topic 1 - Introduction, Modeling and Classification of ODEs#3.3 Demonstration 1: a homogeneous linear equation passes the test]] and [[Topic 3 - Second-Order Linear ODEs General Theory and Constant Coefficients#2. Superposition, independence, general solution Notes, p. 5; Robinson, Secs. 11.2-11.3|2. Superposition, independence, general solution]].
 
 ```mermaid
 flowchart TD
@@ -55,44 +60,6 @@ flowchart TD
     DiffRules --> Regroup["Regroup terms by α and β"]
     Regroup --> Out["Result: α L[x₁] + β L[x₂] (Operator Linearity Proved)"]
 ```
-
-### Theorem: Linearity of $L$
-For any two functions $x_1, x_2 \in C^2(I)$ and any real constants $\alpha, \beta \in \mathbb{R}$:
-
-$$ L[\alpha x_1 + \beta x_2] = \alpha L[x_1] + \beta L[x_2] \tag{5} $$
-
-#### Rigorous Proof:
-Let $x(t) = \alpha x_1(t) + \beta x_2(t)$. By the linearity of ordinary differentiation:
-$$ x'(t) = \frac{d}{dt}\left[\alpha x_1(t) + \beta x_2(t)\right] = \alpha x_1'(t) + \beta x_2'(t) $$
-$$ x''(t) = \frac{d^2}{dt^2}\left[\alpha x_1(t) + \beta x_2(t)\right] = \alpha x_1''(t) + \beta x_2''(t) $$
-
-Substitute $x, x'$, and $x''$ into definition $(2)$:
-$$ \begin{aligned}
-L[\alpha x_1 + \beta x_2] &= (\alpha x_1'' + \beta x_2'') + p(t)(\alpha x_1' + \beta x_2') + q(t)(\alpha x_1 + \beta x_2) \\
-&= \left[ \alpha x_1'' + \alpha p(t)x_1' + \alpha q(t)x_1 \right] + \left[ \beta x_2'' + \beta p(t)x_2' + \beta q(t)x_2 \right] \\
-&= \alpha \left[ x_1'' + p(t)x_1' + q(t)x_1 \right] + \beta \left[ x_2'' + p(t)x_2' + q(t)x_2 \right] \\
-&= \alpha L[x_1] + \beta L[x_2]
-\end{aligned} $$
-This confirms that $L$ is a linear operator on $C^2(I)$. $\blacksquare$
-
----
-
-## ⚡ 3. The Principle of Superposition for Homogeneous Equations
-
-A direct algebraic consequence of operator linearity is the **Principle of Superposition**:
-
-### Theorem (Superposition Principle for $L[x] = 0$)
-Let $x_1(t)$ and $x_2(t)$ be any two solutions to the homogeneous linear differential equation $L[x] = 0$ on the interval $I$. 
-Then, for any arbitrary constants $c_1, c_2 \in \mathbb{R}$, the linear combination:
-
-$$ x(t) = c_1 x_1(t) + c_2 x_2(t) \tag{6} $$
-
-is also a solution to the homogeneous equation $L[x] = 0$ on $I$.
-
-#### Proof:
-Since $x_1$ and $x_2$ are solutions, $L[x_1] = 0$ and $L[x_2] = 0$. Applying linearity:
-$$ L[x] = L[c_1 x_1 + c_2 x_2] = c_1 L[x_1] + c_2 L[x_2] = c_1(0) + c_2(0) = 0 $$
-Thus $L[x] = 0$. $\blacksquare$
 
 > [!NOTE] Linear Algebra Interpretation: The Kernel of $L$
 > In linear algebra terms, the set of all solutions to the homogeneous equation is precisely the **kernel** (or null space) of the differential operator $L$:
@@ -116,20 +83,9 @@ flowchart LR
     Sum --> Verify["Verification: L[x_h + x_p] = L[x_h] + L[x_p] = 0 + f(t) = f(t)"]
 ```
 
-### Theorem (General Solution Structure of Inhomogeneous Linear ODEs)
-Let $x_p(t)$ be any fixed, particular solution to the non-homogeneous equation:
-$$ L[x_p] = f(t) \tag{7} $$
-Then **every solution** $x(t)$ to $L[x] = f(t)$ can be expressed in the form:
-$$ \mathbf{x(t) = x_h(t) + x_p(t)} \tag{8} $$
-where $x_h(t) \in \ker(L)$ is a solution to the associated homogeneous equation $L[x_h] = 0$.
-
-#### Proof:
-1. Let $x(t)$ be an arbitrary solution to $L[x] = f(t)$, and let $x_p(t)$ be the known particular solution ($L[x_p] = f(t)$).
-2. Consider the difference function: $u(t) \equiv x(t) - x_p(t)$.
-3. Applying the linear operator $L$ to $u(t)$:
-   $$ L[u] = L[x - x_p] = L[x] - L[x_p] = f(t) - f(t) = 0 $$
-4. Therefore, $u(t)$ is in the kernel: $u(t) = x_h(t) \in \ker(L)$.
-5. Rearranging gives $x(t) = x_h(t) + x_p(t)$. $\blacksquare$
+Taking $\Phi = x - x_p$ gives $L[\Phi] = f - f = 0$, so every solution of $L[x] = f(t)$ splits into the complementary homogeneous solution plus any single particular solution (used in every forced linear ODE):
+$$\boxed{x(t) = x_h(t) + x_p(t)}$$
+Full proof and educated-guess examples: [[Topic 3 - Second-Order Linear ODEs General Theory and Constant Coefficients#6. Inhomogeneous equations with constant coefficients Notes, p. 6; Robinson, Ch. 14|6. Inhomogeneous equations with constant coefficients]].
 
 ---
 

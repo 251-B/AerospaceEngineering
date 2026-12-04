@@ -1,4 +1,5 @@
 ---
+type: source
 subject: "Aerospace Materials I"
 tags:
   - source
@@ -37,5 +38,5 @@ bytes: 1405429
 - [[02 - Aerospace Materials I/Problem Bank/Problem - Bank P24 - Carbon-Polycarbonate Stiffener Micromechanics]]
 - [[02 - Aerospace Materials I/Problem Bank/Quiz - Bank B100 - Unit 10 Prepregs Laminates and Autoclave Cure]]
 - [[02 - Aerospace Materials I/Problem Bank/Quiz - Bank B86 - Unit 9 Stress Strain Curves and Deformation of Polymers]]
-- [[02 - Aerospace Materials I/Problem Bank/Rules - Midterm 2 Exam Style Analysis]]
-- [[02 - Aerospace Materials I/Problem Bank/Rules - Midterm 3 Exam Style Analysis]]
+- [[02 - Aerospace Materials I/Problem Bank/Rules - MAT Midterm 2 Exam Style Analysis]]
+- [[02 - Aerospace Materials I/Problem Bank/Rules - MAT Midterm 3 Exam Style Analysis]]

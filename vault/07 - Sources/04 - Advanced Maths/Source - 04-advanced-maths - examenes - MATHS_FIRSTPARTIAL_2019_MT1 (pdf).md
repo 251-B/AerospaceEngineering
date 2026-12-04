@@ -1,12 +1,13 @@
 ---
+type: source
 subject: "Advanced Maths"
 tags:
   - source
   - examenes
-  - not-referenced
+  - published
 path: "sources/cuatrimestre-1/04-advanced-maths/examenes/MATHS_FIRSTPARTIAL_2019_MT1.pdf"
 kind: examenes
-status: not-referenced
+status: published
 bytes: 86167
 ---
 
@@ -19,7 +20,7 @@ bytes: 86167
 - **Path:** `sources/cuatrimestre-1/04-advanced-maths/examenes/MATHS_FIRSTPARTIAL_2019_MT1.pdf`
 - **Kind:** examenes
 - **Size:** 86.2 kB
-- **Status:** not referenced yet: no vault note mentions this file, so its content still has to be extracted
+- **Status:** published in the portal's PDF library (assets/data/sources.js); no vault note cites it yet
 
 ## Referenced by
 

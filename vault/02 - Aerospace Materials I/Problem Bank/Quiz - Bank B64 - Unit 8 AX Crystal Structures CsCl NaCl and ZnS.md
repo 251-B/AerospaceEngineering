@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 8: AX ceramic crystal structures (CsCl, rock salt NaCl/MgO/CaO, zinc blende ZnS), coordination indices, lattice occupancy and linear/planar intuition"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 8: AX ceramic crystal structures (CsCl, rock salt NaCl/MgO/CaO, zinc blende ZnS), coordination indices, lattice occupancy and linear/planar intuition"
 bank_id: B64
 title: "AX crystal structures CsCl NaCl and ZnS"
 category: mt3_test_block
@@ -14,7 +15,7 @@ concepts:
   - u8-ax-examples-bonding
   - u8-ax-linear-planar-intuition
 difficulty: 2
-origen: "Includes Question 1 of MATERIALS_THIRDPARTIAL_2020.pdf (p. 1) and Questions 5 and 6 of MATERIALS_THIRDPARTIAL_2020_V2.pdf (pp. 4-5), alongside practice items. Content from Session 16 Slides 7-9 and 14, and Problems T8_CeramicMaterials.pdf Problems 1, 5, and 7."
+sources: "Includes Question 1 of MATERIALS_THIRDPARTIAL_2020.pdf (p. 1) and Questions 5 and 6 of MATERIALS_THIRDPARTIAL_2020_V2.pdf (pp. 4-5), alongside practice items. Content from Session 16 Slides 7-9 and 14, and Problems T8_CeramicMaterials.pdf Problems 1, 5, and 7."
 tags:
   - problem-bank
   - midterm-3

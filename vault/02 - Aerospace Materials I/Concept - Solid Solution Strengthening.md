@@ -1,15 +1,18 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 5: Mechanical Properties"
-fuentes: "Session 12 T5 Mechanical properties II.pdf, Slides 8-9"
+type: concept
+subject: Aerospace Materials I
+unit: 5
+topic: "Topic 5: Mechanical Properties"
+sources: "Session 12 T5 Mechanical properties II.pdf, Slides 8-9"
 tags:
   - concept
   - solid-solution
   - alloying
   - strengthening
-dificultad: low
-prerrequisitos:
+difficulty: 1
+prerequisites:
   - "[[Topic 2 - Structure of Materials and Crystalline Defects]]"
+summary: "Explains how substitutional and interstitial solute atoms distort the crystal lattice to block dislocations and raise strength."
 ---
 
 # Concept: Solid Solution Strengthening
@@ -28,7 +31,7 @@ prerrequisitos:
 - Slide 9: the alloying elements and the Cu-Ni charts.
 
 ## Related
-- [[Topic 5 - Mechanical Properties]] (Section 12)
+- [[Topic 5 - Mechanical Properties#12. Solid solution strengthening Session 12 Slides 8-9|12. Solid solution strengthening]]
 - [[Concept - Precipitation Strengthening]]
 - [[Concept - Strain Hardening and Percent Cold Work]]
 

@@ -1,5 +1,8 @@
 ---
-subject: Mechanics Applied to Aerospace Engineering
+type: concept
+subject: Engineering Mechanics
+unit: 1
+course_title: "Mechanics Applied to Aerospace Engineering"
 topic: 1 - Fundamentals and Particle Kinematics
 tags:
   - theory
@@ -7,10 +10,11 @@ tags:
   - cylindrical-coordinates
   - spherical-coordinates
   - particle-kinematics
-difficulty: medium
+difficulty: 2
 prerequisites:
   - "Multivariable Calculus"
   - "Orthonormal Vector Bases"
+summary: "Summarises cylindrical and latitude-convention spherical velocity and acceleration formulas and common coordinate exam pitfalls."
 ---
 
 # 📖 Concept: Cartesian, Cylindrical, and Spherical Coordinate Systems
@@ -27,59 +31,17 @@ prerequisites:
 ---
 
 ## 📐 2. Cylindrical Coordinates $\{R, \theta, z\}$
-
-### 2.1 Coordinate Transformation
-$$ \begin{cases} x = R\cos\theta \\ y = R\sin\theta \\ z = z \end{cases} \iff \begin{cases} R = \sqrt{x^2+y^2} \\ \theta = \arctan(y/x) \\ z = z \end{cases} $$
-
-### 2.2 Moving Local Basis and Time Derivatives
-$$ \mathbf{e}_R = \cos\theta\,\mathbf{i} + \sin\theta\,\mathbf{j}, \quad \mathbf{e}_\theta = -\sin\theta\,\mathbf{i} + \cos\theta\,\mathbf{j}, \quad \mathbf{e}_z = \mathbf{k} $$
-$$ \dot{\mathbf{e}}_R = \dot{\theta}\,\mathbf{e}_\theta, \quad \dot{\mathbf{e}}_\theta = -\dot{\theta}\,\mathbf{e}_R, \quad \dot{\mathbf{e}}_z = \mathbf{0} $$
-
-### 2.3 Kinematic Equations
-* **Position:**
-  $$ \mathbf{r}_0^P = R\,\mathbf{e}_R + z\,\mathbf{e}_z $$
-* **Velocity:**
-  $$ \mathbf{v}_0^P = \dot{R}\,\mathbf{e}_R + R\dot{\theta}\,\mathbf{e}_\theta + \dot{z}\,\mathbf{e}_z $$
-* **Acceleration:**
-  $$ \mathbf{a}_0^P = (\ddot{R} - R\dot{\theta}^2)\,\mathbf{e}_R + (R\ddot{\theta} + 2\dot{R}\dot{\theta})\,\mathbf{e}_\theta + \ddot{z}\,\mathbf{e}_z $$
-
-> [!NOTE] Physical Breakdown of Terms
-> * $\ddot{R}$: Linear radial acceleration.
-> * $-R\dot{\theta}^2$: **Centripetal acceleration**, directed radially inwards toward the $Oz$ axis.
-> * $R\ddot{\theta}$: Azimuthal acceleration due to angular acceleration.
-> * $2\dot{R}\dot{\theta}$: **Coriolis acceleration term**, arising from the cross-coupling of radial velocity and azimuthal rotation.
+In the moving axisymmetric basis $\{\mathbf{e}_R, \mathbf{e}_\theta, \mathbf{e}_z\}$ ($\dot{\mathbf{e}}_R = \dot{\theta}\mathbf{e}_\theta$, $\dot{\mathbf{e}}_\theta = -\dot{\theta}\mathbf{e}_R$), particle velocity and acceleration combine linear, centripetal ($-R\dot{\theta}^2$), angular ($R\ddot{\theta}$), and Coriolis ($2\dot{R}\dot{\theta}$) terms:
+$$\boxed{\mathbf{v}_0^P = \dot{R}\,\mathbf{e}_R + R\dot{\theta}\,\mathbf{e}_\theta + \dot{z}\,\mathbf{e}_z, \qquad \mathbf{a}_0^P = (\ddot{R} - R\dot{\theta}^2)\,\mathbf{e}_R + (R\ddot{\theta} + 2\dot{R}\dot{\theta})\,\mathbf{e}_\theta + \ddot{z}\,\mathbf{e}_z}$$
+Used for rotors, vortices, and helical trajectories; full basis projections and derivations are in [[Topic 1 - Kinematics of a Point Particle#🌐 6. Orthogonal Curvilinear Coordinate Systems|6. Orthogonal Curvilinear Coordinate Systems]].
 
 ---
 
 ## 📐 3. Spherical Coordinates $\{r, \theta, \phi\}$
-
-### 3.1 Coordinate Transformation (Latitude Convention $\phi$)
-* $r = \|\mathbf{r}_0^P\| \in [0, \infty)$: Spherical distance from the origin.
-* $\theta \in [0, 2\pi)$: Azimuthal longitude in the $Oxy$ plane.
-* $\phi \in [-\pi/2, \pi/2]$: **Latitude angle** measured upwards from the equatorial plane $Oxy$.
-
-$$ \begin{cases} x = r\cos\phi\cos\theta \\ y = r\cos\phi\sin\theta \\ z = r\sin\phi \end{cases} \iff \begin{cases} r = \sqrt{x^2+y^2+z^2} \\ \theta = \arctan(y/x) \\ \phi = \arctan\left(\frac{z}{\sqrt{x^2+y^2}}\right) \end{cases} $$
-
-### 3.2 Moving Local Basis and Time Derivatives
-$$ \begin{cases}
-\mathbf{e}_r = \cos\phi\cos\theta\,\mathbf{i} + \cos\phi\sin\theta\,\mathbf{j} + \sin\phi\,\mathbf{k} \\
-\mathbf{e}_\theta = -\sin\theta\,\mathbf{i} + \cos\theta\,\mathbf{j} \\
-\mathbf{e}_\phi = -\sin\phi\cos\theta\,\mathbf{i} - \sin\phi\sin\theta\,\mathbf{j} + \cos\phi\,\mathbf{k}
-\end{cases} $$
-$$ \dot{\mathbf{e}}_r = \dot{\theta}\cos\phi\,\mathbf{e}_\theta + \dot{\phi}\,\mathbf{e}_\phi, \quad \dot{\mathbf{e}}_\theta = -\dot{\theta}\cos\phi\,\mathbf{e}_r + \dot{\theta}\sin\phi\,\mathbf{e}_\phi, \quad \dot{\mathbf{e}}_\phi = -\dot{\phi}\,\mathbf{e}_r - \dot{\theta}\sin\phi\,\mathbf{e}_\theta $$
-
-### 3.3 Kinematic Equations
-* **Position:**
-  $$ \mathbf{r}_0^P = r\,\mathbf{e}_r $$
-* **Velocity:**
-  $$ \mathbf{v}_0^P = \dot{r}\,\mathbf{e}_r + r\dot{\theta}\cos\phi\,\mathbf{e}_\theta + r\dot{\phi}\,\mathbf{e}_\phi $$
-* **Acceleration:**
-  $$ \mathbf{a}_0^P = a_r\,\mathbf{e}_r + a_\theta\,\mathbf{e}_\theta + a_\phi\,\mathbf{e}_\phi $$
-  $$ \begin{cases}
-  a_r = \ddot{r} - r\dot{\theta}^2\cos^2\phi - r\dot{\phi}^2 \\
-  a_\theta = 2\dot{r}\dot{\theta}\cos\phi + r\ddot{\theta}\cos\phi - 2r\dot{\theta}\dot{\phi}\sin\phi \\
-  a_\phi = 2\dot{r}\dot{\phi} + r\ddot{\phi} + r\dot{\theta}^2\cos\phi\sin\phi
-  \end{cases} $$
+Using the course latitude convention ($\phi \in [-\pi/2, \pi/2]$ measured from the $Oxy$ equatorial plane, $\theta \in [0, 2\pi)$), the velocity and acceleration components in $\{\mathbf{e}_r, \mathbf{e}_\theta, \mathbf{e}_\phi\}$ are:
+$$\boxed{\mathbf{v}_0^P = \dot{r}\,\mathbf{e}_r + r\dot{\theta}\cos\phi\,\mathbf{e}_\theta + r\dot{\phi}\,\mathbf{e}_\phi}$$
+$$\boxed{a_r = \ddot{r} - r\dot{\theta}^2\cos^2\phi - r\dot{\phi}^2, \quad a_\theta = 2\dot{r}\dot{\theta}\cos\phi + r\ddot{\theta}\cos\phi - 2r\dot{\theta}\dot{\phi}\sin\phi, \quad a_\phi = 2\dot{r}\dot{\phi} + r\ddot{\phi} + r\dot{\theta}^2\cos\phi\sin\phi}$$
+Used for central gravitational fields and 3D navigation; full basis vectors and derivatives are in [[Topic 1 - Kinematics of a Point Particle#🌐 6. Orthogonal Curvilinear Coordinate Systems|6. Orthogonal Curvilinear Coordinate Systems]].
 
 ---
 

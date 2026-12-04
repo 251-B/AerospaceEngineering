@@ -1,14 +1,16 @@
 ---
-materia: "Advanced Mathematics"
-tema: "Tema 1: Introduction, Modeling and Classification of ODEs"
-origen: "ProblemsCh1.pdf — Exercise 1.5"
-dificultad: media
+type: problem
+subject: Advanced Maths
+unit: 1
+topic: "Tema 1: Introduction, Modeling and Classification of ODEs"
+sources: "ProblemsCh1.pdf — Exercise 1.5"
+difficulty: 2
 tags:
-  - problema-resuelto
-  - ley-enfriamiento-newton
+  - solved-problem
+  - newton-cooling-law
   - forense
-  - estimacion-tiempo-muerte
-  - edos-primer-orden
+  - time-of-death-estimate
+  - first-order-odes
 ---
 
 # ✏️ Problem 1.5: Forensic Time of Death Estimation
@@ -19,7 +21,7 @@ A body is found in a cold room ($T_A = 5^\circ\text{C}$) at 3 pm, and its temper
 
 ---
 
-## 📊 1. Identificación de Datos e Hipótesis (Phase 1)
+## 📊 1. Identificación de Datos e Hipótesis
 
 ### Known Data:
 * Ambient temperature of the room: $T_A = 5^\circ\text{C}$ (constant).
@@ -40,7 +42,7 @@ A body is found in a cold room ($T_A = 5^\circ\text{C}$) at 3 pm, and its temper
 
 ---
 
-## 🧠 2. Estrategia y Planteamiento Físico (Phase 2)
+## 🧠 2. Estrategia y Planteamiento Físico
 
 1. Formulate the initial value problem using Newton's law of cooling:
    $$ \frac{dT}{dt} = -k(T - T_A) $$
@@ -51,7 +53,7 @@ A body is found in a cold room ($T_A = 5^\circ\text{C}$) at 3 pm, and its temper
 
 ---
 
-## 🔢 3. Resolución Matemática Paso a Paso (Phase 3)
+## 🔢 3. Resolución Matemática Paso a Paso
 
 ### Step 1: Solution of the Differential Equation
 With constant $T_A = 5^\circ\text{C}$:
@@ -126,7 +128,7 @@ The negative sign confirms that death occurred prior to the discovery time of $3
 
 ---
 
-## 🎯 4. Resultado Final y Análisis Físico (Phase 4)
+## 🎯 4. Resultado Final y Análisis Físico
 
 ### Final Answers:
 * **Cooling Rate Constant:** $k = \ln(1.4) \approx 0.3365\text{ h}^{-1}$

@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 10: B-stage prepregs, prepreg manufacture, hand/ATL/AFP lay-up, vacuum bagging, autoclave cure cycle and structural integration (co-curing, bonding, co-bonding)"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 10: B-stage prepregs, prepreg manufacture, hand/ATL/AFP lay-up, vacuum bagging, autoclave cure cycle and structural integration (co-curing, bonding, co-bonding)"
 bank_id: B100
 title: "Prepregs, laminates and autoclave cure"
 category: mt3_test_block
@@ -17,7 +18,7 @@ concepts:
   - u10-autoclave-cocure-cobond
   - u10-autoclave-laminate-workflow
 difficulty: 2
-origen: "Questions written for the bank in the style of Part I of MATERIALS_THIRDPARTIAL_2020.pdf, including Model B Q9 (2020) and Q3b of MATERIALS_FINALEXAM_2014_ORD.pdf. Content from Session 23 Slides 2-6, 8-10, 12, 19-22, 24-29."
+sources: "Questions written for the bank in the style of Part I of MATERIALS_THIRDPARTIAL_2020.pdf, including Model B Q9 (2020) and Q3b of MATERIALS_FINALEXAM_2014_ORD.pdf. Content from Session 23 Slides 2-6, 8-10, 12, 19-22, 24-29."
 tags:
   - problem-bank
   - midterm-3

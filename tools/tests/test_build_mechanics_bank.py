@@ -11,7 +11,7 @@ sys.path.insert(0, str(TOOLS))
 import build_mechanics_bank as bmb  # noqa: E402
 
 PROBLEM = """---
-materia: Engineering Mechanics
+subject: Engineering Mechanics
 bank_id: P99
 title: "Demo pendulum"
 category: midterm_problem
@@ -21,7 +21,7 @@ unit: 5
 difficulty: 2
 points: 10.0
 time_minutes: 60
-origen: "test"
+sources: "test"
 tags:
   - problem-bank
   - demo
@@ -67,7 +67,7 @@ Newton.
 """
 
 CONCEPT = """---
-materia: Engineering Mechanics
+subject: Engineering Mechanics
 bank_id: C99
 title: "Demo question"
 category: conceptual_question
@@ -77,7 +77,7 @@ unit: 2
 difficulty: 1
 points: 2.0
 time_minutes: 15
-origen: "test"
+sources: "test"
 tags:
   - problem-bank
 ---

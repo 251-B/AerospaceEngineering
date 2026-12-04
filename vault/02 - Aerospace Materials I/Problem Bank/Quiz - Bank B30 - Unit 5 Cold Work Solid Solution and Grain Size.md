@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 5: percent cold work and its effects, solid solution strengthening and grain size strengthening"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 5: percent cold work and its effects, solid solution strengthening and grain size strengthening"
 bank_id: B30
 title: "Effects of cold work, solid solution and grain size strengthening"
 category: mt2_test_block
@@ -10,7 +11,7 @@ concepts:
   - u5-solid-solution-strengthening
   - u5-grain-size-strengthening
 difficulty: 2
-origen: "Includes official exam adaptation (MATERIALS_FINALEXAM_2017_ORD.pdf, Q2b) and practice items in the style of Part I of Assessment Test II. Data from Session 12, Slides 4-11."
+sources: "Includes official exam adaptation (MATERIALS_FINALEXAM_2017_ORD.pdf, Q2b) and practice items in the style of Part I of Assessment Test II. Data from Session 12, Slides 4-11."
 tags:
   - problem-bank
   - midterm-2

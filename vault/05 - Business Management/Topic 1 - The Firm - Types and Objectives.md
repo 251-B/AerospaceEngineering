@@ -1,7 +1,9 @@
 ---
-materia: Business Management
-tema: "Topic 1: The Firm - Types and Objectives"
-fuentes:
+type: topic
+subject: Business Management
+unit: 1
+topic: "Topic 1: The Firm - Types and Objectives"
+sources:
   - "Topic 1_The Firm_Types  Objectives.pdf (Prof. Carmen Paz-Aparicio, UC3M), Slides 1-29"
 tags:
   - theory
@@ -9,7 +11,7 @@ tags:
   - business-management
   - the-firm
   - legal-forms
-dificultad: easy
+difficulty: 1
 ---
 
 # 🏢 Topic 1: The Firm — Types and Objectives
@@ -227,4 +229,4 @@ Common types of cooperative [Slide 28]:
 
 **Back to:** [[Business Management MOC]]
 
-**Related notes:** [[Concept - Economic Nature of the Firm and Circular Flow of Income]] · [[Concept - Legal Forms of Business Ownership and Agency Problem]] · [[Practica 1.1 - Elevator Pitch and Value Proposition]] · [[Practica 1.2 - Corporate Governance and CNMV Good Governance Code]] · Next: [[Topic 2 - Value Creation - Environment and Competitive Advantage]]
+**Related notes:** [[Concept - Economic Nature of the Firm and Circular Flow of Income]] · [[Concept - Legal Forms of Business Ownership and Agency Problem]] · [[Practical 1.1 - Elevator Pitch and Value Proposition]] · [[Practical 1.2 - Corporate Governance and CNMV Good Governance Code]] · Next: [[Topic 2 - Value Creation - Environment and Competitive Advantage]]

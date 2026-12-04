@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 4: tie line and lever rule in isomorphous systems"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 4: tie line and lever rule in isomorphous systems"
 bank_id: B05
 title: "Tie line and lever rule"
 category: mt2_test_block
@@ -14,7 +15,7 @@ concepts:
   - u4-lever-rule-mass-balance
   - u4-lever-rule-basis
 difficulty: 2
-origen: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf; not official exercises. Data from Session 7 Slides 13-23."
+sources: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf; not official exercises. Data from Session 7 Slides 13-23."
 tags:
   - problem-bank
   - midterm-2

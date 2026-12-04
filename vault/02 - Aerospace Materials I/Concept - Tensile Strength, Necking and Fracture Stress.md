@@ -1,15 +1,18 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 5: Mechanical Properties"
-fuentes: "Session 11 T5 Mechanical properties I.pdf, Slides 30-31"
+type: concept
+subject: Aerospace Materials I
+unit: 5
+topic: "Topic 5: Mechanical Properties"
+sources: "Session 11 T5 Mechanical properties I.pdf, Slides 30-31"
 tags:
   - concept
   - tensile-strength
   - necking
   - fracture
-dificultad: low
-prerrequisitos:
+difficulty: 1
+prerequisites:
   - "[[Concept - Uniaxial Tension Test and Engineering Stress-Strain]]"
+summary: "Defines ultimate tensile strength, necking instability, and fracture stress on an engineering stress-strain curve."
 ---
 
 # Concept: Tensile Strength, Necking and Fracture Stress
@@ -28,7 +31,7 @@ prerrequisitos:
 - Slide 31: fracture stress and its link with defects.
 
 ## Related
-- [[Topic 5 - Mechanical Properties]] (Section 7.3)
+- [[Topic 5 - Mechanical Properties#7.3 Tensile strength and fracture Session 11 Slides 30-31|7.3 Tensile strength and fracture]]
 - [[Concept - Ductility - Percent Elongation and Reduction in Area]]
 
 **Back to:** [[Topic 5 - Mechanical Properties]]

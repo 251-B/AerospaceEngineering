@@ -384,9 +384,9 @@
         </div>
         <div class="phase-block">
           <h3 class="phase-title">Setup and canonical formulation</h3>
-<h4 class="step-title">Phase 1. Hypotheses and setup</h4>
+<h4 class="step-title">Hypotheses and setup</h4>
 <ul><li>Unknown $y(x)$, independent variable $x$, domain $x&gt;0$ (the leading coefficient $x$ vanishes at $x=0$).</li><li>Operator: linear, second order, variable coefficients; (a) homogeneous, (b) non-homogeneous with $g=x^3e^x$.</li><li>One solution is known, so the order can be reduced: $v'$ satisfies a first-order linear equation.</li></ul>
-<h4 class="step-title">Phase 2. Canonical formulation</h4>
+<h4 class="step-title">Canonical formulation</h4>
 <p>Dividing by $x$ gives the standard form $y''+p(x)y'+q(x)y=f(x)$ with</p>
 <div class="math-block">$$p(x)=-\frac{x+2}{x}=-1-\frac2x,\qquad q(x)=\frac2x,\qquad f(x)=x^2e^x .$$</div>
 <p>$p$, $q$, $f$ are continuous on $x&gt;0$, so every initial-value problem posed at $x_0&gt;0$ has a unique solution there; at $x_0=0$ the hypotheses fail.</p>
@@ -443,7 +443,7 @@
         </div>
         <div class="phase-block">
           <h3 class="phase-title">Interpretation and checks</h3>
-<h4 class="step-title">Phase 4. Asymptotic and physical checks</h4>
+<h4 class="step-title">Asymptotic and physical checks</h4>
 <ul><li><strong>Limits:</strong> as $x\to\infty$ the forced response $\tfrac13x^3e^x$ dominates both $e^x$ and the polynomial. As $x\to0^+$ every solution is smooth, but only data on the line $y'(0)=y(0)$ are reachable.</li><li><strong>Checks:</strong> $y_1$, $y_2$, $y_p$ substituted back (Steps (a)4 and (b)4); Abel's formula reproduces the Wronskian; $W\neq0$ on $x&gt;0$.</li><li><strong>Common mistakes in the exam:</strong> (1) forgetting to divide by $x$ before reading $p(x)$ for Abel's formula or variation of constants (with $f=x^2e^x$, not $x^3e^x$); (2) sign slips in $\int x^2e^{-x}dx$; (3) presenting $y_2=-(x^2+2x+2)e^{-x}$, i.e. $v$ instead of $y=ve^x$; (4) claiming uniqueness at $x_0=0$ by quoting Picard without checking continuity of $p$ and $q$.</li></ul>
         </div>
       </section>
@@ -460,9 +460,9 @@
         </div>
         <div class="phase-block">
           <h3 class="phase-title">Setup and canonical formulation</h3>
-<h4 class="step-title">Phase 1. Hypotheses and setup</h4>
+<h4 class="step-title">Hypotheses and setup</h4>
 <ul><li>Unknown $y(x)$ on $[1,b]$; $x&gt;0$ so $\ln x$ is defined and the leading coefficient $x^2$ does not vanish.</li><li>Operator: linear, second order, variable coefficients of Cauchy-Euler type ($x^k y^{(k)}$), non-homogeneous with forcing $x\sin(\ln x)$.</li><li>Two conditions at <strong>different</strong> points: a boundary-value problem, for which Picard's theorem gives no existence or uniqueness guarantee.</li></ul>
-<h4 class="step-title">Phase 2. Canonical formulation</h4>
+<h4 class="step-title">Canonical formulation</h4>
 <p>Standard form: $y''-\dfrac1x\,y'+\dfrac{2}{x^2}\,y=\dfrac{\sin(\ln x)}{x}$. After $x=e^z$ the problem becomes a constant-coefficient equation on $0\le z\le\ln b$ with $Y(0)=0$, $Y(\ln b)=0$.</p>
         </div>
         <div class="phase-block">
@@ -522,7 +522,7 @@
         </div>
         <div class="phase-block">
           <h3 class="phase-title">Interpretation and checks</h3>
-<h4 class="step-title">Phase 4. Asymptotic and physical checks</h4>
+<h4 class="step-title">Asymptotic and physical checks</h4>
 <ul><li><strong>Limits:</strong> $b\to e^{n\pi}$ from either side: $\cot(\ln b)\to\pm\infty$, so the unique solution blows up, the signature of an approaching eigenvalue. $b\to1^+$: $\ln b\cot(\ln b)\to1$ and $y\to\tfrac x2\big(\sin(\ln x)-\ln x\cos(\ln x)\big)$ restricted to a shrinking interval, which tends to $0$.</li><li><strong>Checks:</strong> $y_p$ substituted back in the original variable: the script verifies $x^2y_p''-xy_p'+2y_p=x\sin(\ln x)$; the boundary values $y(1)=0$, $y(b)=0$ hold identically in $b$; the solution of Step 3 is the case $b=e$ with $C_2=\tfrac12\cot1\approx0.32105$.</li><li><strong>Common mistakes in the exam:</strong> (1) writing $y''=\dfrac1{x^2}Y''$, forgetting the $-Y'$ term produced by the product rule; (2) using the non-resonant guess and getting the contradiction $0=e^z\sin z$ without multiplying by $z$; (3) concluding "unique by Picard" for a boundary-value problem; (4) assuming that a boundary-value problem with a zero-determinant system always has infinitely many solutions: it has none unless the data satisfy the solvability condition.</li></ul>
         </div>
       </section>
@@ -539,10 +539,10 @@
         </div>
         <div class="phase-block">
           <h3 class="phase-title">Setup and canonical formulation</h3>
-<h4 class="step-title">Phase 1. Hypotheses and setup</h4>
+<h4 class="step-title">Hypotheses and setup</h4>
 <ul><li>Unknowns $x(t)$, $y(t)$, independent variable $t\ge 0$; state space the closed quadrant $x\ge0$, $y\ge0$ (densities).</li><li>Autonomous, nonlinear (quadratic) planar system $\dot{\mathbf x}=\mathbf f(\mathbf x)$ with $\mathbf f$ polynomial, hence $\mathbf f$ and $D\mathbf f$ are continuous: the existence and uniqueness theorem for systems (Robinson Thm 25.2) gives one solution through each point, and orbits cannot cross.</li><li>The axes are invariant: if $x=0$ then $\dot x=0$; if $y=0$ then $\dot y=0$. Hence the open quadrant is invariant and densities never become negative.</li></ul>
 <div class="table-container"><table class="data-table"><thead><tr><th>Symbol</th><th>Meaning</th><th>Range</th></tr></thead><tbody><tr><td>$x$</td><td>prey density (scaled by the carrying capacity)</td><td>$x\ge0$</td></tr><tr><td>$y$</td><td>predator density (scaled)</td><td>$y\ge0$</td></tr><tr><td>$a$</td><td>predator death rate / conversion rate</td><td>$0&lt;a&lt;1$</td></tr><tr><td>$b=1-a$</td><td>predator density at coexistence</td><td>$0&lt;b&lt;1$</td></tr></tbody></table></div>
-<h4 class="step-title">Phase 2. Canonical formulation</h4>
+<h4 class="step-title">Canonical formulation</h4>
 <div class="math-block">$$\dot{\mathbf x}=\mathbf f(\mathbf x),\qquad \mathbf f(x,y)=\begin{pmatrix}x-x^2-xy\\ xy-ay\end{pmatrix}.$$</div>
 <p>Near an equilibrium $\mathbf x^*$, with $\boldsymbol\xi=\mathbf x-\mathbf x^*$, the linearised system is $\dot{\boldsymbol\xi}=J(\mathbf x^*)\,\boldsymbol\xi$ (Robinson Sec. 32.4.2). When no eigenvalue of $J(\mathbf x^*)$ has zero real part, the Hartman-Grobman theorem (Robinson Sec. 32.4.3) says the nonlinear portrait near $\mathbf x^*$ is the linear one, slightly deformed.</p>
         </div>
@@ -615,7 +615,7 @@
         </div>
         <div class="phase-block">
           <h3 class="phase-title">Interpretation and checks</h3>
-<h4 class="step-title">Phase 4. Asymptotic and physical checks</h4>
+<h4 class="step-title">Asymptotic and physical checks</h4>
 <ul><li><strong>Limits:</strong> $a\to0^+$: $E^*\to(0,1)$, trace $\to0$, weakly damped oscillations (close to a centre). $a\to1^-$: $E^*\to E_1=(1,0)$ and the eigenvalue $1-a$ of $E_1$ tends to $0$: the two equilibria merge (transcritical bifurcation, extension). For all $a\in(0,1)$, $t\to\infty$ gives $(x,y)\to(a,1-a)$.</li><li><strong>Checks:</strong> $\mathbf f(a,1-a)=\big(a(1-a-(1-a)),\,(1-a)(a-a)\big)=\mathbf 0$; $\operatorname{tr}$ and $\det$ match sums and products of the eigenvalues in both cases; $P^{-1}J^*P$ is diagonal; numerical integration from $(0.2,0.2)$ ends at $E^*$ for $a=\tfrac12$ and $a=\tfrac9{11}$ (script). The model is dimensionless, so no units appear.</li><li><strong>Common mistakes in the exam:</strong> (1) writing the classical Lotka-Volterra centre: the logistic term $-x^2$ adds $-a$ to the trace and makes $E^*$ a sink; (2) concluding "stable" from $\det&gt;0$ alone, without the sign of the trace; (3) taking the fast eigenvector as the direction of approach of a node: orbits arrive tangent to the slow one, $(3,-2)$; (4) using the linearisation to claim global convergence: Hartman-Grobman is only local, the global statement needs $V$.</li></ul>
         </div>
       </section>
@@ -630,10 +630,10 @@
         </div>
         <div class="phase-block">
           <h3 class="phase-title">Setup and canonical formulation</h3>
-<h4 class="step-title">Phase 1. Hypotheses and setup</h4>
+<h4 class="step-title">Hypotheses and setup</h4>
 <ul><li>Unknown $x(t)$ (m), independent variable $t\ge0$ (s). Linear, homogeneous, constant coefficients, second order; $m,k&gt;0$, $c\ge0$.</li><li>Units: $c/m$ and $\sqrt{k/m}$ are s$^{-1}$; $k/m$ is s$^{-2}$. Eigenvalues are rates in s$^{-1}$.</li><li>The coefficients are constant, so the existence and uniqueness theorem (Robinson Thm 11.1, Thm 25.2) gives a unique solution for every $(x(0),v(0))$, defined for all $t$.</li></ul>
 <div class="table-container"><table class="data-table"><thead><tr><th>Symbol</th><th>Value</th><th>Unit</th></tr></thead><tbody><tr><td>$m$</td><td>$1$</td><td>kg</td></tr><tr><td>$k$</td><td>$4$</td><td>N/m</td></tr><tr><td>$c$</td><td>$\ge0$, parameter</td><td>N s/m</td></tr><tr><td>$x(0)$</td><td>$1$</td><td>m</td></tr><tr><td>$v(0)$</td><td>$v_0$</td><td>m/s</td></tr></tbody></table></div>
-<h4 class="step-title">Phase 2. Canonical formulation</h4>
+<h4 class="step-title">Canonical formulation</h4>
 <p>With $x_1=x$, $x_2=v=\dot x$ (Robinson Sec. 25.1): $\dot x_1=x_2$ and, dividing the equation by $m$, $\dot x_2=-\frac km x_1-\frac cm x_2$:</p>
 <div class="math-block">$$\frac{d}{dt}\begin{pmatrix}x\\v\end{pmatrix}=\begin{pmatrix}0&amp;1\\-\frac km&amp;-\frac cm\end{pmatrix}\begin{pmatrix}x\\v\end{pmatrix},\qquad A=\begin{pmatrix}0&amp;1\\-\frac km&amp;-\frac cm\end{pmatrix}.$$</div>
         </div>
@@ -685,7 +685,7 @@
         </div>
         <div class="phase-block">
           <h3 class="phase-title">Interpretation and checks</h3>
-<h4 class="step-title">Phase 4. Asymptotic and physical checks</h4>
+<h4 class="step-title">Asymptotic and physical checks</h4>
 <ul><li><strong>Limits:</strong> $t\to\infty$: $\mathbf X\to\mathbf 0$ for all $c&gt;0$ (all eigenvalues have negative real part). Decay rate of the slowest mode, $\min\lvert\operatorname{Re}\lambda\rvert$: $c/(2m)$ below critical, $2$ s$^{-1}$ at $c=4$, and $\frac{c-\sqrt{c^2-16}}{2}\to0$ as $c\to\infty$ (very strong damping is slow). Critical damping gives the fastest return without oscillation. $c\to0$: focus $\to$ centre.</li><li><strong>Checks:</strong> dimensions: $c_{cr}=2\sqrt{mk}$ has $\sqrt{\text{kg}\cdot\text{N/m}}=\sqrt{\text{kg}^2\text{s}^{-2}}=$ kg/s = N s/m; $t^*=-1/(v_0+2)$: the $2$ is $2$ s$^{-1}\cdot1$ m, so $v_0+2$ is in m/s and $t^*=x(0)/\lvert v_0+2\rvert$ in s. Substitution of $x(t)$ in the ODE and of $\mathbf X$ in $\dot{\mathbf X}=A\mathbf X$ (script); $P^{-1}AP=J$.</li><li><strong>Common mistakes in the exam:</strong> (1) looking for a second eigenvector at $\lambda=-2$ and writing $c_1e^{-2t}\mathbf v+c_2e^{-2t}\mathbf v$, which is one solution twice; (2) writing the second solution as $te^{-2t}\mathbf v$ alone, without $\mathbf w$: it does not satisfy the system; (3) saying a critically damped body can never cross equilibrium: it can, once, when $v_0&lt;-2$ m/s; (4) placing the over-damped case inside the parabola: the parabola $\operatorname{tr}^2=4\det$ separates foci (inside) from nodes (outside).</li></ul>
         </div>
       </section>
@@ -701,9 +701,9 @@
         </div>
         <div class="phase-block">
           <h3 class="phase-title">Setup and canonical formulation</h3>
-<h4 class="step-title">Phase 1. Hypotheses and setup</h4>
+<h4 class="step-title">Hypotheses and setup</h4>
 <ul><li>Unknowns: the eigenvalue $\lambda\in\mathbb R$ and the eigenfunction $X(x)\not\equiv0$ on $[0,1]$, of class $C^2$.</li><li>Linear, homogeneous, second-order ODE with constant coefficients; homogeneous boundary conditions: Dirichlet at $x=0$, Robin (third kind) at $x=1$ with $h&gt;0$.</li><li>Data: $h&gt;0$ (general); $h=1$ in the numerical questions.</li></ul>
-<h4 class="step-title">Phase 2. Canonical formulation</h4>
+<h4 class="step-title">Canonical formulation</h4>
 <p>Sturm-Liouville form (Haberman Sec. 5.3): $\dfrac{d}{dx}\Big(p\dfrac{dX}{dx}\Big)+qX+\lambda\sigma X=0$ with $p=1$, $q=0$, $\sigma=1$, and boundary conditions $\beta_1X(0)+\beta_2X'(0)=0$ with $(\beta_1,\beta_2)=(1,0)$, $\beta_3X(1)+\beta_4X'(1)=0$ with $(\beta_3,\beta_4)=(h,1)$. It is a regular Sturm-Liouville problem ($p,\sigma&gt;0$ on $[0,1]$), so it has real eigenvalues, one eigenfunction per eigenvalue, and orthogonal eigenfunctions with weight $\sigma=1$.</p>
         </div>
         <div class="phase-block">
@@ -771,7 +771,7 @@
         </div>
         <div class="phase-block">
           <h3 class="phase-title">Interpretation and checks</h3>
-<h4 class="step-title">Phase 4. Asymptotic and physical checks</h4>
+<h4 class="step-title">Asymptotic and physical checks</h4>
 <ul><li><strong>Limits:</strong> $h\to0^+$ (insulated end): $\tan\mu=0^-$ pushes $\mu_n\to(n-\frac12)\pi$, the eigenvalues of $X(0)=0$, $X'(1)=0$, and the norm $\to\frac12$. $h\to\infty$ (end held at zero): the line becomes horizontal, $\tan\mu\to0^-$ from the left of $n\pi$, so $\mu_n\to n\pi$, the Dirichlet eigenvalues $n^2\pi^2$, and the norm $\to\frac12$. For every $h&gt;0$, $\lambda_n$ lies between these two Dirichlet-Neumann bounds.</li><li><strong>Checks:</strong> $\sin(\mu_nx)$ satisfies the ODE and both boundary conditions (script); the numerical roots lie in the predicted intervals; $\int_0^1\sin(\mu_1x)\sin(\mu_2x)dx=0$ numerically to 20 digits; the norm formula agrees with direct quadrature. In the heat problem the mode $n$ decays as $e^{-k\lambda_nt}$, so $\lambda_1=4.116$ (for $h=1$) sets the slowest decay rate.</li><li><strong>Common mistakes in the exam:</strong> (1) dropping the case $\lambda&lt;0$ or $\lambda=0$ without proof, or "proving" it with the wrong sign of $h$; (2) writing $\mu_n=n\pi$ or $(n-\tfrac12)\pi$, as for Dirichlet or Neumann ends; (3) placing the roots in $(n\pi,(n+\tfrac12)\pi)$, where $\tan\mu&gt;0$; (4) using $\int_0^1\sin^2=\tfrac12$ for the norm, which is false here because $\sin2\mu_n\neq0$.</li></ul>
         </div>
       </section>
@@ -791,9 +791,9 @@
         </div>
         <div class="phase-block">
           <h3 class="phase-title">Setup and canonical formulation</h3>
-<h4 class="step-title">Phase 1. Hypotheses and setup</h4>
+<h4 class="step-title">Hypotheses and setup</h4>
 <ul><li>Data: $f(x)=\lvert\sin x\rvert$ on $(-\pi,\pi]$, period $2L=2\pi$ ($L=\pi$).</li><li>Regularity: $f$ is continuous on $\mathbb R$ (also across $x=\pm\pi$, where $\lvert\sin\pi\rvert=0=\lvert\sin(-\pi)\rvert$), and piecewise smooth: $f'(x)=\cos x$ on $(0,\pi)$ and $-\cos x$ on $(-\pi,0)$, with corners (jumps of $f'$) at $x=k\pi$.</li><li>Symmetry: $f(-x)=\lvert-\sin x\rvert=f(x)$, so $f$ is <strong>even</strong>. In fact $f$ has period $\pi$, which will kill the odd harmonics.</li></ul>
-<h4 class="step-title">Phase 2. Canonical formulation</h4>
+<h4 class="step-title">Canonical formulation</h4>
 <p>Even $f$ (Haberman Sec. 3.3): $b_n=0$ and the series is a cosine series with</p>
 <div class="math-block">$$a_0=\frac1\pi\int_0^{\pi}f\,dx,\qquad a_n=\frac2\pi\int_0^{\pi}f\cos nx\,dx ,$$</div>
 <p>and on $[0,\pi]$, $f(x)=\sin x$.</p>
@@ -850,7 +850,7 @@
         </div>
         <div class="phase-block">
           <h3 class="phase-title">Interpretation and checks</h3>
-<h4 class="step-title">Phase 4. Asymptotic and physical checks</h4>
+<h4 class="step-title">Asymptotic and physical checks</h4>
 <ul><li><strong>Limits:</strong> the coefficients decay like $1/n^2$, the rate expected for a continuous function with a jump in its derivative (a function with jumps would give $1/n$); the mean value $a_0=2/\pi\approx0.637$ is the DC output of the rectifier, the classical result for a full-wave rectifier of unit amplitude.</li><li><strong>Checks:</strong> every coefficient by direct integration over $(-\pi,0)$ and $(0,\pi)$ (script, $n\le11$); the series at $x=0.7$ and $x=-2.5$ matches $\lvert\sin x\rvert$; Parseval's identity (extension: $\frac1\pi\int_{-\pi}^{\pi}f^2dx=2a_0^2+\sum a_n^2$ in this convention) gives $\sum\frac{1}{(4k^2-1)^2}=\frac{\pi^2-8}{16}$, also checked. Term-by-term differentiation (Haberman Sec. 3.4) is allowed because $f$ is continuous and periodic: the derived series $\frac8\pi\sum\frac{k\sin2kx}{4k^2-1}$ converges to $f'$, and to $0$ (the average of the jump $\pm1$) at $x=k\pi$.</li><li><strong>Common mistakes in the exam:</strong> (1) using the formula for $a_n$ with $n=1$, which divides by $n-1=0$; (2) integrating $\sin x\cos nx$ over $(-\pi,\pi)$ without the absolute value, which gives $a_n=0$ for all $n$; (3) mixing conventions: with $\frac{a_0}{2}$ in front, $a_0=\frac4\pi$, not $\frac2\pi$; (4) claiming only "convergence in the mean" or a Gibbs overshoot at $x=0$: the extension is continuous, so convergence is uniform.</li></ul>
         </div>
       </section>
@@ -868,9 +868,9 @@
         </div>
         <div class="phase-block">
           <h3 class="phase-title">Setup and canonical formulation</h3>
-<h4 class="step-title">Phase 1. Hypotheses and setup</h4>
+<h4 class="step-title">Hypotheses and setup</h4>
 <ul><li>Unknown $u(r,\theta)$, independent variables $r\in(0,a)$, $\theta\in(0,\alpha)$; $u\in C^2(D)$, continuous up to the boundary except possibly at corners.</li><li>Linear, homogeneous, second-order elliptic PDE (Laplace). Homogeneous conditions on the two straight edges (Dirichlet at $\theta=0$, Neumann at $\theta=\alpha$) and a boundedness condition at the vertex $r=0$; the only nonhomogeneous condition is on the arc $r=a$. This is the structure that allows separation of variables with eigenfunctions in $\theta$.</li><li>Data: $a&gt;0$ (radius), $\alpha$ (opening angle), $f$ (arc datum). In (c): $\alpha=\pi/2$, $f=\sin^3\theta$; $u$ is a dimensionless temperature.</li></ul>
-<h4 class="step-title">Phase 2. Canonical formulation</h4>
+<h4 class="step-title">Canonical formulation</h4>
 <p>Multiplying the PDE by $r^2$: $r^2u_{rr}+ru_r+u_{\theta\theta}=0$. With $u=R(r)\Theta(\theta)$:</p>
 <div class="math-block">$$\frac{r^2R''+rR'}{R}=-\frac{\Theta''}{\Theta}=\lambda\quad(\text{constant}),$$</div>
 <div class="math-block">$$\Theta''+\lambda\Theta=0,\ \ \Theta(0)=0,\ \ \Theta'(\alpha)=0;\qquad r^2R''+rR'-\lambda R=0,\ \ \lvert R(0^+)\rvert&lt;\infty .$$</div>
@@ -934,7 +934,7 @@
         </div>
         <div class="phase-block">
           <h3 class="phase-title">Interpretation and checks</h3>
-<h4 class="step-title">Phase 4. Asymptotic and physical checks</h4>
+<h4 class="step-title">Asymptotic and physical checks</h4>
 <ul><li><strong>Limits:</strong> $r\to0$: $u\approx\frac34\frac ra\sin\theta\to0$, the vertex takes the temperature of the cold edge; the leading mode $r^{\nu_1}$ dominates near the vertex. For a general opening, $\nu_1=\pi/(2\alpha)&lt;1$ when $\alpha&gt;\pi/2$: $u$ stays bounded but $\lvert\nabla u\rvert\sim r^{\nu_1-1}\to\infty$ at the vertex (a corner singularity caused by the mixed conditions; with $u=0$ on both edges it would only appear for $\alpha&gt;\pi$). The quarter disc, $\nu_1=1$, is exactly the borderline case with a finite gradient. Along the insulated edge, $u(r,\pi/2)=\frac34s+\frac14s^3$ with $s=r/a$ increases monotonically from $0$ to $1$.</li><li><strong>Checks:</strong> the PDE, the two edge conditions, boundedness and the arc datum are satisfied (script, in polar and Cartesian form); the coefficient formula of (b) reproduces $A_1=\frac34$, $A_2=-\frac14$ and $A_n=0$ for $n=3,4,5$; the norm $\int_0^{\pi/2}\sin^23\theta\,d\theta=\frac\pi4=\frac\alpha2$. Dimensionless problem: $(r/a)^\nu$ is a pure number for any $a$.</li><li><strong>Common mistakes in the exam:</strong> (1) using the full-disc eigenfunctions $\cos n\theta,\sin n\theta$ or the half-disc ones $\sin n\theta$ ($\nu=n$): the insulated edge requires odd quarter-wave multiples; (2) keeping $r^{-\nu}$ or a $\ln r$ term, which blow up at the vertex; (3) computing the coefficients by integrals over $(0,\pi)$ or with norm $\pi/2$ instead of $\alpha/2=\pi/4$; (4) not recognising $\sin^3\theta$ as a finite sum and writing an infinite series with wrong integrals.</li></ul>
         </div>
       </section>
@@ -950,10 +950,10 @@
         </div>
         <div class="phase-block">
           <h3 class="phase-title">Setup and canonical formulation</h3>
-<h4 class="step-title">Phase 1. Hypotheses and setup</h4>
+<h4 class="step-title">Hypotheses and setup</h4>
 <ul><li>Unknown $u(x,t)$ ($^\circ$C), independent variables $x\in[0,L]$ (m) and $t\ge0$ (s); $u$ is $C^2$ in $x$ and $C^1$ in $t$ for $t&gt;0$.</li><li>Linear, homogeneous, second-order parabolic PDE with constant coefficient $k&gt;0$; homogeneous Neumann (insulated) conditions at both ends (Haberman Sec. 1.3); nonhomogeneous initial condition, smooth and compatible with the end conditions ($f'(0)=f'(L)=0$).</li><li>No heat sources and no flux through the boundary.</li></ul>
 <div class="table-container"><table class="data-table"><thead><tr><th>Symbol</th><th>Value</th><th>Unit</th></tr></thead><tbody><tr><td>$L$</td><td>$0.5$</td><td>m</td></tr><tr><td>$k$</td><td>$1.0\times10^{-4}$</td><td>m$^2$/s</td></tr><tr><td>$f(x)=u(x,0)$</td><td>$20+40\cos^4\frac{\pi x}{2L}$</td><td>$^\circ$C</td></tr><tr><td>$f(0)$, $f(L/2)$, $f(L)$</td><td>$60$, $30$, $20$</td><td>$^\circ$C</td></tr></tbody></table></div>
-<h4 class="step-title">Phase 2. Canonical formulation</h4>
+<h4 class="step-title">Canonical formulation</h4>
 <p>Product solutions $u=X(x)T(t)$ lead to the Sturm-Liouville problem $X''+\lambda X=0$, $X'(0)=X'(L)=0$ ($p=\sigma=1$, $q=0$) and to $T'=-\lambda kT$. The initial profile is rewritten as</p>
 <div class="math-block">$$f(x)=A_0+\sum_{n\ge1}A_n\cos\frac{n\pi x}{L}.$$</div>
         </div>
@@ -1017,7 +1017,7 @@
         </div>
         <div class="phase-block">
           <h3 class="phase-title">Interpretation and checks</h3>
-<h4 class="step-title">Phase 4. Asymptotic and physical checks</h4>
+<h4 class="step-title">Asymptotic and physical checks</h4>
 <ul><li><strong>Limits:</strong> $t\to0^+$ reproduces $f$ (Step 4 of (b)); $t\to\infty$ gives the mean $35\ ^\circ$C; for $t\gg\tau_2$, $u-35\approx20e^{-t/\tau_1}\cos\frac{\pi x}{L}$, a single half cosine with the hot end at $x=0$. Doubling $L$ multiplies all times by $4$ (diffusive scaling $t\sim L^2/k$).</li><li><strong>Checks:</strong> dimensions: $k\pi^2t/L^2$ has (m$^2$/s)(s)/m$^2$, dimensionless; $\tau_1=L^2/(k\pi^2)$ is in s. $H(t)=35L$ for all $t$ computed directly from the solution (script). The PDE, both Neumann conditions and the initial condition hold (script); the coefficients also follow from the integrals $\frac1L\int f$ and $\frac2L\int f\cos\frac{n\pi x}L$ with the original $\cos^4$ form.</li><li><strong>Common mistakes in the exam:</strong> (1) forgetting the $\lambda=0$ eigenvalue and its constant mode, which gives a rod that cools to $0\ ^\circ$C although no heat can leave; (2) using sines $\sin\frac{n\pi x}L$ (the Dirichlet eigenfunctions); (3) taking the final temperature as the average of the end values, $40\ ^\circ$C, instead of the spatial mean $35\ ^\circ$C; (4) computing $t_{10}$ with the slow rate $k\pi^2/L^2$ at the midpoint, where that mode is absent ($t$ would come out four times too large, $583$ s).</li></ul>
         </div>
       </section>

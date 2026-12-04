@@ -1,20 +1,27 @@
 #!/usr/bin/env python3
 """Build the Engineering Mechanics official problem pages (subjects/engineering-mechanics/problemas/topic-N.html) from the vault.
 
-Per problem, two vault notes are the source of truth:
+Per problem, one vault note is the source of truth (statement and worked solution together):
 
-    vault/03 - Engineering Mechanics/Problem Set - Topic N ....md    statement (verbatim from Problems.pdf)
-    vault/03 - Engineering Mechanics/Solution Set - Topic N ....md   worked solution, one "### " section per step
+    vault/03 - Engineering Mechanics/Problems/Problem - EM-NN <title>.md      section 1 problems (id prob-NN)
+    vault/03 - Engineering Mechanics/Problems/Problem - EM-RBNN <title>.md    rigid body problems (id rb-NN)
 
-and tools/mech_problems.json holds what the notes do not: the card title, the badge, the credit line and the
+Note layout: frontmatter (type, subject, unit = topic number, id = prob-NN or rb-NN, title, sources, heading_statement and
+heading_solution = the exact heading lines the old Problem Set and Solution Set notes carried, tags), "# <heading_solution>",
+"## Statement" (verbatim from Problems.pdf) and "## Solution" (worked solution, one "### " section per step). The notes
+"Problem Set - Topic N ...md" and "Solution Set - Topic N ...md" are index notes: their preamble plus the wikilinks of
+the problem notes of the topic, in page order (the order of "Problem Set - Topic N" is the card order inside a group).
+A problem note that no index lists, a link to a missing note or a note whose unit is not its topic is an error.
+
+tools/mech_problems.json holds what the notes do not: the card title, the badge, the credit line and the
 structure version of each solution (3 = the lecturer's order, 2 = legacy "### Phase N" layout kept until a topic is
 migrated, 1 = older legacy layout). The page never shows the word "Phase": each section is a block with its heading.
 
-Statement note ("## 📌 Problem NN: title"): paragraphs, one-line $$ formulas (consecutive ones share a block),
+Statement section (heading_statement "📌 Problem NN: title"): paragraphs, one-line $$ formulas (consecutive ones share a block),
 "![[attachments/EM/<name>.png]]" followed by "*Figure: <caption> Source: Problems.pdf, p. N.*", "* **(a)** question"
 items and "> [!note]" callouts. "*(Taken from ...)*" lines are dropped (the credit is in the JSON).
 
-Solution note: "### heading" sections (structure 3) or "### Phase N: heading" (legacy); inside, "#### " and "##### " sub-headings, "* " bullets (a bullet that
+Solution section: "### heading" sections (structure 3) or "### Phase N: heading" (legacy); inside, "#### " and "##### " sub-headings, "* " bullets (a bullet that
 starts with **Pedagogical Justification:** becomes a justification box), one-line or multi-line $$ formulas, tables
 and "> [!warning] Title" callouts (shown as note banners). A line "![[attachments/EM-SOL/<name>.svg]]" embeds a deduction
 figure drawn by tools/figures/em_solutions.py (inline SVG in a diagram card, numbered per problem, with its caption);
@@ -36,7 +43,7 @@ may be a single sentence saying that it does not apply to the problem):
     Linear Momentum, Angular Momentum and Kinetic Energy
     Free-Body Diagram and Equations of Motion
     Answers and Checks                    (must contain "Check against the official key" or "Limiting cases")
-and no "Phase" word. Notes: "## 📌 Problem RB-NN: title" (statement) and "## Problem RB-NN: title" (solution); card id
+and no "Phase" word. Headings: "📌 Problem RB-NN: title" (statement) and "Problem RB-NN: title" (solution); card id
 "rb-NN", visible number "RB NN"; a statement may carry several figures (T6-RB04-figure.png, T8-RB20-figure-b.png).
 The JSON entry has "group" (A-G); rigid body pages group the cards under <h2 id="group-a"> headings (GROUPS).
 
@@ -546,22 +553,63 @@ def render_statement(md, pid, errors, figures=None):
 
 
 # --------------------------------------------------------------------------- notes
-def read_note(kind, topic):
-    path = VAULT / f"{kind} - {SET_NAMES[topic]}.md"
-    return bt.strip_frontmatter(path.read_text(encoding="utf-8"))
+PROBLEMS_DIR = "Problems"
+_STMT_MARK = "\n## Statement\n"
+_SOL_MARK = "\n\n## Solution\n"
+_HEADING_TITLE = re.compile(r"Problem (?:RB-)?\d+:\s*(.*)")
 
 
-def split_problems(md):
-    """{id: (heading_title, body)} for every '## ... Problem NN: title' (id 'NN') or 'Problem RB-NN: title' (id 'rb-NN') section."""
-    out = {}
-    parts = re.split(r"\n(?=## [^\n]*Problem (?:RB-)?\d+:)", md)
-    for part in parts:
-        m = re.match(r"## [^\n]*Problem (RB-)?(\d+):\s*(.*)\n", part)
-        if not m:
+def _frontmatter(text):
+    """{key: value} of the one-line 'key: value' entries of a problem note (quoted values are JSON strings)."""
+    meta = {}
+    for line in text.split("---", 2)[1].splitlines():
+        m = re.match(r"^([A-Za-z_]+):\s*(.*)$", line)
+        if m:
+            v = m.group(2).strip()
+            meta[m.group(1)] = json.loads(v) if v.startswith('"') else v
+    return meta
+
+
+def read_problem_note(path):
+    """(frontmatter, statement body, solution body) of a per-problem note, both bodies exactly as stored."""
+    text = path.read_text(encoding="utf-8")
+    meta = _frontmatter(text)
+    a = text.index(_STMT_MARK) + len(_STMT_MARK)
+    b = text.index(_SOL_MARK, a)
+    sol = text[b + len(_SOL_MARK):]
+    return meta, text[a:b], sol[:-1] if sol.endswith("\n") else sol
+
+
+def problem_pid(meta):
+    """Id used by mech_problems.json: 'NN' for prob-NN, 'rb-NN' for rigid body problems."""
+    return meta["id"][len("prob-"):] if meta["id"].startswith("prob-") else meta["id"]
+
+
+def load_problems(topic, errors):
+    """({id: (heading_title, statement)}, {id: (heading_title, solution)}) of the topic, in the order of its index note.
+
+    The index note is 'Problem Set - Topic N ...'; every problem note of the topic (unit: N) must be linked from it."""
+    folder = VAULT / PROBLEMS_DIR
+    index = VAULT / f"Problem Set - {SET_NAMES[topic]}.md"
+    found = {}
+    for path in sorted(folder.glob("Problem - EM-*.md")):
+        meta, stmt, sol = read_problem_note(path)
+        if str(meta.get("unit")) == str(topic):
+            found[path.stem] = (problem_pid(meta), meta, stmt, sol)
+    order = re.findall(r"\[\[(Problem - EM-[^\]|]+)", index.read_text(encoding="utf-8"))
+    for name in order:
+        if name not in found:
+            errors.append(f"topic {topic}: '{index.stem}' links {name}, which is not a problem note of the topic")
+    for name in sorted(set(found) - set(order)):
+        errors.append(f"topic {topic}: problem note '{name}' is not listed in '{index.stem}'")
+    stmts, sols = {}, {}
+    for name in order:
+        if name not in found:
             continue
-        body = part[m.end():]
-        out[("rb-" if m.group(1) else "") + m.group(2).zfill(2)] = (m.group(3).strip(), body)
-    return out
+        pid, meta, stmt, sol = found[name]
+        stmts[pid] = (_HEADING_TITLE.search(meta["heading_statement"]).group(1).strip(), stmt)
+        sols[pid] = (_HEADING_TITLE.search(meta["heading_solution"]).group(1).strip(), sol)
+    return stmts, sols
 
 
 def split_phases(body, pid):
@@ -707,7 +755,8 @@ def load_meta():
 
 
 def notes_exist(topic):
-    return all((VAULT / f"{kind} - {SET_NAMES[topic]}.md").exists() for kind in ("Problem Set", "Solution Set"))
+    index = VAULT / f"Problem Set - {SET_NAMES[topic]}.md"
+    return index.exists() and "[[Problem - EM-" in index.read_text(encoding="utf-8")
 
 
 def new_page(topic):
@@ -766,8 +815,7 @@ def group_head(letter):
 def build_page(topic, meta, errors):
     rb = topic in RB_TOPICS
     ids = [k for k, v in meta.items() if v["topic"] == topic]
-    stmts = split_problems(read_note("Problem Set", topic))
-    sols = split_problems(read_note("Solution Set", topic))
+    stmts, sols = load_problems(topic, errors)
     if rb:
         ids = [k for k in stmts if k in ids] + [k for k in sorted(ids) if k not in stmts]
         extra = sorted(k for k in list(stmts) + list(sols) if k not in meta)
@@ -784,9 +832,9 @@ def build_page(topic, meta, errors):
     cards, seen = [], None
     ordered = sorted(ids, key=lambda p: sorted(GROUPS).index(meta[p]["group"]) if meta[p].get("group") in GROUPS else 99) if rb else ids
     for pid in ordered:
-        for label, src in (("Problem Set", stmts), ("Solution Set", sols)):
+        for label, src in (("Statement", stmts), ("Solution", sols)):
             if pid not in src:
-                errors.append(f"problem {pid}: missing in {label} - {SET_NAMES[topic]}")
+                errors.append(f"problem {pid}: no problem note with its {label} (index 'Problem Set - {SET_NAMES[topic]}')")
         if pid in stmts and pid in sols:
             if rb and meta[pid].get("group") != seen and meta[pid].get("group") in GROUPS:
                 seen = meta[pid]["group"]

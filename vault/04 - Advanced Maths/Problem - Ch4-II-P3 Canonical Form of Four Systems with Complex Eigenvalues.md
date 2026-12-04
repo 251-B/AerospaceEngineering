@@ -1,15 +1,17 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 4: Systems of First-Order ODEs and the Phase Plane"
-origen: "probls_ch4-ii_2627.pdf - Exercise 3"
-dificultad: media
+type: problem
+subject: Advanced Maths
+unit: 4
+topic: "Tema 4: Systems of First-Order ODEs and the Phase Plane"
+sources: "probls_ch4-ii_2627.pdf - Exercise 3"
+difficulty: 2
 id: "e3"
 pill: "Canonical Form • Q = [u | w] • Four Matrices"
 tags:
-  - problema-resuelto
-  - forma-canonica
-  - autovalores-complejos
-  - cambio-de-base
+  - solved-problem
+  - canonical-form
+  - complex-eigenvalues
+  - change-of-basis
 ---
 
 # Problem 4.II.3: Canonical Form of Four Systems with Complex Eigenvalues
@@ -25,18 +27,18 @@ For the following equations find the eigenvalues and eigenvectors of the matrix 
 - (iii) $\dfrac{d\mathbf x}{dt} = \begin{pmatrix} -11 & -2 \\ 13 & -9 \end{pmatrix}\mathbf x$;
 - (iv) $\dfrac{d\mathbf x}{dt} = \begin{pmatrix} 7 & -5 \\ 10 & -3 \end{pmatrix}\mathbf x$.
 
-## Phase 1: Setup
+## Setup
 
 The standard (canonical) form for a complex pair $\rho \pm i\omega$ is $\dot{\mathbf z} = J\mathbf z$ with $J = \begin{pmatrix} \rho & \omega \\ -\omega & \rho \end{pmatrix}$, reached by $\mathbf z = Q^{-1}\mathbf x$ with $Q = [\mathbf u \mid \mathbf w]$, $\mathbf u + i\mathbf w$ the eigenvector of $\rho + i\omega$ (Topic 4 Sec. 7.4). For every matrix $\Delta = (\operatorname{tr}A)^2 - 4\det A < 0$ (checked in each item), so the eigenvalues are complex conjugate.
 
-## Phase 2: Formulation
+## Formulation
 
 Steps for each matrix: characteristic equation, eigenvalue $\rho + i\omega$, eigenvector via the first row, $\mathbf u, \mathbf w$, relations (7.4), $Q$ and $Q^{-1}$, and the explicit product $Q^{-1}AQ = J$.
 
 > [!info] Method of the class notes [Notes, p. 10]
 > The construction of the notes: complex diagonalisation $A = PDP^{-1}$ with $P = (\mathbf v_+ \mid \mathbf v_-)$, then $Q = (\mathbf v_1 \mid \mathbf v_2) = PM$ with $M = \begin{pmatrix} 1/2 & -i/2 \\ 1/2 & i/2 \end{pmatrix}$, so that $Q^{-1}AQ = M^{-1}P^{-1}APM = M^{-1}DM = \begin{pmatrix} \rho & \omega \\ -\omega & \rho \end{pmatrix}$. The explicit product $Q^{-1}AQ$ computed for each matrix below checks this canonical form.
 
-## Phase 3: Derivation
+## Derivation
 
 ### (i) $A = \begin{pmatrix} 0 & -1 \\ 1 & -1 \end{pmatrix}$
 
@@ -358,7 +360,7 @@ $$ x(t) = - 5 c_{1} e^{2 t} \cos{5 t} - 5 c_{2} e^{2 t} \sin{5 t}, \qquad y(t) =
 
 The canonical system is $\dot z_1 = 2z_1 + (5)z_2$, $\dot z_2 = -(5)z_1 + 2z_2$: a rotation clockwise with angular speed $\omega = 5$ combined with a radial factor $e^{2t}$.
 
-## Phase 4: Interpretation and checks
+## Interpretation and checks
 
 - In each item the explicit product $Q^{-1}AQ$ reproduces $J$ exactly (entry-by-entry arithmetic above).
 - (i) has an irrational $\omega = \sqrt3/2$ (eigenvalues $-\tfrac12 \pm \tfrac{\sqrt3}{2}i$, with the surds carried exactly): stable spiral. (ii) $1 \pm 3i$, unstable spiral; (iii) $-10 \pm 5i$, stable spiral (fast decay, ratio $|\rho|/\omega = 2$); (iv) $2 \pm 5i$, unstable spiral.

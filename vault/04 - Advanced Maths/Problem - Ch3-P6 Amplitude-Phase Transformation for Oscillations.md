@@ -1,14 +1,16 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 3: Second-Order Linear ODEs General Theory and Constant Coefficients"
-origen: "ProblemsCh3.pdf — Exercise 6"
-dificultad: baja
+type: problem
+subject: Advanced Maths
+unit: 3
+topic: "Tema 3: Second-Order Linear ODEs General Theory and Constant Coefficients"
+sources: "ProblemsCh3.pdf — Exercise 6"
+difficulty: 1
 tags:
-  - problema-resuelto
+  - solved-problem
   - forma-amplitud-fase
-  - oscilaciones-armonicas
-  - trigonometria
-  - transformacion-coordenadas
+  - harmonic-oscillations
+  - trigonometry
+  - coordinate-transformation
 ---
 
 # ✏️ Problem 3.6: Amplitude-Phase Transformation for Harmonic Oscillations
@@ -23,7 +25,7 @@ with amplitude $M = (A^2 + B^2)^{1/2}$ and phase $\phi = \arctan(B/A)$.
 
 ---
 
-## 📊 1. Identificación de Datos e Hipótesis (Phase 1)
+## 📊 1. Identificación de Datos e Hipótesis
 
 ### Mathematical Parameters:
 - Cartesian harmonic decomposition: $x(t) = A \cos(\omega t) + B \sin(\omega t)$, where $A, B \in \mathbb{R}$ are constant amplitudes, and $\omega > 0$ is the angular frequency (rad/s).
@@ -32,7 +34,7 @@ with amplitude $M = (A^2 + B^2)^{1/2}$ and phase $\phi = \arctan(B/A)$.
 
 ---
 
-## 🧠 2. Estrategia y Planteamiento Matemático (Phase 2)
+## 🧠 2. Estrategia y Planteamiento Matemático
 
 ### Plan:
 1. **Trigonometric Angle Difference Expansion:** Expand $\cos(\omega t - \phi)$ using the compound angle identity:
@@ -47,7 +49,7 @@ with amplitude $M = (A^2 + B^2)^{1/2}$ and phase $\phi = \arctan(B/A)$.
 
 ---
 
-## 🔢 3. Resolución Matemática Paso a Paso (Phase 3)
+## 🔢 3. Resolución Matemática Paso a Paso
 
 ### Step 1: Trigonometric Identity Expansion
 Consider the proposed single-oscillation representation:
@@ -93,7 +95,7 @@ $$ \mathbf{\phi = \arctan\left(\frac{B}{A}\right)} \tag{4} $$
 
 ---
 
-## 🎯 4. Resultado Final y Análisis Físico (Phase 4)
+## 🎯 4. Resultado Final y Análisis Físico
 
 ### Master Formulas:
 $$ \boxed{x(t) = M \cos(\omega t - \phi)} $$

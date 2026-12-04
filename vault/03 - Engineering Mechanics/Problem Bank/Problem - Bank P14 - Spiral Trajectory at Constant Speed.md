@@ -1,6 +1,7 @@
 ---
-materia: Engineering Mechanics
-tema: "Units 1 and 4: polar and intrinsic kinematics, angular momentum of a non-central force"
+type: problem
+subject: Engineering Mechanics
+topic: "Units 1 and 4: polar and intrinsic kinematics, angular momentum of a non-central force"
 bank_id: P14
 title: "A spiral trajectory flown at constant speed: polar and intrinsic kinematics, a non-central force and zero power"
 category: midterm_problem
@@ -11,7 +12,7 @@ difficulty: 2
 points: 10.0
 time_minutes: 60
 official: false
-origen: "Problem written for the bank in the style of the Midterm 1 papers (MECHANICS_FIRSTPARTIAL_2015 to 2019); not an official exercise. Verified with scripts/mechanics/p14.py"
+sources: "Problem written for the bank in the style of the Midterm 1 papers (MECHANICS_FIRSTPARTIAL_2015 to 2019); not an official exercise. Verified with scripts/mechanics/p14.py"
 tags:
   - problem-bank
   - midterm-1

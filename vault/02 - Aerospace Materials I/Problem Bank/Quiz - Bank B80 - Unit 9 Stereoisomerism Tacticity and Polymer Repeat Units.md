@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 9: stereoisomerism (isotactic, syndiotactic, atactic), tacticity eligibility in vinyl vs. symmetric polymers, conformation vs. configuration, and identifying polymer repeat units and monomers"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 9: stereoisomerism (isotactic, syndiotactic, atactic), tacticity eligibility in vinyl vs. symmetric polymers, conformation vs. configuration, and identifying polymer repeat units and monomers"
 bank_id: B80
 title: "Stereoisomerism, tacticity and polymer repeat units"
 category: mt3_test_block
@@ -17,7 +18,7 @@ concepts:
   - u9-monomer-polymer-properties-match
   - u9-tacticity-configuration-vs-conformation
 difficulty: 2
-origen: "Practice items written for the bank in the style of Part I of Assessment Test III, adapting Problems T9 Q1, Q8 and Q9a. Content from Session 19 Slides 11, 16, 18–19 and 50, and Session 20 Slides 8–9."
+sources: "Practice items written for the bank in the style of Part I of Assessment Test III, adapting Problems T9 Q1, Q8 and Q9a. Content from Session 19 Slides 11, 16, 18–19 and 50, and Session 20 Slides 8–9."
 tags:
   - problem-bank
   - midterm-3

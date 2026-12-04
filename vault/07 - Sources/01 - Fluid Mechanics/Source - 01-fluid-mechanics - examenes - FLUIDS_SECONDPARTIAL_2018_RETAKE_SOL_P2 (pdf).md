@@ -1,12 +1,13 @@
 ---
+type: source
 subject: "Fluid Mechanics"
 tags:
   - source
   - examenes
-  - not-referenced
+  - published
 path: "sources/cuatrimestre-1/01-fluid-mechanics/examenes/FLUIDS_SECONDPARTIAL_2018_RETAKE_SOL_P2.pdf"
 kind: examenes
-status: not-referenced
+status: published
 bytes: 1898678
 ---
 
@@ -19,7 +20,7 @@ bytes: 1898678
 - **Path:** `sources/cuatrimestre-1/01-fluid-mechanics/examenes/FLUIDS_SECONDPARTIAL_2018_RETAKE_SOL_P2.pdf`
 - **Kind:** examenes
 - **Size:** 1.9 MB
-- **Status:** not referenced yet: no vault note mentions this file, so its content still has to be extracted
+- **Status:** published in the portal's PDF library (assets/data/sources.js); no vault note cites it yet
 
 ## Referenced by
 

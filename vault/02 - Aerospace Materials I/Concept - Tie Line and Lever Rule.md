@@ -1,22 +1,25 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 4: Phase Diagrams and Solidification"
-fuentes: "Session 7 T4 Phase diagrams I_2025.pdf, Slides 15-21, 32"
+type: concept
+subject: Aerospace Materials I
+unit: 4
+topic: "Topic 4: Phase Diagrams and Solidification"
+sources: "Session 7 T4 Phase diagrams I_2025.pdf, Slides 15-21, 32"
 tags:
   - theory
   - key-concept
   - lever-rule
   - tie-line
-dificultad: medium
-prerrequisitos:
+difficulty: 2
+prerequisites:
   - "[[Concept - Gibbs Phase Rule]]"
+summary: "States how the tie line gives phase compositions and the lever rule gives phase and microconstituent mass fractions."
 ---
 
 # 📖 Concept: Tie Line and Lever Rule
 
 > **Key idea in one sentence:** in a two-phase region the tie line gives the composition of each phase and the lever rule gives how much of each there is.
 
-Full explanation: [[Topic 4 - Phase Diagrams and Solidification]].
+Full explanation: [[Topic 4 - Phase Diagrams and Solidification#6. Tie line and lever rule Session 7 Slides 15-21|6. Tie line and lever rule]] and [[Topic 4 - Phase Diagrams and Solidification#8.4 Lever rule in binary eutectic diagrams Session 7 Slide 32|8.4 Lever rule in binary eutectic diagrams]].
 
 ## Tie line [Session 7 Slide 15]
 Horizontal line at the temperature of interest through the alloy point; its ends on the phase boundaries give $C_L$ and $C_\alpha$ on the composition axis.

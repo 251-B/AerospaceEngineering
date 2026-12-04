@@ -1,8 +1,10 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 2: Structure of Materials and Crystalline Defects"
-origen: "Problems T2_CrystStruct.pdf, Problem 8"
-dificultad: high
+type: problem
+subject: Aerospace Materials I
+unit: 2
+topic: "Topic 2: Structure of Materials and Crystalline Defects"
+sources: "Problems T2_CrystStruct.pdf, Problem 8"
+difficulty: 3
 tags:
   - official-problem
   - solved
@@ -19,7 +21,7 @@ tags:
 
 ---
 
-## 📊 1. Phase 1: Hypotheses and Degrees of Freedom
+## 📊 1. Hypotheses and Degrees of Freedom
 
 ### Lattice Model:
 * Structure: Face-Centred Cubic (FCC).
@@ -42,7 +44,7 @@ Hypotheses: hard spheres of radius $R$; an atom counts for a plane only if its c
 
 ---
 
-## 🧠 2. Phase 2: Frames and Change of Basis
+## 🧠 2. Frames and Change of Basis
 
 The **Fraction of Area Occupied by Atoms (Planar Packing Fraction, PPF)** on a crystallographic plane $(h\, k\, l)$ is defined as the ratio between the total area of the circular sections of the atoms whose centres fall exactly on that plane and the total geometric area of the plane inside the unit cell [Session 4 Slide 9]:
 
@@ -52,7 +54,7 @@ $$\text{PPF}_{(hkl)} = \frac{N_{\text{atoms}} \cdot (\pi R^2)}{A_{(hkl)}}$$
 
 ---
 
-## 🔢 3. Phase 3: Step-by-Step Derivation for Each Plane
+## 🔢 3. Step-by-Step Derivation for Each Plane
 
 Each plane is written from its intercepts $1/h,\ 1/k,\ 1/l$ (in units of $a$) as $hx + ky + lz = 1$ [Session 3 Slides 44, 48], and the FCC sites that satisfy that equation are the atoms of the plane. Throughout, $a^2 = (2\sqrt{2}R)^2 = 8R^2$.
 
@@ -113,7 +115,7 @@ Each plane is written from its intercepts $1/h,\ 1/k,\ 1/l$ (in units of $a$) as
 
 ---
 
-## 🎯 4. Phase 4: Interpretation and Verification
+## 🎯 4. Interpretation and Verification
 
 ### 1. Summary
 | Plane $(hkl)$ | Atoms in the section | Section area | PPF | Percentage | Official |

@@ -1,14 +1,16 @@
 ---
-materia: Fluid Mechanics
-tema: "Tema 2: Flow Kinematics"
+type: problem
+subject: Fluid Mechanics
+unit: 2
+topic: "Tema 2: Flow Kinematics"
 tags:
-  - problema-examen
-  - cinematica
-  - vortice-burgers
-  - cilindricas
-  - incompresibilidad
-dificultad: media
-fuente: "sources/cuatrimestre-1/01-fluid-mechanics/unit-02-flow-kinematics/problemas/K6.pdf"
+  - exam-problem
+  - kinematics
+  - burgers-vortex
+  - cylindrical-coordinates
+  - incompressibility
+difficulty: 2
+sources: "sources/cuatrimestre-1/01-fluid-mechanics/unit-02-flow-kinematics/problemas/K6.pdf"
 ---
 
 # Problem K6: Three-Dimensional Burgers Vortex
@@ -28,7 +30,7 @@ where the constants $R_o$, $\tau_r$ and $\tau_z$ measure the radius of the inner
 
 Source: K6.pdf (page 1). Notes.pdf, Chapter 2: divergence in orthogonal coordinates Eq. (2.5) with the cylindrical scale factors $(1, r, 1)$; incompressibility Eq. (2.38) and (2.63); trajectories Eqs. (2.12)-(2.13); stream lines Eq. (2.21).
 
-## Phase 1: Hypotheses, Degrees of Freedom and Data
+## Hypotheses, Degrees of Freedom and Data
 
 - Steady, axisymmetric, three-dimensional flow with three velocity components $(v_r, v_\theta, v_z)$ that depend on $r$ and $z$ only. A particle has three degrees of freedom $(r, \theta, z)$.
 - $R_o$, $\tau_r$ and $\tau_z$ are positive constants: $v_r < 0$ is an inflow (radial convection towards the axis) and $v_z$ has the sign of $z$ (axial stretching away from the plane $z=0$).
@@ -43,14 +45,14 @@ Source: K6.pdf (page 1). Notes.pdf, Chapter 2: divergence in orthogonal coordina
 | $\tau_z$ | time of axial stretching | s |
 | $r, z$ | radial and axial coordinates | m |
 
-## Phase 2: Coordinates, Frames and Changes of Variable
+## Coordinates, Frames and Changes of Variable
 
 - Inertial frame with the vortex axis along $z$; cylindrical coordinates $(r,\theta,z)$ with scale factors $(1, r, 1)$ and basis $(\mathbf{e}_r,\mathbf{e}_\theta,\mathbf{e}_z)$.
 - Divergence (Eq. 2.5 with $h_1 = 1$, $h_2 = r$, $h_3 = 1$): $\nabla\cdot\mathbf{v} = \dfrac{1}{r}\left[\dfrac{\partial(rv_r)}{\partial r} + \dfrac{\partial v_\theta}{\partial\theta} + \dfrac{\partial(rv_z)}{\partial z}\right]$.
 - Lagrangian labels: $(r_0,\theta_0,z_0)$ at $t = 0$. The change of variable $t \to r$ along a trajectory, $dt = -\tau_r\,dr/r$ (from the radial equation), will be used to integrate the azimuthal motion; the substitution $u = r^2$ is then used for the primitive.
 - The trajectory system is not coupled in the cylindrical basis for $r$ and $z$ (each depends only on its own coordinate), and $\theta$ follows from $r(t)$.
 
-## Phase 3: Step-by-Step Derivation
+## Step-by-Step Derivation
 
 ### 3.1 Condition for incompressibility
 
@@ -91,7 +93,7 @@ First equality with the third: $\dfrac{dr}{-r/\tau_r} = \dfrac{dz}{z/\tau_z} \Ri
 $$ \boxed{\,\theta - \theta_0 = -\frac{\Gamma\tau_r}{4\pi}\left[G(r^2) - G(r_0^2)\right],\qquad z\,r^2 = z_0\,r_0^2\,}$$
 are the streamlines: spirals winding around the axis on the surfaces $zr^2 = $ const, tightening as they approach the axis. They are traversed with the time law $r = r_0e^{-t/\tau_r}$.
 
-## Phase 4: Interpretation, Limits and Dimensional Check
+## Interpretation, Limits and Dimensional Check
 
 - Physical picture: a vortex of circulation $\Gamma$ whose core is sustained against viscous diffusion by the radial inflow and the axial strain; vortex lines are stretched along $z$ while the core shrinks. For $r \gg R_o$ the flow is the irrotational vortex $v_\theta \to \Gamma/2\pi r$, and for $r \ll R_o$ it is a rigid rotation with vorticity $\omega_z = \Gamma/(\pi R_o^2)$. In general $\omega_z = r^{-1}\partial_r(rv_\theta) = \dfrac{\Gamma}{\pi R_o^2}e^{-r^2/R_o^2}$, a Gaussian vorticity distribution whose integral over the plane is $\Gamma$.
 - Volume check: a ring of fluid with radius $r$ and height $z$ conserves $r^2z$ (3.2), as required by $\nabla\cdot\mathbf{v} = 0$. For general $\tau_r$ and $\tau_z$ the product evolves as $r^2z = r_0^2z_0\exp\left[(1/\tau_z - 2/\tau_r)\,t\right] = r_0^2z_0\exp\left[(\nabla\cdot\mathbf{v})\,t\right]$, which is constant exactly when $\tau_r = 2\tau_z$.

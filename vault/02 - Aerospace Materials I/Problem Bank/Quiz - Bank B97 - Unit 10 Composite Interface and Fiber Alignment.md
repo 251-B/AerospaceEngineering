@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 10: composite interface vs interphase, interfacial bonding mechanisms, coupling agents and barrier coatings, SEM adherence fractographs, directional anisotropy (0 vs 90 vs 0/90 vs +/-45 vs isotropic) and specific properties"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 10: composite interface vs interphase, interfacial bonding mechanisms, coupling agents and barrier coatings, SEM adherence fractographs, directional anisotropy (0 vs 90 vs 0/90 vs +/-45 vs isotropic) and specific properties"
 bank_id: B97
 title: "Composite interface and fibre alignment"
 category: mt3_test_block
@@ -17,7 +18,7 @@ concepts:
   - u10-interface-specific-modulus-calc
   - u10-interface-specific-modulus-order
 difficulty: 2
-origen: "Practice items written for the bank in the style of Part I of MATERIALS_THIRDPARTIAL_2020.pdf; not official exercises. Content and data from Session 21 Slides 40-43 and Session 22 Slides 16-18."
+sources: "Practice items written for the bank in the style of Part I of MATERIALS_THIRDPARTIAL_2020.pdf; not official exercises. Content and data from Session 21 Slides 40-43 and Session 22 Slides 16-18."
 tags:
   - problem-bank
   - midterm-3

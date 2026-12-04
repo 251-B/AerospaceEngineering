@@ -1,5 +1,6 @@
 ---
-subject: "Engineering Mechanics"
+type: formula-sheet
+subject: Engineering Mechanics
 topic: "Formula sheet and solving compendium, Topics 1 to 5"
 tags:
   - formula-sheet

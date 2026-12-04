@@ -1,15 +1,18 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 5: Mechanical Properties"
-fuentes: "Session 11 T5 Mechanical properties I.pdf, Slides 37-38"
+type: concept
+subject: Aerospace Materials I
+unit: 5
+topic: "Topic 5: Mechanical Properties"
+sources: "Session 11 T5 Mechanical properties I.pdf, Slides 37-38"
 tags:
   - concept
   - true-stress
   - true-strain
   - necking
-dificultad: medium
-prerrequisitos:
+difficulty: 2
+prerequisites:
   - "[[Concept - Uniaxial Tension Test and Engineering Stress-Strain]]"
+summary: "Defines true stress and true strain and gives their conversion formulas before and after necking."
 ---
 
 # Concept: True Stress and True Strain
@@ -28,7 +31,7 @@ prerrequisitos:
 - Slide 38: the formulas before and after necking.
 
 ## Related
-- [[Topic 5 - Mechanical Properties]] (Section 8)
+- [[Topic 5 - Mechanical Properties#8. True stress and true strain Session 11 Slides 37-38|8. True stress and true strain]]
 - [[Concept - Tensile Strength, Necking and Fracture Stress]]
 
 **Back to:** [[Topic 5 - Mechanical Properties]]

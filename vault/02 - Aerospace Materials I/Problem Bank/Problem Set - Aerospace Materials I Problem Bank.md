@@ -1,7 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Midterm 2 and Midterm 3 banks: test blocks and Part II problems (Units 4 to 11)"
-tipo: problem-set
+type: problem-set
+subject: Aerospace Materials I
+topic: "Midterm 2 and Midterm 3 banks: test blocks and Part II problems (Units 4 to 11)"
 estado: complete
 tags:
   - problem-bank
@@ -14,8 +14,8 @@ tags:
 
 Practice and official-exam-tagged items written for the portal in the style of Assessment Test II (Units 4 to 7) and Assessment Test III (Units 8 to 11). The official unit problem sets are the `Problem - T4-...` to `Problem - T10-...` notes of this subject.
 
-- Midterm 2 specification: [[Rules - Midterm 2 Exam Style Analysis]]
-- Midterm 3 specification: [[Rules - Midterm 3 Exam Style Analysis]]
+- Midterm 2 specification: [[Rules - MAT Midterm 2 Exam Style Analysis]]
+- Midterm 3 specification: [[Rules - MAT Midterm 3 Exam Style Analysis]]
 - Builder and note format: [[Tool - build_materials_bank]]
 - Web: `subjects/aerospace-materials-1/extra-problems/` and `subjects/aerospace-materials-1/simulator/`
 

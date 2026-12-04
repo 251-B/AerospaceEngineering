@@ -1,4 +1,5 @@
 ---
+type: sources-index
 subject: "General"
 tags:
   - source-index
@@ -12,6 +13,7 @@ tags:
 
 - Files: 3
 - Referenced by at least one note (a mention counts): 2
+- Published in the portal's PDF library, not cited by a note: 0
 - Not referenced yet: 1
 - Build artifacts: 0
 - Working files: 0

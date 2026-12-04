@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 4: hypoeutectic and hypereutectic alloys, microconstituents and their amounts"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 4: hypoeutectic and hypereutectic alloys, microconstituents and their amounts"
 bank_id: B08
 title: "Hypoeutectic and hypereutectic alloys"
 category: mt2_test_block
@@ -13,7 +14,7 @@ concepts:
   - u4-total-phase-fraction
   - u4-hypo-cooling-sequence
 difficulty: 2
-origen: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf; not official exercises. Data from Session 7 Slides 26-32 (Pb-Sn: 183 °C, 18.3, 61.9 and 97.8 wt% Sn) and Session 8 Slide 6."
+sources: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf; not official exercises. Data from Session 7 Slides 26-32 (Pb-Sn: 183 °C, 18.3, 61.9 and 97.8 wt% Sn) and Session 8 Slide 6."
 tags:
   - problem-bank
   - midterm-2

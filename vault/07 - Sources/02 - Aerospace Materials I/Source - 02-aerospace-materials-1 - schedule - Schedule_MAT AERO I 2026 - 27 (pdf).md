@@ -1,4 +1,5 @@
 ---
+type: source
 subject: "Aerospace Materials I"
 tags:
   - source
@@ -19,10 +20,11 @@ bytes: 300281
 - **Path:** `sources/cuatrimestre-1/02-aerospace-materials-1/schedule/Schedule_MAT AERO I 2026 - 27.pdf`
 - **Kind:** schedule
 - **Size:** 300.3 kB
-- **Status:** referenced by 3 note(s) below
+- **Status:** referenced by 4 note(s) below
 
 ## Referenced by
 
-- [[02 - Aerospace Materials I/Problem Bank/Rules - Midterm 2 Exam Style Analysis]]
-- [[02 - Aerospace Materials I/Problem Bank/Rules - Midterm 3 Exam Style Analysis]]
+- [[00 - Map/Map - Aerospace Materials I]]
+- [[02 - Aerospace Materials I/Problem Bank/Rules - MAT Midterm 2 Exam Style Analysis]]
+- [[02 - Aerospace Materials I/Problem Bank/Rules - MAT Midterm 3 Exam Style Analysis]]
 - [[02 - Aerospace Materials I/Schedule - Aerospace Materials I 2026-27]]

@@ -1,6 +1,7 @@
 ---
-materia: Business Management
-tema: "Unit 3: investment selection"
+type: problem
+subject: Business Management
+topic: "Unit 3: investment selection"
 bank_id: M01
 title: "Aldebaran Space Systems: IRR ranking against NPV at the cost of capital"
 category: mt2_problem
@@ -11,7 +12,7 @@ difficulty: 3
 points: 2.5
 time_minutes: 25
 official: false
-origen: "Problem written for the bank in the style of Exercises 5 and 6 of BUSINESS_SECONDPARTIAL_2026_EXAMPLES_SOL.pdf; not an official exercise. Discount rate from the weighted cost of capital of Topic 3, Slide 37, as in 3_II_NPV IRR.pdf, Exercise 8; decision by Fisher's rate as in Exercise 9 of the same sheet."
+sources: "Problem written for the bank in the style of Exercises 5 and 6 of BUSINESS_SECONDPARTIAL_2026_EXAMPLES_SOL.pdf; not an official exercise. Discount rate from the weighted cost of capital of Topic 3, Slide 37, as in 3_II_NPV IRR.pdf, Exercise 8; decision by Fisher's rate as in Exercise 9 of the same sheet."
 tags:
   - problem-bank
   - midterm-2

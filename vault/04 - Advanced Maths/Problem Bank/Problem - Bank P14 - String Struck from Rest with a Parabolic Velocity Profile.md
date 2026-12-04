@@ -1,6 +1,7 @@
 ---
-materia: Advanced Maths
-tema: "Unit 6: wave equation for a string with fixed ends"
+type: problem
+subject: Advanced Maths
+topic: "Unit 6: wave equation for a string with fixed ends"
 bank_id: P14
 title: "Vibrating string with fixed ends started from the rest position with a parabolic initial velocity: modes, coefficients from the velocity, d'Alembert check at the midpoint, energy of each mode and periodicity"
 category: midterm_2_problem
@@ -11,7 +12,7 @@ difficulty: 2
 points: 5.0
 time_minutes: 45
 official: false
-origen: "Problem written for the bank in the style of MATHS_SECONDPARTIAL_2019_MT3_SOL, MATHS_SECONDPARTIAL_2025_G46_SOL; not an official exercise. Verified with scripts/am_bank/p14.py"
+sources: "Problem written for the bank in the style of MATHS_SECONDPARTIAL_2019_MT3_SOL, MATHS_SECONDPARTIAL_2025_G46_SOL; not an official exercise. Verified with scripts/am_bank/p14.py"
 tags:
   - problem-bank
   - midterm-2
@@ -45,13 +46,13 @@ where $V>0$ is the speed given to the midpoint.
 
 ## Setup
 
-#### Phase 1. Hypotheses and setup
+#### Hypotheses and setup
 
 - Unknown $u(x,t)$ on $0\le x\le L$, $t\ge0$; small transverse vibrations, uniform string, no damping, no gravity.
 - Operator: linear, second order, hyperbolic, homogeneous, with homogeneous Dirichlet conditions $u(0,t)=u(L,t)=0$.
 - Data: $L$ [m], $c$ [m/s], $V$ [m/s], $\rho$ [kg/m], $T_0=\rho c^2$ [N]. Two initial conditions are needed (second order in $t$): zero displacement, non-zero velocity.
 
-#### Phase 2. Canonical formulation
+#### Canonical formulation
 
 $$u_{tt}=c^2u_{xx},\quad u(0,t)=u(L,t)=0,\quad u(x,0)=0,\quad u_t(x,0)=g(x)$$
 Eigenvalue problem in $x$: $X''+\lambda X=0$, $X(0)=X(L)=0$. In $t$: $T''+\lambda c^2T=0$, with $T(0)=0$ from the zero initial displacement.
@@ -185,7 +186,7 @@ $\omega_n=n\omega_1$, so every term has period $2\pi/\omega_1=2L/c$ and $u(x,t+2
 
 ## Interpretation
 
-#### Phase 4. Asymptotic and physical checks
+#### Asymptotic and physical checks
 
 - **Limits:** $c\to\infty$ (very stiff string): $u\to0$, the displacement amplitude $VL/(3c)$ vanishes. Small $t$: $u\approx tg(x)$, consistent with the initial velocity. The coefficients decay as $n^{-4}$, faster than for a plucked string ($n^{-2}$), because the displacement is the time integral of a smooth velocity profile.
 - **Checks:** dimensions: $B_n=\dfrac{32VL}{c\pi^4n^4}$ is $\dfrac{(\text{m/s})\,\text{m}}{\text{m/s}}=$ m; $E=\rho LV^2$ is (kg/m)(m)(m$^2$/s$^2$) $=$ J. Two independent routes (series and d'Alembert) give the same midpoint displacement $VL/(3c)$.

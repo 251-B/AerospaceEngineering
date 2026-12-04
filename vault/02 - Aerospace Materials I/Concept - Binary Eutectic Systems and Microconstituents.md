@@ -1,23 +1,26 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 4: Phase Diagrams and Solidification"
-fuentes: "Session 7 T4 Phase diagrams I_2025.pdf, Slides 26-32"
+type: concept
+subject: Aerospace Materials I
+unit: 4
+topic: "Topic 4: Phase Diagrams and Solidification"
+sources: "Session 7 T4 Phase diagrams I_2025.pdf, Slides 26-32"
 tags:
   - theory
   - key-concept
   - eutectic
   - invariant-reaction
   - microconstituent
-dificultad: medium
-prerrequisitos:
+difficulty: 2
+prerequisites:
   - "[[Concept - Tie Line and Lever Rule]]"
+summary: "Summarises binary eutectic reactions, the Pb-Sn reference system, and hypoeutectic versus hypereutectic microconstituents."
 ---
 
 # 📖 Concept: Binary Eutectic Systems and Microconstituents
 
 > **Key idea in one sentence:** with partial solid solubility, the liquid of eutectic composition turns at one fixed temperature into two solids, α and β, in fine alternating layers; other alloys first form a primary phase and then the eutectic.
 
-Full explanation: [[Topic 4 - Phase Diagrams and Solidification]].
+Full explanation: [[Topic 4 - Phase Diagrams and Solidification#8. Binary eutectic systems Session 7 Slides 26-32|8. Binary eutectic systems]].
 
 ## Eutectic reaction [Session 7 Slides 26-27]
 $$L \rightarrow \alpha + \beta \quad \text{at the eutectic temperature and composition}$$

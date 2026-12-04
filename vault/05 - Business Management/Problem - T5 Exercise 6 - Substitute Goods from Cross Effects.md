@@ -1,8 +1,10 @@
 ---
-materia: Business Management
-tema: "Topic 5: Marketing and Sales Management"
-origen: "Elasticity exercises STATEMENTS.pdf, Exercise 6, p. 2; solution in PED Exercises SOL.pdf, p. 4"
-dificultad: easy
+type: problem
+subject: Business Management
+unit: 5
+topic: "Topic 5: Marketing and Sales Management"
+sources: "Elasticity exercises STATEMENTS.pdf, Exercise 6, p. 2; solution in PED Exercises SOL.pdf, p. 4"
+difficulty: 1
 tags:
   - problem
   - solved

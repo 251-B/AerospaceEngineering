@@ -1,13 +1,15 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 6: Dimensional Analysis"
+type: problem
+subject: Fluid Mechanics
+unit: 6
+topic: "Topic 6: Dimensional Analysis"
 tags:
-  - problema-examen
-  - analisis-dimensional
-  - teorema-pi
-  - semejanza-fisica
-dificultad: media
-fuente: "sources/cuatrimestre-1/01-fluid-mechanics/unit-06-dimensional-analysis/problemas/DA7.pdf"
+  - exam-problem
+  - dimensional-analysis
+  - pi-theorem
+  - physical-similarity
+difficulty: 2
+sources: "sources/cuatrimestre-1/01-fluid-mechanics/unit-06-dimensional-analysis/problemas/DA7.pdf"
 id: "da7"
 pill: "DA7: Submarine fan"
 sheets:

@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 8: stoichiometry from unit cell ion sharing, unit cell reading and crystallographic plane-pair identification"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 8: stoichiometry from unit cell ion sharing, unit cell reading and crystallographic plane-pair identification"
 bank_id: B66
 title: "Crystal structure identification and stoichiometry"
 category: mt3_test_block
@@ -16,7 +17,7 @@ concepts:
   - u8-planes-rocksalt-id
   - u8-stoichiometry-from-occupancy
 difficulty: 2
-origen: "Practice items written for the bank in the style of Part I of Assessment Test III. Content and figures from Session 16 Slides 7-12 and Problems T8_CeramicMaterials.pdf Problems 3 and 5."
+sources: "Practice items written for the bank in the style of Part I of Assessment Test III. Content and figures from Session 16 Slides 7-12 and Problems T8_CeramicMaterials.pdf Problems 3 and 5."
 tags:
   - problem-bank
   - midterm-3

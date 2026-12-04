@@ -1,12 +1,13 @@
 ---
-materia: "Advanced Maths"
-tema: "Formula sheet and solving compendium, Units 1 to 6"
+type: formula-sheet
+subject: Advanced Maths
+topic: "Formula sheet and solving compendium, Units 1 to 6"
 tags:
-  - formulario
-  - prontuario
-  - repaso-rapido
-  - matematicas-avanzadas
-fuentes:
+  - formula-sheet
+  - formula-sheet
+  - quick-review
+  - advanced-maths
+sources:
   - "sources/cuatrimestre-1/04-advanced-maths/teoria/Notes.pdf"
   - "Robinson, An Introduction to Ordinary Differential Equations (2004)"
 web: "subjects/advanced-maths/formula-sheet/index.html"

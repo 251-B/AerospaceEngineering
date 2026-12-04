@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 6: energy bands, band gap and the classification of conductors, semiconductors and insulators"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 6: energy bands, band gap and the classification of conductors, semiconductors and insulators"
 bank_id: B33
 title: "Energy bands and classification of materials"
 category: mt2_test_block
@@ -12,7 +13,7 @@ concepts:
   - u6-conductor-band-structure
   - u6-conductivity-ranges
 difficulty: 1
-origen: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf and adapted from MATERIALS_FINALEXAM_2012_ORD.pdf (Q6). Content from Session 13 Slides 3-8, 10 and 22."
+sources: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf and adapted from MATERIALS_FINALEXAM_2012_ORD.pdf (Q6). Content from Session 13 Slides 3-8, 10 and 22."
 tags:
   - problem-bank
   - midterm-2

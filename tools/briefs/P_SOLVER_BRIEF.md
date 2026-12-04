@@ -1,3 +1,5 @@
+> Note (2026-12): the statement and the solution of each problem now live in one note, `vault/03 - Engineering Mechanics/Problems/Problem - EM-NN ...` (`EM-RBNN` for rigid body); where this brief says a section of `Problem Set - Topic N` or `Solution Set - Topic N`, read or edit the `## Statement` / `## Solution` of that note. The Set notes are index notes.
+
 # Brief: rewriting a batch of particle problems (Engineering Mechanics, structure 3)
 
 Working brief for the agent that rewrites the worked solutions of the particle problems `NN` (01 to 51). It is deleted

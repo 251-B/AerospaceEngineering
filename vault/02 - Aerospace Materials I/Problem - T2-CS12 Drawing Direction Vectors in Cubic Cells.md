@@ -1,8 +1,10 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 2: Structure of Materials and Crystalline Defects"
-origen: "Problems T2_CrystStruct.pdf, Problem 12"
-dificultad: medium
+type: problem
+subject: Aerospace Materials I
+unit: 2
+topic: "Topic 2: Structure of Materials and Crystalline Defects"
+sources: "Problems T2_CrystStruct.pdf, Problem 12"
+difficulty: 2
 tags:
   - official-problem
   - solved
@@ -33,7 +35,7 @@ tags:
 
 ---
 
-## 📊 1. Phase 1: Hypotheses and Degrees of Freedom
+## 📊 1. Hypotheses and Degrees of Freedom
 
 ### Geometric Context:
 Twelve crystallographic vectors are drawn inside a standard cubic unit cell of normalised dimensions $1 \times 1 \times 1$.
@@ -54,7 +56,7 @@ Hypotheses: cubic cell ($a = b = c$, $\alpha = \beta = \gamma = 90^\circ$), righ
 
 ---
 
-## 🧠 2. Phase 2: Frames and Change of Basis
+## 🧠 2. Frames and Change of Basis
 
 Citing the systematic procedure [Session 3 Slides 39-40]:
 1. Identify whether there are negative indices and fix the local origin:
@@ -66,7 +68,7 @@ Citing the systematic procedure [Session 3 Slides 39-40]:
 
 ---
 
-## 🔢 3. Phase 3: Step-by-Step Construction of the 12 Directions
+## 🔢 3. Step-by-Step Construction of the 12 Directions
 
 For every direction the same four operations are applied [Session 3 Slides 39-40]:
 1. $m = \max(|u|, |v|, |w|)$ and reduced vector $\vec{r} = \frac{1}{m}(u, v, w)$, so that the largest component is $\pm 1$;
@@ -129,7 +131,7 @@ Each panel shows the cell with the axes $x$ (towards the reader), $y$ (right) an
 
 ---
 
-## 🎯 4. Phase 4: Units and Limits
+## 🎯 4. Units and Limits
 
 1. **Dimensions:** the indices are pure numbers and every coordinate is a fraction of the lattice parameter, $x = X/a$ with $[X] = \text{m}$ and $[a] = \text{m}$, so $[x] = \text{m}/\text{m} = 1$. The drawings are therefore valid for any cubic metal; only the real length of each vector scales with $a$.
 2. **Containment check:** all twelve heads have coordinates in $[0, 1]$ (table above), so every arrow stays inside one cell, as the construction requires [Session 3 Slide 39].

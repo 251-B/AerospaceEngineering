@@ -1,14 +1,16 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 4: The Navier-Stokes Equations"
+type: problem
+subject: Fluid Mechanics
+unit: 4
+topic: "Topic 4: The Navier-Stokes Equations"
 tags:
-  - problema-examen
+  - exam-problem
   - navier-stokes
   - couette
-  - disipacion-viscosa
-  - balance-de-energia
-dificultad: media
-fuente: "sources/cuatrimestre-1/01-fluid-mechanics/unit-04-navier-stokes/problemas/NS4.pdf"
+  - viscous-dissipation
+  - energy-balance
+difficulty: 2
+sources: "sources/cuatrimestre-1/01-fluid-mechanics/unit-04-navier-stokes/problemas/NS4.pdf"
 id: "ns4"
 pill: "NS4: Couette"
 tags_html:
@@ -21,7 +23,7 @@ tags_html:
 # Problem NS4: Couette Flow with Heat Transfer
 
 > Official UC3M Navier-Stokes problem collection (Introduction to Fluid Mechanics). Part of [[Topic 4 - The Navier-Stokes Equations]]. Related: [[Concept - Navier-Poisson Constitutive Equation|Navier-Poisson law]], [[Concept - Fourier's Law and Heat Conduction|Fourier's law]], [[Formula Sheet - Topic 3 Conservation Laws|Topic 3 formula sheet]].
-> Method: the statement is transcribed word for word; the solution follows the four phases (setup, frames and field form, step-by-step derivation, interpretation), with continuity and each component of the Navier-Stokes equations simplified term by term and every integration constant fixed with its boundary condition.
+> Method: the statement is transcribed word for word; the solution follows the four steps (setup, frames and field form, step-by-step derivation, interpretation), with continuity and each component of the Navier-Stokes equations simplified term by term and every integration constant fixed with its boundary condition.
 
 ## Statement
 
@@ -46,7 +48,7 @@ Transcribed as printed: in item 3 the sheet says "pressure distribution" where t
 
 Source: NS4.pdf (page 1). Notes.pdf, Chapter 4: continuity Eq. 4.40, momentum Eq. 4.41, energy Eq. 4.42, internal-energy balance Eq. 4.25, total-energy balance Eq. 4.3.
 
-## Phase 1: Hypotheses, Data and Unknowns
+## Hypotheses, Data and Unknowns
 
 - Steady planar flow of a perfect liquid (constant $\rho$, $\mu$, $k$, $c$): equations (4.40)-(4.42).
 - Infinite horizontal walls, gravity along $-\bar{e}_z$; no chemical reaction and no radiation ($Q_c = Q_r = 0$).
@@ -63,7 +65,7 @@ Source: NS4.pdf (page 1). Notes.pdf, Chapter 4: continuity Eq. 4.40, momentum Eq
 | $p_u$ | pressure on the upper wall | Pa |
 | $\rho$, $\mu$, $k$, $c$ | density, viscosity, conductivity, specific heat | kg/m$^3$, Pa s, W/(m K), J/(kg K) |
 
-## Phase 2: Frames, Field Form and Boundary Conditions
+## Frames, Field Form and Boundary Conditions
 
 - Cartesian frame $(x,y,z)$: $x$ along the walls in the direction of $U$, $z$ normal to the walls and upward from the lower wall, $y$ out of the plane. The basis is orthonormal and right-handed (no change of basis).
 - Field form: $\bar{v} = v_x(z)\,\bar{e}_x + v_z(z)\,\bar{e}_z$, $T = T(z)$, $p = p(x,z)$.
@@ -75,7 +77,7 @@ Source: NS4.pdf (page 1). Notes.pdf, Chapter 4: continuity Eq. 4.40, momentum Eq
 | $z = h$ | $v_x = U$, $v_z = 0$, $T = T_u$ | upper wall moving, impermeable |
 | $z = h$ | $p = p_u$ | statement |
 
-## Phase 3: Step-by-Step Derivation
+## Step-by-Step Derivation
 
 ### 3.1 Continuity and the normal velocity
 
@@ -171,7 +173,7 @@ $$ 0 = \mu\frac{U^2}{h} - q_u - q_l \;\Longrightarrow\; \boxed{\,\mu\frac{U^2}{h
 
 Equations (11), (15) and (17) show the whole chain: the power spent moving the upper wall, $\mu U^2/h$ per unit area, equals the viscous dissipation in the liquid and leaves the volume as the heat conducted to the two walls.
 
-## Phase 4: Interpretation, Limits and Dimensional Check
+## Interpretation, Limits and Dimensional Check
 
 - **Physical meaning.** The pressure is hydrostatic and the velocity is linear: viscous forces alone transmit the motion. The dissipation $\phi_v = \mu U^2/h^2$ is uniform, and it heats the liquid; the parabolic term of (9) is the temperature rise it produces, with its maximum in the middle of the gap.
 - **Limits.** For $U \to 0$ there is no flow and no dissipation: $T$ is the linear conduction profile between $T_l$ and $T_u$ and $q_u = -q_l = k(T_l - T_u)/h$. For $T_u = T_l$, the temperature is symmetric about $z = h/2$ and each wall receives $\mu U^2/(2h)$.

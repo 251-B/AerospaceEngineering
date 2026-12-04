@@ -1,13 +1,15 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 6: Dimensional Analysis"
+type: problem
+subject: Fluid Mechanics
+unit: 6
+topic: "Topic 6: Dimensional Analysis"
 tags:
-  - problema-examen
-  - analisis-dimensional
-  - teorema-pi
-  - semejanza-fisica
-dificultad: media
-fuente: "sources/cuatrimestre-1/01-fluid-mechanics/unit-06-dimensional-analysis/problemas/DA2.pdf"
+  - exam-problem
+  - dimensional-analysis
+  - pi-theorem
+  - physical-similarity
+difficulty: 2
+sources: "sources/cuatrimestre-1/01-fluid-mechanics/unit-06-dimensional-analysis/problemas/DA2.pdf"
 id: "da2"
 pill: "DA2: Vortex shedding"
 sheets:

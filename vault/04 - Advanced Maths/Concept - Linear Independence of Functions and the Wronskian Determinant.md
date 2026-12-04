@@ -1,17 +1,20 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 3: Second-Order Linear ODEs General Theory and Constant Coefficients"
+type: concept
+subject: Advanced Maths
+unit: 3
+topic: "Tema 3: Second-Order Linear ODEs General Theory and Constant Coefficients"
 tags:
-  - teoria
-  - concepto-clave
-  - independencia-lineal
-  - wronskiano
+  - theory
+  - key-concept
+  - linear-independence
+  - wronskian
   - base-fundamental
-  - dimension-espacio-soluciones
-dificultad: alta
-fuentes:
+  - solution-space-dimension
+difficulty: 3
+sources:
   - "Book ODE's (UC3M Lecture Notes, Chapter 11, J.C. Robinson)"
   - "Lecture Schedule: September 22nd Session"
+summary: "Linear independence of solutions, the Wronskian determinant for IVP solvability, proof that the homogeneous solution space has dimension 2, and Peano's counterexample."
 ---
 
 # 📖 Independencia Lineal de Funciones y Determinante Wronskiano
@@ -22,18 +25,9 @@ fuentes:
 
 ## 🎯 1. Linear Independence of Functions
 
-Let $I \subseteq \mathbb{R}$ be an open interval. 
-
-### Definition 11.2 (Robinson): Linearly Independent Functions
-Two functions $x_1, x_2: I \to \mathbb{R}$ are **linearly dependent** on $I$ if there exist constants $c_1, c_2 \in \mathbb{R}$, not both zero ($c_1^2 + c_2^2 \neq 0$), such that:
-
-$$ c_1 x_1(t) + c_2 x_2(t) = 0 \quad \forall t \in I \tag{1} $$
-
-If no such non-trivial constants exist—meaning that the only linear combination that vanishes identically on $I$ is the trivial one:
-
-$$ c_1 x_1(t) + c_2 x_2(t) = 0 \quad \forall t \in I \implies c_1 = 0 \text{ and } c_2 = 0 \tag{2} $$
-
-then the functions $x_1(t)$ and $x_2(t)$ are said to be **linearly independent** on $I$.
+Two functions on an open interval $I$ are linearly independent if the only combination that vanishes identically on $I$ is the trivial one; use this to verify that two solutions form a basis for the homogeneous solution space:
+$$\boxed{c_1 x_1(t) + c_2 x_2(t) \equiv 0 \text{ on } I \implies c_1 = c_2 = 0}$$
+Formal definition and general solution theorem: [[Topic 3 - Second-Order Linear ODEs General Theory and Constant Coefficients#2. Superposition, independence, general solution Notes, p. 5; Robinson, Secs. 11.2-11.3|2. Superposition, independence, general solution]].
 
 ```mermaid
 flowchart TD
@@ -50,27 +44,9 @@ flowchart TD
 
 ## 📐 2. The Wronskian Determinant and Initial Value Solvability
 
-Suppose we possess two solutions $x_1(t)$ and $x_2(t)$ to the homogeneous linear equation:
-$$ L[x] = x'' + p(t)x' + q(t)x = 0 \tag{3} $$
-By the Superposition Principle, $x(t) = c_1 x_1(t) + c_2 x_2(t)$ is a solution for any constants $c_1, c_2$.
-
-We now ask: *Can we always choose the constants $c_1$ and $c_2$ to satisfy an arbitrary Initial Value Problem at $t_0 \in I$?*
-$$ \begin{cases} x(t_0) = x_0 \\ x'(t_0) = y_0 \end{cases} \tag{4} $$
-
-### Step 1: Formulate the Algebraic System
-Evaluating $x(t)$ and its derivative $x'(t) = c_1 x_1'(t) + c_2 x_2'(t)$ at $t = t_0$:
-$$ \begin{cases} c_1 x_1(t_0) + c_2 x_2(t_0) = x_0 \\ c_1 x_1'(t_0) + c_2 x_2'(t_0) = y_0 \end{cases} \tag{5} $$
-
-In matrix-vector form:
-$$ \begin{pmatrix} x_1(t_0) & x_2(t_0) \\ x_1'(t_0) & x_2'(t_0) \end{pmatrix} \begin{pmatrix} c_1 \\ c_2 \end{pmatrix} = \begin{pmatrix} x_0 \\ y_0 \end{pmatrix} \tag{6} $$
-
-### Step 2: The Invertibility Criterion (The Wronskian)
-By Cramer's Rule and standard linear algebra, the $2 \times 2$ linear system $(6)$ possesses a **unique solution** for the constants $(c_1, c_2)$ for *any* prescribed initial vector $(x_0, y_0)^T$ if and only if the coefficient matrix is invertible, i.e., its determinant is non-zero.
-
-### Definition: The Wronskian Determinant
-Let $x_1, x_2 \in C^1(I)$. The **Wronskian** of $x_1$ and $x_2$, denoted $W[x_1, x_2](t)$ or simply $W(t)$, is the functional determinant:
-
-$$ W[x_1, x_2](t) \equiv \det \begin{pmatrix} x_1(t) & x_2(t) \\ x_1'(t) & x_2'(t) \end{pmatrix} = x_1(t) x_2'(t) - x_2(t) x_1'(t) \tag{7} $$
+Matching $x(t) = c_1x_1(t) + c_2x_2(t)$ to arbitrary initial data $(x_0, y_0)$ at $t_0$ yields a $2\times 2$ linear system solvable uniquely if and only if its determinant—the Wronskian—is non-zero; use $W \neq 0$ to certify a fundamental solution pair:
+$$\boxed{W[x_1, x_2](t) = \det \begin{pmatrix} x_1(t) & x_2(t) \\ x_1'(t) & x_2'(t) \end{pmatrix} = x_1(t) x_2'(t) - x_2(t) x_1'(t)}$$
+IVP matrix formulation and Wronskian properties: [[Topic 3 - Second-Order Linear ODEs General Theory and Constant Coefficients#2. Superposition, independence, general solution Notes, p. 5; Robinson, Secs. 11.2-11.3|2. Superposition, independence, general solution]] and [[Topic 3 - Second-Order Linear ODEs General Theory and Constant Coefficients#3. The Wronskian Notes, p. 5; Robinson, Sec. 11.4, Ex. 11.2|3. The Wronskian]].
 
 ```mermaid
 flowchart LR
@@ -81,7 +57,7 @@ flowchart LR
     Sing --> Fail["Cannot solve general IVPs; solutions are linearly dependent"]
 ```
 
-Applying Cramer's rule to $(6)$, when $W(t_0) \neq 0$:
+Applying Cramer's rule to the IVP system, when $W(t_0) \neq 0$:
 $$ c_1 = \frac{\det \begin{pmatrix} x_0 & x_2(t_0) \\ y_0 & x_2'(t_0) \end{pmatrix}}{W(t_0)} = \frac{x_0 x_2'(t_0) - y_0 x_2(t_0)}{W(t_0)} \tag{8} $$
 $$ c_2 = \frac{\det \begin{pmatrix} x_1(t_0) & x_0 \\ x_1'(t_0) & y_0 \end{pmatrix}}{W(t_0)} = \frac{y_0 x_1(t_0) - x_0 x_1'(t_0)}{W(t_0)} \tag{9} $$
 

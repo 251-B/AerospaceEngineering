@@ -1,6 +1,7 @@
 ---
-materia: Engineering Mechanics
-tema: "Unit 3: Coulomb friction; units 1 and 5: polar kinematics and inertia forces in a rotating frame"
+type: problem
+subject: Engineering Mechanics
+topic: "Unit 3: Coulomb friction; units 1 and 5: polar kinematics and inertia forces in a rotating frame"
 bank_id: P12
 title: "Block on an accelerating turntable: the friction cone, the instant of slip and the direction in which the block starts to slide"
 category: midterm_problem
@@ -11,7 +12,7 @@ difficulty: 2
 points: 10.0
 time_minutes: 60
 official: false
-origen: "Problem written for the bank in the style of the Midterm 1 papers (MECHANICS_FIRSTPARTIAL_2011 to 2019); not an official exercise. Verified with scripts/mechanics/p12.py"
+sources: "Problem written for the bank in the style of the Midterm 1 papers (MECHANICS_FIRSTPARTIAL_2011 to 2019); not an official exercise. Verified with scripts/mechanics/p12.py"
 tags:
   - problem-bank
   - midterm-1

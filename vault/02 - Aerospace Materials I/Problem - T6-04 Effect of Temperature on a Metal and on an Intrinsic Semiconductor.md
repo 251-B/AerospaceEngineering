@@ -1,8 +1,10 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 6: Electrical Properties"
-origen: "Problems T6andT7_Electric and Magnetic Properties.pdf, Problem 4"
-dificultad: medium
+type: problem
+subject: Aerospace Materials I
+unit: 6
+topic: "Topic 6: Electrical Properties"
+sources: "Problems T6andT7_Electric and Magnetic Properties.pdf, Problem 4"
+difficulty: 2
 badge: "Metal vs intrinsic semiconductor · temperature"
 tags:
   - official-problem

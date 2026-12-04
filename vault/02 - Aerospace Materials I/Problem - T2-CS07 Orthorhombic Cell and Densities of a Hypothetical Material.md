@@ -1,8 +1,10 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 2: Structure of Materials and Crystalline Defects"
-origen: "Problems T2_CrystStruct.pdf, Problem 7"
-dificultad: high
+type: problem
+subject: Aerospace Materials I
+unit: 2
+topic: "Topic 2: Structure of Materials and Crystalline Defects"
+sources: "Problems T2_CrystStruct.pdf, Problem 7"
+difficulty: 3
 tags:
   - official-problem
   - solved
@@ -25,7 +27,7 @@ tags:
 
 ---
 
-## 📊 1. Phase 1: Hypotheses and Degrees of Freedom
+## 📊 1. Hypotheses and Degrees of Freedom
 
 ### Input Data:
 * Orthogonal structure: $\alpha = \beta = \gamma = 90^\circ$.
@@ -38,7 +40,7 @@ tags:
 
 ---
 
-## 🧠 2. Phase 2: Frames and Change of Basis
+## 🧠 2. Frames and Change of Basis
 
 1. **Determination of the Lattice Parameters ($a, b, c$):**
    Using the orthogonal metric $L_{[uvw]} = \sqrt{(ua)^2 + (vb)^2 + (wc)^2}$, $a$ and $c$ are solved for successively.
@@ -51,7 +53,7 @@ tags:
 
 ---
 
-## 🔢 3. Phase 3: Step-by-Step Derivation
+## 🔢 3. Step-by-Step Derivation
 
 ### 1. Part a: Deduction of Parameters and Lattice Type
 * From $L_{[110]}$ and $b = 5.0\text{ \AA}$:
@@ -96,7 +98,7 @@ tags:
 
 ---
 
-## 🎯 4. Phase 4: Units and Limits
+## 🎯 4. Units and Limits
 
 * **Anisotropic Geometry:** Unlike the cubic system, where $\{100\}$ has a lower density than $\{110\}$, in this orthorhombic crystal with $a < b < c$ the $(100)$ plane has a small area ($bc = 30\text{ \AA}^2$) containing 2 atoms, making it denser than the larger-area $(110)$ plane ($38.4\text{ \AA}^2$), which demonstrates the strong anisotropy of orthorhombic lattices.
 

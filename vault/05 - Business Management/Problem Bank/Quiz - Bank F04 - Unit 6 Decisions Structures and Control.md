@@ -1,6 +1,7 @@
 ---
-materia: Business Management
-tema: "Unit 6: the management function, decisions, structures and control"
+type: quiz
+subject: Business Management
+topic: "Unit 6: the management function, decisions, structures and control"
 bank_id: F04
 title: "Decisions, structures and control"
 category: mt2_tf_block
@@ -17,7 +18,7 @@ concepts:
   - u6-management-levels
   - u6-controlling
 difficulty: 2
-origen: "Statements written for the bank in the style of Exercise 4 of BUSINESS_SECONDPARTIAL_2026_EXAMPLES_SOL.pdf; not official exercises. Content from Topic 6, Slides 3, 5-8, 14, 16, 20, 23-24."
+sources: "Statements written for the bank in the style of Exercise 4 of BUSINESS_SECONDPARTIAL_2026_EXAMPLES_SOL.pdf; not official exercises. Content from Topic 6, Slides 3, 5-8, 14, 16, 20, 23-24."
 tags:
   - problem-bank
   - midterm-2

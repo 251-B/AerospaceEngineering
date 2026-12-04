@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 7: factors that change the loop, Curie and Néel temperatures, superconductors"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 7: factors that change the loop, Curie and Néel temperatures, superconductors"
 bank_id: B60
 title: "Loop factors, Curie and Néel temperatures and superconductors"
 category: mt2_test_block
@@ -17,7 +18,7 @@ concepts:
   - u7-type-ii-materials
   - u7-mixed-state-hc1-hc2
 difficulty: 2
-origen: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf, including adaptations of Q7 (Jan 2012 final) and Q6B/Q8b (June 2013 & June 2015 finals). Content and data from Session 15, Slides 20-29."
+sources: "Questions written for the bank in the style of Part I of MATERIALS_SECONDPARTIAL_2019.pdf, including adaptations of Q7 (Jan 2012 final) and Q6B/Q8b (June 2013 & June 2015 finals). Content and data from Session 15, Slides 20-29."
 tags:
   - problem-bank
   - midterm-2

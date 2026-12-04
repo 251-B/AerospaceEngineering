@@ -1,9 +1,11 @@
 ---
-materia: "Advanced Maths"
-tema: "Tema 4: Systems of First-Order ODEs and the Phase Plane"
+type: problem-set
+subject: Advanced Maths
+unit: 4
+topic: "Tema 4: Systems of First-Order ODEs and the Phase Plane"
 tags:
   - problem-set
-  - problemas-resueltos
+  - solved-problems
 ---
 
 # Problem Set - Chapter 4 Part 1

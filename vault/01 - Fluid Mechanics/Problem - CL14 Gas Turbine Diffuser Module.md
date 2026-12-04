@@ -1,14 +1,16 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 3: Conservation Laws"
+type: problem
+subject: Fluid Mechanics
+unit: 3
+topic: "Topic 3: Conservation Laws"
 tags:
-  - problema-examen
-  - leyes-de-conservacion
-  - momento-angular
-  - energia
+  - exam-problem
+  - conservation-laws
+  - angular-momentum
+  - energy
   - difusor
-dificultad: media
-fuente: "sources/cuatrimestre-1/01-fluid-mechanics/unit-03-conservation-laws/problemas/CL14.pdf"
+difficulty: 2
+sources: "sources/cuatrimestre-1/01-fluid-mechanics/unit-03-conservation-laws/problemas/CL14.pdf"
 id: "cl14"
 pill: "CL14: Diffuser Module"
 tags_html:
@@ -40,7 +42,7 @@ With the above simplifications, write the equations that determine the values of
 
 Source: CL14.pdf (pages 1-4, quiz of Nov 5, 2012, with typed solution). Notes.pdf, Chapter 3: integral mass balance Eq. 3.11, integral momentum balance Eq. 3.36, integral angular momentum balance Eq. 3.38, integral total energy balance Eq. 3.46.
 
-## Phase 1: Hypotheses, Data and Unknowns
+## Hypotheses, Data and Unknowns
 
 - Steady, axisymmetric; neglect $\bar{g}$; uniform properties at both sections; perfect gas, $h = c_pT = \frac{\gamma}{\gamma-1}\frac{p}{\rho}$; adiabatic walls; the module is fixed (no work).
 - Inlet: annulus $R_i < r < R_o$ (area $A_1 = \pi(R_o^2 - R_i^2)$). Exit: full disc $r < R_o$ (area $A_2 = \pi R_o^2$).
@@ -55,7 +57,7 @@ Source: CL14.pdf (pages 1-4, quiz of Nov 5, 2012, with typed solution). Notes.pd
 | $R_i$, $R_o$ | inner and outer radii | m |
 | $F$, $M$ | axial force and torque on the module | N, N$\cdot$m |
 
-## Phase 2: Frames, Control Volume and Surfaces
+## Frames, Control Volume and Surfaces
 
 - Frame fixed to the module; right-handed cylindrical basis $(\bar{e}_r, \bar{e}_\theta, \bar{e}_z)$, $\bar{e}_r\wedge\bar{e}_\theta = \bar{e}_z$, with $\bar{e}_z$ along the flow; origin on the axis.
 - Surfaces (as in the official solution): $\Sigma_{in}$ (inlet annulus, $\bar{n} = -\bar{e}_z$), $\Sigma_{out}$ (exit disc, $\bar{n} = +\bar{e}_z$), $\Sigma_w$ (inner wall of the casing and outer wall of the cone) and $\Sigma_a$ (surfaces around the stator aerofoils). All are fixed.
@@ -67,7 +69,7 @@ $$ \boxed{\,F\,\bar{e}_z = \int_{\Sigma_w,\Sigma_a}\left[p\,\bar{n} - \bar{\bar{
 
 $$ \boxed{M\,\bar{e}_z = \int_{\Sigma_w,\Sigma_a}\bar{x}\wedge\left[p\,\bar{n} - \bar{\bar{\tau}}'\cdot\bar{n}\right]d\sigma + \underbrace{\bar{M}_{ext}}_{0}\,} $$
 
-## Phase 3: Balances, Surface by Surface
+## Balances, Surface by Surface
 
 **Mass (Notes Eq. 3.11)**
 
@@ -136,7 +138,7 @@ $$ \boxed{\,\frac{\gamma}{\gamma - 1}\frac{p_1}{\rho_1} + \frac{u_1^2 + u_\theta
 > [!warning] Discrepancy with the official solution (sign of the torque)
 > CL14.pdf uses $\bar{x}\wedge\bar{e}_\theta = -r\bar{e}_z$ and obtains $M = -\frac{2\pi}{3}\rho_1u_1u_\theta(R_e^3 - R_i^3)$ (it calls the outer radius $R_e$). With the right-handed basis $(\bar{e}_r, \bar{e}_\theta, \bar{e}_z)$ one has $\bar{e}_r\wedge\bar{e}_\theta = +\bar{e}_z$, so $\bar{x}\wedge\bar{e}_\theta = +r\bar{e}_z$ and the sign is the one in (3). The magnitude is the same; physically, the torque of the gas on the stator has the sense of the incoming swirl, since the stator removes it. The computed sign is kept.
 
-## Phase 4: Interpretation, Limits and Dimensional Check
+## Interpretation, Limits and Dimensional Check
 
 - (4): the stagnation enthalpy is conserved; the kinetic energy of the swirl, $u_\theta^2/2$, is recovered as enthalpy (pressure and temperature) downstream.
 - For $u_\theta = 0$ there is nothing to remove and $M = 0$. $M$ is the torque that the mounting of the stator must withstand.

@@ -1,8 +1,11 @@
 ---
+type: topic
+subject: Engineering Mechanics
+unit: 5
 title: "Topic 5: Relative Motion"
-subject: "Mechanics Applied to Aerospace Engineering"
+course_title: "Mechanics Applied to Aerospace Engineering"
 course: "251-14165 (UC3M)"
-ground_truth: "slides/05_-_Relative_motion.pdf (Slides 1-31) & teoria/Notes.pdf (Sections 1.5, 1.7, Chapter 3, Section 4.9)"
+sources: "slides/05_-_Relative_motion.pdf (Slides 1-31) & teoria/Notes.pdf (Sections 1.5, 1.7, Chapter 3, Section 4.9)"
 tier: "Theory Master Guide"
 language: "English"
 tags:

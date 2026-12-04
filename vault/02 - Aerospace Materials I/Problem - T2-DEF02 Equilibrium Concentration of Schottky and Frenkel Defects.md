@@ -1,8 +1,10 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 2: Structure of Materials and Crystalline Defects"
-origen: "Problems T2 defects.pdf, Problem 2"
-dificultad: medium
+type: problem
+subject: Aerospace Materials I
+unit: 2
+topic: "Topic 2: Structure of Materials and Crystalline Defects"
+sources: "Problems T2 defects.pdf, Problem 2"
+difficulty: 2
 tags:
   - official-problem
   - solved
@@ -20,7 +22,7 @@ tags:
 
 ---
 
-## 📊 1. Phase 1: Hypotheses and Degrees of Freedom
+## 📊 1. Hypotheses and Degrees of Freedom
 
 ### Input Data:
 * Schottky defect formation energy: $\Delta H_s = 1.0\text{ eV/defecto}$.
@@ -34,7 +36,7 @@ tags:
 
 ---
 
-## 🧠 2. Phase 2: Frames and Change of Basis
+## 🧠 2. Frames and Change of Basis
 
 Citing the official formulations for ionic crystals [Session 4 Slide 17]:
 
@@ -51,7 +53,7 @@ Citing the official formulations for ionic crystals [Session 4 Slide 17]:
 
 ---
 
-## 🔢 3. Phase 3: Step-by-Step Derivation
+## 🔢 3. Step-by-Step Derivation
 
 ### 1. Concentration of Schottky Defects ($n_s / N$):
 * Thermal denominator:
@@ -73,7 +75,7 @@ Citing the official formulations for ionic crystals [Session 4 Slide 17]:
 
 ---
 
-## 🎯 4. Phase 4: Units and Limits
+## 🎯 4. Units and Limits
 
 1. **Absolute Thermodynamic Predominance:**
    Comparing both populations at $1000\text{ K}$:

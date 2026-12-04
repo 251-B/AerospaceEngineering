@@ -1,14 +1,16 @@
 ---
-materia: Fluid Mechanics
-tema: "Topic 3: Conservation Laws"
+type: problem
+subject: Fluid Mechanics
+unit: 3
+topic: "Topic 3: Conservation Laws"
 tags:
-  - problema-examen
-  - leyes-de-conservacion
-  - momento-angular
-  - energia
-  - chorro
-dificultad: media
-fuente: "sources/cuatrimestre-1/01-fluid-mechanics/unit-03-conservation-laws/problemas/CL16.pdf"
+  - exam-problem
+  - conservation-laws
+  - angular-momentum
+  - energy
+  - jet
+difficulty: 2
+sources: "sources/cuatrimestre-1/01-fluid-mechanics/unit-03-conservation-laws/problemas/CL16.pdf"
 id: "cl16"
 pill: "CL16: Jet on a Wedge"
 tags_html:
@@ -38,7 +40,7 @@ A plane liquid jet of constant density $\rho$, thickness $h$ and uniform velocit
 
 Source: CL16.pdf (pages 1-2, exam of Jan 14, 2013, with handwritten results). Notes.pdf: Bernoulli's equation Eq. 4.17, integral mass balance Eq. 3.11, integral momentum balance Eq. 3.36, integral angular momentum balance Eq. 3.38, integral total energy balance Eq. 3.46.
 
-## Phase 1: Hypotheses, Data and Unknowns
+## Hypotheses, Data and Unknowns
 
 - Steady, planar (per unit length in $z$), incompressible, frictionless; neglect $\bar{g}$; free jets at $p_a$ (straight parallel streamlines in the layers away from the corner, so $p = p_a$ inside them).
 - Geometry (figure): the incoming jet is centred on the $x$ axis, which passes through the corner $\bar{x}_0$; layer 1 leaves along $\bar{t}_1 = \cos\theta\,\bar{e}_x + \sin\theta\,\bar{e}_y$ on the upper face, layer 2 along $\bar{t}_2 = \cos2\theta\,\bar{e}_x - \sin2\theta\,\bar{e}_y$ on the lower face. The faces have horizontal length $L$, i.e. lengths $L/\cos\theta$ and $L/\cos2\theta$.
@@ -53,7 +55,7 @@ Source: CL16.pdf (pages 1-2, exam of Jan 14, 2013, with handwritten results). No
 | $\bar{F}$, $\bar{M}_0$ | force and moment per unit length | N/m, N$\cdot$m/m |
 | $q$ | heat flux to the wedge | W/m$^2$ |
 
-## Phase 2: Frames, Control Volume and Surfaces
+## Frames, Control Volume and Surfaces
 
 - Frame fixed to the wedge; origin at the corner $\bar{x}_0$; $\bar{e}_z$ towards the reader.
 - Surfaces: $\Sigma_0$ (incoming jet section, $\bar{n} = -\bar{e}_x$), $\Sigma_1$, $\Sigma_2$ (layer sections normal to $\bar{t}_1$, $\bar{t}_2$, $\bar{n} = \bar{t}_1, \bar{t}_2$), $\Sigma_a$ (free surfaces, $p = p_a$) and $\Sigma_w$ (wetted faces). On layer $k$, $\bar{x} - \bar{x}_0 = s\,\bar{t}_k + \eta\,\bar{m}_k$, with $\bar{m}_1 = -\sin\theta\,\bar{e}_x + \cos\theta\,\bar{e}_y$, $\bar{m}_2 = -\sin2\theta\,\bar{e}_x - \cos2\theta\,\bar{e}_y$ the unit normals pointing away from the wedge and $0 \le \eta \le h_k$.
@@ -70,7 +72,7 @@ Heat flux into the wedge per unit surface, with $\bar{n}_{\text{in}} = -\bar{n}$
 
 $$ \boxed{q = -\frac{1}{L/\cos\theta + L/\cos2\theta}\int_{\Sigma_w}\bar{q}\cdot\bar{n}_{\text{in}}\,d\sigma\,} $$
 
-## Phase 3: Bernoulli and Balances, Surface by Surface
+## Bernoulli and Balances, Surface by Surface
 
 ### 1. Velocities
 
@@ -146,7 +148,7 @@ Boxed $\Sigma_w$ term: the heat leaves the liquid towards the wedge. The kinetic
 
 $$ \rho vhc\left[\alpha T_1 + (1 - \alpha)T_2 - T_0\right] = -q\left(\frac{L}{\cos\theta} + \frac{L}{\cos2\theta}\right) \;\Longrightarrow\; \boxed{\,q = \frac{\rho cvh}{\frac{L}{\cos\theta} + \frac{L}{\cos2\theta}}\left[T_0 - \alpha T_1 - (1 - \alpha)T_2\right]\,} \tag{5} $$
 
-## Phase 4: Interpretation, Limits and Dimensional Check
+## Interpretation, Limits and Dimensional Check
 
 - Symmetric-split check: with $\alpha = 1/2$ the two layers carry equal flux and their moments about the corner cancel, (4). The force (3) is still not symmetric because the deflections $\theta$ and $2\theta$ differ.
 - Limit $\theta \to 0$: no deflection, $\bar{F} \to 0$ in (3) (both brackets vanish).

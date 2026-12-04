@@ -94,7 +94,7 @@ def fig_md(name):
 
 
 def with_figure(blocks, name, render, anchor="ul"):
-    """The blocks of a phase with the solution figure after the first block of type `anchor` (or at the end)."""
+    """The blocks of a section with the solution figure after the first block of type `anchor` (or at the end)."""
     out, done = [], name is None
     for b in blocks:
         out.append(render(b))
@@ -126,13 +126,11 @@ def card_html(P):
           '      <details class="solution-details">',
           '        <summary class="solution-summary"><span>Worked solution</span><span class="summary-hint">expand / collapse</span></summary>',
           '        <div class="solution-content">']
-    for badge, head, blocks in P["phases"]:
+    for pos, (head, blocks) in enumerate(P["sections"], 1):    # the setup figure sits in the 2nd section
         s.append('<div class="phase-block">')
-        if not badge.startswith("Phase"):                      # never "Phase N" on the page
-            s.append(f'<span class="phase-badge">{html.escape(badge)}</span>')
         s.append(f'<h3 class="phase-heading">{inline_html(head)}</h3>')
         name = fig_name(P, "setup")
-        s += with_figure(blocks, name, block_html) if badge == "Phase 2" and name else [block_html(b) for b in blocks]
+        s += with_figure(blocks, name, block_html) if pos == 2 and name else [block_html(b) for b in blocks]
         s.append('</div>')
     s += ['        </div>', '      </details>', '    </article>', '']
     return "\n".join(s)
@@ -140,9 +138,9 @@ def card_html(P):
 
 def note_md(P):
     num = P["id"].upper()
-    fm = ["---", "materia: Fluid Mechanics", 'tema: "Topic 4: The Navier-Stokes Equations"', "tags:"]
+    fm = ["---", "type: problem", "subject: Fluid Mechanics", "unit: 4", 'topic: "Topic 4: The Navier-Stokes Equations"', "tags:"]
     fm += [f"  - {t}" for t in P["tags_md"]]
-    fm += [f"dificultad: {P.get('difficulty', 'media')}", f'fuente: "{BASE}{num}.pdf"',
+    fm += [f"difficulty: {P.get('difficulty', 2)}", f'sources: "{BASE}{num}.pdf"',
            f"id: {json.dumps(P['id'])}", f"pill: {json.dumps(P['pill'])}", "tags_html:"]
     fm += [f"  - {json.dumps(t)}" for t in P["tags_html"]]
     fm += ["---", ""]
@@ -150,7 +148,7 @@ def note_md(P):
     out.append(f"# Problem {num}: {P['title']}")
     out.append("")
     out.append("> Official UC3M Navier-Stokes problem collection (Introduction to Fluid Mechanics). Part of [[Topic 4 - The Navier-Stokes Equations]]. Related: [[Concept - Navier-Poisson Constitutive Equation|Navier-Poisson law]], [[Concept - Fourier's Law and Heat Conduction|Fourier's law]], [[Formula Sheet - Topic 3 Conservation Laws|Topic 3 formula sheet]].")
-    out.append("> Method: the statement is transcribed word for word; the solution follows the four phases (setup, frames and field form, step-by-step derivation, interpretation), with continuity and each component of the Navier-Stokes equations simplified term by term and every integration constant fixed with its boundary condition.")
+    out.append("> Method: the statement is transcribed word for word; the solution follows the four steps (setup, frames and field form, step-by-step derivation, interpretation), with continuity and each component of the Navier-Stokes equations simplified term by term and every integration constant fixed with its boundary condition.")
     out.append("")
     out.append("## Statement")
     out.append("")
@@ -161,11 +159,11 @@ def note_md(P):
         out += [fig_md(fig_name(P, "statement")), ""]
     out.append(P["source_line"])
     out.append("")
-    for badge, head, blocks in P["phases"]:
-        out.append(f"## {badge}: {head}")
+    for pos, (head, blocks) in enumerate(P["sections"], 1):
+        out.append(f"## {head}")
         out.append("")
         name = fig_name(P, "setup")
-        for b in (with_figure(blocks, name, block_md) if badge == "Phase 2" and name else map(block_md, blocks)):
+        for b in (with_figure(blocks, name, block_md) if pos == 2 and name else map(block_md, blocks)):
             out.append(b)
             out.append("")
     return "\n".join(out).rstrip() + "\n"

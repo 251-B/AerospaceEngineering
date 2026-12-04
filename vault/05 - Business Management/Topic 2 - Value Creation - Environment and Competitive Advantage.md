@@ -1,7 +1,9 @@
 ---
-materia: Business Management
-tema: "Topic 2: Value Creation - Environment and Competitive Advantage"
-fuentes:
+type: topic
+subject: Business Management
+unit: 2
+topic: "Topic 2: Value Creation - Environment and Competitive Advantage"
+sources:
   - "Topic 2_ Value creation.pdf (Prof. Carmen Paz-Aparicio, UC3M), Slides 1-31"
 tags:
   - theory
@@ -9,8 +11,8 @@ tags:
   - business-management
   - strategy
   - competitive-advantage
-dificultad: medium
-prerrequisitos:
+difficulty: 2
+prerequisites:
   - "[[Topic 1 - The Firm - Types and Objectives]]"
 ---
 
@@ -221,4 +223,4 @@ Reference: Porter, M. E., *Competitive Advantage*, The Free Press, New York, 198
 
 **Back to:** [[Business Management MOC]]
 
-**Related notes:** [[Concept - External Environment Analysis (PESTEL and Porters 5 Forces)]] · [[Concept - Competitive Advantage, Cost Leadership and Differentiation]] · [[Concept - Corporate Strategy, Diversification and Vertical Integration]] · [[Concept - Porters Value Chain Analysis]] · [[Practica 2 - Business Environment and Porter 5 Forces Analysis]] · Previous: [[Topic 1 - The Firm - Types and Objectives]] · Next: [[Topic 3 - Financial Management I - Financial Statements]]
+**Related notes:** [[Concept - External Environment Analysis (PESTEL and Porters 5 Forces)]] · [[Concept - Competitive Advantage, Cost Leadership and Differentiation]] · [[Concept - Corporate Strategy, Diversification and Vertical Integration]] · [[Concept - Porters Value Chain Analysis]] · [[Practical 2 - Business Environment and Porter 5 Forces Analysis]] · Previous: [[Topic 1 - The Firm - Types and Objectives]] · Next: [[Topic 3 - Financial Management I - Financial Statements]]

@@ -1,6 +1,7 @@
 ---
-materia: Advanced Maths
-tema: "Unit 3: constant-coefficient equations, undetermined coefficients and resonance"
+type: problem
+subject: Advanced Maths
+topic: "Unit 3: constant-coefficient equations, undetermined coefficients and resonance"
 bank_id: P04
 title: "Inverse problem: rebuild y'' + a y' + b y = f from one homogeneous solution and one particular solution, then the resonant forcing e^{-x} sin 2x, an IVP and which forcings need the modified guess"
 category: midterm_1_problem
@@ -11,7 +12,7 @@ difficulty: 3
 points: 5.0
 time_minutes: 30
 official: false
-origen: "Problem written for the bank in the format and topics of MATHS_FIRSTPARTIAL_2021_G45_SOL (problem 2) and MATHS_FIRSTPARTIAL_2020_G47_SOL (problem 2); the inverse formulation (reconstructing the equation) is original to the bank; not an official exercise. Verified with scripts/am_bank/p04.py"
+sources: "Problem written for the bank in the format and topics of MATHS_FIRSTPARTIAL_2021_G45_SOL (problem 2) and MATHS_FIRSTPARTIAL_2020_G47_SOL (problem 2); the inverse formulation (reconstructing the equation) is original to the bank; not an official exercise. Verified with scripts/am_bank/p04.py"
 tags:
   - problem-bank
   - midterm-1
@@ -42,13 +43,13 @@ Afterwards the equation is driven by $f(x)=8\,e^{-x}\sin2x$, with initial data $
 
 ## Setup
 
-#### Phase 1. Hypotheses and setup
+#### Hypotheses and setup
 
 - Unknowns: first the parameters $a$, $b$, $k$ (inverse problem), then the function $y(x)$, $x\in\mathbb R$.
 - Operator: second order, linear, constant coefficients, $L[y]=y''+ay'+by$. Coefficients and forcings are continuous on $\mathbb R$, so every IVP has a unique solution on all of $\mathbb R$.
 - Superposition: $y=y_h+y_p$, with $y_h$ from the characteristic equation $r^2+ar+b=0$ and $y_p$ from undetermined coefficients.
 
-#### Phase 2. Canonical formulation
+#### Canonical formulation
 
 The equation is already in standard form. Writing $y=e^{-x}u$ (an exponential shift, **extension**: not in the course, it only organises the computation of (b)) turns $L$ into an operator on $u$ that will expose the resonance.
 
@@ -203,7 +204,7 @@ This "practical resonance" is a finite peak, not a failure of the guess: it is t
 
 ## Interpretation
 
-#### Phase 4. Asymptotic and physical checks
+#### Asymptotic and physical checks
 
 - **Limits:** as $x\to\infty$ every solution of the homogeneous equation decays like $e^{-x}$, so the long-time response to $\cos\omega x$ is $y_p$ alone; $R(0)=\frac15$ (static response $1/b$) and $R(\omega)\sim\omega^{-2}$ as $\omega\to\infty$.
 - **Checks:** $L[e^{-x}\cos2x]=0$, $L[5x-2]=25x$, $L[-2xe^{-x}\cos2x]=8e^{-x}\sin2x$ and the IVP were verified by substitution. With zero damping and forcing at the natural frequency (for example $y''+4y=8\sin2x$) the factor $x$ would grow without bound (true resonance); here $a=2$ gives the envelope $e^{-x}$, so $xe^{-x}\to0$.

@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 11: tack, peel, lap-shear and wedge durability tests, brittle versus tough peel curves and joint failure modes"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 11: tack, peel, lap-shear and wedge durability tests, brittle versus tough peel curves and joint failure modes"
 bank_id: B111
 title: "Adhesive Testing and Failure Modes"
 category: mt3_test_block
@@ -17,7 +18,7 @@ concepts:
   - u11-failure-unacceptable-peel-creep
   - u11-testing-lap-shear-numeric
 difficulty: 2
-origen: "Questions written for the bank in the style of Part I of Assessment Test III, including Q10 of the June 2016 final exam. Content from Session 24, Slides 4, 25-28 and 30-31."
+sources: "Questions written for the bank in the style of Part I of Assessment Test III, including Q10 of the June 2016 final exam. Content from Session 24, Slides 4, 25-28 and 30-31."
 tags:
   - problem-bank
   - midterm-3

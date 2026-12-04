@@ -1,6 +1,7 @@
 ---
-materia: Business Management
-tema: "Unit 4: choice between two production processes, operating leverage and price elasticity"
+type: problem
+subject: Business Management
+topic: "Unit 4: choice between two production processes, operating leverage and price elasticity"
 bank_id: M09
 title: "Tessera Brackets: a robotic or a manual cell, economic risk and a price rise"
 category: mt2_problem
@@ -11,7 +12,7 @@ difficulty: 3
 points: 2.5
 time_minutes: 24
 official: false
-origen: "Problem written for the bank in the style of Exercise 1 of BUSINESS_SECONDPARTIAL_2026_EXAMPLES_SOL.pdf and of Exercise 3 of BEP  OL Statements  Solutions.pdf; not an official exercise. Method: Topic 4, Slides 17, 37-42; Topic 5, Slide 17 and topic 5.2.2.pdf, pp. 2-3."
+sources: "Problem written for the bank in the style of Exercise 1 of BUSINESS_SECONDPARTIAL_2026_EXAMPLES_SOL.pdf and of Exercise 3 of BEP  OL Statements  Solutions.pdf; not an official exercise. Method: Topic 4, Slides 17, 37-42; Topic 5, Slide 17 and topic 5.2.2.pdf, pp. 2-3."
 tags:
   - problem-bank
   - midterm-2

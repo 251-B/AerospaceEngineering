@@ -1,8 +1,11 @@
 ---
+type: topic
+subject: Engineering Mechanics
+unit: 4
 title: "Topic 4: Angular Momentum and Central Forces (Kepler's Problem)"
-subject: "Mechanics Applied to Aerospace Engineering"
+course_title: "Mechanics Applied to Aerospace Engineering"
 course: "251-14165 (UC3M)"
-ground_truth: "slides/04_-_Angular_momentum.pdf & teoria/Notes.pdf (Chapters 4.8 & 8)"
+sources: "slides/04_-_Angular_momentum.pdf & teoria/Notes.pdf (Chapters 4.8 & 8)"
 tier: "Theory Master Guide"
 language: "English"
 tags:
@@ -310,7 +313,7 @@ Inverting to obtain $r(\theta)$ (Notes Eq. 8.14):
 $$ r(\theta) = \frac{h^2/\mu}{1 + e\cos\theta} = \frac{p}{1 + e\cos\theta}, \qquad p \equiv \frac{h^2}{\mu} $$
 where $p$ is the **semi-latus rectum** (conic parameter) and $e$ is fixed by the initial position and velocity through the expression above. This is the polar equation of a **conic section with one focus at the origin $O$**, which proves Kepler's First Law for $e < 1$.
 
-*Example (Problem 44).* With $r_i = R$, $\dot{r}_i = \tfrac{\sqrt{3}}{2}v_0$ and $h = \tfrac{1}{2}Rv_0$, the formula for $e$ gives $e = 31/35$ (worked in [[Solution Set - Topic 4 Angular Momentum and Central Forces]]).
+*Example (Problem 44).* With $r_i = R$, $\dot{r}_i = \tfrac{\sqrt{3}}{2}v_0$ and $h = \tfrac{1}{2}Rv_0$, the formula for $e$ gives $e = 31/35$ (worked in [[Problem - EM-44 The Little Prince Throwing Seeds]]).
 
 ### 7.4 First Integral in the Variable $u$ and Effective Potential
 **Why.** For a general central force $F(r)$ (Problem 42), the Binet equation becomes $u'' + u = -F(1/u)/(m h^2 u^2)$ and cannot be solved in closed form for every exponent. A first integral gives the limits of the motion without solving the equation.
@@ -320,7 +323,7 @@ $$ \xi = \frac{1}{2}h^2\left[(u')^2 + u^2\right] + V_0\!\left(\frac{1}{u}\right)
 Since $(u')^2 \ge 0$, motion is possible only where $W_{\text{eff}}(u) \le E^*$; turning points ($u' = 0$) are the roots of $W_{\text{eff}}(u) = E^*$. A minimum of $W_{\text{eff}}$ is a stable circular orbit, a maximum an unstable one. For the Newtonian potential $V_0 = -\mu u$:
 $$ W_{\text{eff}}(u) = u^2 - \frac{2\mu}{h^2}u = \left(u - \frac{\mu}{h^2}\right)^2 - \left(\frac{\mu}{h^2}\right)^2 $$
 a parabola with its minimum at $u = \mu/h^2$ (the circular orbit $r = p$); the bound motions are those with $-(\mu/h^2)^2 \le E^* < 0$. Differentiating the first integral with respect to $\theta$ and dividing by $2u'$ returns the Binet equation (check: $2u'u'' + W_{\text{eff}}'(u)\,u' = 0 \Rightarrow u'' + u - \mu/h^2 = 0$).
-For the stability of circular orbits under other power laws, see the case-by-case discussion of $\alpha = 1, 2, 3, 4$ in Problem 42 of [[Solution Set - Topic 4 Angular Momentum and Central Forces]]; `Notes.pdf` does not treat stability of circular orbits.
+For the stability of circular orbits under other power laws, see the case-by-case discussion of $\alpha = 1, 2, 3, 4$ in [[Problem - EM-42 Particle Attracted to the Origin (Advanced General Power Law)|Problem 42]]; `Notes.pdf` does not treat stability of circular orbits.
 
 ---
 

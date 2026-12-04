@@ -1,6 +1,7 @@
 ---
-materia: Engineering Mechanics
-tema: "Units 1 to 3: intrinsic kinematics and motion on a smooth curve"
+type: problem
+subject: Engineering Mechanics
+topic: "Units 1 to 3: intrinsic kinematics and motion on a smooth curve"
 bank_id: P01
 title: "Bead on a vertical helical wire: Frenet triad, constant angular acceleration and the reaction"
 category: midterm_problem
@@ -11,7 +12,7 @@ difficulty: 2
 points: 10.0
 time_minutes: 60
 official: false
-origen: "Problem written for the bank in the style of the Midterm 1 papers (MECHANICS_FIRSTPARTIAL_2015 to 2019); not an official exercise. Verified with scripts/mechanics/p01.py"
+sources: "Problem written for the bank in the style of the Midterm 1 papers (MECHANICS_FIRSTPARTIAL_2015 to 2019); not an official exercise. Verified with scripts/mechanics/p01.py"
 tags:
   - problem-bank
   - midterm-1

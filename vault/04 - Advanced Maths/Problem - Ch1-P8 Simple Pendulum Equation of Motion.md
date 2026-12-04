@@ -1,13 +1,15 @@
 ---
-materia: "Advanced Mathematics"
-tema: "Tema 1: Introduction, Modeling and Classification of ODEs"
-origen: "ProblemsCh1.pdf — Exercise 1.8"
-dificultad: media
+type: problem
+subject: Advanced Maths
+unit: 1
+topic: "Tema 1: Introduction, Modeling and Classification of ODEs"
+sources: "ProblemsCh1.pdf — Exercise 1.8"
+difficulty: 2
 tags:
-  - problema-resuelto
+  - solved-problem
   - pendulo-simple
   - newton-2a-ley
-  - conservacion-energia
+  - energy-conservation
   - no-lineal
 ---
 
@@ -19,7 +21,7 @@ Consider a simple pendulum consisting of a bob of mass $m$ at the end of a strin
 
 ---
 
-## 📊 1. Identificación de Datos e Hipótesis (Phase 1)
+## 📊 1. Identificación de Datos e Hipótesis
 
 ### Physical Setup & Coordinate Geometry:
 * **Pivot:** Fixed origin $O$ in an inertial reference frame.
@@ -36,7 +38,7 @@ Consider a simple pendulum consisting of a bob of mass $m$ at the end of a strin
 
 ---
 
-## 🧠 2. Estrategia y Planteamiento Físico (Phase 2)
+## 🧠 2. Estrategia y Planteamiento Físico
 
 We present two independent, rigorous physical formulations:
 
@@ -62,7 +64,7 @@ With $\alpha = 2$, $\beta = 0$: $\frac gl(\sin2\theta_1 - 2\sin\theta_1) = \frac
 
 ---
 
-## 🔢 3. Resolución Matemática Paso a Paso (Phase 3)
+## 🔢 3. Resolución Matemática Paso a Paso
 
 ### Method 1: Newton's Second Law along the Tangential Direction
 
@@ -133,7 +135,7 @@ $$ \mathbf{\ddot{\theta}(t) + \frac{g}{l} \sin\theta(t) = 0} \tag{5} $$
 
 ---
 
-## 🎯 4. Resultado Final y Análisis Físico (Phase 4)
+## 🎯 4. Resultado Final y Análisis Físico
 
 ### Final Equation of Motion:
 $$ \mathbf{\frac{d^2\theta}{dt^2} + \frac{g}{l} \sin\theta = 0} $$

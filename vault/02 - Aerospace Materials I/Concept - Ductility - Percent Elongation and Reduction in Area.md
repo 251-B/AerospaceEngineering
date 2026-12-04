@@ -1,15 +1,18 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 5: Mechanical Properties"
-fuentes: "Session 11 T5 Mechanical properties I.pdf, Slides 32-33"
+type: concept
+subject: Aerospace Materials I
+unit: 5
+topic: "Topic 5: Mechanical Properties"
+sources: "Session 11 T5 Mechanical properties I.pdf, Slides 32-33"
 tags:
   - concept
   - ductility
   - percent-elongation
   - reduction-of-area
-dificultad: medium
-prerrequisitos:
+difficulty: 2
+prerequisites:
   - "[[Concept - Tensile Strength, Necking and Fracture Stress]]"
+summary: "Defines ductility and gives the post-fracture formulas for percent elongation and percent reduction in area."
 ---
 
 # Concept: Ductility - Percent Elongation and Reduction in Area
@@ -29,7 +32,7 @@ prerrequisitos:
 - Slide 33: percent reduction in area.
 
 ## Related
-- [[Topic 5 - Mechanical Properties]] (Section 7.4)
+- [[Topic 5 - Mechanical Properties#7.4 Ductility Session 11 Slides 32-33|7.4 Ductility]]
 - [[Concept - Toughness and Modulus of Resilience]]
 
 **Back to:** [[Topic 5 - Mechanical Properties]]

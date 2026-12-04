@@ -1,6 +1,7 @@
 ---
-materia: Aerospace Materials I
-tema: "Unit 10: why polymer matrices dominate aerospace composites, certification pyramid, thermosets (epoxy, BMI, polyimide, polyester, phenolic) vs thermoplastics (PEEK, PPS, PSF, PES, PI, PEI) and resin additives"
+type: quiz
+subject: Aerospace Materials I
+topic: "Unit 10: why polymer matrices dominate aerospace composites, certification pyramid, thermosets (epoxy, BMI, polyimide, polyester, phenolic) vs thermoplastics (PEEK, PPS, PSF, PES, PI, PEI) and resin additives"
 bank_id: B96
 title: "Polymer matrices: thermosets vs thermoplastics"
 category: mt3_test_block
@@ -17,7 +18,7 @@ concepts:
   - u10-thermoset-matrix-tp-shelf-strain
   - u10-thermoset-matrix-tp-crystallinity
 difficulty: 2
-origen: "Practice items written for the bank in the style of Part I of MATERIALS_THIRDPARTIAL_2020.pdf; not official exercises. Content and data from Session 22 Slides 1-15."
+sources: "Practice items written for the bank in the style of Part I of MATERIALS_THIRDPARTIAL_2020.pdf; not official exercises. Content and data from Session 22 Slides 1-15."
 tags:
   - problem-bank
   - midterm-3

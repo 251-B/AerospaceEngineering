@@ -1,14 +1,17 @@
 ---
-materia: "Aerospace Materials I"
-tema: "Topic 5: Mechanical Properties"
-fuentes: "Session 11 T5 Mechanical properties I.pdf, Slides 34-35"
+type: concept
+subject: Aerospace Materials I
+unit: 5
+topic: "Topic 5: Mechanical Properties"
+sources: "Session 11 T5 Mechanical properties I.pdf, Slides 34-35"
 tags:
   - concept
   - toughness
   - resilience
-dificultad: medium
-prerrequisitos:
+difficulty: 2
+prerequisites:
   - "[[Concept - Hooke's Law, Young's Modulus and Non-Linear Elasticity]]"
+summary: "Defines toughness and the modulus of resilience as areas under the stress-strain curve up to fracture and yield."
 ---
 
 # Concept: Toughness and Modulus of Resilience
@@ -28,7 +31,7 @@ prerrequisitos:
 - Slide 35: modulus of resilience and the area under the linear part.
 
 ## Related
-- [[Topic 5 - Mechanical Properties]] (Sections 7.5 and 7.6)
+- [[Topic 5 - Mechanical Properties#7.5 Toughness Session 11 Slide 34|7.5 Toughness]] and [[Topic 5 - Mechanical Properties#7.6 Modulus of resilience Session 11 Slide 35|7.6 Modulus of resilience]]
 - [[Concept - Yield Strength and the 0.2 Percent Offset]]
 
 **Back to:** [[Topic 5 - Mechanical Properties]]

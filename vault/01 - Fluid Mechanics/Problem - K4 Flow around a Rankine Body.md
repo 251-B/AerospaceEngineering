@@ -1,15 +1,17 @@
 ---
-materia: Fluid Mechanics
-tema: "Tema 2: Flow Kinematics"
+type: problem
+subject: Fluid Mechanics
+unit: 2
+topic: "Tema 2: Flow Kinematics"
 tags:
-  - problema-examen
-  - cinematica
-  - potencial
+  - exam-problem
+  - kinematics
+  - potential
   - semicuerpo-rankine
-  - punto-de-remanso
-  - funcion-de-corriente
-dificultad: media
-fuente: "sources/cuatrimestre-1/01-fluid-mechanics/unit-02-flow-kinematics/problemas/K4.pdf"
+  - stagnation-point
+  - stream-function
+difficulty: 2
+sources: "sources/cuatrimestre-1/01-fluid-mechanics/unit-02-flow-kinematics/problemas/K4.pdf"
 ---
 
 # Problem K4: Source in a Uniform Stream (Rankine Half-Body)
@@ -32,7 +34,7 @@ corresponding to the superposition of a uniform stream of velocity $U_\infty$ an
 
 Source: K4.pdf (page 1). Notes.pdf, Chapter 2: potential Eq. (2.34), gradient in orthogonal coordinates Eq. (2.3), stagnation points Eq. (2.11), trajectories Eqs. (2.12)-(2.15), stream lines Eq. (2.21), stream function Eqs. (2.40)-(2.45), velocity gradient Eq. (2.46).
 
-## Phase 1: Hypotheses, Degrees of Freedom and Data
+## Hypotheses, Degrees of Freedom and Data
 
 - Planar flow in the plane $(r,\theta)$ (or $(x,y)$), steady, derived from a potential: $\mathbf{v} = \nabla\varphi$. The flow is irrotational and, since $\nabla^2\varphi = 0$ for $r > 0$, incompressible.
 - The point $r = 0$ is the source and is excluded from the domain. Because the problem is two-dimensional, $Q$ is the volume flux per unit length normal to the plane.
@@ -47,7 +49,7 @@ Source: K4.pdf (page 1). Notes.pdf, Chapter 2: potential Eq. (2.34), gradient in
 | $\psi$ | stream function | m$^2$/s |
 | $r_s = Q/(2\pi U_\infty)$ | distance source-stagnation point (derived in 3.4) | m |
 
-## Phase 2: Coordinates, Frames and Changes of Variable
+## Coordinates, Frames and Changes of Variable
 
 - Inertial frame at rest with the source. Cartesian basis $(\mathbf{e}_x,\mathbf{e}_y)$ and polar basis $(\mathbf{e}_r,\mathbf{e}_\theta)$ with $x = r\cos\theta$, $y = r\sin\theta$.
 - Change of basis (rotation by $\theta$): $\mathbf{e}_r = \cos\theta\,\mathbf{e}_x + \sin\theta\,\mathbf{e}_y$, $\mathbf{e}_\theta = -\sin\theta\,\mathbf{e}_x + \cos\theta\,\mathbf{e}_y$, so that
@@ -56,13 +58,13 @@ This matrix has determinant $\cos^2\theta + \sin^2\theta = 1$ and its inverse is
 - Gradient in polar coordinates (scale factors $h_r = 1$, $h_\theta = r$, Eq. 2.3): $\nabla\varphi = \partial_r\varphi\,\mathbf{e}_r + r^{-1}\partial_\theta\varphi\,\mathbf{e}_\theta$.
 - For part 5, local non-dimensional coordinates around the stagnation point and a non-dimensional time are introduced.
 
-## Phase 3: Step-by-Step Derivation
+## Step-by-Step Derivation
 
 ### 3.1 Velocity components
 
 Why this tool: for a potential flow $\mathbf{v} = \nabla\varphi$ (Eq. 2.34); in polar coordinates the gradient has the scale factors above.
 $$ v_r = \frac{\partial\varphi}{\partial r} = \frac{Q}{2\pi r} + U_\infty\cos\theta, \qquad v_\theta = \frac{1}{r}\frac{\partial\varphi}{\partial\theta} = -U_\infty\sin\theta. $$
-Cartesian components by the rotation of Phase 2:
+Cartesian components by the rotation of the Coordinates, Frames and Changes of Variable section:
 $$ v_x = v_r\cos\theta - v_\theta\sin\theta = \frac{Q\cos\theta}{2\pi r} + U_\infty\left(\cos^2\theta + \sin^2\theta\right) = \boxed{\,\frac{Q}{2\pi}\frac{x}{x^2+y^2} + U_\infty,\,} $$
 $$ v_y = v_r\sin\theta + v_\theta\cos\theta = \frac{Q\sin\theta}{2\pi r} + U_\infty\left(\sin\theta\cos\theta - \sin\theta\cos\theta\right) = \boxed{\,\frac{Q}{2\pi}\frac{y}{x^2+y^2}.\,} $$
 Flux check: on any circle of radius $r$ around the source, $\oint v_r\,r\,d\theta = \int_0^{2\pi}\left(\tfrac{Q}{2\pi} + U_\infty r\cos\theta\right)d\theta = Q + U_\infty r\left[\sin\theta\right]_0^{2\pi} = Q$, so $Q$ is indeed the source flux.
@@ -125,7 +127,7 @@ The product $\xi\eta$ is constant along each trajectory, so paths and streamline
 > [!warning] Reading of the official handwritten solution
 > In K4.pdf (part 5), as legible in the scan, the local variable is defined as $\xi = (x - r_0)/r_0$ with $r_0 = Q/(2\pi U_\infty)$. The stagnation point found in part 4 of the same solution is at $\theta = \pi$, i.e. $x = -r_0$, so the local variable must be $\xi = (x + r_0)/r_0$ (written $r_s$ here); otherwise $\xi$ would not be small at the stagnation point. With the corrected definition the handwritten results $V_\xi = -\xi$, $V_\eta = \eta$, $\xi\eta = \xi_0\eta_0$, $\xi = \xi_0e^{-\tau}$, $\eta = \eta_0e^{\tau}$ are recovered. The handwritten solution also reuses $r_0$ both for the initial radius of a particle (part 3) and for the stagnation distance; here $r_i$ and $r_s$ are used.
 
-## Phase 4: Interpretation, Limits and Dimensional Check
+## Interpretation, Limits and Dimensional Check
 
 - Far field: $r \to \infty$ gives $\mathbf{v} \to U_\infty\mathbf{e}_x$; near the source $v_r \to Q/(2\pi r)$, a purely radial outflow.
 - Limits: $Q \to 0$ gives $r_s \to 0$ and the uniform stream, with streamlines $y = $ const (3.2 reduces to $r\sin\theta = $ const); $U_\infty \to 0$ gives $r_s \to \infty$, the pure source with radial streamlines $\theta = $ const.

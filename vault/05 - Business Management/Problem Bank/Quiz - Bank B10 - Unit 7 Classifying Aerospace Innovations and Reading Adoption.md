@@ -1,6 +1,7 @@
 ---
-materia: Business Management
-tema: "Unit 7: the four pairs of innovation types applied to aerospace cases, S-curves, diffusion and design dominance"
+type: quiz
+subject: Business Management
+topic: "Unit 7: the four pairs of innovation types applied to aerospace cases, S-curves, diffusion and design dominance"
 bank_id: B10
 title: "Classifying aerospace innovations and reading adoption curves"
 category: mt2_mcq_block
@@ -17,7 +18,7 @@ concepts:
   - u7-network-externalities
   - u7-dominant-design-consequence
 difficulty: 2
-origen: "Questions written for the bank; multiple-choice is a practice format added for the portal (the examples PDF BUSINESS_SECONDPARTIAL_2026_EXAMPLES_SOL.pdf has no multiple-choice part and no Topic 7 exercise); not official exercises. Content from Topic 7, Slides 11-19."
+sources: "Questions written for the bank; multiple-choice is a practice format added for the portal (the examples PDF BUSINESS_SECONDPARTIAL_2026_EXAMPLES_SOL.pdf has no multiple-choice part and no Topic 7 exercise); not official exercises. Content from Topic 7, Slides 11-19."
 tags:
   - problem-bank
   - midterm-2
