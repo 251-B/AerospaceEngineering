@@ -1,0 +1,272 @@
+\documentclass[11pt,a4paper]{article}
+
+%==============================================================
+% PACKAGES
+%==============================================================
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[english]{babel}
+\usepackage{microtype}
+\newcommand{\dt}[1]{\dot{#1}}
+\newcommand{\ddt}[1]{\ddot{#1}}
+
+% --- Layout ---
+\usepackage[margin=2.0cm,top=2.0cm,bottom=2.0cm]{geometry}
+\setlength{\headheight}{14pt}
+\usepackage{fancyhdr}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\titlespacing*{\section}{0pt}{1.2ex plus 0.2ex minus 0.1ex}{0.5ex plus 0.1ex minus 0.1ex}
+\titlespacing*{\subsection}{0pt}{0.9ex plus 0.2ex minus 0.1ex}{0.3ex plus 0.1ex minus 0.1ex}
+
+% --- Spacing around equations ---
+\setlength{\abovedisplayskip}{5pt plus 1pt minus 1pt}
+\setlength{\belowdisplayskip}{5pt plus 1pt minus 1pt}
+\setlength{\abovedisplayshortskip}{2pt plus 1pt minus 1pt}
+\setlength{\belowdisplayshortskip}{2pt plus 1pt minus 1pt}
+
+% --- Mathematics and units ---
+\usepackage{amsmath, amssymb, amsfonts}
+\usepackage{bm}
+\usepackage{siunitx}
+\sisetup{per-mode=symbol}
+
+% --- Figures and tables ---
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{caption}
+\usepackage{booktabs}
+\usepackage{float}
+\graphicspath{{figures/}}
+\captionsetup{font=small}
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\bottomfraction}{0.8}
+\renewcommand{\textfraction}{0.07}
+\renewcommand{\floatpagefraction}{0.85}
+\setcounter{topnumber}{3}
+\setcounter{totalnumber}{4}
+\setlength{\floatsep}{8pt plus 2pt minus 2pt}
+\setlength{\textfloatsep}{10pt plus 2pt minus 2pt}
+\setlength{\intextsep}{8pt plus 2pt minus 2pt}
+\captionsetup{skip=4pt}
+
+% --- Links and cross-references (load last) ---
+\usepackage[hidelinks]{hyperref}
+\usepackage[capitalise,noabbrev]{cleveref}
+
+%==============================================================
+% DOCUMENT DATA
+%==============================================================
+\newcommand{\labnumber}{3-4}
+\newcommand{\labgroup}{LA}
+
+\title{Compound Double Pendulum}
+\author{Aimar Álvarez Iglesias \and
+        Héctor González Rodríguez \and
+        Santiago Hernández Bejarano}
+\date{December 2026}
+
+%==============================================================
+% STYLE
+%==============================================================
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{Mechanics Applied to Aerospace Engineering}
+\rhead{Lab \labnumber{} -- Group \labgroup}
+\cfoot{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\makeatletter
+\renewcommand{\maketitle}{%
+  \begin{titlepage}
+    \centering
+    \vspace*{0.2cm}
+    \IfFileExists{logo_uc3m.png}{%
+      \includegraphics[width=0.30\textwidth]{logo_uc3m.png}\par
+      \vspace{0.8cm}
+    }{\vspace{1.5cm}}
+    {\Large\bfseries Universidad Carlos III de Madrid\par}
+    \vspace{0.25cm}
+    {\large Aerospace Engineering\par}
+    \vspace{1.2cm}
+    \noindent\rule{\linewidth}{0.5pt}\par
+    \vspace{0.4cm}
+    {\huge\bfseries Laboratory Report \labnumber\par}
+    \vspace{0.35cm}
+    {\LARGE \@title\par}
+    \vspace{0.4cm}
+    \noindent\rule{\linewidth}{0.5pt}\par
+    \vspace{1.0cm}
+    {\large Mechanics Applied to Aerospace Engineering\par}
+    \vspace{0.25cm}
+    {\large Laboratory Group \labgroup\par}
+    \vspace{1.0cm}
+    {\large\bfseries Authors\par}
+    \vspace{0.3cm}
+    {\large\def\and{\\}\renewcommand{\arraystretch}{1.3}%
+     \begin{tabular}{c}\@author\end{tabular}\par}
+    \vfill
+    {\large \@date\par}
+    \vspace*{0.2cm}
+  \end{titlepage}}
+\makeatother
+
+%==============================================================
+\begin{document}
+%==============================================================
+
+\maketitle
+
+%==============================================================
+\section{Introduction}
+A compound double pendulum is two rigid bars joined by a pivot, with the first bar hanging from a fixed pivot. It has only two degrees of freedom, the angles $\theta_1$ and $\theta_2$ of the bars with the downward vertical, but when it is released from a high position its motion looks erratic and two releases that seem identical end up doing different things.
+
+In the first session we recorded the pendulum with a phone, followed the three pivots in the video and obtained the angles, the trajectories, the velocities of the centres of mass and the energy. In the second session we integrated the equations of motion of the guidelines \cite{guidelines} in MATLAB with \texttt{ode23s}, starting from the measured initial conditions, and compared the model with the video. The last part looks at what a perturbation of $10^{-10}$~rad in the initial angles does to the motion. \Cref{sec:method} explains the setup and the model, \cref{sec:exp} and \cref{sec:num} give the results of each session and \cref{sec:conclusions} sums up.
+
+%==============================================================
+\section{Methodology}\label{sec:method}
+\subsection{Setup and recording}
+Both bars of our configuration are aluminium bars of length $l=\SI{300}{mm}$ and width $w=\SI{50}{mm}$, with rounded tips, mass $m=\SI{480}{g}$ and a distance $L=\SI{247}{mm}$ between their pivots. The pivots sit on the axis of each bar, at the same distance from both tips, so the centre of mass of each bar is halfway between its two pivots, $R=L/2$ \cite{notes}. Each pivot carries a coloured marker: blue at the fixed pivot $P_1$, red at the joint $P_2$ and green at the free end $P_3$ (\cref{fig:setup}).
+
+The bars were lifted to the position of \cref{fig:setup} and released from rest. The phone recorded 565 frames at a constant \SI{30}{fps} (we read the time of every frame before cropping and all the steps were \SI{0.033333}{s}). This is below the \SI{60}{fps} and the \SI{20}{s} that the guidelines ask for \cite{guidelines}: the clip after the release lasts \SI{17.07}{s}. Comparing consecutive frames, the release happens between frames 52 and 53, so the analysis starts at frame 53, which we take as $t=0$ with $\dt\theta_1(0)=\dt\theta_2(0)=0$. That leaves 513 frames.
+
+\begin{figure}[!htb]
+\centering
+\includegraphics[width=0.55\textwidth]{Fig_1.png}
+\caption{First frame of the analysis ($t=0$), with the three pivots found by the tracker.}\label{fig:setup}
+\end{figure}
+
+\subsection{Moment of inertia with rounded tips}
+A bar is a rectangle of $(l-w)\times w$ plus two half discs of radius $r=w/2$ at the tips. The density is uniform, so the mass of each part is proportional to its area, which gives $m_{\text{rect}}$ and the mass $m_h$ of each half disc. The rectangle gives $m_{\text{rect}}[(l-w)^2+w^2]/12$ about $G$. For a half disc, Steiner's theorem has to be applied from its own centroid, which is at $d=4r/(3\pi)$ from the straight edge, and not from the centre of that edge. With $a=(l-w)/2$ the distance from $G$ to the straight edge, the centroid of the half disc is at $a+d$ from $G$ and
+\begin{equation}
+I_h=m_h\Big(\frac{r^2}{2}-d^2\Big)+m_h(a+d)^2=m_h\Big(\frac{r^2}{2}+a^2+2ad\Big),\qquad
+I_G=\frac{m_{\text{rect}}}{12}\big[(l-w)^2+w^2\big]+2I_h .
+\label{eq:inertia}
+\end{equation}
+This gives $I_1=I_2=\SI{3.458e-3}{kg\,m^2}$. The thin bar formula $ml^2/12$ gives \SI{3.600e-3}{kg\,m^2}, which is larger because it keeps the same mass per unit length up to the ends, while the rounded tips narrow there and leave less mass far from $G$. The thickness does not enter $I_G$, and the holes of the pivots and the bearings are neglected.
+
+\subsection{Kinematics and energy}
+With $x$ to the right, $y$ up and the origin at $P_1$, the positions of the centres of mass are \cite{guidelines}
+\begin{equation}
+x_1=R_1\sin\theta_1,\quad y_1=-R_1\cos\theta_1,\qquad
+x_2=L_1\sin\theta_1+R_2\sin\theta_2,\quad y_2=-L_1\cos\theta_1-R_2\cos\theta_2 ,
+\label{eq:pos}
+\end{equation}
+and, differentiating with the chain rule,
+\begin{equation}
+\dt x_1=\dt\theta_1R_1\cos\theta_1,\quad \dt y_1=\dt\theta_1R_1\sin\theta_1,\qquad
+\dt x_2=\dt\theta_1L_1\cos\theta_1+\dt\theta_2R_2\cos\theta_2,\quad \dt y_2=\dt\theta_1L_1\sin\theta_1+\dt\theta_2R_2\sin\theta_2 .
+\label{eq:vel}
+\end{equation}
+Each bar turns about its own centre of mass while that point moves, so its kinetic energy has a rotation part and a translation part, and its potential energy depends on the height of $G_i$ \cite{notes}:
+\begin{equation}
+T_i=\tfrac12I_i\dt\theta_i^2+\tfrac12m_i\big(\dt x_i^2+\dt y_i^2\big),\qquad V_i=m_ig\,y_i,\qquad E_i=T_i+V_i,\qquad E=E_1+E_2 .
+\label{eq:energy}
+\end{equation}
+The weights are inside $V_i$. The reaction at $P_1$ does no work because $P_1$ does not move, and the force at $P_2$ does work on one bar and the same work with opposite sign on the other. So without friction $E$ is conserved but $E_1$ and $E_2$ are not. With both bars hanging at rest, $E_{\text{rest}}=-m_1gR_1-m_2g(L_1+R_2)$.
+
+The angular accelerations $\ddt\theta_1$ and $\ddt\theta_2$ come from Newton's law for each bar and the moment equation about each $G_i$, eliminating the four components of the forces at $P_1$ and $P_2$. The result is Eqs.~(3.14)--(3.16) of the guidelines \cite{guidelines}, which our function \texttt{diffeq} codes with the same symbols.
+
+\subsection{Video processing}
+The tracker of the course was rewritten with basic MATLAB functions, because the computer we used has no Image Processing Toolbox. For every frame it computes a score for each colour (the excess of that channel over the other two), smooths it with a small Gaussian kernel and takes the weighted centroid of the pixels above a threshold. The blue marker is searched near its calibrated position, the red one on a ring of radius $L_1$ around the blue one and the green one on a ring of radius $L_2$ around the red one. Frames where a marker is not found are filled by interpolation; this happened in 4 frames for the blue marker and never for the other two. The origin is the median position of the blue marker and the scale is the median blue to red distance divided by $L_1$: \SI{1059.9}{px/m}, against \SI{1057.0}{px/m} from the calibration of the first frame. The positions are smoothed with a Savitzky-Golay filter of 5 frames, which is \SI{0.17}{s} at \SI{30}{fps}.
+
+The angles are $\theta_1=\operatorname{atan2}(x_{P_2},-y_{P_2})$ and $\theta_2=\operatorname{atan2}(x_{P_3}-x_{P_2},-(y_{P_3}-y_{P_2}))$, followed by \texttt{unwrap}, because each time bar 2 goes over the top its angle would jump by $2\pi$. The initial angles are taken from the positions before the smoothing, which deforms the ends of the signal. The centres of mass are $G_1=P_2/2$ and $G_2=(P_2+P_3)/2$, and their velocities are obtained with central differences (\texttt{gradient}), whose error goes as $\Delta t^2$ instead of $\Delta t$ for forward differences \cite{notes}.
+
+\subsection{Numerical integration}
+The state vector is $\bm X=[\theta_1,\theta_2,\dt\theta_1,\dt\theta_2]^T$ \cite{notes}, so $\dt{\bm X}=[X_3,X_4,\ddt\theta_1,\ddt\theta_2]^T$ with the accelerations of Eqs.~(3.14)--(3.16). It is integrated with \texttt{ode23s}, as the guidelines ask, with relative and absolute tolerances of $10^{-8}$ and $10^{-10}$, from $\bm X(0)=[\theta_1(0),\theta_2(0),0,0]^T$, and the solution is stored at the times of the video frames so both can be subtracted. Positions, velocities and energies are then computed from $\bm X$ with \cref{eq:pos,eq:vel,eq:energy}, with $L_1=L_2=\SI{0.247}{m}$, $R_1=R_2=L/2$ and $g=\SI{9.81}{m/s^2}$.
+
+%==============================================================
+\section{Experimental results}\label{sec:exp}
+\subsection{Initial conditions and angles}
+In the first frame $\theta_1(0)=\SI{1.7633}{rad}$ ($101.0^\circ$) and $\theta_2(0)=\SI{2.5845}{rad}$ ($148.1^\circ$), so both bars start above the horizontal and bar 2 is close to upside down. As a check of the tracking, the measured distance between $P_1$ and $P_2$ is $L_1=0.2472\pm\SI{0.0012}{m}$; its mean equals the nominal $L_1$ by construction of the scale, but its spread of about \SI{1}{mm} is the size of the jitter of the markers. The distance between $P_2$ and $P_3$ is an independent measurement and gives $L_2=0.2448\pm\SI{0.0052}{m}$, \SI{2}{mm} short of the real \SI{0.247}{m}. Its larger spread comes from the green marker, which moves fastest and is blurred in some frames.
+
+\Cref{fig:exp}a shows the measured angles. Bar 1 never goes over the top: $\theta_1$ stays between \SI{-2.15}{rad} and \SI{1.81}{rad}. Bar 2 does: $\theta_2$ goes from \SI{2.66}{rad} down to \SI{-46.28}{rad}, a net span of 7.79 turns, almost all of them between \SI{2}{s} and \SI{10}{s}. After that bar 2 only swings around $-14\pi$, because it no longer has the energy to reach the top. The trajectories in \cref{fig:exp}b and c follow from this: $P_2$ and $G_1$ draw arcs of circle of radius $L_1$ and $R_1$, while $P_3$ and $G_2$ fill a region below the fixed pivot. The short line at the top right is the start of the motion, when $P_3$ is above $P_1$.
+
+\begin{figure}[!htb]
+\centering
+\includegraphics[width=0.85\textwidth]{Fig_2.png}
+\caption{Experiment: (a) angles of the two bars; (b), (c) trajectories of the pivots and the centres of mass. The black dot is $P_1$.}\label{fig:exp}
+\end{figure}
+
+\subsection{Velocities and energy}
+The largest speeds are \SI{1.62}{m/s} for $G_1$ and \SI{3.02}{m/s} for $G_2$, both in the first seconds, when bar 2 spins. \Cref{fig:expE} shows $T$, $V$ and $E$ of the whole system. At $t=0$ the bars are released from rest and $E(0)=\SI{0.8259}{J}$ is almost all potential energy ($V=\SI{0.8192}{J}$); the remaining \SI{0.0067}{J} is the small velocity that the differentiation gives at the first frame. Then $T$ and $V$ exchange energy in every swing, but their sum does not stay constant. Two different things are mixed in the black curve:
+\begin{itemize}[noitemsep,topsep=2pt]
+\item A downward trend. The one second means (black dots) fall from \SI{0.6001}{J} in the first second to \SI{-1.6772}{J} in the last one. Measured from the energy at rest, the system goes from \SI{2.9262}{J} to \SI{0.6489}{J}, so 78\% of the energy is lost between the first and the last second of the video. The fall continues at the end of the video, when the bars move slowly and the air can do little, so most of it has to be friction in the bearings of the pivots.
+\item Spikes of up to \SI{0.7277}{J} between two frames. They come from differentiating noisy positions: dividing a small error in position by a time step of \SI{0.033}{s} gives a large error in velocity, and more so when a fast marker is blurred. They go up and down, while friction can only take energy away.
+\end{itemize}
+The drop in the first second, from \SI{0.8259}{J} to a mean of \SI{0.6001}{J}, is probably partly physical and partly an effect of the processing: the smoothing window of \SI{0.17}{s} cuts the peaks of the velocity when bar 2 moves fastest, so $T$ is underestimated there.
+
+\begin{figure}[!htb]
+\centering
+\includegraphics[width=0.9\textwidth]{Fig_3.png}
+\caption{Experiment: kinetic, potential and total energy of the system, with the mean of $E$ over each second.}\label{fig:expE}
+\end{figure}
+
+%==============================================================
+\section{Numerical results}\label{sec:num}
+\subsection{Angles and phase portraits}
+With the measured initial conditions, the model also makes bar 2 go over the top many times: $\theta_2$ goes from \SI{2.62}{rad} to \SI{-46.68}{rad}, a net span of 7.8 turns, while bar 1 only swings (\cref{fig:numtheta}a). In the phase portraits (\cref{fig:numtheta}b and c) the angle is taken back to $[-\pi,\pi]$, so a turn of bar 2 appears as a curve that leaves through one side and comes in through the other. Neither curve closes on itself: the state never repeats in \SI{17}{s}, which is the difference with a single pendulum, whose portrait is a closed curve for each energy. The curves of bar 2 cover the whole range of angles, while those of bar 1 stay in a band around $\theta_1=0$.
+
+\begin{figure}[!htb]
+\centering
+\includegraphics[width=0.9\textwidth]{Fig_4.png}
+\caption{Model: (a) angles; (b), (c) phase portraits, with the angle taken to $[-\pi,\pi]$.}\label{fig:numtheta}
+\end{figure}
+
+\subsection{Energy}
+The model starts with $E(0)=\SI{0.8273}{J}$, and the largest change of $E$ in the whole run is \SI{2.06e-5}{J} (\cref{fig:numE}b). This change is numerical: \texttt{ode23s} is a low order method meant for stiff problems, and with our tolerances it loses a little energy at each step. It is tiny compared with the energy each bar exchanges. As shown in \cref{fig:numE}a, $E_1$ moves between \SI{-0.573}{J} and \SI{1.098}{J} and $E_2$ between \SI{-0.271}{J} and \SI{1.400}{J}, always in opposite directions. This is the work of the force at $P_2$, which takes energy from one bar and gives the same amount to the other.
+
+\begin{figure}[!htb]
+\centering
+\includegraphics[width=0.9\textwidth]{Fig_5.png}
+\caption{Model: (a) energy of each bar and total energy; (b) change of the total energy, which is too small to be seen in (a).}\label{fig:numE}
+\end{figure}
+
+\subsection{Comparison with the experiment}
+\Cref{fig:comp} puts the video (dots) and the model (lines) together. In the first second the agreement is good: the largest differences are \SI{0.330}{rad} for $\theta_1$ and \SI{0.631}{rad} for $\theta_2$, and the zoom in \cref{fig:comp}c and d shows that the model follows the first swing of both bars. We take as separation time the first instant where one angle differs by more than \SI{1}{rad}, which is $t=\SI{1.27}{s}$ (dashed line). Up to then, $P_3$ is never more than \SI{0.274}{m} from its predicted position. The separation happens when bar 2 approaches the top: in the video it rises to almost upside down at about \SI{1.5}{s} and then starts to spin, while in the model it does not rise that high (\cref{fig:comp}d). From there on, the curves only share their general behaviour. The net span of $\theta_2$ is almost the same, 7.79 turns in the video and 7.8 in the model, but this is a coincidence of the extremes: the turns happen at different times, the model also turns back and spins again, and it keeps swinging with large amplitude while the real pendulum slows down.
+
+Several sources of error explain this, and our data support each of them:
+\begin{itemize}[noitemsep,topsep=2pt]
+\item Initial conditions. The release happened somewhere in the \SI{33}{ms} before frame 53, so the bars may have been moving already at $t=0$, and the angles have an error of the order of the jitter of the markers. Near the top of bar 2 a small change is enough to decide whether it goes over or not, as the extra study below shows.
+\item Friction in the pivots. The model has none, and the experiment loses 78\% of its energy. This explains why the real bar 2 stops spinning after \SI{10}{s} and the model does not.
+\item Inertia and geometry. The holes, bearings, screws and markers change $m$, $I_G$ and the position of $G$, and the measured $L_2$ is \SI{2}{mm} shorter than the nominal one, which points to a small perspective error (the phone was not exactly parallel to the plane of the bars).
+\item Video. At \SI{30}{fps} a fast marker moves several centimetres between frames and appears blurred, and the smoothing needed to remove the noise also cuts the fastest changes.
+\end{itemize}
+A better comparison would need a higher frame rate, a release that is filmed and some measure of the friction at the pivots.
+
+\begin{figure}[!htb]
+\centering
+\includegraphics[width=0.9\textwidth]{Fig_6.png}
+\caption{Video (dots) against model (lines): (a), (b) angles; (c), (d) first \SI{3}{s}; (e), (f) trajectories of the pivots and centres of mass in the first \SI{3}{s}. The dashed line is the separation time.}\label{fig:comp}
+\end{figure}
+
+\subsection{Perturbation of the initial conditions}
+Finally, both bars start at rest at the same angle, $\theta_1(0)=\theta_2(0)=\theta_0$, and each case is compared with a second run that starts at $\theta_0+\varepsilon$, with $\varepsilon=\SI{e-10}{rad}$. Both runs are stored at the same times, $t=0,0.005,\dots,\SI{20}{s}$, so their difference can be computed point by point (\cref{fig:pert}).
+
+For $\theta_0=45^\circ$ the difference stays small: the largest values in \SI{20}{s} are \SI{5.9e-10}{rad} for $\theta_1$ and \SI{1.2e-9}{rad} for $\theta_2$, and at \SI{5}{s} $|\Delta\theta_2|$ is \SI{1.3e-10}{rad}, the same size as $\varepsilon$. At this energy the bars only swing and the two runs stay together. For $\theta_0=135^\circ$, $|\Delta\theta_2|$ at \SI{5}{s} is already \SI{1.9e-5}{rad} and it reaches \SI{1}{rad} at $t=\SI{8.00}{s}$. In \cref{fig:pert} it grows as a straight line in logarithmic scale, ten orders of magnitude in \SI{8}{s}, so it is multiplied by ten about every \SI{0.8}{s} until it is as large as the angles themselves. After that, the two runs are two different motions.
+
+The tolerances of the integration are larger than $\varepsilon$, so the exact time when the difference reaches \SI{1}{rad} could move by about a second with other tolerances. The contrast between the two cases does not change. So the motion of the double pendulum is predictable at low energy, and at high energy it is sensitive to the initial conditions: any error in measuring them, even far below what the video can see, grows until the prediction is useless after a few seconds. This is why the comparison of \cref{fig:comp} only holds for the first \SI{1.27}{s}.
+
+\begin{figure}[!htb]
+\centering
+\includegraphics[width=0.9\textwidth]{Fig_7.png}
+\caption{Difference between the runs that start at $\theta_0$ and at $\theta_0+\varepsilon$, $\varepsilon=\SI{e-10}{rad}$, for $\theta_0=45^\circ$ and $135^\circ$.}\label{fig:pert}
+\end{figure}
+
+%==============================================================
+\section{Conclusions}\label{sec:conclusions}
+The video gave the initial conditions $\theta_1(0)=\SI{1.7633}{rad}$ and $\theta_2(0)=\SI{2.5845}{rad}$, the angles and the trajectories of both bars, and the energy of the system. The real pendulum loses 78\% of its energy between the first and the last second of the video, mostly through friction in the pivots, and the spikes of the measured energy come from differentiating noisy data and not from the physics.
+
+The model of the guidelines, integrated with \texttt{ode23s}, conserves the total energy to \SI{2.06e-5}{J}, while each bar gains and loses up to about \SI{1.7}{J} through the force at the joint. It follows the video for the first \SI{1.27}{s}; after that it only shares the general behaviour, with bar 2 spinning at other times and without the losses. The extra study shows why: from $135^\circ$ a perturbation of $10^{-10}$~rad grows to \SI{1}{rad} in \SI{8.00}{s}, while from $45^\circ$ it stays at the size of $\varepsilon$. With this, we can conclude that the equations are correct, and that for a release this high the prediction of the motion is limited by how well the initial conditions and the friction are known.
+
+{\footnotesize
+\begin{thebibliography}{9}
+  \setlength{\itemsep}{0pt}
+  \bibitem{guidelines}
+  UC3M Aerospace Engineering Department, \emph{Mechanics Applied to Aerospace Engineering: Laboratory Guidelines}, Version 2026, Chapter 3.
+  \bibitem{notes}
+  UC3M Aerospace Engineering Department, \emph{Lab 3-4: Compound Double Pendulum}, lecture slides, 2026.
+\end{thebibliography}}
+
+\end{document}

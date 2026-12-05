@@ -1,0 +1,266 @@
+%% Lab 3-4 - Compound double pendulum, Session 1 (experimental)
+% Mechanics Applied to Aerospace Engineering (UC3M)
+% Group LA: Álvarez Iglesias, González Rodríguez, Hernández Bejarano
+% Needs video_crop.mp4 and pivot_pos.mat (made once by prep_video.m).
+% Base MATLAB only, no toolboxes.
+clear; clc; close all;
+
+% plot style (Script 6 of the guidelines)
+set(groot, 'defaultLegendFontSize', 12);
+set(groot, 'defaultTextFontSize', 12);
+set(groot, 'defaultAxesFontSize', 12);
+set(groot, 'defaultAxesLineWidth', 1);
+set(groot, 'defaultAxesXMinorTick', 'on');
+set(groot, 'defaultAxesYMinorTick', 'on');
+set(groot, 'defaultLegendBox', 'off');
+set(groot, 'defaultLineLineWidth', 1);
+set(groot, 'defaultLineMarkerSize', 5);
+set(groot, 'defaultAxesTickLabelInterpreter', 'latex');
+set(groot, 'defaultTextInterpreter', 'latex');
+set(groot, 'defaultLegendInterpreter', 'latex');
+
+%% Data of the bars (Table 1, both bars of 300 mm)
+g  = 9.81;     % gravity (m/s^2)
+l1 = 0.300;    % length of bar 1 (m)
+l2 = 0.300;    % length of bar 2 (m)
+L1 = 0.247;    % pivot distance of bar 1 (m)
+L2 = 0.247;    % pivot distance of bar 2 (m)
+w  = 0.050;    % width (m)
+m1 = 0.480;    % mass of bar 1 (kg)
+m2 = 0.480;    % mass of bar 2 (kg)
+R1 = L1/2;     % pivot 1 to G1 (m)
+R2 = L2/2;     % pivot 2 to G2 (m)
+
+%% Moments of inertia about G, rounded tips
+% rectangle (l-w) x w plus two half discs of radius r = w/2
+r  = w/2;
+a1 = (l1 - w)/2;            % centre to flat side of the half disc
+a2 = (l2 - w)/2;
+d  = 4*r/(3*pi);            % centroid of a half disc from its flat side
+Arect1 = (l1 - w)*w;  Arect2 = (l2 - w)*w;  Ahalf = pi*r^2/2;
+mrect1 = m1*Arect1/(Arect1 + 2*Ahalf);  mh1 = m1*Ahalf/(Arect1 + 2*Ahalf);
+mrect2 = m2*Arect2/(Arect2 + 2*Ahalf);  mh2 = m2*Ahalf/(Arect2 + 2*Ahalf);
+I1 = mrect1*((l1 - w)^2 + w^2)/12 + 2*mh1*(r^2/2 + a1^2 + 2*a1*d);
+I2 = mrect2*((l2 - w)^2 + w^2)/12 + 2*mh2*(r^2/2 + a2^2 + 2*a2*d);
+fprintf('I1 = %.3e kg m^2, I2 = %.3e kg m^2 (thin bar m l^2/12 = %.3e kg m^2)\n', I1, I2, m1*l1^2/12);
+
+%% Video tracking (from Track_Video_DoublePendulum_v2.m)
+videoFile = 'video_crop.mp4';
+thrFrac   = [0.35 0.35 0.25];   % blue, red, green threshold over the calibration score
+blurSigma = 1.5;                % Gaussian blur (px)
+R_blue    = 25;                 % search radius around the blue pivot (px)
+ringHalf  = 35;                 % half width of the ring around the parent pivot (px)
+searchR   = [0 120 200];        % prediction window (px)
+smoothWin = 5;                  % Savitzky-Golay window (frames)
+markerCh  = [3 1 2];            % RGB channel of blue, red, green
+
+load('pivot_pos.mat', 'referenceFrame');
+pix   = referenceFrame.PivotPix;
+thr   = thrFrac .* referenceFrame.RefScore;
+ringR = [L1 L2] * referenceFrame.Resolution;   % expected bar lengths (px)
+
+vr = VideoReader(videoFile);
+frameRate = vr.FrameRate;
+H = vr.Height;
+W = vr.Width;
+[xx, yy] = meshgrid(1:W, 1:H);
+P      = nan(vr.NumFrames + 10, 2, 3);   % frame x [x y] x marker
+status = zeros(vr.NumFrames + 10, 3);    % 1 window, 2 full ring, 0 missed
+prev   = pix;
+lastK  = ones(3,1);
+vel    = zeros(3,2);
+k = 0;
+while hasFrame(vr)
+    k = k + 1;
+    frame = readFrame(vr);
+
+    % blue (fixed pivot)
+    S   = smoothScore(frame, markerCh(1), blurSigma);
+    roi = (xx-pix(1,1)).^2 + (yy-pix(1,2)).^2 <= R_blue^2;
+    [p, ok] = detectMarker(S, roi, thr(1), xx, yy);
+    if ok
+        P(k,:,1) = p;  status(k,1) = 1;  parent = p;
+    else
+        parent = pix(1,:);
+    end
+
+    % red, then green, each on a ring around its parent
+    for m = 2:3
+        S    = smoothScore(frame, markerCh(m), blurSigma);
+        dPar = hypot(xx-parent(1), yy-parent(2));
+        ring = abs(dPar - ringR(m-1)) <= ringHalf;
+        pred = prev(m,:) + vel(m,:)*(k - lastK(m));
+        rWin = searchR(m) + 0.5*norm(vel(m,:));
+        win  = (xx-pred(1)).^2 + (yy-pred(2)).^2 <= rWin^2;
+        [p, ok] = detectMarker(S, ring & win, thr(m), xx, yy);
+        if ok
+            status(k,m) = 1;
+        else
+            [p, ok] = detectMarker(S, ring, thr(m), xx, yy);
+            if ok, status(k,m) = 2; end
+        end
+        if ok
+            P(k,:,m) = p;
+            if k > 1, vel(m,:) = (p - prev(m,:))/(k - lastK(m)); end
+            prev(m,:) = p;  lastK(m) = k;
+            parent = p;
+        else
+            parent = pred;
+        end
+    end
+end
+nF = k;
+P = P(1:nF,:,:);
+status = status(1:nF,:);
+t = (0:nF-1)'/frameRate;   % time vector from the frames really read
+fprintf('Video: %d frames at %.2f fps, %.2f s\n', nF, frameRate, t(end));
+fprintf('Missed frames: blue %d, red %d, green %d (wide search: red %d, green %d)\n', ...
+        sum(status(:,1)==0), sum(status(:,2)==0), sum(status(:,3)==0), sum(status(:,2)==2), sum(status(:,3)==2));
+
+%% Positions in metres
+P(:,2,:) = H - P(:,2,:);   % y up
+
+% scale from the tracked blue-red distance
+dRB = sqrt((P(:,1,2) - P(:,1,1)).^2 + (P(:,2,2) - P(:,2,1)).^2);
+res = median(dRB, 'omitnan')/L1;
+fprintf('Scale: first frame %.1f px/m, tracked %.1f px/m\n', referenceFrame.Resolution, res);
+
+% fill missed frames, origin at the blue pivot
+for m = 1:3
+    P(:,:,m) = fillmissing(P(:,:,m), 'pchip', 1, 'EndValues', 'nearest');
+end
+origin = median(P(:,:,1), 1);
+P = (P - origin)/res;
+
+% initial angles from the first frame, before smoothing
+theta1_0 = atan2(P(1,1,2) - P(1,1,1), -(P(1,2,2) - P(1,2,1)));
+theta2_0 = atan2(P(1,1,3) - P(1,1,2), -(P(1,2,3) - P(1,2,2)));
+
+% Savitzky-Golay smoothing
+for m = 1:3
+    P(:,:,m) = smoothdata(P(:,:,m), 1, 'sgolay', smoothWin);
+end
+xP2 = P(:,1,2);  yP2 = P(:,2,2);
+xP3 = P(:,1,3);  yP3 = P(:,2,3);
+
+% measured bar lengths
+L1_trk = sqrt(xP2.^2 + yP2.^2);
+L2_trk = sqrt((xP3 - xP2).^2 + (yP3 - yP2).^2);
+fprintf('Measured L1 = %.4f +- %.4f m, L2 = %.4f +- %.4f m\n', mean(L1_trk), std(L1_trk), mean(L2_trk), std(L2_trk));
+
+%% Angles and centres of mass
+theta1 = unwrap(atan2(xP2, -yP2));
+theta2 = unwrap(atan2(xP3 - xP2, -(yP3 - yP2)));
+xG1 = xP2/2;           yG1 = yP2/2;
+xG2 = (xP2 + xP3)/2;   yG2 = (yP2 + yP3)/2;
+fprintf('Initial conditions: theta1(0) = %.4f rad (%.1f deg), theta2(0) = %.4f rad (%.1f deg)\n', ...
+        theta1_0, theta1_0*180/pi, theta2_0, theta2_0*180/pi);
+fprintf('Turns: theta1 from %.2f to %.2f rad, theta2 from %.2f to %.2f rad\n', min(theta1), max(theta1), min(theta2), max(theta2));
+
+%% Velocities and energy
+% central differences inside, one-sided at the ends
+omega1 = gradient(theta1, t);
+omega2 = gradient(theta2, t);
+vxG1 = gradient(xG1, t);  vyG1 = gradient(yG1, t);
+vxG2 = gradient(xG2, t);  vyG2 = gradient(yG2, t);
+
+T1 = 0.5*I1*omega1.^2 + 0.5*m1*(vxG1.^2 + vyG1.^2);   % kinetic energy of bar 1
+T2 = 0.5*I2*omega2.^2 + 0.5*m2*(vxG2.^2 + vyG2.^2);   % kinetic energy of bar 2
+V1 = m1*g*yG1;                                         % potential energy of bar 1
+V2 = m2*g*yG2;
+T_tot = T1 + T2;
+V_tot = V1 + V2;
+E_tot = T_tot + V_tot;
+
+% one-second averages to see the trend under the noise
+nAvg = round(frameRate);
+nSec = floor(nF/nAvg);
+for i = 1:nSec
+    E_avg(i) = mean(E_tot((i-1)*nAvg+1 : i*nAvg));
+    t_avg(i) = mean(t((i-1)*nAvg+1 : i*nAvg));
+end
+fprintf('E(0) = %.4f J (T = %.4f J, V = %.4f J), mean E in the first second = %.4f J, in the last second = %.4f J\n', E_tot(1), T_tot(1), V_tot(1), E_avg(1), E_avg(end));
+E_rest = -m1*g*R1 - m2*g*(L1 + R2);   % both bars hanging at rest
+fprintf('Energy above rest: %.4f J in the first second, %.4f J in the last one (%.0f %% lost between the first and the last second)\n', ...
+        E_avg(1) - E_rest, E_avg(end) - E_rest, 100*(E_avg(1) - E_avg(end))/(E_avg(1) - E_rest));
+fprintf('Largest jump of E between two frames: %.4f J\n', max(abs(diff(E_tot))));
+fprintf('Max speed: G1 %.2f m/s, G2 %.2f m/s\n', max(sqrt(vxG1.^2 + vyG1.^2)), max(sqrt(vxG2.^2 + vyG2.^2)));
+
+%% Figure 1: first frame with the pivots
+frame1 = read(VideoReader(videoFile), 1);
+figure('Units', 'centimeters', 'Position', [2 2 17 9])
+image(frame1); axis image off; hold on
+plot(pix(:,1), pix(:,2), 'w-', 'LineWidth', 1.5)
+plot(pix(1,1), pix(1,2), 'wo', 'MarkerSize', 10, 'LineWidth', 1.5)
+plot(pix(2,1), pix(2,2), 'wo', 'MarkerSize', 10, 'LineWidth', 1.5)
+plot(pix(3,1), pix(3,2), 'wo', 'MarkerSize', 10, 'LineWidth', 1.5)
+text(pix(1,1) - 60, pix(1,2) + 45, '$P_1$', 'Color', 'w')
+text(pix(2,1) + 25, pix(2,2) + 30, '$P_2$', 'Color', 'w')
+text(pix(3,1) - 75, pix(3,2) + 10, '$P_3$', 'Color', 'w')
+exportgraphics(gcf, 'Fig_1.png', 'Resolution', 600)
+
+%% Figure 2: angles and trajectories
+figure('Units', 'centimeters', 'Position', [2 2 17 13])
+subplot(2,2,[1 2])
+plot(t, theta1, 'b'); hold on
+plot(t, theta2, 'r'); grid on
+xlim([0 t(end)])
+xlabel('$t$ (s)'); ylabel('$\theta$ (rad)'); title('(a) Measured angles')
+legend('$\theta_1$', '$\theta_2$', 'Location', 'southwest')
+
+subplot(2,2,3)
+plot(xP2, yP2, 'b'); hold on
+plot(xG1, yG1, 'c'); grid on
+plot(0, 0, 'ko', 'MarkerFaceColor', 'k')
+axis equal; xlim([-0.55 0.55]); ylim([-0.55 0.55])
+xlabel('$x$ (m)'); ylabel('$y$ (m)'); title('(b) Bar 1')
+legend('$P_2$', '$G_1$', 'Location', 'northoutside', 'Orientation', 'horizontal')
+
+subplot(2,2,4)
+plot(xP3, yP3, 'r'); hold on
+plot(xG2, yG2, 'm'); grid on
+plot(0, 0, 'ko', 'MarkerFaceColor', 'k')
+axis equal; xlim([-0.55 0.55]); ylim([-0.55 0.55])
+xlabel('$x$ (m)'); ylabel('$y$ (m)'); title('(c) Bar 2')
+legend('$P_3$', '$G_2$', 'Location', 'northoutside', 'Orientation', 'horizontal')
+exportgraphics(gcf, 'Fig_2.png', 'Resolution', 600)
+
+%% Figure 3: energy of the system
+figure('Units', 'centimeters', 'Position', [2 2 17 7])
+plot(t, T_tot, 'b'); hold on
+plot(t, V_tot, 'r')
+plot(t, E_tot, 'k')
+plot(t_avg, E_avg, 'ko', 'MarkerFaceColor', 'k'); grid on
+xlim([0 t(end)])
+xlabel('$t$ (s)'); ylabel('$E$ (J)')
+legend('$T$', '$V$', '$E = T + V$', '$E$, 1 s mean', 'Location', 'eastoutside')
+exportgraphics(gcf, 'Fig_3.png', 'Resolution', 600)
+
+%% Data for main_num.m
+t_exp = t;  theta1_exp = theta1;  theta2_exp = theta2;
+xP2_exp = xP2;  yP2_exp = yP2;  xP3_exp = xP3;  yP3_exp = yP3;
+xG1_exp = xG1;  yG1_exp = yG1;  xG2_exp = xG2;  yG2_exp = yG2;
+save('exp_data.mat', 't_exp', 'theta1_exp', 'theta2_exp', 'theta1_0', 'theta2_0', 'I1', 'I2', ...
+     'xP2_exp', 'yP2_exp', 'xP3_exp', 'yP3_exp', 'xG1_exp', 'yG1_exp', 'xG2_exp', 'yG2_exp');
+
+%% Functions (from the tracker of the course, without toolboxes)
+function S = smoothScore(frame, ch, sigma)
+    % how much channel ch exceeds the other two, blurred
+    f = single(frame);
+    o = setdiff(1:3, ch);
+    S = f(:,:,ch) - max(f(:,:,o(1)), f(:,:,o(2)));
+    g = exp(-(-4:4).^2/(2*sigma^2));
+    g = g/sum(g);
+    S = conv2(g, g, S, 'same');
+end
+
+function [pos, ok] = detectMarker(S, roi, thr, xx, yy)
+    % weighted centroid of the strongest spot inside roi
+    pos = [NaN NaN];  ok = false;
+    S(~roi) = 0;
+    [smax, i] = max(S(:));
+    if smax <= thr, return; end
+    blob = S > thr & (xx - xx(i)).^2 + (yy - yy(i)).^2 <= 20^2;
+    pos = [sum(xx(blob).*S(blob)) sum(yy(blob).*S(blob))]/sum(S(blob));
+    ok  = true;
+end
