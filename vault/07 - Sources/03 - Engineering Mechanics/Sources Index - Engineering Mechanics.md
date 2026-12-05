@@ -11,10 +11,10 @@ tags:
 
 ## Coverage
 
-- Files: 224
-- Referenced by at least one note (a mention counts): 33
+- Files: 252
+- Referenced by at least one note (a mention counts): 35
 - Published in the portal's PDF library, not cited by a note: 29
-- Not referenced yet: 162
+- Not referenced yet: 188
 - Build artifacts: 0
 - Working files: 0
 
@@ -315,63 +315,111 @@ tags:
 | [[Source - 03-engineering-mechanics - laboratorios - lab-2 - Lab2_Hector - latex_source - figures - Fig_6 (png)\|Fig_6.png]] | laboratorio | not-referenced |
 | [[Source - 03-engineering-mechanics - laboratorios - lab-2 - Lab2_Hector - latex_source - figures - Fig_7 (png)\|Fig_7.png]] | laboratorio | not-referenced |
 
-## laboratorios/lab-3
+## laboratorios/lab-3,4
 
 | File | Kind | Status |
 | :--- | :--- | :--- |
-| [[Source - 03-engineering-mechanics - laboratorios - lab-3 - GUIA_Lab3-4_Hector (md)\|GUIA_Lab3-4_Hector.md]] | laboratorio | not-referenced |
-| [[Source - 03-engineering-mechanics - laboratorios - lab-3 - Handoff_Lab3-4_LB_Martin_Martin_Ranz (zip)\|Handoff_Lab3-4_LB_Martin_Martin_Ranz.zip]] | laboratorio | not-referenced |
+| [[Source - 03-engineering-mechanics - laboratorios - lab-3,4 - GUIA_Lab3-4_Hector (md)\|GUIA_Lab3-4_Hector.md]] | laboratorio | not-referenced |
+| [[Source - 03-engineering-mechanics - laboratorios - lab-3,4 - Handoff_Lab3-4_LB_Martin_Martin_Ranz (zip)\|Handoff_Lab3-4_LB_Martin_Martin_Ranz.zip]] | laboratorio | not-referenced |
 
-## laboratorios/lab-3/Lab3-Ismael
-
-| File | Kind | Status |
-| :--- | :--- | :--- |
-| [[Source - 03-engineering-mechanics - laboratorios - lab-3 - Lab3-Ismael - Handoff_Lab3-4_LB_Martin_Martin_Ranz_v3 (zip)\|Handoff_Lab3-4_LB_Martin_Martin_Ranz_v3.zip]] | laboratorio | not-referenced |
-| [[Source - 03-engineering-mechanics - laboratorios - lab-3 - Lab3-Ismael - LAB3-4_Master_Plan_and_Blueprint (md)\|LAB3-4_Master_Plan_and_Blueprint.md]] | laboratorio | not-referenced |
-| [[Source - 03-engineering-mechanics - laboratorios - lab-3 - Lab3-Ismael - Overleaf_Lab3-4_LB_Martin_Martin_Ranz_v3 (zip)\|Overleaf_Lab3-4_LB_Martin_Martin_Ranz_v3.zip]] | laboratorio | not-referenced |
-| [[Source - 03-engineering-mechanics - laboratorios - lab-3 - Lab3-Ismael - README_HANDOFF_ANTIGRAVITY (md)\|README_HANDOFF_ANTIGRAVITY.md]] | laboratorio | not-referenced |
-
-## laboratorios/lab-3/Lab3-Ismael/code_LB_Martin_Martin_Ranz
+## laboratorios/lab-3,4/Lab3-Ismael
 
 | File | Kind | Status |
 | :--- | :--- | :--- |
-| [[Source - 03-engineering-mechanics - laboratorios - lab-3 - Lab3-Ismael - code_LB_Martin_Martin_Ranz - main_exp (m)\|main_exp.m]] | laboratorio | referenced |
-| [[Source - 03-engineering-mechanics - laboratorios - lab-3 - Lab3-Ismael - code_LB_Martin_Martin_Ranz - main_num (m)\|main_num.m]] | laboratorio | referenced |
+| [[Source - 03-engineering-mechanics - laboratorios - lab-3,4 - Lab3-Ismael - Group_LB_Martin_Martin_Ranz (zip)\|Group_LB_Martin_Martin_Ranz.zip]] | laboratorio | not-referenced |
+| [[Source - 03-engineering-mechanics - laboratorios - lab-3,4 - Lab3-Ismael - Handoff_Lab3-4_LB_Martin_Martin_Ranz_v3 (zip)\|Handoff_Lab3-4_LB_Martin_Martin_Ranz_v3.zip]] | laboratorio | not-referenced |
+| [[Source - 03-engineering-mechanics - laboratorios - lab-3,4 - Lab3-Ismael - LAB3-4_Master_Plan_and_Blueprint (md)\|LAB3-4_Master_Plan_and_Blueprint.md]] | laboratorio | not-referenced |
+| [[Source - 03-engineering-mechanics - laboratorios - lab-3,4 - Lab3-Ismael - Overleaf_Lab3-4_LB_Martin_Martin_Ranz_v3 (zip)\|Overleaf_Lab3-4_LB_Martin_Martin_Ranz_v3.zip]] | laboratorio | not-referenced |
+| [[Source - 03-engineering-mechanics - laboratorios - lab-3,4 - Lab3-Ismael - Overleaf_Lab3-4_LB_Martin_Martin_Ranz_v4 (zip)\|Overleaf_Lab3-4_LB_Martin_Martin_Ranz_v4.zip]] | laboratorio | not-referenced |
+| [[Source - 03-engineering-mechanics - laboratorios - lab-3,4 - Lab3-Ismael - README_HANDOFF_ANTIGRAVITY (md)\|README_HANDOFF_ANTIGRAVITY.md]] | laboratorio | not-referenced |
+| [[Source - 03-engineering-mechanics - laboratorios - lab-3,4 - Lab3-Ismael - Report_LB_Martin_Martin_Ranz (pdf)\|Report_LB_Martin_Martin_Ranz.pdf]] | laboratorio | not-referenced |
 
-## laboratorios/lab-3/Lab3-Ismael/code_LB_Martin_Martin_Ranz/figures
-
-| File | Kind | Status |
-| :--- | :--- | :--- |
-| [[Source - 03-engineering-mechanics - laboratorios - lab-3 - Lab3-Ismael - code_LB_Martin_Martin_Ranz - figures - num_energies (png)\|num_energies.png]] | laboratorio | not-referenced |
-| [[Source - 03-engineering-mechanics - laboratorios - lab-3 - Lab3-Ismael - code_LB_Martin_Martin_Ranz - figures - num_kinematics_traj (png)\|num_kinematics_traj.png]] | laboratorio | not-referenced |
-| [[Source - 03-engineering-mechanics - laboratorios - lab-3 - Lab3-Ismael - code_LB_Martin_Martin_Ranz - figures - perturbation_study (png)\|perturbation_study.png]] | laboratorio | not-referenced |
-| [[Source - 03-engineering-mechanics - laboratorios - lab-3 - Lab3-Ismael - code_LB_Martin_Martin_Ranz - figures - phase_portraits (png)\|phase_portraits.png]] | laboratorio | not-referenced |
-
-## laboratorios/lab-3/Lab3-Ismael/overleaf
+## laboratorios/lab-3,4/Lab3-Ismael/code_LB_Martin_Martin_Ranz
 
 | File | Kind | Status |
 | :--- | :--- | :--- |
-| [[Source - 03-engineering-mechanics - laboratorios - lab-3 - Lab3-Ismael - overleaf - main (tex)\|main.tex]] | laboratorio | referenced |
+| [[Source - 03-engineering-mechanics - laboratorios - lab-3,4 - Lab3-Ismael - code_LB_Martin_Martin_Ranz - exp_data (mat)\|exp_data.mat]] | laboratorio | not-referenced |
+| [[Source - 03-engineering-mechanics - laboratorios - lab-3,4 - Lab3-Ismael - code_LB_Martin_Martin_Ranz - main_exp (m)\|main_exp.m]] | laboratorio | referenced |
+| [[Source - 03-engineering-mechanics - laboratorios - lab-3,4 - Lab3-Ismael - code_LB_Martin_Martin_Ranz - main_num (m)\|main_num.m]] | laboratorio | referenced |
+| [[Source - 03-engineering-mechanics - laboratorios - lab-3,4 - Lab3-Ismael - code_LB_Martin_Martin_Ranz - tracking_raw_LB (mat)\|tracking_raw_LB.mat]] | laboratorio | not-referenced |
 
-## laboratorios/lab-3/Lab3-Ismael/overleaf/figures
-
-| File | Kind | Status |
-| :--- | :--- | :--- |
-| [[Source - 03-engineering-mechanics - laboratorios - lab-3 - Lab3-Ismael - overleaf - figures - fig1a_model (png)\|fig1a_model.png]] | laboratorio | not-referenced |
-| [[Source - 03-engineering-mechanics - laboratorios - lab-3 - Lab3-Ismael - overleaf - figures - fig1b_inertia (png)\|fig1b_inertia.png]] | laboratorio | not-referenced |
-| [[Source - 03-engineering-mechanics - laboratorios - lab-3 - Lab3-Ismael - overleaf - figures - fig1c_forces (png)\|fig1c_forces.png]] | laboratorio | not-referenced |
-| [[Source - 03-engineering-mechanics - laboratorios - lab-3 - Lab3-Ismael - overleaf - figures - num_energies (png)\|num_energies.png]] | laboratorio | not-referenced |
-| [[Source - 03-engineering-mechanics - laboratorios - lab-3 - Lab3-Ismael - overleaf - figures - num_kinematics_traj (png)\|num_kinematics_traj.png]] | laboratorio | not-referenced |
-| [[Source - 03-engineering-mechanics - laboratorios - lab-3 - Lab3-Ismael - overleaf - figures - perturbation_study (png)\|perturbation_study.png]] | laboratorio | not-referenced |
-| [[Source - 03-engineering-mechanics - laboratorios - lab-3 - Lab3-Ismael - overleaf - figures - phase_portraits (png)\|phase_portraits.png]] | laboratorio | not-referenced |
-
-## laboratorios/lab-3/material_profesor
+## laboratorios/lab-3,4/Lab3-Ismael/code_LB_Martin_Martin_Ranz/figures
 
 | File | Kind | Status |
 | :--- | :--- | :--- |
-| [[Source - 03-engineering-mechanics - laboratorios - lab-3 - material_profesor - Lab_3-4_notes (pdf)\|Lab_3-4_notes.pdf]] | laboratorio | not-referenced |
-| [[Source - 03-engineering-mechanics - laboratorios - lab-3 - material_profesor - Track_Video_DoublePendulum_v2 (m)\|Track_Video_DoublePendulum_v2.m]] | laboratorio | not-referenced |
-| [[Source - 03-engineering-mechanics - laboratorios - lab-3 - material_profesor - video_preproc (m)\|video_preproc.m]] | laboratorio | not-referenced |
+| [[Source - 03-engineering-mechanics - laboratorios - lab-3,4 - Lab3-Ismael - code_LB_Martin_Martin_Ranz - figures - exp_kinematics_energy (png)\|exp_kinematics_energy.png]] | laboratorio | not-referenced |
+| [[Source - 03-engineering-mechanics - laboratorios - lab-3,4 - Lab3-Ismael - code_LB_Martin_Martin_Ranz - figures - exp_vs_num (png)\|exp_vs_num.png]] | laboratorio | not-referenced |
+| [[Source - 03-engineering-mechanics - laboratorios - lab-3,4 - Lab3-Ismael - code_LB_Martin_Martin_Ranz - figures - num_energies (png)\|num_energies.png]] | laboratorio | not-referenced |
+| [[Source - 03-engineering-mechanics - laboratorios - lab-3,4 - Lab3-Ismael - code_LB_Martin_Martin_Ranz - figures - num_kinematics_traj (png)\|num_kinematics_traj.png]] | laboratorio | not-referenced |
+| [[Source - 03-engineering-mechanics - laboratorios - lab-3,4 - Lab3-Ismael - code_LB_Martin_Martin_Ranz - figures - perturbation_study (png)\|perturbation_study.png]] | laboratorio | not-referenced |
+| [[Source - 03-engineering-mechanics - laboratorios - lab-3,4 - Lab3-Ismael - code_LB_Martin_Martin_Ranz - figures - phase_portraits (png)\|phase_portraits.png]] | laboratorio | not-referenced |
+
+## laboratorios/lab-3,4/Lab3-Ismael/overleaf
+
+| File | Kind | Status |
+| :--- | :--- | :--- |
+| [[Source - 03-engineering-mechanics - laboratorios - lab-3,4 - Lab3-Ismael - overleaf - main (pdf)\|main.pdf]] | laboratorio | not-referenced |
+| [[Source - 03-engineering-mechanics - laboratorios - lab-3,4 - Lab3-Ismael - overleaf - main (tex)\|main.tex]] | laboratorio | referenced |
+
+## laboratorios/lab-3,4/Lab3-Ismael/overleaf/figures
+
+| File | Kind | Status |
+| :--- | :--- | :--- |
+| [[Source - 03-engineering-mechanics - laboratorios - lab-3,4 - Lab3-Ismael - overleaf - figures - exp_kinematics_energy (png)\|exp_kinematics_energy.png]] | laboratorio | not-referenced |
+| [[Source - 03-engineering-mechanics - laboratorios - lab-3,4 - Lab3-Ismael - overleaf - figures - exp_vs_num (png)\|exp_vs_num.png]] | laboratorio | not-referenced |
+| [[Source - 03-engineering-mechanics - laboratorios - lab-3,4 - Lab3-Ismael - overleaf - figures - fig1a_model (png)\|fig1a_model.png]] | laboratorio | not-referenced |
+| [[Source - 03-engineering-mechanics - laboratorios - lab-3,4 - Lab3-Ismael - overleaf - figures - fig1b_inertia (png)\|fig1b_inertia.png]] | laboratorio | not-referenced |
+| [[Source - 03-engineering-mechanics - laboratorios - lab-3,4 - Lab3-Ismael - overleaf - figures - fig1c_forces (png)\|fig1c_forces.png]] | laboratorio | not-referenced |
+| [[Source - 03-engineering-mechanics - laboratorios - lab-3,4 - Lab3-Ismael - overleaf - figures - num_energies (png)\|num_energies.png]] | laboratorio | not-referenced |
+| [[Source - 03-engineering-mechanics - laboratorios - lab-3,4 - Lab3-Ismael - overleaf - figures - num_kinematics_traj (png)\|num_kinematics_traj.png]] | laboratorio | not-referenced |
+| [[Source - 03-engineering-mechanics - laboratorios - lab-3,4 - Lab3-Ismael - overleaf - figures - perturbation_study (png)\|perturbation_study.png]] | laboratorio | not-referenced |
+| [[Source - 03-engineering-mechanics - laboratorios - lab-3,4 - Lab3-Ismael - overleaf - figures - phase_portraits (png)\|phase_portraits.png]] | laboratorio | not-referenced |
+
+## laboratorios/lab-3,4/material_profesor
+
+| File | Kind | Status |
+| :--- | :--- | :--- |
+| [[Source - 03-engineering-mechanics - laboratorios - lab-3,4 - material_profesor - Lab_3-4_notes (pdf)\|Lab_3-4_notes.pdf]] | laboratorio | not-referenced |
+| [[Source - 03-engineering-mechanics - laboratorios - lab-3,4 - material_profesor - Track_Video_DoublePendulum_v2 (m)\|Track_Video_DoublePendulum_v2.m]] | laboratorio | not-referenced |
+| [[Source - 03-engineering-mechanics - laboratorios - lab-3,4 - material_profesor - video_preproc (m)\|video_preproc.m]] | laboratorio | not-referenced |
+
+## laboratorios/lab-3/Lab3_Hector
+
+| File | Kind | Status |
+| :--- | :--- | :--- |
+| [[Source - 03-engineering-mechanics - laboratorios - lab-3 - Lab3_Hector - Group_LA_Alvarez_Gonzalez_Hernandez (zip)\|Group_LA_Alvarez_Gonzalez_Hernandez.zip]] | laboratorio | not-referenced |
+
+## laboratorios/lab-3/Lab3_Hector/code_LA_Alvarez_Gonzalez_Hernandez
+
+| File | Kind | Status |
+| :--- | :--- | :--- |
+| [[Source - 03-engineering-mechanics - laboratorios - lab-3 - Lab3_Hector - code_LA_Alvarez_Gonzalez_Hernandez - exp_data (mat)\|exp_data.mat]] | laboratorio | not-referenced |
+| [[Source - 03-engineering-mechanics - laboratorios - lab-3 - Lab3_Hector - code_LA_Alvarez_Gonzalez_Hernandez - main_exp (m)\|main_exp.m]] | laboratorio | referenced |
+| [[Source - 03-engineering-mechanics - laboratorios - lab-3 - Lab3_Hector - code_LA_Alvarez_Gonzalez_Hernandez - main_num (m)\|main_num.m]] | laboratorio | referenced |
+| [[Source - 03-engineering-mechanics - laboratorios - lab-3 - Lab3_Hector - code_LA_Alvarez_Gonzalez_Hernandez - pivot_pos (mat)\|pivot_pos.mat]] | laboratorio | not-referenced |
+| [[Source - 03-engineering-mechanics - laboratorios - lab-3 - Lab3_Hector - code_LA_Alvarez_Gonzalez_Hernandez - prep_video (m)\|prep_video.m]] | laboratorio | not-referenced |
+| [[Source - 03-engineering-mechanics - laboratorios - lab-3 - Lab3_Hector - code_LA_Alvarez_Gonzalez_Hernandez - video_crop (mp4)\|video_crop.mp4]] | laboratorio | not-referenced |
+
+## laboratorios/lab-3/Lab3_Hector/latex_source
+
+| File | Kind | Status |
+| :--- | :--- | :--- |
+| [[Source - 03-engineering-mechanics - laboratorios - lab-3 - Lab3_Hector - latex_source - logo_uc3m (png)\|logo_uc3m.png]] | laboratorio | not-referenced |
+| [[Source - 03-engineering-mechanics - laboratorios - lab-3 - Lab3_Hector - latex_source - Report_LA_Alvarez_Gonzalez_Hernandez (pdf)\|Report_LA_Alvarez_Gonzalez_Hernandez.pdf]] | laboratorio | not-referenced |
+| [[Source - 03-engineering-mechanics - laboratorios - lab-3 - Lab3_Hector - latex_source - Report_LA_Alvarez_Gonzalez_Hernandez (tex)\|Report_LA_Alvarez_Gonzalez_Hernandez.tex]] | laboratorio | not-referenced |
+
+## laboratorios/lab-3/Lab3_Hector/latex_source/figures
+
+| File | Kind | Status |
+| :--- | :--- | :--- |
+| [[Source - 03-engineering-mechanics - laboratorios - lab-3 - Lab3_Hector - latex_source - figures - Fig_1 (png)\|Fig_1.png]] | laboratorio | not-referenced |
+| [[Source - 03-engineering-mechanics - laboratorios - lab-3 - Lab3_Hector - latex_source - figures - Fig_2 (png)\|Fig_2.png]] | laboratorio | not-referenced |
+| [[Source - 03-engineering-mechanics - laboratorios - lab-3 - Lab3_Hector - latex_source - figures - Fig_3 (png)\|Fig_3.png]] | laboratorio | not-referenced |
+| [[Source - 03-engineering-mechanics - laboratorios - lab-3 - Lab3_Hector - latex_source - figures - Fig_4 (png)\|Fig_4.png]] | laboratorio | not-referenced |
+| [[Source - 03-engineering-mechanics - laboratorios - lab-3 - Lab3_Hector - latex_source - figures - Fig_5 (png)\|Fig_5.png]] | laboratorio | not-referenced |
+| [[Source - 03-engineering-mechanics - laboratorios - lab-3 - Lab3_Hector - latex_source - figures - Fig_6 (png)\|Fig_6.png]] | laboratorio | not-referenced |
+| [[Source - 03-engineering-mechanics - laboratorios - lab-3 - Lab3_Hector - latex_source - figures - Fig_7 (png)\|Fig_7.png]] | laboratorio | not-referenced |
+| [[Source - 03-engineering-mechanics - laboratorios - lab-3 - Lab3_Hector - latex_source - figures - Fig_8 (png)\|Fig_8.png]] | laboratorio | not-referenced |
 
 ## problemas
 

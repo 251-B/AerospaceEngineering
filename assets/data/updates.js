@@ -15,6 +15,14 @@
  */
 window.AE_UPDATES = [
   {
+    "id": "2026-12-05-business-exam-examples",
+    "date": "2026-12-05",
+    "tag": "Business Management",
+    "title": "Exam-style examples added to the PDF library",
+    "text": "The course PDF of exam-style example exercises is now listed in the Business Management PDF library, under Course-wide material.",
+    "link": "subjects/business-management/sources/index.html"
+  },
+  {
     "id": "2026-12-05-materials-hcp-degrees",
     "date": "2026-12-05",
     "tag": "Aerospace Materials I",
