@@ -90,7 +90,7 @@ Each pendulum is built with two of the three bars of Table~\ref{tab:bars}. All o
     \end{tabular}
 \end{table}
 
-We record the motion for at least $20\text{ s}$ at $60\text{ fps}$ ($\Delta t = 1/60\text{ s}$), with the camera fixed and perpendicular to the plane of motion. \textit{[Pending Session~4: bars used by Group LB, duration of the recording and frames removed before the release.]}
+Group LB used two Short bars. We recorded $31.2\text{ s}$ at $60\text{ fps}$ ($\Delta t = 1/60\text{ s}$), with the camera fixed and perpendicular to the plane of motion. The hand lets go of the lower bar gradually, so we remove the frames up to the one where it is clear of the bars, and also the last ones, where the hand comes back to stop them. This leaves $1092$ frames, that is $18.18\text{ s}$ of free motion.
 
 The tracking code gives the pixel position of each marker in every frame. In \texttt{main\_exp.m} we flip the vertical pixel coordinate, which grows downward, fill the frames where a marker was not found with \texttt{pchip} interpolation and place the origin at the median position of $P_1$. We then smooth the tracks with a 7-frame Savitzky--Golay filter and convert pixels to meters with the known length $L_1$ and the median length of $P_1P_2$ in pixels. The angles, measured counterclockwise from the downward vertical, are then
 \begin{equation}
@@ -210,19 +210,19 @@ To solve Eqs.~(\ref{eq:ode_th1})--(\ref{eq:ode_th2}) we write them as a first-or
     \frac{\mathrm{d}\vect{X}}{\mathrm{d}t} = \begin{bmatrix} \dot{\theta}_1 & \dot{\theta}_2 & \ddot{\theta}_1(\vect{X}) & \ddot{\theta}_2(\vect{X}) \end{bmatrix}^{\mathsf{T}}.
     \label{eq:state_vec}
 \end{equation}
-This system is the local function \texttt{diffeq} of \texttt{main\_num.m}, and we integrate it with \texttt{ode23s}, as the guidelines ask~\cite{lab_guidelines}, with \texttt{RelTol = 1e-8} and \texttt{AbsTol = 1e-10}. Until Session~4 we use the nominal case of Table~\ref{tab:sim_params}: the Long bar above the Medium one, both released from rest in a horizontal position. When \texttt{exp\_data.mat} exists, \texttt{main\_num.m} takes the bars, the initial state and the duration from the experiment, so the numbers of Section~\ref{sec:results} will change.
+This system is the local function \texttt{diffeq} of \texttt{main\_num.m}, and we integrate it with \texttt{ode23s}, as the guidelines ask~\cite{lab_guidelines}, with \texttt{RelTol = 1e-8} and \texttt{AbsTol = 1e-10}. We simulate the recorded case: \texttt{main\_num.m} reads the bars, the initial state and the duration from \texttt{exp\_data.mat}, written by \texttt{main\_exp.m} (Table~\ref{tab:sim_params}).
 
 \begin{table}[H]
     \centering
-    \caption{Parameters of the nominal simulation ($t_{\mathrm{end}} = 10\text{ s}$, $g = 9.81\text{ m/s}^2$).}
+    \caption{Parameters of the simulation ($t_{\mathrm{end}} = 18.18\text{ s}$, $g = 9.81\text{ m/s}^2$). The initial conditions are the first measured state.}
     \label{tab:sim_params}
     \small
     \begin{tabular}{ccccccc}
         \toprule
         Bar & $l_i$ [m] & $L_i$ [m] & $R_i$ [m] & $m_i$ [kg] & $I_i$ [$\text{kg}\,\text{m}^2$] & Initial conditions \\
         \midrule
-        $B_1$ (Long)   & $0.350$ & $0.297$ & $0.1485$ & $0.560$ & $5.50\times 10^{-3}$ & $\theta_1(0) = \pi/2\text{ rad},\;\dot{\theta}_1(0) = 0$ \\
-        $B_2$ (Medium) & $0.300$ & $0.247$ & $0.1235$ & $0.480$ & $3.46\times 10^{-3}$ & $\theta_2(0) = \pi/2\text{ rad},\;\dot{\theta}_2(0) = 0$ \\
+        $B_1$ (Short) & $0.250$ & $0.197$ & $0.0985$ & $0.400$ & $2.00\times 10^{-3}$ & $\theta_1(0) = 2.662\text{ rad},\;\dot{\theta}_1(0) = -0.833\text{ rad/s}$ \\
+        $B_2$ (Short) & $0.250$ & $0.197$ & $0.0985$ & $0.400$ & $2.00\times 10^{-3}$ & $\theta_2(0) = 1.010\text{ rad},\;\dot{\theta}_2(0) = -1.625\text{ rad/s}$ \\
         \bottomrule
     \end{tabular}
 \end{table}
@@ -234,27 +234,26 @@ This system is the local function \texttt{diffeq} of \texttt{main\_num.m}, and w
 
 \subsection{Experimental Kinematics and Energy}
 
-\textit{[Pending Session~4: Fig.~\ref{fig:exp_results} from \texttt{main\_exp.m} and its discussion: range of the angles and maximum angular rates, noise of the rates obtained by finite differences, and loss of $E_0$ by friction at $P_1$, $P_2$ and air drag.]}
+Figure~\ref{fig:exp_results} shows the $18.18\text{ s}$ of free motion processed by \texttt{main\_exp.m}. The tracked lengths are $L_1 = 0.198 \pm 0.002\text{ m}$ and $L_2 = 0.194 \pm 0.006\text{ m}$, close to $0.197\text{ m}$, so the markers are located with an error of a few millimeters. The upper bar never passes over $P_1$: $\theta_1$ stays between $-2.14$ and $2.66$~rad, so $P_2$ and $G_1$ move on arcs (Fig.~\ref{fig:exp_results}c). The lower bar turns over $P_2$ about four and a half times until $t = 7.5\text{ s}$, and after that both bars only swing (Fig.~\ref{fig:exp_results}a). The angular rates reach $16.5$~rad/s for $B_1$ and $25.2$~rad/s for $B_2$ (Fig.~\ref{fig:exp_results}b). They are noisier than the angles, because the finite differences divide the small errors of the positions by $\Delta t$.
+
+In Fig.~\ref{fig:exp_results}d the total energy $E_0$ falls from $0.89\text{ J}$ to $-1.24\text{ J}$, only $0.31\text{ J}$ above the energy of the hanging position, $V_{0,\min} = -g\,[m_1 R_1 + m_2 (L_1 + R_2)] = -1.55\text{ J}$. The pendulum loses $87\,\%$ of the energy it can release, $E_0(0) - V_{0,\min} = 2.43\text{ J}$, through friction at the pivots $P_1$ and $P_2$ and air drag on the bars. The loss is faster at the start, when the bars move faster. The short dips of $E_0$ are not physical: they appear in frames where the bars move fast and the blurred markers are located less accurately, which gives wrong velocities.
 
 \begin{figure}[H]
     \centering
-    \fbox{\parbox[c][7.4cm][c]{0.98\textwidth}{\centering
-        \textbf{[Pending Session~4: \texttt{figures/exp\_kinematics\_energy.png}]}\\[4pt]
-        \small (a) $\theta_i(t)$, (b) $\dot{\theta}_i(t)$, (c) trajectories of $P_2$, $P_3$, $G_1$ and $G_2$, (d) $T_0$, $V_0$ and $E_0$.
-    }}
-    \caption{Experimental angles, angular rates, trajectories and energy (Session~4).}
+    \includegraphics[width=\textwidth]{figures/exp_kinematics_energy.png}
+    \caption{Experimental results, Short--Short pair: (a) angles wrapped to $[-\pi,\pi]$, (b) angular rates, (c) trajectories of $P_2$, $P_3$, $G_1$ and $G_2$ ($P_1$ at the origin) and (d) kinetic, potential and total energy.}
     \label{fig:exp_results}
 \end{figure}
 
 % -------------------------------------------------------------------------
 \subsection{Numerical Simulation and Phase Portraits}
 
-Figure~\ref{fig:num_kinematics} shows the solution of the nominal case over $10\text{ s}$. The upper bar only swings: $\theta_1$ stays between $-1.64$ and $1.80$~rad, so $P_2$ and $G_1$ move on arcs of radii $L_1$ and $R_1$ (Fig.~\ref{fig:num_kinematics}c). The lower bar moves faster, with $|\dot\theta_2|$ up to $29$~rad/s against $13$~rad/s for $B_1$. It makes its first full turn at $t = 3.5\text{ s}$ and after that it alternates swings and full turns, so $P_3$ and $G_2$ fill a region inside the circle of radius $L_1 + L_2 = 0.544\text{ m}$ and their paths do not repeat. This motion is sensitive to small errors (Section~\ref{sec:pert}), so after the first seconds the curves are only qualitative.
+Figure~\ref{fig:num_kinematics} shows the solution for the recorded case over $18.18\text{ s}$. As in the experiment, the upper bar only swings: $\theta_1$ stays between $-2.82$ and $2.66$~rad, so $P_2$ and $G_1$ move on arcs of radii $L_1$ and $R_1$ (Fig.~\ref{fig:num_kinematics}c). The lower bar moves faster, with $|\dot\theta_2|$ up to $39$~rad/s against $20$~rad/s for $B_1$. It makes its first full turn at $t = 0.56\text{ s}$ and, as the model has no friction, it keeps alternating swings and full turns until the end. $P_3$ and $G_2$ fill a region inside the circle of radius $L_1 + L_2 = 0.394\text{ m}$ and their paths do not repeat. This motion is sensitive to small errors (Section~\ref{sec:pert}), so after the first seconds the curves are only qualitative.
 
 \begin{figure}[H]
     \centering
     \includegraphics[width=\textwidth]{figures/num_kinematics_traj.png}
-    \caption{Simulation of the nominal case: (a) angles wrapped to $[-\pi,\pi]$, (b) angular rates and (c) trajectories of $P_2$, $P_3$, $G_1$ and $G_2$ ($P_1$ fixed at the origin).}
+    \caption{Simulation of the recorded case: (a) angles wrapped to $[-\pi,\pi]$, (b) angular rates and (c) trajectories of $P_2$, $P_3$, $G_1$ and $G_2$ ($P_1$ fixed at the origin).}
     \label{fig:num_kinematics}
 \end{figure}
 
@@ -263,41 +262,40 @@ Figure~\ref{fig:phase_portraits} shows the three kinds of phase portrait of the 
 \begin{figure}[H]
     \centering
     \includegraphics[width=\textwidth]{figures/phase_portraits.png}
-    \caption{Phase portraits of the nominal case, with angles wrapped to $[-\pi,\pi]$ and the initial state marked by a dot: (a) $\dot{\theta}_1$ vs. $\theta_1$, (b) $\dot{\theta}_2$ vs. $\theta_2$, (c) $\theta_2$ vs. $\theta_1$ and (d) $\dot{\theta}_2$ vs. $\dot{\theta}_1$.}
+    \caption{Phase portraits of the simulated case, with angles wrapped to $[-\pi,\pi]$ and the initial state marked by a dot: (a) $\dot{\theta}_1$ vs. $\theta_1$, (b) $\dot{\theta}_2$ vs. $\theta_2$, (c) $\theta_2$ vs. $\theta_1$ and (d) $\dot{\theta}_2$ vs. $\dot{\theta}_1$.}
     \label{fig:phase_portraits}
 \end{figure}
 
 % -------------------------------------------------------------------------
 \subsection{Numerical Energy}
 
-In Fig.~\ref{fig:num_energies}a and b, each bar exchanges kinetic and potential energy: $T_0^{B_1}$ reaches $1.52$~J and $T_0^{B_2}$ reaches $2.77$~J when the bars pass near the bottom. The mechanical energy of each bar is not constant: $E_0^{B_1}$ goes between $-0.79$ and $0.71$~J and $E_0^{B_2}$ between $-0.71$ and $0.79$~J. Figure~\ref{fig:num_energies}c shows that what one bar loses the other gains, because of the power of $\vect{T}_2$ at $P_2$ (Section~\ref{sec:model}). The total energy stays at its initial value, $E_0(0) = 0\text{ J}$, because both centers of mass start at $y = 0$. In Fig.~\ref{fig:num_energies}d, $E_0$ drops slightly during the fast turns of $B_2$, at most $1.2\times 10^{-5}\text{ J}$. The model has no friction, so this small drift is the integration error of \texttt{ode23s} and not a loss of energy of the pendulum.
+In Fig.~\ref{fig:num_energies}a and b, each bar exchanges kinetic and potential energy: $T_0^{B_1}$ reaches $1.20$~J and $T_0^{B_2}$ reaches $2.34$~J when the bars pass near the bottom. The mechanical energy of each bar is not constant: $E_0^{B_1}$ goes between $-0.39$ and $0.81$~J and $E_0^{B_2}$ between $0.03$ and $1.22$~J. Figure~\ref{fig:num_energies}c shows that what one bar loses the other gains, because of the power of $\vect{T}_2$ at $P_2$ (Section~\ref{sec:model}), and the total energy stays at its initial value, $E_0(0) = 0.84\text{ J}$. In Fig.~\ref{fig:num_energies}d, $E_0$ changes by at most $7.3\times 10^{-6}\text{ J}$. The model has no friction, so this small drift is the integration error of \texttt{ode23s} and not a loss of energy of the pendulum.
 
 \begin{figure}[H]
     \centering
     \includegraphics[width=\textwidth]{figures/num_energies.png}
-    \caption{Energies of the nominal case: (a) bar $B_1$, (b) bar $B_2$, (c) mechanical energy of each bar and of the whole pendulum and (d) drift $E_0(t) - E_0(0)$.}
+    \caption{Energies of the simulated case: (a) bar $B_1$, (b) bar $B_2$, (c) mechanical energy of each bar and of the whole pendulum and (d) drift $E_0(t) - E_0(0)$.}
     \label{fig:num_energies}
 \end{figure}
 
 % -------------------------------------------------------------------------
 \subsection{Comparison Between Experiment and Simulation}
 
-\textit{[Pending Session~4: Fig.~\ref{fig:exp_vs_num} from \texttt{main\_num.m} with \texttt{exp\_data.mat} and its discussion: time during which the measured and simulated angles agree, divergence after it, and sources of error (friction, air drag, error of the initial rates and of the marker positions).]}
+Figure~\ref{fig:exp_vs_num} compares the experiment with the simulation started from the same state. At the start both agree: $|\theta_2^{\mathrm{exp}} - \theta_2^{\mathrm{num}}|$ stays below $0.1\text{ rad}$ up to $t_{\mathrm{agr}} = 0.27\text{ s}$, and until then the paths of $P_2$, $P_3$, $G_1$ and $G_2$ overlap (Fig.~\ref{fig:exp_vs_num}c). After that the two solutions separate quickly. In the simulation the lower bar keeps turning until the end, about $16.5$ turns ($\theta_2$ reaches $-104$~rad), while in the experiment it stops turning at $t = 7.5\text{ s}$ after four and a half turns (Fig.~\ref{fig:exp_vs_num}b). In the same way, the simulated upper bar swings down to $\theta_1 = -2.82$~rad, while the measured one never goes below $-2.14$~rad (Fig.~\ref{fig:exp_vs_num}a). Figure~\ref{fig:exp_vs_num}d shows why: the simulated energy stays at $0.84\text{ J}$, while the measured one decreases all the time.
+
+The differences have three sources. First, friction at $P_1$ and $P_2$ and air drag, which the model does not include, remove energy from the real pendulum. Second, the initial state has errors: the hand does not release the bars cleanly, and the initial rates come from finite differences. In this chaotic motion any error of the initial state grows exponentially (Section~\ref{sec:pert}), so the agreement cannot last long even without friction. Third, the tracked positions have errors of a few millimeters, as the spread of $L_2$ shows, and they change $V_0$ and the velocities. This is why $E_0(0)$ is $0.89\text{ J}$ in the experiment and $0.84\text{ J}$ in the simulation.
 
 \begin{figure}[H]
     \centering
-    \fbox{\parbox[c][9.5cm][c]{0.98\textwidth}{\centering
-        \textbf{[Pending Session~4: \texttt{figures/exp\_vs\_num.png}]}\\[4pt]
-        \small (a) $\theta_1(t)$, (b) $\theta_2(t)$, (c) trajectories while both agree, (d) $E_0(t)$, experiment and simulation.
-    }}
-    \caption{Comparison between the experiment and the simulation (Session~4).}
+    \includegraphics[width=\textwidth]{figures/exp_vs_num.png}
+    \caption{Experiment (solid) and simulation (dashed) from the same initial state: (a) $\theta_1$, (b) $\theta_2$ (unwrapped), (c) trajectories of $P_2$, $P_3$, $G_1$ and $G_2$ up to $t_{\mathrm{agr}}$ (dotted line in a and b) and (d) total energy $E_0$.}
     \label{fig:exp_vs_num}
 \end{figure}
 
 % -------------------------------------------------------------------------
 \subsection{Perturbation of the Initial Conditions (Extra Credit)}\label{sec:pert}
 
-Following the guidelines~\cite{lab_guidelines}, we release the pendulum from rest with $\theta_1(0) = \theta_2(0) = \theta_0$ and with $\theta_1(0) = \theta_2(0) = \theta_0 + \varepsilon$, $\varepsilon = 10^{-10}\text{ rad}$, for $\theta_0 = 45^\circ$ and $135^\circ$, and we integrate both over $20\text{ s}$ with \texttt{ode23s} (\texttt{RelTol = 1e-11}, \texttt{AbsTol = 1e-13}). Even at these tolerances the solver error is of the same order as $\varepsilon$, so the exact time at which the solutions separate can shift, while the contrast between $45^\circ$ and $135^\circ$ stays the same.
+Following the guidelines~\cite{lab_guidelines}, we release the pendulum from rest with $\theta_1(0) = \theta_2(0) = \theta_0$ and with $\theta_1(0) = \theta_2(0) = \theta_0 + \varepsilon$, $\varepsilon = 10^{-10}\text{ rad}$, for $\theta_0 = 45^\circ$ and $135^\circ$ with the two Short bars of the experiment, and we integrate both over $20\text{ s}$ with \texttt{ode23s} (\texttt{RelTol = 1e-11}, \texttt{AbsTol = 1e-13}). Even at these tolerances the solver error is of the same order as $\varepsilon$, so the exact time at which the solutions separate can shift, while the contrast between $45^\circ$ and $135^\circ$ stays the same.
 
 \begin{figure}[H]
     \centering
@@ -306,9 +304,9 @@ Following the guidelines~\cite{lab_guidelines}, we release the pendulum from res
     \label{fig:perturbation}
 \end{figure}
 
-At $\theta_0 = 45^\circ$ (Fig.~\ref{fig:perturbation}a) the energy is too low for full turns and the bars only swing, with $|\theta_2| < 1.06\text{ rad}$. Both solutions overlap over the $20\text{ s}$ and the separation never goes above $1.2\times 10^{-9}\text{ rad}$ (Fig.~\ref{fig:perturbation}c), so the motion is regular and we can predict it for a long time.
+At $\theta_0 = 45^\circ$ (Fig.~\ref{fig:perturbation}a) the energy is too low for full turns and the bars only swing, with $|\theta_2| < 1.09\text{ rad}$. Both solutions overlap over the $20\text{ s}$ and the separation never goes above $1.4\times 10^{-9}\text{ rad}$ (Fig.~\ref{fig:perturbation}c), so the motion is regular and we can predict it for a long time.
 
-At $\theta_0 = 135^\circ$ (Fig.~\ref{fig:perturbation}b) the bars start above the horizontal with more potential energy and $B_2$ turns over $P_2$ several times. The separation grows exponentially, which is a straight line on the logarithmic scale of Fig.~\ref{fig:perturbation}c, and it goes above $0.1\text{ rad}$ at $t \approx 9\text{ s}$ with these tolerances. After that, the two solutions in Fig.~\ref{fig:perturbation}b no longer match. A change of $10^{-10}\text{ rad}$ in the release angle, far below what we can measure, is enough to make this motion unpredictable after a few seconds. The angles measured in the video have errors far larger than $\varepsilon$, so the experiment and the simulation can only agree during the first seconds of the recording.
+At $\theta_0 = 135^\circ$ (Fig.~\ref{fig:perturbation}b) the bars start above the horizontal with more potential energy and $B_2$ turns over $P_2$ several times. The separation grows exponentially, which is a straight line on the logarithmic scale of Fig.~\ref{fig:perturbation}c, and it goes above $0.1\text{ rad}$ at $t \approx 4.4\text{ s}$ with these tolerances. After that, the two solutions in Fig.~\ref{fig:perturbation}b no longer match. A change of $10^{-10}\text{ rad}$ in the release angle, far below what we can measure, is enough to make this motion unpredictable after a few seconds. The state measured in the video has errors far larger than $\varepsilon$, which is why the experiment and the simulation in Fig.~\ref{fig:exp_vs_num} agree only for $0.27\text{ s}$.
 
 % =========================================================================
 % 4. CONCLUSIONS
@@ -318,13 +316,13 @@ At $\theta_0 = 135^\circ$ (Fig.~\ref{fig:perturbation}b) the bars start above th
 \begin{itemize}[leftmargin=*, itemsep=2pt, topsep=3pt]
     \item We compute the moment of inertia of each bar with rounded ends by dividing it into a rectangle and two semicircles and applying the Steiner theorem twice. Eliminating the four pin force components from the Newton--Euler equations then gives the equations of motion of the guidelines.
 
-    \item In the nominal case the upper bar only swings, while the lower one alternates swings and full turns. The phase portraits never close, so the motion is not periodic.
+    \item In the simulation of the recorded case the upper bar only swings, while the lower one alternates swings and full turns. The phase portraits never close, so the motion is not periodic.
 
     \item Energy passes from one bar to the other through the pin $P_2$, but the total mechanical energy is conserved. The small drift in the simulation is the integration error of the solver.
 
-    \item With $\theta_0 = 45^\circ$ a perturbation of $10^{-10}\text{ rad}$ stays negligible over $20\text{ s}$, while at $\theta_0 = 135^\circ$ it grows exponentially and the two solutions separate after about $9\text{ s}$, so long-term prediction is not possible.
+    \item With $\theta_0 = 45^\circ$ a perturbation of $10^{-10}\text{ rad}$ stays negligible over $20\text{ s}$, while at $\theta_0 = 135^\circ$ it grows exponentially and the two solutions separate after about $4.4\text{ s}$, so long-term prediction is not possible.
 
-    \item \textit{[Pending Session~4: agreement time between experiment and simulation and energy lost in the experiment.]}
+    \item The measured angles of the Short--Short pair agree with the simulation for the first $0.27\text{ s}$. After that they separate because of friction, air drag and the error of the initial state, which grows quickly in this motion. Over the $18.18\text{ s}$ of the recording the real pendulum loses $87\,\%$ of the energy it can release.
 \end{itemize}
 
 % =========================================================================

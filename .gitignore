@@ -37,3 +37,6 @@ skill-observations/
 
 # Local textbook archive (846 MB commercial bibliography PDFs)
 Libros.zip
+
+# Lab videos (over the 100 MB GitHub limit; kept on the local disk)
+sources/**/laboratorios/**/*.mp4

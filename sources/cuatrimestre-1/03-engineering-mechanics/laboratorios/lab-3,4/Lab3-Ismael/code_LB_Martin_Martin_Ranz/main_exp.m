@@ -27,11 +27,12 @@ set(groot, 'defaultLegendBox', 'off');
 
 if ~isfolder('figures'), mkdir('figures'); end
 
-%% Session 4 settings (fill in after the recording)
-upper   = 1;      % assigned upper bar: 1 Long, 2 Medium, 3 Short
-lower   = 2;      % assigned lower bar
-t_start = 0;      % [s] first video time after the hand leaves the bar
-t_stop  = Inf;    % [s] last video time used
+%% Session 4 settings
+% Times are counted from the first tracked frame (frame 600 of the video).
+upper   = 3;      % assigned upper bar: 1 Long, 2 Medium, 3 Short
+lower   = 3;      % assigned lower bar
+t_start = 1.300;  % [s] frame 679, the hand is clear of the bars
+t_stop  = 19.50;  % [s] frame 1770, before the hand enters to stop the bars
 sg_win  = 7;      % [frames] Savitzky-Golay window (odd), 0 = no smoothing
 
 names = {'Long', 'Medium', 'Short'};
@@ -108,7 +109,7 @@ save('exp_data.mat', 't', 'th1', 'th2', 'th1d', 'th2d', 'xP2', 'yP2', 'xP3', 'yP
 [th2_w, t2w] = wrap_break(th2, t);
 reach = 1.08*(L1 + L2);
 
-fig2 = figure('Units', 'centimeters', 'Position', [2 2 17 7.4], 'Color', 'w');
+fig2 = figure('Units', 'centimeters', 'Position', [2 2 17 11], 'Color', 'w');
 try theme(fig2, 'light'); end
 tiledlayout(2, 2, 'TileSpacing', 'compact', 'Padding', 'compact');
 
@@ -124,7 +125,6 @@ nexttile
 plot(t, th1d, 'b-', 'DisplayName', '$i=1$'); hold on;
 plot(t, th2d, 'r-', 'DisplayName', '$i=2$');
 xlabel('$t$ [s]');  ylabel('$\dot{\theta}_i$ [rad/s]');  title('(b)');
-legend('Location', 'northoutside', 'Orientation', 'horizontal');
 grid on;
 
 nexttile
@@ -133,7 +133,7 @@ plot(xG2, yG2, 'm-', 'LineWidth', 0.6, 'DisplayName', '$G_2$');
 plot(xP2, yP2, 'r-', 'DisplayName', '$P_2$');
 plot(xG1, yG1, 'b-', 'DisplayName', '$G_1$');
 plot(0, 0, 'ko', 'MarkerFaceColor', 'k', 'MarkerSize', 4, 'DisplayName', '$P_1$');
-axis equal;  xlim([-reach reach]);  ylim([-reach 0.45*reach]);
+axis equal;  xlim([-reach reach]);  ylim([-reach 0.45*reach]);  xticks(-0.4:0.2:0.4);
 xlabel('$x$ [m]');  ylabel('$y$ [m]');  title('(c)');
 legend('Location', 'eastoutside');
 grid on;

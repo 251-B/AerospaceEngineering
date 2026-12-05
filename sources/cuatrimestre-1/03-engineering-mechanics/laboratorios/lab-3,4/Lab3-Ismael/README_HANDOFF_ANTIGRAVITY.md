@@ -5,6 +5,7 @@
 
 Este paquete contiene **todo** el trabajo realizado hasta ahora (bloque teórico y numérico completo) junto con los documentos oficiales de referencia y las instrucciones exactas para que puedas continuar en otro ordenador con tu propio Antigravity sin perder contexto, formato ni notación.
 
+> **Estado 5 Dec 2026 (v4, definitiva por ahora).** Sesión 4 hecha: vídeo `VID20261204193216.mp4` (31,2 s, 60,01 fps, 4K), barras Short–Short. Tracking sin Image Processing Toolbox (mismo método que `Track_Video_DoublePendulum_v2.m`) → `tracking_raw_LB.mat`, fotogramas 600–1866. En `main_exp.m`: `t_start = 1.300` (fotograma 679, la mano ya no toca la barra; la suelta es gradual entre 674 y 678) y `t_stop = 19.50` (fotograma 1770, antes de que entre la mano). Resultados: 18,18 s de movimiento libre, acuerdo con la simulación 0,27 s, pérdida del 87 % de la energía liberable. Ya no queda ningún `[Pending Session 4]` en `main.tex`. Entrega: `Group_LB_Martin_Martin_Ranz.zip`. La versión de David (`Overleaf_Lab3_4_..._FINAL`) partía de la v2 y solo se usó como guía.
 
 > **Correcciones v2 (2 Dec 2026, revisión de Ismael). Mandan sobre cualquier regla de abajo que las contradiga.**
 > 1. **Citas:** la guía (`mechanics_labs.pdf`, p. 13) exige citar la bibliografía desde el texto. Las dos referencias se citan con `\cite{lab_guidelines}` y `\cite{lab34_slides}` (introducción, modelo, `ode23s`, phase portraits, diferencias finitas).
