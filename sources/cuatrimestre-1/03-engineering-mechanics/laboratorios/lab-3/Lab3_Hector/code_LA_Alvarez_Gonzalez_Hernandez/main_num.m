@@ -131,27 +131,31 @@ for k = 1:2
 end
 
 %% Figure 4: angles and phase portraits
+% same run written every 2 ms, so the fast parts are not drawn as straight chords
+tf = (0:0.002:t(end))';
+[tf, Xf] = ode23s(@(t,X) diffeq(t, X, g, m1, m2, L1, R1, R2, I1, I2), tf, X0, options);
+assert(max(abs(interp1(tf, Xf(:,2), t) - theta2)) < 1e-2)   % same trajectory as Task 1
 % phase portraits with theta taken to [-pi, pi], NaN where it jumps
-w1 = atan2(sin(theta1), cos(theta1));
-w2 = atan2(sin(theta2), cos(theta2));
+w1 = atan2(sin(Xf(:,1)), cos(Xf(:,1)));
+w2 = atan2(sin(Xf(:,2)), cos(Xf(:,2)));
 w1(abs([0; diff(w1)]) > pi) = NaN;
 w2(abs([0; diff(w2)]) > pi) = NaN;
 
 figure('Units', 'centimeters', 'Position', [2 2 17 12])
 subplot(2,2,[1 2])
-plot(t, theta1, 'b'); hold on
-plot(t, theta2, 'r'); grid on
+plot(tf, Xf(:,1), 'b'); hold on
+plot(tf, Xf(:,2), 'r'); grid on
 xlim([0 t(end)])
 xlabel('$t$ (s)'); ylabel('$\theta$ (rad)'); title('(a) Model angles')
 legend('$\theta_1$', '$\theta_2$', 'Location', 'southwest')
 
 subplot(2,2,3)
-plot(w1, omega1, 'b'); grid on
+plot(w1, Xf(:,3), 'b'); grid on
 xlim([-pi pi])
 xlabel('$\theta_1$ (rad)'); ylabel('$\dot\theta_1$ (rad/s)'); title('(b) Bar 1')
 
 subplot(2,2,4)
-plot(w2, omega2, 'r'); grid on
+plot(w2, Xf(:,4), 'r'); grid on
 xlim([-pi pi])
 xlabel('$\theta_2$ (rad)'); ylabel('$\dot\theta_2$ (rad/s)'); title('(c) Bar 2')
 exportgraphics(gcf, 'Fig_4.png', 'Resolution', 600)
