@@ -72,6 +72,45 @@ fprintf('First second: max |dtheta1| = %.3f rad, max |dtheta2| = %.3f rad\n', ma
 fprintf('Up to separation: max |dP3| = %.3f m\n', max(sqrt((xP3(1:iSep) - xP3_exp(1:iSep)).^2 + (yP3(1:iSep) - yP3_exp(1:iSep)).^2)));
 fprintf('Experiment: net span of %.2f turns of bar 2 in the video\n', (max(theta2_exp) - min(theta2_exp))/(2*pi));
 
+%% Extra: friction at the pivots and air drag (real bars against the model)
+% viscous torque c times the relative angular velocity at each pivot, same c
+% for both; c from a grid so the 1 s mean energy follows the experiment
+E_rest = -m1*g*R1 - m2*g*(L1 + R2);          % both bars hanging at rest
+nAvg = round(1/(t(2) - t(1)));  nSec = numel(E_avg_exp);
+binMean = @(E) mean(reshape(E(1:nAvg*nSec), nAvg, nSec), 1);
+E_avg_num = binMean(E);
+assert(max(abs(energyOf(X, g, m1, m2, L1, R1, R2, I1, I2) - E)) < 1e-9);   % same energy as Task 3
+cGrid = (0:1:30)*1e-4;                        % N m s
+err = zeros(size(cGrid));
+for k = 1:numel(cGrid)
+    [~, Xc] = ode23s(@(t,X) diffeqDamped(t, X, cGrid(k), g, m1, m2, L1, R1, R2, I1, I2), t_exp, X0, options);
+    err(k) = sqrt(mean((binMean(energyOf(Xc, g, m1, m2, L1, R1, R2, I1, I2)) - E_avg_exp).^2));
+end
+[~, kBest] = min(err);
+c = cGrid(kBest);
+[~, Xd] = ode23s(@(t,X) diffeqDamped(t, X, c, g, m1, m2, L1, R1, R2, I1, I2), t_exp, X0, options);
+Ed = energyOf(Xd, g, m1, m2, L1, R1, R2, I1, I2);
+assert(all(diff(Ed) < 1e-6), 'damped energy must not grow');   % dE/dt = -c(w1^2 + (w2-w1)^2)
+E_avg_d = binMean(Ed);
+fprintf('Pivot friction: c = %.1e N m s (rms error of the 1 s means %.3f J; %.3f J with c = 0)\n', c, err(kBest), err(1));
+fprintf('Energy above rest in the last second: experiment %.3f J, model %.3f J, damped model %.3f J\n', ...
+        E_avg_exp(end) - E_rest, E_avg_num(end) - E_rest, E_avg_d(end) - E_rest);
+iSepD = find(abs(Xd(:,1) - theta1_exp) > 1 | abs(Xd(:,2) - theta2_exp) > 1, 1);
+fprintf('Damped model and experiment separate at t = %.2f s\n', t(iSepD));
+
+% air drag, order of magnitude: bar edge 12.5 mm facing the air, Cd = 1 (assumed)
+rho = 1.2;  Cd = 1;  h = 0.0125;
+tip = (0.300 - L1)/2;                         % bar end beyond each pivot (l = 300 mm)
+s = linspace(-tip, L1 + tip, 100)';           % whole bar, measured from its upper pivot
+Pd = zeros(size(t));
+for k = 1:numel(t)
+    vn1 = Xd(k,3)*s;                                              % normal speed along bar 1
+    vn2 = Xd(k,3)*L1*cos(Xd(k,1) - Xd(k,2)) + Xd(k,4)*s;          % normal speed along bar 2
+    Pd(k) = 0.5*rho*Cd*h*trapz(s, abs(vn1).^3 + abs(vn2).^3);
+end
+fprintf('Air drag: about %.2f J lost in %.1f s (the experiment loses %.2f J between the first and the last second)\n', ...
+        trapz(t, Pd), t(end), E_avg_exp(1) - E_avg_exp(end));
+
 %% Task 5 (extra): theta1(0) = theta2(0) = theta0 and theta0 + eps
 eps0 = 1e-10;
 tE = 0:0.005:20;   % same times for both runs, so they can be subtracted
@@ -194,7 +233,35 @@ xlabel('$t$ (s)'); ylabel('$|\Delta\theta|$ (rad)')
 legend('$\theta_1$, $45^\circ$', '$\theta_2$, $45^\circ$', '$\theta_1$, $135^\circ$', '$\theta_2$, $135^\circ$', 'Location', 'eastoutside')
 exportgraphics(gcf, 'Fig_7.png', 'Resolution', 600)
 
+%% Figure 8: energy above rest, experiment and both models (1 s means)
+figure('Units', 'centimeters', 'Position', [2 2 17 7])
+plot(t_avg_exp, E_avg_exp - E_rest, 'ko', 'MarkerFaceColor', 'k'); hold on
+plot(t_avg_exp, E_avg_num - E_rest, 'b-s')
+plot(t_avg_exp, E_avg_d - E_rest, 'r-^'); grid on
+xlim([0 t(end)]); ylim([0 3.5])
+xlabel('$t$ (s)'); ylabel('$\bar E - E_{\rm rest}$ (J)')
+legend('Experiment', 'Model, $c = 0$', sprintf('Model, $c = %.1f \\times 10^{-4}$ N m s', c*1e4), 'Location', 'eastoutside')
+exportgraphics(gcf, 'Fig_8.png', 'Resolution', 600)
+
 %% Functions
+function E = energyOf(X, g, m1, m2, L1, R1, R2, I1, I2)
+    % total energy of the two bars for each row of the state
+    th1 = X(:,1);  th2 = X(:,2);  om1 = X(:,3);  om2 = X(:,4);
+    vx2 = om1*L1.*cos(th1) + om2*R2.*cos(th2);
+    vy2 = om1*L1.*sin(th1) + om2*R2.*sin(th2);
+    E = 0.5*I1*om1.^2 + 0.5*m1*R1^2*om1.^2 - m1*g*R1*cos(th1) ...
+      + 0.5*I2*om2.^2 + 0.5*m2*(vx2.^2 + vy2.^2) - m2*g*(L1*cos(th1) + R2*cos(th2));
+end
+
+function Xdot = diffeqDamped(t, X, c, g, m1, m2, L1, R1, R2, I1, I2)
+    % same model plus the pivot torques: M*dw = Q added to Eqs. (3.14)-(3.15)
+    Xdot = diffeq(t, X, g, m1, m2, L1, R1, R2, I1, I2);
+    Q = [-c*X(3) + c*(X(4) - X(3)); -c*(X(4) - X(3))];
+    M12 = m2*L1*R2*cos(X(1) - X(2));
+    M = [I1 + m1*R1^2 + m2*L1^2, M12; M12, I2 + m2*R2^2];
+    Xdot(3:4) = Xdot(3:4) + M\Q;
+end
+
 function Xdot = diffeq(t, X, g, m1, m2, L1, R1, R2, I1, I2)
     th1 = X(1);  th2 = X(2);
     om1 = X(3);  om2 = X(4);

@@ -2,7 +2,7 @@
 % Mechanics Applied to Aerospace Engineering (UC3M)
 % Group LA: Álvarez Iglesias, González Rodríguez, Hernández Bejarano
 % Needs video_crop.mp4 and pivot_pos.mat (made once by prep_video.m).
-% Base MATLAB only, no toolboxes.
+% Base MATLAB only, no toolboxes needed.
 clear; clc; close all;
 
 % plot style (Script 6 of the guidelines)
@@ -51,7 +51,8 @@ blurSigma = 1.5;                % Gaussian blur (px)
 R_blue    = 25;                 % search radius around the blue pivot (px)
 ringHalf  = 35;                 % half width of the ring around the parent pivot (px)
 searchR   = [0 120 200];        % prediction window (px)
-smoothWin = 5;                  % Savitzky-Golay window (frames)
+minArea   = 15;                 % blobs smaller than this are ignored (px)
+smoothWin = 7;                  % Savitzky-Golay window (frames)
 markerCh  = [3 1 2];            % RGB channel of blue, red, green
 
 load('pivot_pos.mat', 'referenceFrame');
@@ -77,7 +78,7 @@ while hasFrame(vr)
     % blue (fixed pivot)
     S   = smoothScore(frame, markerCh(1), blurSigma);
     roi = (xx-pix(1,1)).^2 + (yy-pix(1,2)).^2 <= R_blue^2;
-    [p, ok] = detectMarker(S, roi, thr(1), xx, yy);
+    [p, ok] = detectMarker(S, roi, thr(1), minArea);
     if ok
         P(k,:,1) = p;  status(k,1) = 1;  parent = p;
     else
@@ -92,11 +93,11 @@ while hasFrame(vr)
         pred = prev(m,:) + vel(m,:)*(k - lastK(m));
         rWin = searchR(m) + 0.5*norm(vel(m,:));
         win  = (xx-pred(1)).^2 + (yy-pred(2)).^2 <= rWin^2;
-        [p, ok] = detectMarker(S, ring & win, thr(m), xx, yy);
+        [p, ok] = detectMarker(S, ring & win, thr(m), minArea);
         if ok
             status(k,m) = 1;
         else
-            [p, ok] = detectMarker(S, ring, thr(m), xx, yy);
+            [p, ok] = detectMarker(S, ring, thr(m), minArea);
             if ok, status(k,m) = 2; end
         end
         if ok
@@ -240,27 +241,52 @@ exportgraphics(gcf, 'Fig_3.png', 'Resolution', 600)
 t_exp = t;  theta1_exp = theta1;  theta2_exp = theta2;
 xP2_exp = xP2;  yP2_exp = yP2;  xP3_exp = xP3;  yP3_exp = yP3;
 xG1_exp = xG1;  yG1_exp = yG1;  xG2_exp = xG2;  yG2_exp = yG2;
+E_avg_exp = E_avg;  t_avg_exp = t_avg;
 save('exp_data.mat', 't_exp', 'theta1_exp', 'theta2_exp', 'theta1_0', 'theta2_0', 'I1', 'I2', ...
-     'xP2_exp', 'yP2_exp', 'xP3_exp', 'yP3_exp', 'xG1_exp', 'yG1_exp', 'xG2_exp', 'yG2_exp');
+     'xP2_exp', 'yP2_exp', 'xP3_exp', 'yP3_exp', 'xG1_exp', 'yG1_exp', 'xG2_exp', 'yG2_exp', ...
+     'E_avg_exp', 't_avg_exp');
 
-%% Functions (from the tracker of the course, without toolboxes)
+%% Functions of the course tracker (Track_Video_DoublePendulum_v2.m)
+% imgaussfilt, bwconncomp and regionprops written with basic functions,
+% same filter size, padding and blob choice, so the code runs without toolboxes
 function S = smoothScore(frame, ch, sigma)
     % how much channel ch exceeds the other two, blurred
     f = single(frame);
     o = setdiff(1:3, ch);
     S = f(:,:,ch) - max(f(:,:,o(1)), f(:,:,o(2)));
-    g = exp(-(-4:4).^2/(2*sigma^2));
+    h = ceil(2*sigma);                       % filter size 2*ceil(2*sigma)+1, as imgaussfilt
+    g = exp(-(-h:h).^2/(2*sigma^2));
     g = g/sum(g);
-    S = conv2(g, g, S, 'same');
+    [nr, nc] = size(S);
+    Sp = S([ones(1,h) 1:nr nr*ones(1,h)], [ones(1,h) 1:nc nc*ones(1,h)]);   % replicate padding
+    S = conv2(g, g, Sp, 'valid');
 end
 
-function [pos, ok] = detectMarker(S, roi, thr, xx, yy)
-    % weighted centroid of the strongest spot inside roi
+function [pos, ok] = detectMarker(S, roi, thr, minArea)
+    % blob (8-connected) with the largest total score inside roi, weighted centroid [x y]
     pos = [NaN NaN];  ok = false;
-    S(~roi) = 0;
-    [smax, i] = max(S(:));
-    if smax <= thr, return; end
-    blob = S > thr & (xx - xx(i)).^2 + (yy - yy(i)).^2 <= 20^2;
-    pos = [sum(xx(blob).*S(blob)) sum(yy(blob).*S(blob))]/sum(S(blob));
-    ok  = true;
+    idx = find(S > thr & roi);
+    if isempty(idx), return; end
+    [r, c] = ind2sub(size(S), idx);
+    lab = zeros(numel(idx), 1);  n = 0;
+    for i = 1:numel(idx)
+        if lab(i), continue; end
+        n = n + 1;  lab(i) = n;  queue = i;
+        while ~isempty(queue)
+            j = queue(end);  queue(end) = [];
+            nb = find(~lab & abs(r - r(j)) <= 1 & abs(c - c(j)) <= 1);
+            lab(nb) = n;  queue = [queue; nb];
+        end
+    end
+    w = S(idx);
+    best = 0;
+    for b = 1:n
+        in = lab == b;
+        if sum(in) < minArea, continue; end
+        if sum(w(in)) > best
+            best = sum(w(in));
+            pos = [sum(c(in).*w(in)) sum(r(in).*w(in))]/best;
+        end
+    end
+    ok = best > 0;
 end
