@@ -83,7 +83,7 @@ def ns3_setup():
             "Spherical balloon of radius R(t) expanding in an infinite liquid: radial velocity field v_r(r,t), liquid at rest with "
             "pressure p_inf far away, and the control volume used in the energy balance",
             "Balloon of radius $R(t)$ in the liquid: radial velocity $v_r(r,t) = R^2\\dot{R}/r^2$, liquid at rest with pressure "
-            "$p_\\infty$ far from the balloon, and the (dashed) control volume of the energy balance of Phase 3")
+            "$p_\\infty$ far from the balloon, and the (dashed) control volume of the energy balance of the derivation")
 
 
 # INVIABLE: handwriting over the figure in the official sheet

@@ -105,7 +105,7 @@ Referring to compression molding in polymer manufacturing, which one of the foll
 a) Dry thermoplastic pellets are fed into a continuous screw barrel and forced through an unheated extrusion die
 b) Liquid resin is poured into an open flexible rubber mold at room temperature with zero applied plunger pressure
 c) A flat thermoplastic sheet is clamped over a female cavity and formed purely by vacuum suction below $T_m$
-d) A measured thermoset resin-filler charge is placed in a $\sim 200\,^\circ\text{C}$ cavity and cured under plunger pressure
+d) A measured thermoset resin-filler charge is placed in a $\sim 200\,{}^\circ\text{C}$ cavity and cured under plunger pressure
 
 ### Answer
 
@@ -113,7 +113,7 @@ d
 
 ### Explanation
 
-Session 20, Slides 28, 34 and 38 (Q2): analogous to impression-die forging and usually applied to thermosets, compression molding places a pre-measured charge (powder or viscous resin–filler mixture) directly into a heated mold cavity ($\sim 200\,^\circ\text{C}$), where plunger pressure forces it to fill the cavity while heat completes crosslinking.
+Session 20, Slides 28, 34 and 38 (Q2): analogous to impression-die forging and usually applied to thermosets, compression molding places a pre-measured charge (powder or viscous resin–filler mixture) directly into a heated mold cavity ($\sim 200\,{}^\circ\text{C}$), where plunger pressure forces it to fill the cavity while heat completes crosslinking.
 
 - a) Describes continuous *extrusion* of thermoplastics, not compression molding (Slide 18).
 - b) Describes open *casting* in flexible molds at very low production rates, not high-pressure heated compression molding (Slide 34).
@@ -134,7 +134,7 @@ Session 20, Slides 18, 27, 28, 34 and 38.
 
 Based on the transfer molding sequence shown, why is transfer molding preferred over compression molding for intricate thermoset parts with varying wall thicknesses?
 
-a) Transfer molding eliminates mold heating completely, curing resin via UV radiation at $25\,^\circ\text{C}$
+a) Transfer molding eliminates mold heating completely, curing resin via UV radiation at $25\,{}^\circ\text{C}$
 b) Transfer molding avoids any plunger force, letting liquid resin drip slowly under ambient gravity
 c) Resin melts in a transfer pot and enters closed cavities via a plunger, filling fine details faster
 d) Transfer molding produces zero sprue scrap loss and costs far less in tooling than thermoforming
@@ -147,7 +147,7 @@ c
 
 Session 20, Slides 31 and 34: in transfer molding, the thermosetting compound is placed in a heated transfer pot, melted, and driven by a transfer plunger through a sprue into a closed mold cavity before final crosslinking and ejection. Flowing as a pressurized liquid into a closed mold allows intricate geometries and varying wall thicknesses at higher production rates than compression molding, though the cured sprue introduces some scrap loss.
 
-- a) Both transfer pot and mold are heated thermally so setting and crosslinking occur; UV light at $25\,^\circ\text{C}$ is not used here.
+- a) Both transfer pot and mold are heated thermally so setting and crosslinking occur; UV light at $25\,{}^\circ\text{C}$ is not used here.
 - b) As shown in steps (a) and (b), a transfer plunger forces molten resin into the cavity under high pressure.
 - d) Slide 34 explicitly notes `some scrap loss` (the cured sprue visible attached to the plunger in panel (c)) and medium-to-high tooling cost.
 

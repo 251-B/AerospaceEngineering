@@ -28,16 +28,16 @@ tags:
 
 ### Problems (11)
 
-- [[Problem - Ch1-P1 Classification of Differential Equations]] · 2.0k w: Classify the following equations as ordinary or partial;
-- [[Problem - Ch1-P10 Laminar Viscous Poiseuille Flow]] · 1.5k w: In general, it is not possible to find explicit solutions of the Navier-Stokes equations that govern fluid flow.
-- [[Problem - Ch1-P2 Malthusian Population Dynamics]] · 1.0k w: Let $x(t)$ be the population of a certain species as a function of time, and suppose that the rate of change of this population is proportional to the...
-- [[Problem - Ch1-P3 Plutonium 239 Radioactive Decay]] · 888 w: Plutonium 239, virtually nonexistent in nature, is one of the radioactive materials used in the production of nuclear weapons, and is a byproduct of the...
-- [[Problem - Ch1-P4 Newton Law of Cooling Modeling]] · 1.1k w: A cup of hot chocolate is initially at temperature $T(0)$ and is left in the room with an ambient temperature $T_A(t)$.
-- [[Problem - Ch1-P5 Forensic Time of Death Estimation]] · 1.1k w: A body is found in a cold room ($T_A = 5^\circ\text{C}$) at 3 pm, and its temperature then is $19^\circ\text{C}$.
-- [[Problem - Ch1-P6 Saline Mixing Tank Dynamics]] · 1.5k w: A tank contains 100 liters of water with 1 kg of salt dissolved in it (uniformly).
-- [[Problem - Ch1-P7 Free Fall Motion under Gravity]] · 819 w: Consider an object in free fall from an initial point $y(0) = y_0$ and with initial velocity $0$, under the action of gravity and neglecting air friction.
-- [[Problem - Ch1-P8 Simple Pendulum Equation of Motion]] · 1.4k w: Consider a simple pendulum consisting of a bob of mass $m$ at the end of a string of length $l$ and negligible mass, and denote by $\theta(t)$ the angle...
-- [[Problem - Ch1-P9 Logistic Population Growth Model]] · 1.1k w: A refinement over Malthus' population growth model discussed in Chapter 1 is provided by the logistic equation:
+- [[Problem - Ch1-P1 Classification of Differential Equations]] · 2.0k w · web `advanced-maths/problemas/topic-1-problems.html#p1`: Classify the following equations as ordinary or partial;
+- [[Problem - Ch1-P10 Laminar Viscous Poiseuille Flow]] · 1.5k w · web `advanced-maths/problemas/topic-1-problems.html#p10`: In general, it is not possible to find explicit solutions of the Navier-Stokes equations that govern fluid flow.
+- [[Problem - Ch1-P2 Malthusian Population Dynamics]] · 1.0k w · web `advanced-maths/problemas/topic-1-problems.html#p2`: Let $x(t)$ be the population of a certain species as a function of time, and suppose that the rate of change of this population is proportional to the...
+- [[Problem - Ch1-P3 Plutonium 239 Radioactive Decay]] · 888 w · web `advanced-maths/problemas/topic-1-problems.html#p3`: Plutonium 239, virtually nonexistent in nature, is one of the radioactive materials used in the production of nuclear weapons, and is a byproduct of the...
+- [[Problem - Ch1-P4 Newton Law of Cooling Modeling]] · 1.1k w · web `advanced-maths/problemas/topic-1-problems.html#p4`: A cup of hot chocolate is initially at temperature $T(0)$ and is left in the room with an ambient temperature $T_A(t)$.
+- [[Problem - Ch1-P5 Forensic Time of Death Estimation]] · 1.1k w · web `advanced-maths/problemas/topic-1-problems.html#p5`: A body is found in a cold room ($T_A = 5^\circ\text{C}$) at 3 pm, and its temperature then is $19^\circ\text{C}$.
+- [[Problem - Ch1-P6 Saline Mixing Tank Dynamics]] · 1.5k w · web `advanced-maths/problemas/topic-1-problems.html#p6`: A tank contains 100 liters of water with 1 kg of salt dissolved in it (uniformly).
+- [[Problem - Ch1-P7 Free Fall Motion under Gravity]] · 819 w · web `advanced-maths/problemas/topic-1-problems.html#p7`: Consider an object in free fall from an initial point $y(0) = y_0$ and with initial velocity $0$, under the action of gravity and neglecting air friction.
+- [[Problem - Ch1-P8 Simple Pendulum Equation of Motion]] · 1.4k w · web `advanced-maths/problemas/topic-1-problems.html#p8`: Consider a simple pendulum consisting of a bob of mass $m$ at the end of a string of length $l$ and negligible mass, and denote by $\theta(t)$ the angle...
+- [[Problem - Ch1-P9 Logistic Population Growth Model]] · 1.1k w · web `advanced-maths/problemas/topic-1-problems.html#p9`: A refinement over Malthus' population growth model discussed in Chapter 1 is provided by the logistic equation:
 - [[Problem - Bank P01 - Two Brine Tanks in Cascade]] · 2.0k w · web `advanced-maths/extra-problems/midterm-1-problems.html#P01`: Two well-stirred tanks are connected in series.
 
 ## Unit 2 - First-Order ODEs and Qualitative Dynamics
@@ -57,23 +57,23 @@ tags:
 
 ### Problems (18)
 
-- [[Problem - Ch2-P1 Direct Integration General Solutions]] · 1.3k w: (i) $y'(x) = e^{3x} - x$;
-- [[Problem - Ch2-P10 Uniqueness via Integrating Transformation]] · 917 w: Without using Picard's theorem, show that the IVP
-- [[Problem - Ch2-P11 Invariance of Solution Ratios in Linear ODEs]] · 613 w: Without solving the ODE, show that if $y_1(t)$ and $y_2(t)$ are any two solutions of
-- [[Problem - Ch2-P12 Trajectory Crossing and Uniqueness Bounds]] · 1.1k w: Consider $\dfrac{dy}{dt} = f(y,t)$, where $f$ satisfies the hypothesis of the existence and uniqueness theorem.
-- [[Problem - Ch2-P13 Multi-Equilibria Autonomous Phase Line Dynamics]] · 1.6k w: Consider the autonomous differential equation
-- [[Problem - Ch2-P14 Non-Lipschitz Branching Pathology in Picard Theorem]] · 1.1k w: on the rectangle $R = \{(y,t) \in \mathbb{R}^2 : \lvert y\rvert \leq 1,\ \lvert t\rvert \leq 1\}$.
-- [[Problem - Ch2-P15 Singular ODE and Domain of Definition]] · 1.0k w: Consider the differential equation
-- [[Problem - Ch2-P16 Pitchfork Phase Line and Stability Regimes]] · 1.6k w: Consider the autonomous equation
-- [[Problem - Ch2-P17 Direct Difference Method for Uniqueness]] · 1.1k w: Show existence and uniqueness for the initial value problem (IVP)
-- [[Problem - Ch2-P2 Separable ODEs and Asymptotic Integrals]] · 2.3k w: (i) $\dot{x} = t^3(1-x)$ with $x(0) = 3$;
-- [[Problem - Ch2-P3 Integrating Factor Method and Asymptotics]] · 2.8k w: Use an integrating factor to solve the following differential equations:
-- [[Problem - Ch2-P4 Exact Differential Equations]] · 1.5k w: Check that the following equations are exact and solve them.
-- [[Problem - Ch2-P5 Integrating Factor for Non-Exact Equations]] · 947 w: Find an integrating factor depending only on $x$ that makes the equation
-- [[Problem - Ch2-P6 Exactness of Separated Differential Forms]] · 1.0k w: Show that any equation that can be written in the form
-- [[Problem - Ch2-P7 Nonlinear Change of Variables]] · 931 w: Make the change of variable $z(x) = y(x)^2$ and find the solution.
-- [[Problem - Ch2-P8 General Bernoulli Equation Reduction]] · 1.2k w: Show that the Bernoulli equation
-- [[Problem - Ch2-P9 Solution Uniqueness and Lipschitz Analysis]] · 1.5k w: Which of the following differential equations have unique solutions (at least on some small time interval) for any non-negative initial condition $x(0) \geq 0$?
+- [[Problem - Ch2-P1 Direct Integration General Solutions]] · 1.3k w · web `advanced-maths/problemas/topic-2-problems.html#p1`: (i) $y'(x) = e^{3x} - x$;
+- [[Problem - Ch2-P10 Uniqueness via Integrating Transformation]] · 917 w · web `advanced-maths/problemas/topic-2-problems.html#p10`: Without using Picard's theorem, show that the IVP
+- [[Problem - Ch2-P11 Invariance of Solution Ratios in Linear ODEs]] · 613 w · web `advanced-maths/problemas/topic-2-problems.html#p11`: Without solving the ODE, show that if $y_1(t)$ and $y_2(t)$ are any two solutions of
+- [[Problem - Ch2-P12 Trajectory Crossing and Uniqueness Bounds]] · 1.1k w · web `advanced-maths/problemas/topic-2-problems.html#p12`: Consider $\dfrac{dy}{dt} = f(y,t)$, where $f$ satisfies the hypothesis of the existence and uniqueness theorem.
+- [[Problem - Ch2-P13 Multi-Equilibria Autonomous Phase Line Dynamics]] · 1.6k w · web `advanced-maths/problemas/topic-2-problems.html#p13`: Consider the autonomous differential equation
+- [[Problem - Ch2-P14 Non-Lipschitz Branching Pathology in Picard Theorem]] · 1.1k w · web `advanced-maths/problemas/topic-2-problems.html#p14`: on the rectangle $R = \{(y,t) \in \mathbb{R}^2 : \lvert y\rvert \leq 1,\ \lvert t\rvert \leq 1\}$.
+- [[Problem - Ch2-P15 Singular ODE and Domain of Definition]] · 1.0k w · web `advanced-maths/problemas/topic-2-problems.html#p15`: Consider the differential equation
+- [[Problem - Ch2-P16 Pitchfork Phase Line and Stability Regimes]] · 1.6k w · web `advanced-maths/problemas/topic-2-problems.html#p16`: Consider the autonomous equation
+- [[Problem - Ch2-P17 Direct Difference Method for Uniqueness]] · 1.1k w · web `advanced-maths/problemas/topic-2-problems.html#p17`: Show existence and uniqueness for the initial value problem (IVP)
+- [[Problem - Ch2-P2 Separable ODEs and Asymptotic Integrals]] · 2.3k w · web `advanced-maths/problemas/topic-2-problems.html#p2`: (i) $\dot{x} = t^3(1-x)$ with $x(0) = 3$;
+- [[Problem - Ch2-P3 Integrating Factor Method and Asymptotics]] · 2.8k w · web `advanced-maths/problemas/topic-2-problems.html#p3`: Use an integrating factor to solve the following differential equations:
+- [[Problem - Ch2-P4 Exact Differential Equations]] · 1.5k w · web `advanced-maths/problemas/topic-2-problems.html#p4`: Check that the following equations are exact and solve them.
+- [[Problem - Ch2-P5 Integrating Factor for Non-Exact Equations]] · 947 w · web `advanced-maths/problemas/topic-2-problems.html#p5`: Find an integrating factor depending only on $x$ that makes the equation
+- [[Problem - Ch2-P6 Exactness of Separated Differential Forms]] · 1.0k w · web `advanced-maths/problemas/topic-2-problems.html#p6`: Show that any equation that can be written in the form
+- [[Problem - Ch2-P7 Nonlinear Change of Variables]] · 931 w · web `advanced-maths/problemas/topic-2-problems.html#p7`: Make the change of variable $z(x) = y(x)^2$ and find the solution.
+- [[Problem - Ch2-P8 General Bernoulli Equation Reduction]] · 1.2k w · web `advanced-maths/problemas/topic-2-problems.html#p8`: Show that the Bernoulli equation
+- [[Problem - Ch2-P9 Solution Uniqueness and Lipschitz Analysis]] · 1.5k w · web `advanced-maths/problemas/topic-2-problems.html#p9`: Which of the following differential equations have unique solutions (at least on some small time interval) for any non-negative initial condition $x(0) \geq 0$?
 - [[Problem - Bank P02 - Logistic Population with Constant Harvesting]] · 2.0k w · web `advanced-maths/extra-problems/midterm-1-problems.html#P02`: A fish population $P(t)$ grows logistically with intrinsic rate $r>0$ and carrying capacity $K>0$ and is fished at a constant rate $H\ge0$ (individuals per...
 
 ## Unit 3 - Second-Order Linear ODEs General Theory and Constant Coefficients
@@ -96,28 +96,28 @@ tags:
 
 ### Problems (24)
 
-- [[Problem - Ch3-II-P1 Constant-Coefficient Equations with Forcing (Eleven IVPs)]] · 9.7k w: Find the general solution of the following differential equations.
+- [[Problem - Ch3-II-P1 Constant-Coefficient Equations with Forcing (Eleven IVPs)]] · 9.7k w · web `advanced-maths/problemas/topic-3-part-2.html#e1`: Find the general solution of the following differential equations.
   - Sections: Statement / Setup, classification and data / Method, notation and the guess for each item / Step-by-step derivation of the eleven solutions / Interpretation, long-time behaviour and checks
-- [[Problem - Ch3-II-P2 A Particular Integral by Superposition]] · 643 w: Find a particular solution for $\ddot x + \dot x - 2x = 12e^{-t} - 6e^{t}$.
-- [[Problem - Ch3-II-P3 Harmonic Oscillator under Periodic Forcing Beats and Resonance]] · 2.3k w: Suppose that $x(t)$ denotes the distance of some system from its equilibrium position, such that it satisfies the differential equation
-- [[Problem - Ch3-II-P4 Damped Forced Oscillator Amplitude and Phase of the Steady State]] · 1.5k w: Consider the oscillating system of the previous exercise, but now in the presence of a non-negligible viscous drag so that Newton's second law reads
-- [[Problem - Ch3-II-P5 Higher-Order Inhomogeneous Equations with Constant Coefficients]] · 3.1k w: Working by analogy with the second order case, find the general solution of the following inhomogeneous higher-order linear equations with constant...
+- [[Problem - Ch3-II-P2 A Particular Integral by Superposition]] · 643 w · web `advanced-maths/problemas/topic-3-part-2.html#e2`: Find a particular solution for $\ddot x + \dot x - 2x = 12e^{-t} - 6e^{t}$.
+- [[Problem - Ch3-II-P3 Harmonic Oscillator under Periodic Forcing Beats and Resonance]] · 2.3k w · web `advanced-maths/problemas/topic-3-part-2.html#e3`: Suppose that $x(t)$ denotes the distance of some system from its equilibrium position, such that it satisfies the differential equation
+- [[Problem - Ch3-II-P4 Damped Forced Oscillator Amplitude and Phase of the Steady State]] · 1.5k w · web `advanced-maths/problemas/topic-3-part-2.html#e4`: Consider the oscillating system of the previous exercise, but now in the presence of a non-negligible viscous drag so that Newton's second law reads
+- [[Problem - Ch3-II-P5 Higher-Order Inhomogeneous Equations with Constant Coefficients]] · 3.1k w · web `advanced-maths/problemas/topic-3-part-2.html#e5`: Working by analogy with the second order case, find the general solution of the following inhomogeneous higher-order linear equations with constant...
   - Sections: Statement / Setup, classification and a remark on the statement / Method / Derivation / Interpretation and checks
-- [[Problem - Ch3-II-P6 Variation of Constants Five Particular Solutions]] · 2.3k w: Use the method of variation of constants to find a particular solution for the following equations:
-- [[Problem - Ch3-II-P7 Splitting the Solution of an IVP into Homogeneous and Inhomogeneous Parts]] · 759 w: Show that the solution of the initial value problem
-- [[Problem - Ch3-II-P8 Reduction of Order for the Inhomogeneous Equation]] · 842 w: The so-called method of reduction of order can be used to find one solution of the inhomogeneous equation $L[y] = y'' + p(t)y' + q(t)y = g(t)$, provided one...
-- [[Problem - Ch3-II-P9 A Second Solution of an Euler Equation by Reduction of Order]] · 680 w: For $t > 0$ the function $y_1(t) = 1/t$ is a solution of $t^2\ddot y - 2t\dot y - 4y = 0$.
-- [[Problem - Ch3-P1 Linear Independence via Wronskian]] · 1.4k w: By finding the Wronskian of the following pairs of functions, show that they are linearly independent:
-- [[Problem - Ch3-P10 Parachutist Linear Drag and Terminal Velocity]] · 1.3k w: A parachutist of mass $m\text{ kg}$ jumps from a plane with initial velocity $0$.
-- [[Problem - Ch3-P11 Euler-Cauchy Equation via Exponential Transformation]] · 1.7k w: We consider the following second order ODE (Euler equation):
-- [[Problem - Ch3-P2 Abels Identity and Wronskian Dichotomy]] · 1.3k w: Show that the Wronskian for two solutions $x_1(t)$ and $x_2(t)$ of the second order differential equation
-- [[Problem - Ch3-P3 Peano Counterexample on Wronskian Vanishing]] · 1.2k w: We have seen that, if $x_1(t)$ and $x_2(t)$ are two solutions of a linear homogeneous second order differential equation, then they are linearly independent...
-- [[Problem - Ch3-P4 Second Order Homogeneous Linear ODEs with IVPs]] · 2.6k w: Find the general solution of the following differential equations, and then the unique solution satisfying the specified initial conditions:
-- [[Problem - Ch3-P5 Saddle Invariant Manifold and Asymptotic Decay]] · 1.0k w: If the roots of the auxiliary equation are $k_1 > 0$ and $-k_2 < 0$ (with $k_2 > 0$), then the general solution is:
-- [[Problem - Ch3-P6 Amplitude-Phase Transformation for Oscillations]] · 879 w: with amplitude $M = (A^2 + B^2)^{1/2}$ and phase $\phi = \arctan(B/A)$.
-- [[Problem - Ch3-P7 Simple Pendulum Energy and Small Oscillations]] · 1.4k w: Consider a so-called simple pendulum whose shaft has length $L$ and negligible mass, and a suspended mass $m$ at its end.
-- [[Problem - Ch3-P8 Damped Harmonic Oscillator Regimes]] · 1.2k w: for the deviation $x(t)$ of a point particle with mass $m$ from its equilibrium position, subject to an elastic force (with elastic constant $k$) and a drag...
-- [[Problem - Ch3-P9 Falling Chain from Table and Hyperbolic Motion]] · 1.5k w: A chain of length $\ell = 5\text{ m}$ and mass $m$, with uniform mass density, is sitting on a table.
+- [[Problem - Ch3-II-P6 Variation of Constants Five Particular Solutions]] · 2.3k w · web `advanced-maths/problemas/topic-3-part-2.html#e6`: Use the method of variation of constants to find a particular solution for the following equations:
+- [[Problem - Ch3-II-P7 Splitting the Solution of an IVP into Homogeneous and Inhomogeneous Parts]] · 759 w · web `advanced-maths/problemas/topic-3-part-2.html#e7`: Show that the solution of the initial value problem
+- [[Problem - Ch3-II-P8 Reduction of Order for the Inhomogeneous Equation]] · 842 w · web `advanced-maths/problemas/topic-3-part-2.html#e8`: The so-called method of reduction of order can be used to find one solution of the inhomogeneous equation $L[y] = y'' + p(t)y' + q(t)y = g(t)$, provided one...
+- [[Problem - Ch3-II-P9 A Second Solution of an Euler Equation by Reduction of Order]] · 680 w · web `advanced-maths/problemas/topic-3-part-2.html#e9`: For $t > 0$ the function $y_1(t) = 1/t$ is a solution of $t^2\ddot y - 2t\dot y - 4y = 0$.
+- [[Problem - Ch3-P1 Linear Independence via Wronskian]] · 1.4k w · web `advanced-maths/problemas/topic-3-problems.html#p1`: By finding the Wronskian of the following pairs of functions, show that they are linearly independent:
+- [[Problem - Ch3-P10 Parachutist Linear Drag and Terminal Velocity]] · 1.3k w · web `advanced-maths/problemas/topic-3-problems.html#p10`: A parachutist of mass $m\text{ kg}$ jumps from a plane with initial velocity $0$.
+- [[Problem - Ch3-P11 Euler-Cauchy Equation via Exponential Transformation]] · 1.7k w · web `advanced-maths/problemas/topic-3-problems.html#p11`: We consider the following second order ODE (Euler equation):
+- [[Problem - Ch3-P2 Abels Identity and Wronskian Dichotomy]] · 1.3k w · web `advanced-maths/problemas/topic-3-problems.html#p2`: Show that the Wronskian for two solutions $x_1(t)$ and $x_2(t)$ of the second order differential equation
+- [[Problem - Ch3-P3 Peano Counterexample on Wronskian Vanishing]] · 1.2k w · web `advanced-maths/problemas/topic-3-problems.html#p3`: We have seen that, if $x_1(t)$ and $x_2(t)$ are two solutions of a linear homogeneous second order differential equation, then they are linearly independent...
+- [[Problem - Ch3-P4 Second Order Homogeneous Linear ODEs with IVPs]] · 2.6k w · web `advanced-maths/problemas/topic-3-problems.html#p4`: Find the general solution of the following differential equations, and then the unique solution satisfying the specified initial conditions:
+- [[Problem - Ch3-P5 Saddle Invariant Manifold and Asymptotic Decay]] · 1.0k w · web `advanced-maths/problemas/topic-3-problems.html#p5`: If the roots of the auxiliary equation are $k_1 > 0$ and $-k_2 < 0$ (with $k_2 > 0$), then the general solution is:
+- [[Problem - Ch3-P6 Amplitude-Phase Transformation for Oscillations]] · 879 w · web `advanced-maths/problemas/topic-3-problems.html#p6`: with amplitude $M = (A^2 + B^2)^{1/2}$ and phase $\phi = \arctan(B/A)$.
+- [[Problem - Ch3-P7 Simple Pendulum Energy and Small Oscillations]] · 1.4k w · web `advanced-maths/problemas/topic-3-problems.html#p7`: Consider a so-called simple pendulum whose shaft has length $L$ and negligible mass, and a suspended mass $m$ at its end.
+- [[Problem - Ch3-P8 Damped Harmonic Oscillator Regimes]] · 1.2k w · web `advanced-maths/problemas/topic-3-problems.html#p8`: for the deviation $x(t)$ of a point particle with mass $m$ from its equilibrium position, subject to an elastic force (with elastic constant $k$) and a drag...
+- [[Problem - Ch3-P9 Falling Chain from Table and Hyperbolic Motion]] · 1.5k w · web `advanced-maths/problemas/topic-3-problems.html#p9`: A chain of length $\ell = 5\text{ m}$ and mass $m$, with uniform mass density, is sitting on a table.
 - [[Problem - Bank P03 - Reduction of Order, Abel and Variation of Parameters]] · 1.7k w · web `advanced-maths/extra-problems/midterm-1-problems.html#P03`: Consider, for $x>0$, the equation
 - [[Problem - Bank P04 - Reconstructing an Equation from Its Solutions and Resonant Forcing]] · 1.8k w · web `advanced-maths/extra-problems/midterm-1-problems.html#P04`: The real constants $a$, $b$ of the equation
 - [[Problem - Bank P15 - Reduction of Order with an Exponential Solution and a Singular Point]] · 1.5k w · web `advanced-maths/extra-problems/final-problems.html#P15`: Consider, for $x>0$, the equation
@@ -139,40 +139,37 @@ tags:
 - [[Problem Set - Chapter 4 Part 1]] · 364 w: Official sheet probls_ch4-i_2627_v2.pdf: first-order systems, theory of linear systems, elimination, real eigenvalues, decoupling and phase portraits.
 - [[Problem Set - Chapter 4 Part 2]] · 298 w: Official sheet probls_ch4-ii_2627.pdf: complex and repeated eigenvalues, canonical forms, constructing matrices from eigen-data and the nine linear phase...
 
-### Problems (26)
+### Problems (23)
 
-- [[Problem - Ch4-I-P1 An n-th Order Equation as a First-Order System and Its Uniqueness]] · 1.0k w: By choosing an appropriate collection of new variables $x_1, \dots, x_n$, rewrite the $n$th order differential equation
-- [[Problem - Ch4-I-P10 Trajectories of an Uncoupled System by the Chain Rule]] · 752 w: Using the chain rule for $y = y(x(t))$,
-- [[Problem - Ch4-I-P11 A Zero Eigenvalue Lines of Equilibria]] · 2.0k w: Suppose that $A$ has eigenvalues $\lambda_1 = 0$, $\lambda_2 \neq 0$, with eigenvectors $\mathbf v_1$ and $\mathbf v_2$, respectively.
-- [[Problem - Ch4-I-P2 Superposition for Homogeneous Linear Systems]] · 541 w: Show that if a homogeneous linear system
-- [[Problem - Ch4-I-P3 The Wronskian of a Linear System Liouville's Formula and the Dichotomy]] · 734 w: Show that given a homogeneous linear system (1) with continuous coefficients in $[a, b]$, then the Wronskian $W(t)$ of two solutions (2) satisfies the first...
-- [[Problem - Ch4-I-P4 A Non-Vanishing Wronskian Gives the General Solution]] · 710 w: Show that if two solutions (2) of (1) have a Wronskian that does not vanish in $[a, b]$, then (3) gives the general solution of the system.
-- [[Problem - Ch4-I-P5 General Solution of an Inhomogeneous System]] · 690 w: Suppose that we have an inhomogeneous system
-- [[Problem - Ch4-I-P6 A Second-Order Equation as a System the Two Wronskians Coincide]] · 621 w: Suppose that we have a second order linear ODE $x''(t) + p(t)x'(t) + q(t)x(t) = 0$, and two solutions $x_1(t)$ and $x_2(t)$.
-- [[Problem - Ch4-I-P7 Seven Linear Systems Solved by Elimination]] · 9.1k w: Find the general solutions of the following differential equations by converting them into a single second-order equation.
+- [[Problem - Ch4-I-P1 An n-th Order Equation as a First-Order System and Its Uniqueness]] · 1.0k w · web `advanced-maths/problemas/topic-4-part-1.html#e1`: By choosing an appropriate collection of new variables $x_1, \dots, x_n$, rewrite the $n$th order differential equation
+- [[Problem - Ch4-I-P10 Trajectories of an Uncoupled System by the Chain Rule]] · 752 w · web `advanced-maths/problemas/topic-4-part-1.html#e10`: Using the chain rule for $y = y(x(t))$,
+- [[Problem - Ch4-I-P11 A Zero Eigenvalue Lines of Equilibria]] · 2.0k w · web `advanced-maths/problemas/topic-4-part-1.html#e11`: Suppose that $A$ has eigenvalues $\lambda_1 = 0$, $\lambda_2 \neq 0$, with eigenvectors $\mathbf v_1$ and $\mathbf v_2$, respectively.
+- [[Problem - Ch4-I-P2 Superposition for Homogeneous Linear Systems]] · 541 w · web `advanced-maths/problemas/topic-4-part-1.html#e2`: Show that if a homogeneous linear system
+- [[Problem - Ch4-I-P3 The Wronskian of a Linear System Liouville's Formula and the Dichotomy]] · 734 w · web `advanced-maths/problemas/topic-4-part-1.html#e3`: Show that given a homogeneous linear system (1) with continuous coefficients in $[a, b]$, then the Wronskian $W(t)$ of two solutions (2) satisfies the first...
+- [[Problem - Ch4-I-P4 A Non-Vanishing Wronskian Gives the General Solution]] · 710 w · web `advanced-maths/problemas/topic-4-part-1.html#e4`: Show that if two solutions (2) of (1) have a Wronskian that does not vanish in $[a, b]$, then (3) gives the general solution of the system.
+- [[Problem - Ch4-I-P5 General Solution of an Inhomogeneous System]] · 690 w · web `advanced-maths/problemas/topic-4-part-1.html#e5`: Suppose that we have an inhomogeneous system
+- [[Problem - Ch4-I-P6 A Second-Order Equation as a System the Two Wronskians Coincide]] · 621 w · web `advanced-maths/problemas/topic-4-part-1.html#e6`: Suppose that we have a second order linear ODE $x''(t) + p(t)x'(t) + q(t)x(t) = 0$, and two solutions $x_1(t)$ and $x_2(t)$.
+- [[Problem - Ch4-I-P7 Seven Linear Systems Solved by Elimination]] · 9.1k w · web `advanced-maths/problemas/topic-4-part-1.html#e7`: Find the general solutions of the following differential equations by converting them into a single second-order equation.
   - Sections: Statement / Setup and classification / Method: elimination (Topic 4 Sec. 2.1) / Derivation of the seven solutions / Interpretation and checks
-- [[Problem - Ch4-I-P8 General Solution and Phase Portrait from Eigenvalues and Eigenvectors]] · 9.2k w: Write down the general solution and draw the phase portrait for the equation $\dot{\mathbf x} = A\mathbf x$, when the eigenvalues and eigenvectors of $A$...
+- [[Problem - Ch4-I-P8 General Solution and Phase Portrait from Eigenvalues and Eigenvectors]] · 9.2k w · web `advanced-maths/problemas/topic-4-part-1.html#e8`: Write down the general solution and draw the phase portrait for the equation $\dot{\mathbf x} = A\mathbf x$, when the eigenvalues and eigenvectors of $A$...
   - Sections: Statement / Setup and classification / Formulation: how each item is treated / Derivation of the eight portraits / Interpretation and checks
-- [[Problem - Ch4-I-P9 Decoupling Four Systems with Real Eigenvalues]] · 5.3k w: Find the eigenvalues and eigenvectors of the matrix on the right-hand side in each case, and hence find the coordinate transformation that will decouple the...
+- [[Problem - Ch4-I-P9 Decoupling Four Systems with Real Eigenvalues]] · 5.3k w · web `advanced-maths/problemas/topic-4-part-1.html#e9`: Find the eigenvalues and eigenvectors of the matrix on the right-hand side in each case, and hence find the coordinate transformation that will decouple the...
   - Sections: Statement / Setup / Formulation / Derivation / Interpretation and checks
-- [[Problem - Ch4-II-P1 Eight Spiral and Centre Portraits from Complex Eigen-data]] · 11.6k w: Draw the phase portrait for the equation $d\mathbf x/dt = A\mathbf x$, when the eigenvalues ($\lambda_\pm$) and eigenvectors ($\boldsymbol\eta_\pm$) of $A$...
+- [[Problem - Ch4-II-P1 Eight Spiral and Centre Portraits from Complex Eigen-data]] · 11.6k w · web `advanced-maths/problemas/topic-4-part-2.html#e1`: Draw the phase portrait for the equation $d\mathbf x/dt = A\mathbf x$, when the eigenvalues ($\lambda_\pm$) and eigenvectors ($\boldsymbol\eta_\pm$) of $A$...
   - Sections: Statement / Setup and classification / Formulation / Derivation of the eight portraits / Interpretation and checks
-- [[Problem - Ch4-II-P2 General Solutions for the Eight Complex Eigen-data]] · 1.9k w: Write down the general solution of the equation $d\mathbf x/dt = A\mathbf x$, when the eigenvalues ($\lambda_\pm$) and eigenvectors ($\boldsymbol\eta_\pm$)...
-- [[Problem - Ch4-II-P3 Canonical Form of Four Systems with Complex Eigenvalues]] · 5.2k w: For the following equations find the eigenvalues and eigenvectors of the matrix on the right-hand side, and hence find the coordinate transformation that...
+- [[Problem - Ch4-II-P2 General Solutions for the Eight Complex Eigen-data]] · 1.9k w · web `advanced-maths/problemas/topic-4-part-2.html#e2`: Write down the general solution of the equation $d\mathbf x/dt = A\mathbf x$, when the eigenvalues ($\lambda_\pm$) and eigenvectors ($\boldsymbol\eta_\pm$)...
+- [[Problem - Ch4-II-P3 Canonical Form of Four Systems with Complex Eigenvalues]] · 5.2k w · web `advanced-maths/problemas/topic-4-part-2.html#e3`: For the following equations find the eigenvalues and eigenvectors of the matrix on the right-hand side, and hence find the coordinate transformation that...
   - Sections: Statement / Setup / Formulation / Derivation / Interpretation and checks
-- [[Problem - Ch4-II-P4 Real and Imaginary Parts of a Complex Eigenvector Are Independent]] · 733 w: In the previous chapter we used the result that eigenvectors which correspond to distinct eigenvalues are linearly independent.
-- [[Problem - Ch4-II-P5 Building a Matrix from a Complex Pair of Eigenvalues and Eigenvectors]] · 1.5k w: Show how to construct a matrix with a complex conjugate pair of eigenvalues $\lambda_\pm = \rho \pm i\omega$ and corresponding eigenvectors...
-- [[Problem - Ch4-II-P6 Five Systems with a Repeated Eigenvalue Stars and Improper Nodes]] · 5.4k w: Find the eigenvalues and eigenvectors of the matrices occurring in the following equations, and draw the phase portrait.
+- [[Problem - Ch4-II-P4 Real and Imaginary Parts of a Complex Eigenvector Are Independent]] · 733 w · web `advanced-maths/problemas/topic-4-part-2.html#e4`: In the previous chapter we used the result that eigenvectors which correspond to distinct eigenvalues are linearly independent.
+- [[Problem - Ch4-II-P5 Building a Matrix from a Complex Pair of Eigenvalues and Eigenvectors]] · 1.5k w · web `advanced-maths/problemas/topic-4-part-2.html#e5`: Show how to construct a matrix with a complex conjugate pair of eigenvalues $\lambda_\pm = \rho \pm i\omega$ and corresponding eigenvectors...
+- [[Problem - Ch4-II-P6 Five Systems with a Repeated Eigenvalue Stars and Improper Nodes]] · 5.4k w · web `advanced-maths/problemas/topic-4-part-2.html#e6`: Find the eigenvalues and eigenvectors of the matrices occurring in the following equations, and draw the phase portrait.
   - Sections: Statement / Setup / Formulation / Derivation / Interpretation and checks
-- [[Problem - Ch4-II-P7 The Nilpotent Case Zero as a Repeated Eigenvalue]] · 1.7k w: Suppose that a non-zero matrix $A$ has zero as a repeated eigenvalue, with eigenvector $\mathbf v$.
-- [[Problem - Ch4-II-P8 Nine Qualitative Phase Portraits from Partial Data]] · 3.6k w: Draw the phase portrait for the equation $d\mathbf x/dt = A\mathbf x$ when the eigenvalues and eigenvectors of $A$ are as given:
+- [[Problem - Ch4-II-P7 The Nilpotent Case Zero as a Repeated Eigenvalue]] · 1.7k w · web `advanced-maths/problemas/topic-4-part-2.html#e7`: Suppose that a non-zero matrix $A$ has zero as a repeated eigenvalue, with eigenvector $\mathbf v$.
+- [[Problem - Ch4-II-P8 Nine Qualitative Phase Portraits from Partial Data]] · 3.6k w · web `advanced-maths/problemas/topic-4-part-2.html#e8`: Draw the phase portrait for the equation $d\mathbf x/dt = A\mathbf x$ when the eigenvalues and eigenvectors of $A$ are as given:
   - Sections: Statement / Setup: what the data determine / Formulation: how the sign conditions are read / Derivation of the nine portraits / Interpretation and checks
 - [[Problem - Bank P05 - A Parameter-Dependent Linear System, Node and Focus]] · 2.4k w · web `advanced-maths/extra-problems/midterm-1-problems.html#P05`: For a real parameter $a$ consider the planar system
 - [[Problem - Bank P06 - Rebuilding a Spiral System from One Real Solution]] · 2.8k w · web `advanced-maths/extra-problems/midterm-1-problems.html#P06`: The real $2\times2$ matrix $A$ of the linear system $\mathbf x'=A\mathbf x$, $\mathbf x=(x,y)^T$, is unknown.
 - [[Problem - Bank P07 - Forced System with a Repeated Eigenvalue and an Improper Node]] · 2.1k w · web `advanced-maths/extra-problems/midterm-1-problems.html#P07`: (a) Write it as $\mathbf x'=A\mathbf x+\mathbf f$.
-- [[Problem - Bank P08 - Competing Species with a Competition Parameter]] · 2.5k w · web `advanced-maths/extra-problems/midterm-2-problems.html#P08`: Two species share a habitat. Their populations $x(t)\ge0$, $y(t)\ge0$ (in thousands of individuals, time in years) obey
-- [[Problem - Bank P09 - Double-Well Oscillator Energy and Separatrix]] · 2.3k w · web `advanced-maths/extra-problems/midterm-2-problems.html#P09`: A particle of unit mass moves on a line under the force $4x-x^3$:
-- [[Problem - Bank P17 - Predators and Prey with Logistic Prey Growth]] · 2.8k w · web `advanced-maths/extra-problems/final-problems.html#P17`: After scaling, the densities $x(t)\ge 0$ of a prey and $y(t)\ge 0$ of its predator obey
 - [[Problem - Bank P18 - Damped Mass-Spring System in the Trace-Determinant Plane]] · 2.2k w · web `advanced-maths/extra-problems/final-problems.html#P18`: A body of mass $m=1$ kg hangs from a spring of stiffness $k=4$ N/m and moves inside a dashpot of damping coefficient $c\ge0$ (N s/m).
 
 ## Unit 5 - Coupled Nonlinear Systems and the Phase Plane
@@ -186,22 +183,21 @@ tags:
 
 - [[Problem Set - Chapter 5]] · 141 w: Official exercises of the sheet `probls_ch5_2627.pdf` (UC3M, Advanced Mathematics 2026/27) on coupled nonlinear systems and the phase plane.
 
-### Problems (14)
+### Problems (13)
 
-- [[Problem - Ch5-P1 Linearisation Failure at a Centre]] · 970 w: The linearized system may not give a qualitatively correct picture when the linearized equation produces a center, as this example demonstrates.
-- [[Problem - Ch5-P10 Quadratically Damped Pendulum and Lyapunov Stability]] · 773 w: Consider the equation for a pendulum with a quadratic damping term $\dot x = y$, $\dot y = -\sin x - ky|y|$.
-- [[Problem - Ch5-P2 Seven Two-Species Population Models]] · 2.7k w: For each of the following models of two population species, describe first the type of situation being modelled, then find the stationary points, determine...
-- [[Problem - Ch5-P3 Two Cooperative Species Models]] · 1.2k w: The situation in which two species cooperate, so that the presence of one enhances the environment for the other, can be modelled by a coupled pair of...
-- [[Problem - Ch5-P4 Conservative Particles in Three Potential Wells]] · 1.1k w: For the following choices of potential functions $V(x)$, write down the total energy for a particle of unit mass, and assuming that this is conserved write...
-- [[Problem - Ch5-P5 Particle Moving on a Wire of Height V(x)]] · 996 w: For the functions $V(x)$ in parts (i) and (ii) of the previous exercise, write down the kinetic energy of a particle of unit mass moving on a wire whose...
-- [[Problem - Ch5-P6 Damped Motion in Three Potential Wells]] · 1.2k w: Write down the equation of motion for a particle of unit mass moving in each of the potentials in Exercise 4 above, when there is an additional damping...
-- [[Problem - Ch5-P7 Damped Particle on a Wire Qualitative Equivalence]] · 889 w: A particle of unit mass moves on a wire whose height as a function of $x$ is $V(x)$, and is subject to an additional damping force $-k\dot x$.
-- [[Problem - Ch5-P8 Simple Pendulum Energy Conservation and Phase Portrait]] · 644 w: Consider the equation for a simple pendulum of unit frequency $\omega = 1$ that was derived and studied in Chapter 3, $\dfrac{d^2\theta}{dt^2} = -\sin\theta$.
-- [[Problem - Ch5-P9 Damped Simple Pendulum Energy Dissipation and Regimes]] · 688 w: The first order system $\dot x = y$, $\dot y = -\sin x - ky$ describes a more realistic situation in which the simple pendulum considered in the previous...
-- [[Problem - Bank P10 - Fourier Series of a Half Parabola with a Jump]] · 2.0k w · web `advanced-maths/extra-problems/midterm-2-problems.html#P10`: Let $f$ be defined on $(-\pi,\pi)$ by
-- [[Problem - Bank P11 - Sine and Cosine Series of x Squared and a Sum of Reciprocal Cubes]] · 2.2k w · web `advanced-maths/extra-problems/midterm-2-problems.html#P11`: Let $f(x)=x^2$ for $0<x<\pi$.
-- [[Problem - Bank P19 - Sturm-Liouville Problem with a Robin End Condition]] · 2.2k w · web `advanced-maths/extra-problems/final-problems.html#P19`: A rod $0\le x\le1$ has its end $x=0$ kept at zero temperature, while its end $x=1$ exchanges heat with surroundings at zero temperature by Newton's law,...
-- [[Problem - Bank P20 - Fourier Series of the Rectified Sine Wave]] · 1.8k w · web `advanced-maths/extra-problems/final-problems.html#P20`: The output voltage of a full-wave rectifier fed with $\sin x$ is the $2\pi$-periodic function
+- [[Problem - Ch5-P1 Linearisation Failure at a Centre]] · 970 w · web `advanced-maths/problemas/topic-5-problems.html#e1`: The linearized system may not give a qualitatively correct picture when the linearized equation produces a center, as this example demonstrates.
+- [[Problem - Ch5-P10 Quadratically Damped Pendulum and Lyapunov Stability]] · 773 w · web `advanced-maths/problemas/topic-5-problems.html#e10`: Consider the equation for a pendulum with a quadratic damping term $\dot x = y$, $\dot y = -\sin x - ky|y|$.
+- [[Problem - Ch5-P2 Seven Two-Species Population Models]] · 2.7k w · web `advanced-maths/problemas/topic-5-problems.html#e2`: For each of the following models of two population species, describe first the type of situation being modelled, then find the stationary points, determine...
+- [[Problem - Ch5-P3 Two Cooperative Species Models]] · 1.2k w · web `advanced-maths/problemas/topic-5-problems.html#e3`: The situation in which two species cooperate, so that the presence of one enhances the environment for the other, can be modelled by a coupled pair of...
+- [[Problem - Ch5-P4 Conservative Particles in Three Potential Wells]] · 1.1k w · web `advanced-maths/problemas/topic-5-problems.html#e4`: For the following choices of potential functions $V(x)$, write down the total energy for a particle of unit mass, and assuming that this is conserved write...
+- [[Problem - Ch5-P5 Particle Moving on a Wire of Height V(x)]] · 996 w · web `advanced-maths/problemas/topic-5-problems.html#e5`: For the functions $V(x)$ in parts (i) and (ii) of the previous exercise, write down the kinetic energy of a particle of unit mass moving on a wire whose...
+- [[Problem - Ch5-P6 Damped Motion in Three Potential Wells]] · 1.2k w · web `advanced-maths/problemas/topic-5-problems.html#e6`: Write down the equation of motion for a particle of unit mass moving in each of the potentials in Exercise 4 above, when there is an additional damping...
+- [[Problem - Ch5-P7 Damped Particle on a Wire Qualitative Equivalence]] · 889 w · web `advanced-maths/problemas/topic-5-problems.html#e7`: A particle of unit mass moves on a wire whose height as a function of $x$ is $V(x)$, and is subject to an additional damping force $-k\dot x$.
+- [[Problem - Ch5-P8 Simple Pendulum Energy Conservation and Phase Portrait]] · 644 w · web `advanced-maths/problemas/topic-5-problems.html#e8`: Consider the equation for a simple pendulum of unit frequency $\omega = 1$ that was derived and studied in Chapter 3, $\dfrac{d^2\theta}{dt^2} = -\sin\theta$.
+- [[Problem - Ch5-P9 Damped Simple Pendulum Energy Dissipation and Regimes]] · 688 w · web `advanced-maths/problemas/topic-5-problems.html#e9`: The first order system $\dot x = y$, $\dot y = -\sin x - ky$ describes a more realistic situation in which the simple pendulum considered in the previous...
+- [[Problem - Bank P08 - Competing Species with a Competition Parameter]] · 2.5k w · web `advanced-maths/extra-problems/midterm-2-problems.html#P08`: Two species share a habitat. Their populations $x(t)\ge0$, $y(t)\ge0$ (in thousands of individuals, time in years) obey
+- [[Problem - Bank P09 - Double-Well Oscillator Energy and Separatrix]] · 2.3k w · web `advanced-maths/extra-problems/midterm-2-problems.html#P09`: A particle of unit mass moves on a line under the force $4x-x^3$:
+- [[Problem - Bank P17 - Predators and Prey with Logistic Prey Growth]] · 2.8k w · web `advanced-maths/extra-problems/final-problems.html#P17`: After scaling, the densities $x(t)\ge 0$ of a prey and $y(t)\ge 0$ of its predator obey
 
 ## Unit 6 - Heat Equation, Sturm-Liouville Problems and Fourier Series
 
@@ -214,22 +210,21 @@ tags:
 
 - [[Problem Set - Chapter 6]] · 130 w: Solved exercises of the official sheet `probls_ch6_2627.pdf` (UC3M, Advanced Mathematics 2026/27).
 
-### Problems (14)
+### Problems (13)
 
-- [[Problem - Ch6-P1 Sturm-Liouville Eigenvalues under Four Boundary Conditions]] · 1.3k w: Determine the eigenvalues and eigenfunctions of the Sturm-Liouville problems obtained for the equation $\phi''(x) + \lambda\phi(x) = 0$ with $0 < x < 1$ and...
-- [[Problem - Ch6-P2 Non-Standard Constant-Coefficient Eigenvalue Problems]] · 2.0k w: Determine the eigenvalues and eigenfunctions of the following problems:
-- [[Problem - Ch6-P3 Integrating Factor for Sturm-Liouville Self-Adjoint Form]] · 976 w: Consider the ODE $\phi''(x) + \alpha(x)\phi'(x) + [\lambda\beta(x) + \gamma(x)]\phi(x) = 0$.
-- [[Problem - Ch6-P4 Euler-Cauchy Eigenvalue Problem and Rayleigh Quotient]] · 1.1k w: Consider the eigenvalue problem $x^2\phi''(x) + x\phi'(x) + \lambda\phi(x) = 0$ on the interval $[1, 2]$, with boundary conditions $\phi(1) = \phi(2) = 0$.
-- [[Problem - Ch6-P5 Fourier Series of Nine Functions]] · 2.4k w: (i) $f(x) = 1$, $-\pi \le x \le \pi$;
-- [[Problem - Ch6-P6 Fourier Series via Trigonometric Identities without Integrating]] · 627 w: Compute the Fourier series of the following functions in $[-\pi,\pi]$: $f(x)=\sin2x$, $f(x)=2+3\cos(2x)$, $f(x)=\sin(4x)$, $f(x)=8\cos^3(3x)$.
-- [[Problem - Ch6-P7 Orthogonality Relations of Sine and Cosine Families]] · 636 w: Show that the functions $y_n(x)=\sin\left(\frac{n\pi x}{L}\right)$ satisfy
-- [[Problem - Ch6-P8 Sketching Fourier Series and Periodic Extensions]] · 1.6k w: Sketch the Fourier series of $f(x)$ on $[-L,L]$ for the given function, and compare with the graph of $f(x)$ itself.
-- [[Problem - Ch6-P9 Fourier Series of Even and Odd Periodic Functions]] · 672 w: What can we say about the Fourier series on $[-L,L]$ of a function $f(x)$ that is $2L$ periodic and even, that is, satisfies $f(-x)=f(x)$ for $x\in\mathbb...
-- [[Problem - Bank P12 - Rod with Fixed End Temperatures after a Heat Source Is Switched On]] · 2.2k w · web `advanced-maths/extra-problems/midterm-2-problems.html#P12`: A thin laterally insulated rod occupies $0\le x\le L$.
-- [[Problem - Bank P13 - Laplace Equation in a Plate with Insulated Sides]] · 2.0k w · web `advanced-maths/extra-problems/midterm-2-problems.html#P13`: The steady temperature $u(x,y)$ of the plate $0<x<\pi$, $0<y<1$ satisfies Laplace's equation
-- [[Problem - Bank P14 - String Struck from Rest with a Parabolic Velocity Profile]] · 2.3k w · web `advanced-maths/extra-problems/midterm-2-problems.html#P14`: A string of length $L$, linear density $\rho$ and tension $T_0$ is fixed at $x=0$ and $x=L$.
-- [[Problem - Bank P21 - Laplace Equation in a Circular Wedge with Mixed Edges]] · 2.1k w · web `advanced-maths/extra-problems/final-problems.html#P21`: A thin plate has the shape of the circular sector $D=\{(r,\theta):\ 0<r<a,\ 0<\theta<\alpha\}$, with $0<\alpha\le2\pi$.
-- [[Problem - Bank P22 - Heat Equation in a Rod with Insulated Ends]] · 2.2k w · web `advanced-maths/extra-problems/final-problems.html#P22`: A homogeneous metal rod of length $L=0.5$ m, with lateral surface and both ends thermally insulated, has thermal diffusivity $k=1.0\times10^{-4}$ m$^2$/s.
+- [[Problem - Ch6-P1 Sturm-Liouville Eigenvalues under Four Boundary Conditions]] · 1.3k w · web `advanced-maths/problemas/topic-6-problems.html#e1`: Determine the eigenvalues and eigenfunctions of the Sturm-Liouville problems obtained for the equation $\phi''(x) + \lambda\phi(x) = 0$ with $0 < x < 1$ and...
+- [[Problem - Ch6-P2 Non-Standard Constant-Coefficient Eigenvalue Problems]] · 2.0k w · web `advanced-maths/problemas/topic-6-problems.html#e2`: Determine the eigenvalues and eigenfunctions of the following problems:
+- [[Problem - Ch6-P3 Integrating Factor for Sturm-Liouville Self-Adjoint Form]] · 976 w · web `advanced-maths/problemas/topic-6-problems.html#e3`: Consider the ODE $\phi''(x) + \alpha(x)\phi'(x) + [\lambda\beta(x) + \gamma(x)]\phi(x) = 0$.
+- [[Problem - Ch6-P4 Euler-Cauchy Eigenvalue Problem and Rayleigh Quotient]] · 1.1k w · web `advanced-maths/problemas/topic-6-problems.html#e4`: Consider the eigenvalue problem $x^2\phi''(x) + x\phi'(x) + \lambda\phi(x) = 0$ on the interval $[1, 2]$, with boundary conditions $\phi(1) = \phi(2) = 0$.
+- [[Problem - Ch6-P5 Fourier Series of Nine Functions]] · 2.4k w · web `advanced-maths/problemas/topic-6-problems.html#e5`: (i) $f(x) = 1$, $-\pi \le x \le \pi$;
+- [[Problem - Ch6-P6 Fourier Series via Trigonometric Identities without Integrating]] · 627 w · web `advanced-maths/problemas/topic-6-problems.html#e6`: Compute the Fourier series of the following functions in $[-\pi,\pi]$: $f(x)=\sin2x$, $f(x)=2+3\cos(2x)$, $f(x)=\sin(4x)$, $f(x)=8\cos^3(3x)$.
+- [[Problem - Ch6-P7 Orthogonality Relations of Sine and Cosine Families]] · 636 w · web `advanced-maths/problemas/topic-6-problems.html#e7`: Show that the functions $y_n(x)=\sin\left(\frac{n\pi x}{L}\right)$ satisfy
+- [[Problem - Ch6-P8 Sketching Fourier Series and Periodic Extensions]] · 1.6k w · web `advanced-maths/problemas/topic-6-problems.html#e8`: Sketch the Fourier series of $f(x)$ on $[-L,L]$ for the given function, and compare with the graph of $f(x)$ itself.
+- [[Problem - Ch6-P9 Fourier Series of Even and Odd Periodic Functions]] · 672 w · web `advanced-maths/problemas/topic-6-problems.html#e9`: What can we say about the Fourier series on $[-L,L]$ of a function $f(x)$ that is $2L$ periodic and even, that is, satisfies $f(-x)=f(x)$ for $x\in\mathbb...
+- [[Problem - Bank P10 - Fourier Series of a Half Parabola with a Jump]] · 2.0k w · web `advanced-maths/extra-problems/midterm-2-problems.html#P10`: Let $f$ be defined on $(-\pi,\pi)$ by
+- [[Problem - Bank P11 - Sine and Cosine Series of x Squared and a Sum of Reciprocal Cubes]] · 2.2k w · web `advanced-maths/extra-problems/midterm-2-problems.html#P11`: Let $f(x)=x^2$ for $0<x<\pi$.
+- [[Problem - Bank P19 - Sturm-Liouville Problem with a Robin End Condition]] · 2.2k w · web `advanced-maths/extra-problems/final-problems.html#P19`: A rod $0\le x\le1$ has its end $x=0$ kept at zero temperature, while its end $x=1$ exchanges heat with surroundings at zero temperature by Newton's law,...
+- [[Problem - Bank P20 - Fourier Series of the Rectified Sine Wave]] · 1.8k w · web `advanced-maths/extra-problems/final-problems.html#P20`: The output voltage of a full-wave rectifier fed with $\sin x$ is the $2\pi$-periodic function
 
 ## Unit 7
 
@@ -237,27 +232,32 @@ tags:
 
 - [[Problem Set - Chapter 7]] · 328 w: Solved exercises of the official sheet `probls_ch7_2627.pdf` (UC3M, Advanced Mathematics 2026/27).
 
-### Problems (19)
+### Problems (24)
 
-- [[Problem - Ch7-P1 Equilibrium Temperature Distributions of a Rod]] · 952 w: We consider a one-dimensional rod of length $L$ with constant mass density $\rho$ and constant specific heat $c$, whose temperature $u(x,t)$ is governed by...
-- [[Problem - Ch7-P10 Laplace Equation on a Rectangle with Neumann Data]] · 948 w: Consider Laplace's equation on the rectangle $\{0 < x < L,\ 0 < y < H\}$ with boundary conditions
-- [[Problem - Ch7-P11 Laplace Equation on the Unit Square]] · 595 w: Find the solution when $f(x) = \sin(\pi x)$ and $g(y) = \sin(\pi y)\cos(\pi y)$.
-- [[Problem - Ch7-P12 Laplace Equation in a Half Disc]] · 542 w: We consider Laplace's equation in a half disc, in polar coordinates $(r,\theta)$:
-- [[Problem - Ch7-P13 Laplace Equation in a Quarter of a Ring]] · 529 w: Solve Laplace's equation in the quarter of a ring $\{a < r < b,\ 0 < \theta < \pi/2\}$ using the boundary conditions
-- [[Problem - Ch7-P14 Uniqueness for the Wave Equation by the Energy Method]] · 777 w: Show that the 1D wave equation with zero boundary values
-- [[Problem - Ch7-P15 Vibrating String with Fixed Ends]] · 530 w: Solve the 1D wave equation
-- [[Problem - Ch7-P16 Vibrations of a Rectangular Membrane]] · 712 w: Solve the problem for the vibrations of a rectangular membrane with clamped sides,
-- [[Problem - Ch7-P17 Vibrations of a Circular Membrane]] · 871 w: Solve the problem for the vibrations of a circular membrane of radius $R$ with clamped boundary,
-- [[Problem - Ch7-P18 Wave Equation with Damping and Potential Term]] · 554 w: Find the solution if $f(x) = x(1 - x)$.
-- [[Problem - Ch7-P19 Damped Wave Equation Regimes]] · 624 w: Solve the following problem for the wave equation with damping:
-- [[Problem - Ch7-P2 Conservation of Thermal Energy in an Insulated Rod]] · 561 w: We consider a one-dimensional rod of length $L$ with constant mass density $\rho$ and constant specific heat $c$, whose temperature $u(x,t)$ is governed by...
-- [[Problem - Ch7-P3 Uniqueness for the Dirichlet Heat Problem by the Energy Method]] · 862 w: Show that the 1D heat equation with zero temperature at finite ends:
-- [[Problem - Ch7-P4 Uniqueness for the Neumann Heat Problem]] · 459 w: Use the ideas from the previous exercise to show that the 1D heat equation with Neumann boundary conditions
-- [[Problem - Ch7-P5 Heat Equation with Zero Temperature at the Ends]] · 1.2k w: Solve by separation of variables the 1D heat equation with zero temperature at finite ends:
-- [[Problem - Ch7-P6 Heat Equation with Insulated Ends]] · 911 w: Solve by separation of variables the 1D heat equation with homogeneous open boundary conditions:
-- [[Problem - Ch7-P7 Heat Equation in a Thin Circular Ring]] · 896 w: Solve by separation of variables the 1D heat equation in a thin circular ring of length $2L$:
-- [[Problem - Ch7-P8 Uniqueness for Laplace and Poisson Problems via the Divergence Theorem]] · 1.2k w: Let $\Omega\subset\mathbb{R}^d$, $d\ge1$ be a regular bounded domain.
-- [[Problem - Ch7-P9 Laplace Equation on a Rectangle with Dirichlet Data]] · 943 w: Consider Laplace's equation on the rectangle $\{0 < x < L,\ 0 < y < H\}$ with boundary conditions
+- [[Problem - Ch7-P1 Equilibrium Temperature Distributions of a Rod]] · 952 w · web `advanced-maths/problemas/topic-7-problems.html#e1`: We consider a one-dimensional rod of length $L$ with constant mass density $\rho$ and constant specific heat $c$, whose temperature $u(x,t)$ is governed by...
+- [[Problem - Ch7-P10 Laplace Equation on a Rectangle with Neumann Data]] · 948 w · web `advanced-maths/problemas/topic-7-problems.html#e10`: Consider Laplace's equation on the rectangle $\{0 < x < L,\ 0 < y < H\}$ with boundary conditions
+- [[Problem - Ch7-P11 Laplace Equation on the Unit Square]] · 595 w · web `advanced-maths/problemas/topic-7-problems.html#e11`: Find the solution when $f(x) = \sin(\pi x)$ and $g(y) = \sin(\pi y)\cos(\pi y)$.
+- [[Problem - Ch7-P12 Laplace Equation in a Half Disc]] · 542 w · web `advanced-maths/problemas/topic-7-problems.html#e12`: We consider Laplace's equation in a half disc, in polar coordinates $(r,\theta)$:
+- [[Problem - Ch7-P13 Laplace Equation in a Quarter of a Ring]] · 529 w · web `advanced-maths/problemas/topic-7-problems.html#e13`: Solve Laplace's equation in the quarter of a ring $\{a < r < b,\ 0 < \theta < \pi/2\}$ using the boundary conditions
+- [[Problem - Ch7-P14 Uniqueness for the Wave Equation by the Energy Method]] · 777 w · web `advanced-maths/problemas/topic-7-problems.html#e14`: Show that the 1D wave equation with zero boundary values
+- [[Problem - Ch7-P15 Vibrating String with Fixed Ends]] · 530 w · web `advanced-maths/problemas/topic-7-problems.html#e15`: Solve the 1D wave equation
+- [[Problem - Ch7-P16 Vibrations of a Rectangular Membrane]] · 712 w · web `advanced-maths/problemas/topic-7-problems.html#e16`: Solve the problem for the vibrations of a rectangular membrane with clamped sides,
+- [[Problem - Ch7-P17 Vibrations of a Circular Membrane]] · 871 w · web `advanced-maths/problemas/topic-7-problems.html#e17`: Solve the problem for the vibrations of a circular membrane of radius $R$ with clamped boundary,
+- [[Problem - Ch7-P18 Wave Equation with Damping and Potential Term]] · 554 w · web `advanced-maths/problemas/topic-7-problems.html#e18`: Find the solution if $f(x) = x(1 - x)$.
+- [[Problem - Ch7-P19 Damped Wave Equation Regimes]] · 624 w · web `advanced-maths/problemas/topic-7-problems.html#e19`: Solve the following problem for the wave equation with damping:
+- [[Problem - Ch7-P2 Conservation of Thermal Energy in an Insulated Rod]] · 561 w · web `advanced-maths/problemas/topic-7-problems.html#e2`: We consider a one-dimensional rod of length $L$ with constant mass density $\rho$ and constant specific heat $c$, whose temperature $u(x,t)$ is governed by...
+- [[Problem - Ch7-P3 Uniqueness for the Dirichlet Heat Problem by the Energy Method]] · 862 w · web `advanced-maths/problemas/topic-7-problems.html#e3`: Show that the 1D heat equation with zero temperature at finite ends:
+- [[Problem - Ch7-P4 Uniqueness for the Neumann Heat Problem]] · 459 w · web `advanced-maths/problemas/topic-7-problems.html#e4`: Use the ideas from the previous exercise to show that the 1D heat equation with Neumann boundary conditions
+- [[Problem - Ch7-P5 Heat Equation with Zero Temperature at the Ends]] · 1.2k w · web `advanced-maths/problemas/topic-7-problems.html#e5`: Solve by separation of variables the 1D heat equation with zero temperature at finite ends:
+- [[Problem - Ch7-P6 Heat Equation with Insulated Ends]] · 911 w · web `advanced-maths/problemas/topic-7-problems.html#e6`: Solve by separation of variables the 1D heat equation with homogeneous open boundary conditions:
+- [[Problem - Ch7-P7 Heat Equation in a Thin Circular Ring]] · 896 w · web `advanced-maths/problemas/topic-7-problems.html#e7`: Solve by separation of variables the 1D heat equation in a thin circular ring of length $2L$:
+- [[Problem - Ch7-P8 Uniqueness for Laplace and Poisson Problems via the Divergence Theorem]] · 1.2k w · web `advanced-maths/problemas/topic-7-problems.html#e8`: Let $\Omega\subset\mathbb{R}^d$, $d\ge1$ be a regular bounded domain.
+- [[Problem - Ch7-P9 Laplace Equation on a Rectangle with Dirichlet Data]] · 943 w · web `advanced-maths/problemas/topic-7-problems.html#e9`: Consider Laplace's equation on the rectangle $\{0 < x < L,\ 0 < y < H\}$ with boundary conditions
+- [[Problem - Bank P12 - Rod with Fixed End Temperatures after a Heat Source Is Switched On]] · 2.2k w · web `advanced-maths/extra-problems/midterm-2-problems.html#P12`: A thin laterally insulated rod occupies $0\le x\le L$.
+- [[Problem - Bank P13 - Laplace Equation in a Plate with Insulated Sides]] · 2.0k w · web `advanced-maths/extra-problems/midterm-2-problems.html#P13`: The steady temperature $u(x,y)$ of the plate $0<x<\pi$, $0<y<1$ satisfies Laplace's equation
+- [[Problem - Bank P14 - String Struck from Rest with a Parabolic Velocity Profile]] · 2.3k w · web `advanced-maths/extra-problems/midterm-2-problems.html#P14`: A string of length $L$, linear density $\rho$ and tension $T_0$ is fixed at $x=0$ and $x=L$.
+- [[Problem - Bank P21 - Laplace Equation in a Circular Wedge with Mixed Edges]] · 2.1k w · web `advanced-maths/extra-problems/final-problems.html#P21`: A thin plate has the shape of the circular sector $D=\{(r,\theta):\ 0<r<a,\ 0<\theta<\alpha\}$, with $0<\alpha\le2\pi$.
+- [[Problem - Bank P22 - Heat Equation in a Rod with Insulated Ends]] · 2.2k w · web `advanced-maths/extra-problems/final-problems.html#P22`: A homogeneous metal rod of length $L=0.5$ m, with lateral surface and both ends thermally insulated, has thermal diffusivity $k=1.0\times10^{-4}$ m$^2$/s.
 
 ## Across units and course logistics
 

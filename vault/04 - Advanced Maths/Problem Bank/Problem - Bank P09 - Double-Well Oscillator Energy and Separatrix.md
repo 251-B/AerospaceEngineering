@@ -1,13 +1,13 @@
 ---
 type: problem
 subject: Advanced Maths
-topic: "Unit 4: nonlinear systems, conservative second-order equations"
+topic: "Unit 5: nonlinear systems, conservative second-order equations"
 bank_id: P09
 title: "Conservative double-well oscillator x'' = 4x - x^3: linearisation, first integral, true centres, the figure-eight separatrix and the orbit types by energy"
 category: midterm_2_problem
 archetype: nonlinear-systems-stability
 level: standard
-unit: 4
+unit: 5
 difficulty: 2
 points: 5.0
 time_minutes: 45

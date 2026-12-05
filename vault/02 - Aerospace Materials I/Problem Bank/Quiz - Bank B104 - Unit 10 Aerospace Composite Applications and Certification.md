@@ -168,7 +168,7 @@ In the thermal protection system diagram of Space Shuttle Orbiter 102, where is 
 a) Over the upper payload-bay doors and vertical tail sides, where re-entry heating is lowest
 b) Across the entire lower belly flat tiles, covering over 80 % of the orbiter's surface area
 c) On the nose cap and wing leading edges, where peak stagnation re-entry temperatures occur despite covering only ~3.4 % of the total TPS area
-d) Exclusively inside the pressurized crew cabin, serving as a polymeric thermal insulator below $100\,^\circ\text{C}$
+d) Exclusively inside the pressurized crew cabin, serving as a polymeric thermal insulator below $100\,{}^\circ\text{C}$
 
 ### Answer
 
@@ -180,7 +180,7 @@ Session 23, Slide 61: Reinforced Carbon-Carbon (RCC)—a carbon-carbon ceramic m
 
 - a) The upper fuselage and bay doors experience lower heating and use coated Nomex felt (FRSI) or low-temperature tiles (LRSI).
 - b) The broad lower belly uses black High-Temperature Reusable Surface Insulation (HRSI) silica tiles ($479.7\text{ m}^2$), not RCC.
-- d) RCC is an extreme-temperature carbon-carbon composite (> $1500\,^\circ\text{C}$), not an internal polymeric cabin insulator.
+- d) RCC is an extreme-temperature carbon-carbon composite (> $1500\,{}^\circ\text{C}$), not an internal polymeric cabin insulator.
 
 ### Source
 
@@ -198,7 +198,7 @@ Satellite optical structures and telescope tubes (such as on XMM-Newton) use ult
 a) UHM carbon fibres offer the highest elongation at failure (> 5 %) of any composite reinforcement
 b) UHM carbon fibres match the high thermal expansion of aluminium to maximize dimensional changes across orbits
 c) carbon composites have high electrical insulation that prevents all static charging in orbit
-d) UHM carbon composites combine high specific stiffness with a near-zero coefficient of thermal expansion, maintaining dimensional stability across $-200$ to $+200\,^\circ\text{C}$ orbital swings
+d) UHM carbon composites combine high specific stiffness with a near-zero coefficient of thermal expansion, maintaining dimensional stability across $-200$ to $+200\,{}^\circ\text{C}$ orbital swings
 
 ### Answer
 
@@ -206,7 +206,7 @@ d
 
 ### Explanation
 
-Session 23, Slides 46 and 60 (and Session 21, Slide 21): orbital satellites experience severe thermal cycling ($-200$ to $+200\,^\circ\text{C}$) where mirror alignment and structural geometry are critical. Combining low-CTE (slightly negative axial CTE) UHM carbon fibres with a positive-CTE matrix yields a composite with near-zero $\alpha$ and exceptional specific stiffness, preserving optical dimensional stability at minimal launch mass.
+Session 23, Slides 46 and 60 (and Session 21, Slide 21): orbital satellites experience severe thermal cycling ($-200$ to $+200\,{}^\circ\text{C}$) where mirror alignment and structural geometry are critical. Combining low-CTE (slightly negative axial CTE) UHM carbon fibres with a positive-CTE matrix yields a composite with near-zero $\alpha$ and exceptional specific stiffness, preserving optical dimensional stability at minimal launch mass.
 
 - a) High-modulus carbon fibres are the *most brittle* carbon grade, failing well below 1 % strain (Session 21, Slide 40).
 - b) Satellite optics require *near-zero* thermal expansion ($\alpha \approx 0$), not high expansion matching aluminium.
@@ -296,7 +296,7 @@ a
 
 ### Explanation
 
-Session 22, Slides 3, 5 and 10; Session 23, Slide 55: Session 22 Slide 3 highlights low thermal/electrical conductivity (requiring **additional protection for lightning** and erosion), **water entry in sandwich structures**, and thermoset **moisture absorption** (Slides 4-5). Consequently, Slide 10 explicitly reports reduced **Max (wet) Capability** temperatures (e.g., $180\,^\circ\text{C}$-cured epoxies rated to $100\,^\circ\text{C}+$ wet, toughened BMI dropping from $230\,^\circ\text{C}$ to $180\,^\circ\text{C}$), and military programmes (Slide 55) highlighted moisture pick-up and crack sensitivity.
+Session 22, Slides 3, 5 and 10; Session 23, Slide 55: Session 22 Slide 3 highlights low thermal/electrical conductivity (requiring **additional protection for lightning** and erosion), **water entry in sandwich structures**, and thermoset **moisture absorption** (Slides 4-5). Consequently, Slide 10 explicitly reports reduced **Max (wet) Capability** temperatures (e.g., $180\,{}^\circ\text{C}$-cured epoxies rated to $100\,{}^\circ\text{C}+$ wet, toughened BMI dropping from $230\,{}^\circ\text{C}$ to $180\,{}^\circ\text{C}$), and military programmes (Slide 55) highlighted moisture pick-up and crack sensitivity.
 
 - b) Inverts conductivity: PMCs conduct far worse than aluminium skins and explicitly need metallic mesh/foil lightning protection (Slide 3).
 - c) Moisture plasticizes the resin, *lowering* effective $T_g$ and hot-wet service capability rather than strengthening it.

@@ -435,7 +435,7 @@ tags:
 
 ### Concepts (6)
 
-- [[Concept - Classification of Constraints Holonomic Rheonomic and Unilateral]] · 467 w: Classifies mechanical constraints as holonomic vs non-holonomic, scleronomic vs rheonomic, and bilateral vs unilateral, and defines simple constraints.
+- [[Concept - Classification of Constraints Holonomic Rheonomic and Unilateral]] · 499 w: Classifies mechanical constraints as holonomic vs non-holonomic, scleronomic vs rheonomic, and bilateral vs unilateral, and defines simple constraints.
 - [[Concept - Constraint and Reaction Forces Dynamical Decoupling]] · 286 w: Explains how projecting Newton's second law onto tangent and normal subspaces decouples equations of motion from unknown constraint reactions.
 - [[Concept - Constraints on Multi-Particle Systems and Pulleys]] · 195 w: Summarises coupled cable-length constraints for multi-particle pulley systems and why internal tension work sums to zero.
 - [[Concept - Coulomb Friction as Applied Force and Tangent Reaction]] · 319 w: Contrasts dynamic and static Coulomb friction regimes, their switching criteria, and their work-energy effects.

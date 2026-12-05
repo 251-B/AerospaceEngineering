@@ -12110,11 +12110,11 @@
     },
     {
      "label": "b",
-     "html": "12, 6 and 6"
+     "html": "12, 6 and 3"
     },
     {
      "label": "c",
-     "html": "12, 12 and 6"
+     "html": "12, 12 and 3"
     },
     {
      "label": "d",
@@ -12122,13 +12122,13 @@
     }
    ],
    "answer": "c",
-   "explanation_html": "<p>Session 11, Slide 25: BCC $\\{110\\}$ $6 \\times 2 = 12$; FCC $\\{111\\}$ $4 \\times 3 = 12$; HCP $(0001)$ $2 \\times 3 = 6$.</p>",
+   "explanation_html": "<p>Session 4, Slide 37: BCC $\\{110\\}$ $6 \\times 2 = 12$; FCC $\\{111\\}$ $4 \\times 3 = 12$; HCP $(0001)\\langle 2\\bar1\\bar10\\rangle$ $1 \\times 3 = 3$.</p>",
    "distractors": {
     "a": "BCC and HCP were swapped: BCC has $6 \\times 2 = 12$ systems.",
-    "b": "FCC was given the value of HCP: FCC has $4 \\times 3 = 12$ systems.",
-    "d": "HCP has only $2 \\times 3 = 6$ primary systems on its basal plane, half of the cubic structures."
+    "b": "FCC was given the BCC plane count: FCC has $4 \\times 3 = 12$ systems.",
+    "d": "HCP has only $1 \\times 3 = 3$ primary systems: one basal plane and three close-packed directions in it."
    },
-   "source_html": "<p>Session 11, Slide 25.</p>",
+   "source_html": "<p>Session 4, Slide 37 (Session 11, Slide 25 prints the HCP row as $2 \\times 3 = 6$; the course follows Slide 37).</p>",
    "calc": null,
    "check": null,
    "vault_note": "vault/02 - Aerospace Materials I/Problem Bank/Quiz - Bank B22 - Unit 5 Slip Dislocations and Slip Systems.md"
@@ -12145,10 +12145,10 @@
    "format": "identify",
    "asks": "application",
    "origin": "practice",
-   "title": "Metal with six slip systems",
+   "title": "Metal with three slip systems",
    "difficulty": 2,
    "points": 0.5,
-   "statement_html": "<p>Which of the following metals has an HCP crystal structure with only six primary slip systems?</p>",
+   "statement_html": "<p>Which of the following metals has an HCP crystal structure with only three primary slip systems?</p>",
    "options": [
     {
      "label": "a",
@@ -12168,7 +12168,7 @@
     }
    ],
    "answer": "d",
-   "explanation_html": "<p>Session 11, Slide 25: the HCP examples are Cd, Mg, $\\alpha$-Ti and Zn, with $2 \\times 3 = 6$ slip systems; Al, Cu, $\\gamma$-Fe and Ni are FCC and $\\alpha$-Fe, Mo and W are BCC.</p>",
+   "explanation_html": "<p>Session 11, Slide 25: the HCP examples are Cd, Mg, $\\alpha$-Ti and Zn, with $1 \\times 3 = 3$ basal slip systems (Session 4, Slide 37); Al, Cu, $\\gamma$-Fe and Ni are FCC and $\\alpha$-Fe, Mo and W are BCC.</p>",
    "distractors": {
     "a": "Nickel is FCC, with 12 slip systems.",
     "b": "$\\alpha$-Fe is BCC, with 12 slip systems.",
@@ -12214,11 +12214,11 @@
     }
    ],
    "answer": "d",
-   "explanation_html": "<p>Session 11, Slide 25: FCC $\\{111\\}\\langle\\bar110\\rangle$, 12 systems; BCC $\\{110\\}\\langle\\bar111\\rangle$, 12 systems; HCP (0001), 6 systems.</p>",
+   "explanation_html": "<p>Session 11, Slide 25: FCC $\\{111\\}\\langle\\bar110\\rangle$, 12 systems; BCC $\\{110\\}\\langle\\bar111\\rangle$, 12 systems; HCP (0001), 3 systems (Session 4, Slide 37).</p>",
    "distractors": {
     "a": "BCC metals slip on $\\{110\\}$ planes; $\\{111\\}$ are the FCC slip planes.",
     "b": "Slip \"occurs along specific crystallographic planes that depend on the structure\" (Slide 25).",
-    "c": "HCP has 6 slip systems, half of BCC and FCC."
+    "c": "HCP has only 3 slip systems, a quarter of BCC and FCC."
    },
    "source_html": "<p>Session 11, Slide 25.</p>",
    "calc": null,
@@ -28822,7 +28822,7 @@
    "answer": "b",
    "explanation_html": "<p>January 2016 ordinary final exam, Q7 (and Session 15, Slides 18-19 and 23-24): at 500 °C, any candidate must have $T_c &gt; 500$ °C to remain ferromagnetic (ruling out Nanoperm at 475 °C). To withstand fields above 600 Oe, coercivity must satisfy $H_c &gt; 600$ Oe (ruling out Alnico 1 at 440 Oe). Between Alnico 5 and Co₅Sm, Co₅Sm provides both far greater coercivity margin (9 500 Oe vs 640 Oe) and over four times the maximum energy product $(BH)_{\\max}$ (25 000 000 vs 6 000 000 G·Oe) for energy storage.</p>",
    "distractors": {
-    "a": "Fails the temperature requirement: Nanoperm has the highest $(BH)_{\\max}$ and $H_c$ in the table, but $T_c = 475\\,^\\circ\\text{C} &lt; 500\\,^\\circ\\text{C}$, so it is paramagnetic at the service temperature.",
+    "a": "Fails the temperature requirement: Nanoperm has the highest $(BH)_{\\max}$ and $H_c$ in the table, but $T_c = 475\\,{}^\\circ\\text{C} &lt; 500\\,{}^\\circ\\text{C}$, so it is paramagnetic at the service temperature.",
     "c": "Meets $T_c$ and barely meets $H_c &gt; 600$ Oe, yet stores more than four times less magnetic energy per unit volume than Co₅Sm ($6\\times10^6$ vs $25\\times10^6$ G·Oe).",
     "d": "Fails the coercivity requirement: its $H_c = 440$ Oe is below the 600 Oe working field, so it would demagnetize."
    },
@@ -40530,7 +40530,7 @@
    "title": "Kelvin ratio Tg/Tm for PVC",
    "difficulty": 2,
    "points": 0.5,
-   "statement_html": "<p>Polyvinyl chloride (PVC) has a glass transition temperature $T_g = 87\\,^\\circ\\text{C}$ and a melting temperature $T_m = 204\\,^\\circ\\text{C}$. Using $0\\,^\\circ\\text{C} = 273\\text{ K}$, what is the ratio $T_g / T_m$ on the absolute kelvin scale?</p>",
+   "statement_html": "<p>Polyvinyl chloride (PVC) has a glass transition temperature $T_g = 87\\,{}^\\circ\\text{C}$ and a melting temperature $T_m = 204\\,{}^\\circ\\text{C}$. Using $0\\,{}^\\circ\\text{C} = 273\\text{ K}$, what is the ratio $T_g / T_m$ on the absolute kelvin scale?</p>",
    "options": [
     {
      "label": "a",
@@ -40554,7 +40554,7 @@
    "distractors": {
     "b": "Computed directly in Celsius ($87 / 204 = 0.426$) without converting to the absolute kelvin scale.",
     "c": "Inverted ratio $T_m / T_g = 477 / 360 = 1.325$, which exceeds unity and violates $T_g &lt; T_m$.",
-    "d": "Corresponds to polypropylene ($T_g = -20\\,^\\circ\\text{C} = 253\\text{ K}$, $T_m = 166\\,^\\circ\\text{C} = 439\\text{ K}$), not PVC."
+    "d": "Corresponds to polypropylene ($T_g = -20\\,{}^\\circ\\text{C} = 253\\text{ K}$, $T_m = 166\\,{}^\\circ\\text{C} = 439\\text{ K}$), not PVC."
    },
    "source_html": "<p>Session 19, Slide 29; Session 20, Slide 8 (with standard kelvin conversion for the $T_g/T_m$ ratio).</p>",
    "calc": "(87 + 273) / (204 + 273)",
@@ -40596,9 +40596,9 @@
     }
    ],
    "answer": "d",
-   "explanation_html": "<p>Both $T_g$ and $T_m$ measure the thermal energy required to activate chain-segment rotation and crystal melting, respectively, so their ratio is meaningful only on an absolute scale starting at zero thermal energy (kelvin). In Celsius, polymers like polyethylene ($T_g = -110\\,^\\circ\\text{C}$) or polypropylene ($T_g = -20\\,^\\circ\\text{C}$) give negative ratios that break the $0.5\\text{–}0.8$ rule.</p>",
+   "explanation_html": "<p>Both $T_g$ and $T_m$ measure the thermal energy required to activate chain-segment rotation and crystal melting, respectively, so their ratio is meaningful only on an absolute scale starting at zero thermal energy (kelvin). In Celsius, polymers like polyethylene ($T_g = -110\\,{}^\\circ\\text{C}$) or polypropylene ($T_g = -20\\,{}^\\circ\\text{C}$) give negative ratios that break the $0.5\\text{–}0.8$ rule.</p>",
    "distractors": {
-    "a": "Fails immediately whenever $T_g &lt; 0\\,^\\circ\\text{C}$ (for example, PE and PP), which would produce a negative ratio.",
+    "a": "Fails immediately whenever $T_g &lt; 0\\,{}^\\circ\\text{C}$ (for example, PE and PP), which would produce a negative ratio.",
     "b": "Degrees Fahrenheit is an arbitrary shifted scale whose zero does not correspond to zero thermal energy.",
     "c": "Mixing Celsius and kelvin in a dimensionless ratio yields unit-inconsistent, physically meaningless numbers."
    },
@@ -40760,7 +40760,7 @@
    "title": "Rising Tg across PE, PP and PVC",
    "difficulty": 2,
    "points": 0.5,
-   "statement_html": "<p>In the series polyethylene ($\\mathrm{-CH_2{-}CH_2-}$, $T_g = -120\\,^\\circ\\text{C}$), polypropylene ($\\mathrm{-CH_2{-}CH(CH_3)-}$, $T_g = -15\\,^\\circ\\text{C}$), and polyvinyl chloride ($\\mathrm{-CH_2{-}CHCl-}$, $T_g = 90\\,^\\circ\\text{C}$), the strong rise in $T_g$ is caused primarily by:</p>",
+   "statement_html": "<p>In the series polyethylene ($\\mathrm{-CH_2{-}CH_2-}$, $T_g = -120\\,{}^\\circ\\text{C}$), polypropylene ($\\mathrm{-CH_2{-}CH(CH_3)-}$, $T_g = -15\\,{}^\\circ\\text{C}$), and polyvinyl chloride ($\\mathrm{-CH_2{-}CHCl-}$, $T_g = 90\\,{}^\\circ\\text{C}$), the strong rise in $T_g$ is caused primarily by:</p>",
    "options": [
     {
      "label": "a",
@@ -40780,7 +40780,7 @@
     }
    ],
    "answer": "c",
-   "explanation_html": "<p>January 2017 ordinary final exam, Q8(a) (and Session 19, Slide 29): replacing an $-\\text{H}$ atom in PE with a larger $-\\text{CH}_3$ pendant group in PP sterically hinders backbone C–C rotation (raising conformational energy and $T_g$), and introducing the polar $-\\text{Cl}$ group in PVC adds strong dipolar intermolecular attractions and steric hindrance, pushing $T_g$ to $\\approx 87\\text{–}90\\,^\\circ\\text{C}$.</p>",
+   "explanation_html": "<p>January 2017 ordinary final exam, Q8(a) (and Session 19, Slide 29): replacing an $-\\text{H}$ atom in PE with a larger $-\\text{CH}_3$ pendant group in PP sterically hinders backbone C–C rotation (raising conformational energy and $T_g$), and introducing the polar $-\\text{Cl}$ group in PVC adds strong dipolar intermolecular attractions and steric hindrance, pushing $T_g$ to $\\approx 87\\text{–}90\\,{}^\\circ\\text{C}$.</p>",
    "distractors": {
     "a": "Raising $T_g$ requires <em>higher</em> conformational energy barriers to rotation, not lower ones, and the backbone remains C–C single bonds.",
     "b": "PE, PP, and PVC are linear/branched thermoplastics held together by secondary forces, not covalently crosslinked networks.",
@@ -40872,10 +40872,10 @@
     }
    ],
    "answer": "d",
-   "explanation_html": "<p>Session 19, Slide 29 gives the exact values: HDPE ($\\mathrm{-H}$, $-110\\,^\\circ\\text{C}$) $&lt;$ PP ($\\mathrm{-CH_3}$, $-20\\,^\\circ\\text{C}$) $&lt;$ PVC ($\\mathrm{-Cl}$, $87\\,^\\circ\\text{C}$) $&lt;$ PS ($\\mathrm{-C_6H_5}$, $100\\,^\\circ\\text{C}$) $&lt;$ PAN ($\\mathrm{-C{\\equiv}N}$, $150\\,^\\circ\\text{C}$). Bulky phenyl rings and strongly polar nitrile groups raise rotational barriers and interchain attractions even further than chlorine.</p>",
+   "explanation_html": "<p>Session 19, Slide 29 gives the exact values: HDPE ($\\mathrm{-H}$, $-110\\,{}^\\circ\\text{C}$) $&lt;$ PP ($\\mathrm{-CH_3}$, $-20\\,{}^\\circ\\text{C}$) $&lt;$ PVC ($\\mathrm{-Cl}$, $87\\,{}^\\circ\\text{C}$) $&lt;$ PS ($\\mathrm{-C_6H_5}$, $100\\,{}^\\circ\\text{C}$) $&lt;$ PAN ($\\mathrm{-C{\\equiv}N}$, $150\\,{}^\\circ\\text{C}$). Bulky phenyl rings and strongly polar nitrile groups raise rotational barriers and interchain attractions even further than chlorine.</p>",
    "distractors": {
-    "a": "Swaps PS ($100\\,^\\circ\\text{C}$) and PVC ($87\\,^\\circ\\text{C}$).",
-    "b": "Swaps HDPE ($-110\\,^\\circ\\text{C}$) and PP ($-20\\,^\\circ\\text{C}$).",
+    "a": "Swaps PS ($100\\,{}^\\circ\\text{C}$) and PVC ($87\\,{}^\\circ\\text{C}$).",
+    "b": "Swaps HDPE ($-110\\,{}^\\circ\\text{C}$) and PP ($-20\\,{}^\\circ\\text{C}$).",
     "c": "Reverses the low-$T_g$ polyolefin sequence and swaps PS with PAN."
    },
    "source_html": "<p>Session 19, Slide 29.</p>",
@@ -40898,7 +40898,7 @@
    "title": "Effect of very bulky pendant rings on Tg",
    "difficulty": 2,
    "points": 0.5,
-   "statement_html": "<div class=\"diagram-card\">\n<figure class=\"slide-figure\" style=\"margin:0\"><img src=\"../../../vault/attachments/T9/s19-tg-structures.png\" alt=\"Reference diagram (s19-tg-structures)\" loading=\"lazy\" style=\"max-width:min(100%,560px);height:auto;display:block;margin:0 auto;background:#fff;border-radius:8px;padding:8px\"></figure>\n<div class=\"diagram-caption\">Figure 1. Reference diagram (s19-tg-structures).</div>\n</div>\n<p>Comparing the repeat units and glass transition temperatures shown in the diagram, why does polyvinylcarbazole (PVK) reach $T_g = 210\\,^\\circ\\text{C}$ compared with $100\\,^\\circ\\text{C}$ for polystyrene (PS) and $-120\\,^\\circ\\text{C}$ for polyethylene (PE)?</p>",
+   "statement_html": "<div class=\"diagram-card\">\n<figure class=\"slide-figure\" style=\"margin:0\"><img src=\"../../../vault/attachments/T9/s19-tg-structures.png\" alt=\"Reference diagram (s19-tg-structures)\" loading=\"lazy\" style=\"max-width:min(100%,560px);height:auto;display:block;margin:0 auto;background:#fff;border-radius:8px;padding:8px\"></figure>\n<div class=\"diagram-caption\">Figure 1. Reference diagram (s19-tg-structures).</div>\n</div>\n<p>Comparing the repeat units and glass transition temperatures shown in the diagram, why does polyvinylcarbazole (PVK) reach $T_g = 210\\,{}^\\circ\\text{C}$ compared with $100\\,{}^\\circ\\text{C}$ for polystyrene (PS) and $-120\\,{}^\\circ\\text{C}$ for polyethylene (PE)?</p>",
    "options": [
     {
      "label": "a",
@@ -40918,7 +40918,7 @@
     }
    ],
    "answer": "b",
-   "explanation_html": "<p>Session 19, Slides 16 and 29: conformational changes occur by rotation around C–C single bonds. Bulky pendant groups sterically obstruct this rotation, raising the conformational energy barrier. PVK's rigid tricyclic carbazole side group impedes backbone rotation far more severely than PS's single phenyl group or PE's tiny hydrogen atoms, elevating $T_g$ to $210\\,^\\circ\\text{C}$.</p>",
+   "explanation_html": "<p>Session 19, Slides 16 and 29: conformational changes occur by rotation around C–C single bonds. Bulky pendant groups sterically obstruct this rotation, raising the conformational energy barrier. PVK's rigid tricyclic carbazole side group impedes backbone rotation far more severely than PS's single phenyl group or PE's tiny hydrogen atoms, elevating $T_g$ to $210\\,{}^\\circ\\text{C}$.</p>",
    "distractors": {
     "a": "Bulky irregular side groups <em>reduce</em> crystallinity rather than raising it; PVK's high $T_g$ is due to steric hindrance of amorphous segment rotation.",
     "c": "The diagram explicitly shows the identical $\\mathrm{-[CH_2{-}CH]-}$ carbon–carbon backbone in all four polymers.",
@@ -41036,7 +41036,7 @@
    "title": "Hydrogen bonding and stiff linkages in nylon and engineering plastics",
    "difficulty": 2,
    "points": 0.5,
-   "statement_html": "<p>Nylon 6,6 ($T_m \\approx 250\\text{–}266\\,^\\circ\\text{C}$) and polysulfone ($T_m \\approx 315\\,^\\circ\\text{C}$) possess substantially higher melting temperatures than polyethylene ($T_m \\approx 110\\text{–}137\\,^\\circ\\text{C}$) because:</p>",
+   "statement_html": "<p>Nylon 6,6 ($T_m \\approx 250\\text{–}266\\,{}^\\circ\\text{C}$) and polysulfone ($T_m \\approx 315\\,{}^\\circ\\text{C}$) possess substantially higher melting temperatures than polyethylene ($T_m \\approx 110\\text{–}137\\,{}^\\circ\\text{C}$) because:</p>",
    "options": [
     {
      "label": "a",
@@ -41056,7 +41056,7 @@
     }
    ],
    "answer": "a",
-   "explanation_html": "<p>Session 19, Slide 26 and Session 20, Slides 8–9: nylon 6,6 is a linear polyamide whose polar amide ($\\mathrm{-CO{-}NH-}$) groups form strong hydrogen bonds between neighbouring chains, raising crystallinity and $T_m$ to $250\\text{–}266\\,^\\circ\\text{C}$. Polysulfone combines rigid phenylene rings with polar sulfone ($\\mathrm{-SO_2-}$) linkages, pushing $T_m$ to $315\\,^\\circ\\text{C}$.</p>",
+   "explanation_html": "<p>Session 19, Slide 26 and Session 20, Slides 8–9: nylon 6,6 is a linear polyamide whose polar amide ($\\mathrm{-CO{-}NH-}$) groups form strong hydrogen bonds between neighbouring chains, raising crystallinity and $T_m$ to $250\\text{–}266\\,{}^\\circ\\text{C}$. Polysulfone combines rigid phenylene rings with polar sulfone ($\\mathrm{-SO_2-}$) linkages, pushing $T_m$ to $315\\,{}^\\circ\\text{C}$.</p>",
    "distractors": {
     "b": "Incorrect chemistry: PE is the non-polar $\\mathrm{-CH_2-}$ polymer, whereas nylon and polysulfone carry polar heteroatom linkages.",
     "c": "Nylon 6,6 and polysulfone are engineering <em>thermoplastics</em> with reversible melting temperatures, not thermosets.",
@@ -41148,7 +41148,7 @@
     }
    ],
    "answer": "c",
-   "explanation_html": "<p>Problems T9 Q4(c)–(d) and Session 20, Slide 8: in Pair I, syndiotactic PP crystallizes regularly (whereas atactic PP is amorphous and shows no $T_m$), and also has higher $M_w$. In Pair II, syndiotactic PVC carries polar $\\mathrm{-Cl}$ groups creating stronger interchain forces (and has higher $M_n$), giving $T_m \\approx 204\\,^\\circ\\text{C}$ vs. $110\\text{–}137\\,^\\circ\\text{C}$ for PE.</p>",
+   "explanation_html": "<p>Problems T9 Q4(c)–(d) and Session 20, Slide 8: in Pair I, syndiotactic PP crystallizes regularly (whereas atactic PP is amorphous and shows no $T_m$), and also has higher $M_w$. In Pair II, syndiotactic PVC carries polar $\\mathrm{-Cl}$ groups creating stronger interchain forces (and has higher $M_n$), giving $T_m \\approx 204\\,{}^\\circ\\text{C}$ vs. $110\\text{–}137\\,{}^\\circ\\text{C}$ for PE.</p>",
    "distractors": {
     "a": "Inverts both pairs: atactic PP cannot crystallize and non-polar PE melts well below polar PVC.",
     "b": "Correctly picks syndiotactic PP in Pair I, but wrongly predicts non-polar PE melts higher than polar PVC.",
@@ -41174,31 +41174,31 @@
    "title": "Matching PE, PVC and epoxy to their Tg values",
    "difficulty": 2,
    "points": 0.5,
-   "statement_html": "<p>Order the three polymers <strong>polyethylene (PE)</strong>, <strong>polyvinyl chloride (PVC)</strong>, and <strong>cured epoxy resin</strong> from lowest to highest glass transition temperature $T_g$, matching the approximate values $-110\\,^\\circ\\text{C}$, $80\\,^\\circ\\text{C}$, and $140\\,^\\circ\\text{C}$:</p>",
+   "statement_html": "<p>Order the three polymers <strong>polyethylene (PE)</strong>, <strong>polyvinyl chloride (PVC)</strong>, and <strong>cured epoxy resin</strong> from lowest to highest glass transition temperature $T_g$, matching the approximate values $-110\\,{}^\\circ\\text{C}$, $80\\,{}^\\circ\\text{C}$, and $140\\,{}^\\circ\\text{C}$:</p>",
    "options": [
     {
      "label": "a",
-     "html": "$\\text{PVC } (-110\\,^\\circ\\text{C}) &lt; \\text{PE } (80\\,^\\circ\\text{C}) &lt; \\text{epoxy resin } (140\\,^\\circ\\text{C})$"
+     "html": "$\\text{PVC } (-110\\,{}^\\circ\\text{C}) &lt; \\text{PE } (80\\,{}^\\circ\\text{C}) &lt; \\text{epoxy resin } (140\\,{}^\\circ\\text{C})$"
     },
     {
      "label": "b",
-     "html": "$\\text{PE } (-110\\,^\\circ\\text{C}) &lt; \\text{PVC } (80\\,^\\circ\\text{C}) &lt; \\text{epoxy resin } (140\\,^\\circ\\text{C})$"
+     "html": "$\\text{PE } (-110\\,{}^\\circ\\text{C}) &lt; \\text{PVC } (80\\,{}^\\circ\\text{C}) &lt; \\text{epoxy resin } (140\\,{}^\\circ\\text{C})$"
     },
     {
      "label": "c",
-     "html": "$\\text{PE } (-110\\,^\\circ\\text{C}) &lt; \\text{epoxy resin } (80\\,^\\circ\\text{C}) &lt; \\text{PVC } (140\\,^\\circ\\text{C})$"
+     "html": "$\\text{PE } (-110\\,{}^\\circ\\text{C}) &lt; \\text{epoxy resin } (80\\,{}^\\circ\\text{C}) &lt; \\text{PVC } (140\\,{}^\\circ\\text{C})$"
     },
     {
      "label": "d",
-     "html": "$\\text{epoxy resin } (-110\\,^\\circ\\text{C}) &lt; \\text{PE } (80\\,^\\circ\\text{C}) &lt; \\text{PVC } (140\\,^\\circ\\text{C})$"
+     "html": "$\\text{epoxy resin } (-110\\,{}^\\circ\\text{C}) &lt; \\text{PE } (80\\,{}^\\circ\\text{C}) &lt; \\text{PVC } (140\\,{}^\\circ\\text{C})$"
     }
    ],
    "answer": "b",
-   "explanation_html": "<p>2014 extraordinary final exam, Q5(a) (and Session 19, Slide 29; Session 20, Slide 11): PE has a simple flexible $\\mathrm{-CH_2-CH_2-}$ backbone with weak dispersion forces ($T_g \\approx -110\\,^\\circ\\text{C}$); PVC adds polar $\\mathrm{-Cl}$ side groups raising interchain forces ($T_g \\approx 80\\text{–}87\\,^\\circ\\text{C}$); and epoxy resin is a heavily crosslinked 3D covalent network with aromatic rings restricting segmental motion ($T_g \\approx 140\\,^\\circ\\text{C}$).</p>",
+   "explanation_html": "<p>2014 extraordinary final exam, Q5(a) (and Session 19, Slide 29; Session 20, Slide 11): PE has a simple flexible $\\mathrm{-CH_2-CH_2-}$ backbone with weak dispersion forces ($T_g \\approx -110\\,{}^\\circ\\text{C}$); PVC adds polar $\\mathrm{-Cl}$ side groups raising interchain forces ($T_g \\approx 80\\text{–}87\\,{}^\\circ\\text{C}$); and epoxy resin is a heavily crosslinked 3D covalent network with aromatic rings restricting segmental motion ($T_g \\approx 140\\,{}^\\circ\\text{C}$).</p>",
    "distractors": {
     "a": "Swaps PE and PVC, overlooking the stiffening and polar attraction of the chlorine substituent in PVC.",
     "c": "Places linear thermoplastic PVC above a densely crosslinked epoxy network.",
-    "d": "Assigns $-110\\,^\\circ\\text{C}$ to a rigid crosslinked thermoset, which works below $T_g$ at room temperature."
+    "d": "Assigns $-110\\,{}^\\circ\\text{C}$ to a rigid crosslinked thermoset, which works below $T_g$ at room temperature."
    },
    "source_html": "<p>MATERIALS_FINALEXAM_2014_EXTRA.pdf, p. 6 Q5(a); Session 19, Slide 29; Session 20, Slide 11.</p>",
    "calc": null,
@@ -41726,7 +41726,7 @@
    "title": "Temperature dependence of PMMA tensile curves",
    "difficulty": 2,
    "points": 0.5,
-   "statement_html": "<div class=\"diagram-card\">\n<figure class=\"slide-figure\" style=\"margin:0\"><img src=\"../../../vault/attachments/T9/s19-temperature-pmma.png\" alt=\"Reference diagram (s19-temperature-pmma)\" loading=\"lazy\" style=\"max-width:min(100%,560px);height:auto;display:block;margin:0 auto;background:#fff;border-radius:8px;padding:8px\"></figure>\n<div class=\"diagram-caption\">Figure 1. Reference diagram (s19-temperature-pmma).</div>\n</div>\n<p>In the tensile stress–strain curves of PMMA ($T_g$ in the $86\\text{–}104\\,^\\circ\\text{C}$ range), what transition occurs as the test temperature rises above $104\\,^\\circ\\text{C}$?</p>",
+   "statement_html": "<div class=\"diagram-card\">\n<figure class=\"slide-figure\" style=\"margin:0\"><img src=\"../../../vault/attachments/T9/s19-temperature-pmma.png\" alt=\"Reference diagram (s19-temperature-pmma)\" loading=\"lazy\" style=\"max-width:min(100%,560px);height:auto;display:block;margin:0 auto;background:#fff;border-radius:8px;padding:8px\"></figure>\n<div class=\"diagram-caption\">Figure 1. Reference diagram (s19-temperature-pmma).</div>\n</div>\n<p>In the tensile stress–strain curves of PMMA ($T_g$ in the $86\\text{–}104\\,{}^\\circ\\text{C}$ range), what transition occurs as the test temperature rises above $104\\,{}^\\circ\\text{C}$?</p>",
    "options": [
     {
      "label": "a",
@@ -41746,10 +41746,10 @@
     }
    ],
    "answer": "c",
-   "explanation_html": "<p>Session 19, Slide 42: below $T_g$ ($-40\\,^\\circ\\text{C}$ to $86\\,^\\circ\\text{C}$), PMMA has frozen amorphous segments, so it displays a steep initial slope, high strength, and brittle fracture at low strain. Above $T_g$ ($104\\,^\\circ\\text{C}$ to $140\\,^\\circ\\text{C}$), chain segments move freely, lowering $E$ and yield stress while allowing extensive plastic deformation and necking.</p>",
+   "explanation_html": "<p>Session 19, Slide 42: below $T_g$ ($-40\\,{}^\\circ\\text{C}$ to $86\\,{}^\\circ\\text{C}$), PMMA has frozen amorphous segments, so it displays a steep initial slope, high strength, and brittle fracture at low strain. Above $T_g$ ($104\\,{}^\\circ\\text{C}$ to $140\\,{}^\\circ\\text{C}$), chain segments move freely, lowering $E$ and yield stress while allowing extensive plastic deformation and necking.</p>",
    "distractors": {
     "a": "Inverts the direction of the transition: heating <em>above</em> $T_g$ softens a glass rather than turning an elastomer into a glass.",
-    "b": "Above $T_g$ PMMA becomes <em>more</em> ductile (huge elongation at $140\\,^\\circ\\text{C}$), not instantaneously brittle at zero strain.",
+    "b": "Above $T_g$ PMMA becomes <em>more</em> ductile (huge elongation at $140\\,{}^\\circ\\text{C}$), not instantaneously brittle at zero strain.",
     "d": "Heating above $T_g$ never creates a rigid crystal with higher strength; strength and modulus both decrease as $T$ rises."
    },
    "source_html": "<p>Session 19, Slide 42.</p>",
@@ -41956,7 +41956,7 @@
    "title": "Regimes of relaxation modulus Er(10) versus temperature",
    "difficulty": 2,
    "points": 0.5,
-   "statement_html": "<div class=\"diagram-card\">\n<figure class=\"slide-figure\" style=\"margin:0\"><img src=\"../../../vault/attachments/T9/s19-relaxation-modulus-vs-temperature.png\" alt=\"Reference diagram (s19-relaxation-modulus-vs-temperature)\" loading=\"lazy\" style=\"max-width:min(100%,560px);height:auto;display:block;margin:0 auto;background:#fff;border-radius:8px;padding:8px\"></figure>\n<div class=\"diagram-caption\">Figure 4. Reference diagram (s19-relaxation-modulus-vs-temperature).</div>\n</div>\n<p>For atactic polystyrene shown in the plot of $E_r(10)$ versus temperature ($T_g = 100\\,^\\circ\\text{C}$), which regime spans the sharp three-decade modulus drop around $T_g$ (from $\\sim 10^3\\text{ MPa}$ down toward $\\sim 1\\text{ MPa}$), and which regime forms the flat region around $120\\text{–}150\\,^\\circ\\text{C}$?</p>",
+   "statement_html": "<div class=\"diagram-card\">\n<figure class=\"slide-figure\" style=\"margin:0\"><img src=\"../../../vault/attachments/T9/s19-relaxation-modulus-vs-temperature.png\" alt=\"Reference diagram (s19-relaxation-modulus-vs-temperature)\" loading=\"lazy\" style=\"max-width:min(100%,560px);height:auto;display:block;margin:0 auto;background:#fff;border-radius:8px;padding:8px\"></figure>\n<div class=\"diagram-caption\">Figure 4. Reference diagram (s19-relaxation-modulus-vs-temperature).</div>\n</div>\n<p>For atactic polystyrene shown in the plot of $E_r(10)$ versus temperature ($T_g = 100\\,{}^\\circ\\text{C}$), which regime spans the sharp three-decade modulus drop around $T_g$ (from $\\sim 10^3\\text{ MPa}$ down toward $\\sim 1\\text{ MPa}$), and which regime forms the flat region around $120\\text{–}150\\,{}^\\circ\\text{C}$?</p>",
    "options": [
     {
      "label": "a",
@@ -41976,7 +41976,7 @@
     }
    ],
    "answer": "c",
-   "explanation_html": "<p>Session 19, Slide 49: as temperature rises across $T_g = 100\\,^\\circ\\text{C}$, the amorphous polymer leaves the <code>Glassy</code> plateau ($&gt; 10^3\\text{ MPa}$), plunges roughly three orders of magnitude through the <code>Leathery</code> transition region, settles onto a temporary <code>Rubbery</code> plateau near $0.3\\text{–}0.7\\text{ MPa}$ ($120\\text{–}150\\,^\\circ\\text{C}$), and then enters <code>Rubbery flow</code> and <code>Viscous flow (liquid)</code> as chains slip completely.</p>",
+   "explanation_html": "<p>Session 19, Slide 49: as temperature rises across $T_g = 100\\,{}^\\circ\\text{C}$, the amorphous polymer leaves the <code>Glassy</code> plateau ($&gt; 10^3\\text{ MPa}$), plunges roughly three orders of magnitude through the <code>Leathery</code> transition region, settles onto a temporary <code>Rubbery</code> plateau near $0.3\\text{–}0.7\\text{ MPa}$ ($120\\text{–}150\\,{}^\\circ\\text{C}$), and then enters <code>Rubbery flow</code> and <code>Viscous flow (liquid)</code> as chains slip completely.</p>",
    "distractors": {
     "a": "Mislabels the transition around $T_g$ as glassy (glassy lies <em>below</em> the drop) and the plateau as viscous flow (viscous flow drops sharply at the right).",
     "b": "Completely inverts the temperature order of viscous flow and glassy states.",
@@ -42022,7 +42022,7 @@
     }
    ],
    "answer": "b",
-   "explanation_html": "<p>Session 19, Slides 45–46 and 49 (and Problems T9 Q5–Q6): curve A stays stiff ($10^2\\text{–}10^3\\text{ MPa}$) above $T_g$ because crystalline isotactic regions hold the structure rigid until they melt at $T_m \\approx 240\\,^\\circ\\text{C}$. Curve B drops at $T_g$ like an amorphous polymer, but covalent crosslinks keep it on a flat rubbery plateau with no viscous flow (lightly crosslinked atactic). Curve C plunges at $T_g$ and proceeds to viscous flow (linear amorphous polystyrene).</p>",
+   "explanation_html": "<p>Session 19, Slides 45–46 and 49 (and Problems T9 Q5–Q6): curve A stays stiff ($10^2\\text{–}10^3\\text{ MPa}$) above $T_g$ because crystalline isotactic regions hold the structure rigid until they melt at $T_m \\approx 240\\,{}^\\circ\\text{C}$. Curve B drops at $T_g$ like an amorphous polymer, but covalent crosslinks keep it on a flat rubbery plateau with no viscous flow (lightly crosslinked atactic). Curve C plunges at $T_g$ and proceeds to viscous flow (linear amorphous polystyrene).</p>",
    "distractors": {
     "a": "Swaps crystalline isotactic (which resists softening up to $T_m$) with amorphous atactic (which drops three decades at $T_g$ and flows).",
     "c": "Swaps the high-modulus semicrystalline curve A with the soft rubbery-plateau curve B.",
@@ -42324,7 +42324,7 @@
    "title": "Engineering thermoplastics and thermal capability",
    "difficulty": 2,
    "points": 0.5,
-   "statement_html": "<div class=\"diagram-card\">\n<figure class=\"slide-figure\" style=\"margin:0\"><img src=\"../../../vault/attachments/T9/s20-engineering-thermoplastic-structures.png\" alt=\"Reference diagram (s20-engineering-thermoplastic-structures)\" loading=\"lazy\" style=\"max-width:min(100%,560px);height:auto;display:block;margin:0 auto;background:#fff;border-radius:8px;padding:8px\"></figure>\n<div class=\"diagram-caption\">Figure 2. Reference diagram (s20-engineering-thermoplastic-structures).</div>\n</div>\n<p>Polysulfone ($T_m = 315\\,^\\circ\\text{C}$), polycarbonate ($T_m = 270\\,^\\circ\\text{C}$), and nylon 6,6 ($T_m = 250\\text{–}266\\,^\\circ\\text{C}$) qualify as engineering thermoplastics with good properties between $0$ and $100\\,^\\circ\\text{C}$ because their chemical structures contain:</p>",
+   "statement_html": "<div class=\"diagram-card\">\n<figure class=\"slide-figure\" style=\"margin:0\"><img src=\"../../../vault/attachments/T9/s20-engineering-thermoplastic-structures.png\" alt=\"Reference diagram (s20-engineering-thermoplastic-structures)\" loading=\"lazy\" style=\"max-width:min(100%,560px);height:auto;display:block;margin:0 auto;background:#fff;border-radius:8px;padding:8px\"></figure>\n<div class=\"diagram-caption\">Figure 2. Reference diagram (s20-engineering-thermoplastic-structures).</div>\n</div>\n<p>Polysulfone ($T_m = 315\\,{}^\\circ\\text{C}$), polycarbonate ($T_m = 270\\,{}^\\circ\\text{C}$), and nylon 6,6 ($T_m = 250\\text{–}266\\,{}^\\circ\\text{C}$) qualify as engineering thermoplastics with good properties between $0$ and $100\\,{}^\\circ\\text{C}$ because their chemical structures contain:</p>",
    "options": [
     {
      "label": "a",
@@ -42340,15 +42340,15 @@
     },
     {
      "label": "d",
-     "html": "low molecular weight oligomers designed to melt below $100\\,^\\circ\\text{C}$ for easy casting"
+     "html": "low molecular weight oligomers designed to melt below $100\\,{}^\\circ\\text{C}$ for easy casting"
     }
    ],
    "answer": "a",
-   "explanation_html": "<p>Session 20, Slides 3 and 9: the repeat units show phenylene (aromatic) rings in polysulfone and polycarbonate plus strongly polar sulfone ($\\mathrm{-SO_2-}$), carbonate ($\\mathrm{-O{-}CO{-}O-}$), and hydrogen-bonding amide ($\\mathrm{-CO{-}NH-}$) groups. These structural features stiffen the backbone and increase intermolecular forces, driving melting points into the $250\\text{–}315\\,^\\circ\\text{C}$ engineering range.</p>",
+   "explanation_html": "<p>Session 20, Slides 3 and 9: the repeat units show phenylene (aromatic) rings in polysulfone and polycarbonate plus strongly polar sulfone ($\\mathrm{-SO_2-}$), carbonate ($\\mathrm{-O{-}CO{-}O-}$), and hydrogen-bonding amide ($\\mathrm{-CO{-}NH-}$) groups. These structural features stiffen the backbone and increase intermolecular forces, driving melting points into the $250\\text{–}315\\,{}^\\circ\\text{C}$ engineering range.</p>",
    "distractors": {
     "b": "Describes vulcanized elastomers/polyethylene rather than uncrosslinked engineering thermoplastics containing heteroatoms and benzene rings.",
     "c": "Random branching and non-polar side groups <em>lower</em> crystallinity and $T_m$ instead of producing high-melting engineering plastics.",
-    "d": "Melting points of $250\\text{–}315\\,^\\circ\\text{C}$ are far <em>above</em> $100\\,^\\circ\\text{C}$, and engineering thermoplastics require high molecular weight."
+    "d": "Melting points of $250\\text{–}315\\,{}^\\circ\\text{C}$ are far <em>above</em> $100\\,{}^\\circ\\text{C}$, and engineering thermoplastics require high molecular weight."
    },
    "source_html": "<p>Session 20, Slides 3 and 9.</p>",
    "calc": null,
@@ -42654,7 +42654,7 @@
     },
     {
      "label": "b",
-     "html": "A pre-measured thermoset charge is placed in a heated cavity ($\\sim 200\\,^\\circ\\text{C}$) and pressed by a plunger to cure"
+     "html": "A pre-measured thermoset charge is placed in a heated cavity ($\\sim 200\\,{}^\\circ\\text{C}$) and pressed by a plunger to cure"
     },
     {
      "label": "c",
@@ -42792,7 +42792,7 @@
     },
     {
      "label": "b",
-     "html": "Thermoplastics reach lower viscosities than thermosets after being cooled down below $0\\,^\\circ\\text{C}$ inside the die"
+     "html": "Thermoplastics reach lower viscosities than thermosets after being cooled down below $0\\,{}^\\circ\\text{C}$ inside the die"
     },
     {
      "label": "c",
@@ -42807,7 +42807,7 @@
    "explanation_html": "<p>Session 20, Slides 17, 20 and 38 (Q4): in screw injection molding, material stays hot inside the heated barrel/cylinder across cycles. Thermoplastics tolerate residence in the melt and solidify reversibly in the cooled mold, whereas a thermoset heated in the barrel would undergo irreversible crosslinking reaction and clog the machine.</p>",
    "distractors": {
     "a": "Thermoplastics do not crosslink at all; crosslinking inside a screw barrel would freeze the machine solid.",
-    "b": "Irrelevant and incorrect: mold solidification occurs by cooling below $T_m$ or $T_g$, not below $0\\,^\\circ\\text{C}$.",
+    "b": "Irrelevant and incorrect: mold solidification occurs by cooling below $T_m$ or $T_g$, not below $0\\,{}^\\circ\\text{C}$.",
     "c": "Uncured thermoset precursors are flowable liquids or fusible molding powders before crosslinking (hence they are processed by compression or transfer molding)."
    },
    "source_html": "<p>Session 20, Slides 17, 20 and 38.</p>",
@@ -43022,7 +43022,7 @@
     },
     {
      "label": "b",
-     "html": "Rotational molding uses internal air above $10\\text{ MPa}$ on a parison, whereas blow molding spins powder at $25\\,^\\circ\\text{C}$"
+     "html": "Rotational molding uses internal air above $10\\text{ MPa}$ on a parison, whereas blow molding spins powder at $25\\,{}^\\circ\\text{C}$"
     },
     {
      "label": "c",
@@ -43168,11 +43168,11 @@
     },
     {
      "label": "d",
-     "html": "A measured thermoset resin-filler charge is placed in a $\\sim 200\\,^\\circ\\text{C}$ cavity and cured under plunger pressure"
+     "html": "A measured thermoset resin-filler charge is placed in a $\\sim 200\\,{}^\\circ\\text{C}$ cavity and cured under plunger pressure"
     }
    ],
    "answer": "d",
-   "explanation_html": "<p>Session 20, Slides 28, 34 and 38 (Q2): analogous to impression-die forging and usually applied to thermosets, compression molding places a pre-measured charge (powder or viscous resin–filler mixture) directly into a heated mold cavity ($\\sim 200\\,^\\circ\\text{C}$), where plunger pressure forces it to fill the cavity while heat completes crosslinking.</p>",
+   "explanation_html": "<p>Session 20, Slides 28, 34 and 38 (Q2): analogous to impression-die forging and usually applied to thermosets, compression molding places a pre-measured charge (powder or viscous resin–filler mixture) directly into a heated mold cavity ($\\sim 200\\,{}^\\circ\\text{C}$), where plunger pressure forces it to fill the cavity while heat completes crosslinking.</p>",
    "distractors": {
     "a": "Describes continuous <em>extrusion</em> of thermoplastics, not compression molding (Slide 18).",
     "b": "Describes open <em>casting</em> in flexible molds at very low production rates, not high-pressure heated compression molding (Slide 34).",
@@ -43202,7 +43202,7 @@
    "options": [
     {
      "label": "a",
-     "html": "Transfer molding eliminates mold heating completely, curing resin via UV radiation at $25\\,^\\circ\\text{C}$"
+     "html": "Transfer molding eliminates mold heating completely, curing resin via UV radiation at $25\\,{}^\\circ\\text{C}$"
     },
     {
      "label": "b",
@@ -43220,7 +43220,7 @@
    "answer": "c",
    "explanation_html": "<p>Session 20, Slides 31 and 34: in transfer molding, the thermosetting compound is placed in a heated transfer pot, melted, and driven by a transfer plunger through a sprue into a closed mold cavity before final crosslinking and ejection. Flowing as a pressurized liquid into a closed mold allows intricate geometries and varying wall thicknesses at higher production rates than compression molding, though the cured sprue introduces some scrap loss.</p>",
    "distractors": {
-    "a": "Both transfer pot and mold are heated thermally so setting and crosslinking occur; UV light at $25\\,^\\circ\\text{C}$ is not used here.",
+    "a": "Both transfer pot and mold are heated thermally so setting and crosslinking occur; UV light at $25\\,{}^\\circ\\text{C}$ is not used here.",
     "b": "As shown in steps (a) and (b), a transfer plunger forces molten resin into the cavity under high pressure.",
     "d": "Slide 34 explicitly notes <code>some scrap loss</code> (the cured sprue visible attached to the plunger in panel (c)) and medium-to-high tooling cost."
    },
@@ -47684,7 +47684,7 @@
    "distractors": {
     "b": "True: Slide 4 defines prepregs verbatim as resin-impregnated fibre forms (tape or fabric) produced with a controlled amount of resin.",
     "c": "True: Session 21, Slide 37 defines laminates as piled laminae stacked with changing fibre orientation across layers.",
-    "d": "True: Slide 5 states that thermosetting prepregs stored in the B-stage have a limited shelf life and require cold storage at $-18\\,^\\circ\\text{C}$."
+    "d": "True: Slide 5 states that thermosetting prepregs stored in the B-stage have a limited shelf life and require cold storage at $-18\\,{}^\\circ\\text{C}$."
    },
    "source_html": "<p>MATERIALS_THIRDPARTIAL_2020.pdf, p. 2 Q9; Session 23, Slides 4-5 and 8; Session 21, Slide 37.</p>",
    "calc": null,
@@ -47760,7 +47760,7 @@
     },
     {
      "label": "b",
-     "html": "The resin is partially cured (around 15 % for hand lay-up and 25 % for automated lay-up) and requires storage at $-18\\,^\\circ\\text{C}$"
+     "html": "The resin is partially cured (around 15 % for hand lay-up and 25 % for automated lay-up) and requires storage at $-18\\,{}^\\circ\\text{C}$"
     },
     {
      "label": "c",
@@ -47772,7 +47772,7 @@
     }
    ],
    "answer": "b",
-   "explanation_html": "<p>Session 23, Slides 3 and 5: B-stage epoxy prepregs are partially cured (~15 % of full cure for hand lay-up and ~25 % for automated lay-up) so the resin does not flow at room temperature yet remains capable of fusing and completing crosslinking during cure. Because slow curing continues at ambient temperature, they must be stored around $-18\\,^\\circ\\text{C}$ and have a limited shelf life.</p>",
+   "explanation_html": "<p>Session 23, Slides 3 and 5: B-stage epoxy prepregs are partially cured (~15 % of full cure for hand lay-up and ~25 % for automated lay-up) so the resin does not flow at room temperature yet remains capable of fusing and completing crosslinking during cure. Because slow curing continues at ambient temperature, they must be stored around $-18\\,{}^\\circ\\text{C}$ and have a limited shelf life.</p>",
    "distractors": {
     "a": "Confuses B-stage (partially cured intermediate) with a fully cured laminate (C-stage); full cure happens later in the autoclave.",
     "c": "Assigns the room-temperature shelf stability of thermoplastic prepregs (Session 22, Slide 13) to reactive thermoset prepregs.",
@@ -47948,7 +47948,7 @@
     },
     {
      "label": "c",
-     "html": "autoclave gas cools the resin below $-18\\,^\\circ\\text{C}$ during cure so B-stage viscosity increases"
+     "html": "autoclave gas cools the resin below $-18\\,{}^\\circ\\text{C}$ during cure so B-stage viscosity increases"
     },
     {
      "label": "d",
@@ -47982,7 +47982,7 @@
    "title": "Reading the two-stage autoclave cure cycle",
    "difficulty": 2,
    "points": 0.5,
-   "statement_html": "<p>On the typical autoclave temperature-time curve shown for a thermoset epoxy composite, what occurs during the 1 h intermediate hold at $135\\,^\\circ\\text{C}$ before ramping to $180\\,^\\circ\\text{C}$?</p>\n<div class=\"diagram-card\">\n<figure class=\"slide-figure\" style=\"margin:0\"><img src=\"../../../vault/attachments/T10/s23-autoclave-cure-cycle-chart.png\" alt=\"Reference diagram (s23-autoclave-cure-cycle-chart)\" loading=\"lazy\" style=\"max-width:min(100%,560px);height:auto;display:block;margin:0 auto;background:#fff;border-radius:8px;padding:8px\"></figure>\n<div class=\"diagram-caption\">Figure 2. Reference diagram (s23-autoclave-cure-cycle-chart).</div>\n</div>",
+   "statement_html": "<p>On the typical autoclave temperature-time curve shown for a thermoset epoxy composite, what occurs during the 1 h intermediate hold at $135\\,{}^\\circ\\text{C}$ before ramping to $180\\,{}^\\circ\\text{C}$?</p>\n<div class=\"diagram-card\">\n<figure class=\"slide-figure\" style=\"margin:0\"><img src=\"../../../vault/attachments/T10/s23-autoclave-cure-cycle-chart.png\" alt=\"Reference diagram (s23-autoclave-cure-cycle-chart)\" loading=\"lazy\" style=\"max-width:min(100%,560px);height:auto;display:block;margin:0 auto;background:#fff;border-radius:8px;padding:8px\"></figure>\n<div class=\"diagram-caption\">Figure 2. Reference diagram (s23-autoclave-cure-cycle-chart).</div>\n</div>",
    "options": [
     {
      "label": "a",
@@ -47990,7 +47990,7 @@
     },
     {
      "label": "b",
-     "html": "The epoxy fully vitrifies into a rigid solid and cooling begins immediately at $1\\,^\\circ\\text{C/min}$"
+     "html": "The epoxy fully vitrifies into a rigid solid and cooling begins immediately at $1\\,{}^\\circ\\text{C/min}$"
     },
     {
      "label": "c",
@@ -48002,9 +48002,9 @@
     }
    ],
    "answer": "a",
-   "explanation_html": "<p>Session 23, Slide 26: a typical autoclave cure uses two stages—first heating (here at $3\\,^\\circ\\text{C/min}$ to $135\\,^\\circ\\text{C}$ for 1 h) to reduce resin viscosity, consolidate the plies under pressure, and eliminate voids and air bubbles; then raising temperature to the cure plateau ($180\\,^\\circ\\text{C}$ for 2 h) to complete crosslinking, followed by slow cooling ($1\\,^\\circ\\text{C/min}$) to limit residual thermal stresses.</p>",
+   "explanation_html": "<p>Session 23, Slide 26: a typical autoclave cure uses two stages—first heating (here at $3\\,{}^\\circ\\text{C/min}$ to $135\\,{}^\\circ\\text{C}$ for 1 h) to reduce resin viscosity, consolidate the plies under pressure, and eliminate voids and air bubbles; then raising temperature to the cure plateau ($180\\,{}^\\circ\\text{C}$ for 2 h) to complete crosslinking, followed by slow cooling ($1\\,{}^\\circ\\text{C/min}$) to limit residual thermal stresses.</p>",
    "distractors": {
-    "b": "Full cure takes place on the second, higher plateau ($180\\,^\\circ\\text{C}$ for 2 h), after which slow cooling occurs.",
+    "b": "Full cure takes place on the second, higher plateau ($180\\,{}^\\circ\\text{C}$ for 2 h), after which slow cooling occurs.",
     "c": "Backing paper is always stripped off during lay-up (Slide 19), never melted into structural aerospace laminates.",
     "d": "Consolidation without chemical reaction describes thermoplastics (Session 22, Slide 4), whereas epoxy undergoes irreversible curing."
    },
@@ -48998,7 +48998,7 @@
    "options": [
     {
      "label": "a",
-     "html": "Graphite/epoxy: turbine combustion chambers above $1600\\,^\\circ\\text{C}$"
+     "html": "Graphite/epoxy: turbine combustion chambers above $1600\\,{}^\\circ\\text{C}$"
     },
     {
      "label": "b",
@@ -49016,7 +49016,7 @@
    "answer": "c",
    "explanation_html": "<p>Session 23, Slide 65: boron fibres in titanium are used for jet-engine fan blades, and boron/aluminium serves in compressor blades and structural supports; graphite/Al or Mg is used for satellite, missile, and helicopter structures; $\\text{Al}_2\\text{O}_3/\\text{Mg}$ is used in helicopter transmissions; and SiC or Mo/W in superalloys targets high-temperature engine components.</p>",
    "distractors": {
-    "a": "Graphite/epoxy is a PMC limited to roughly $100\\text{–}180\\,^\\circ\\text{C}$ (Session 22, Slide 10), far below $1600\\,^\\circ\\text{C}$ where CMCs operate.",
+    "a": "Graphite/epoxy is a PMC limited to roughly $100\\text{–}180\\,{}^\\circ\\text{C}$ (Session 22, Slide 10), far below $1600\\,{}^\\circ\\text{C}$ where CMCs operate.",
     "b": "Alumina/lead is used for storage-battery plates (Slide 65), not low-density rotating fan blades.",
     "d": "SiC/Al is a rigid, high-temperature structural MMC (Slide 65), not a compliant elastomeric seal."
    },
@@ -49063,7 +49063,7 @@
    "explanation_html": "<p>June 2015 extraordinary final exam, Q5a-b (and Session 23, Slides 38-41): common CMC matrices are silica-based glass, silicon carbide (SiC), silicon nitride ($\\text{Si}_3\\text{N}_4$), alumina ($\\text{Al}_2\\text{O}_3$), carbon, and ultra-high-temperature borides ($\\text{ZrB}_2$, $\\text{HfB}_2$). Their key advantages are high fracture toughness (crack resistance), low density, high specific strength and stiffness, oxidation stability at high temperature, wear resistance, and survival under extreme thermal conditions (above Ni superalloys).</p>",
    "distractors": {
     "a": "Epoxy and BMI are thermosetting <em>polymer</em> matrices (Session 22, Slide 7), not ceramic matrices.",
-    "c": "Inverts both properties: CMCs are much lighter than Ni superalloys and operate around $1200\\text{–}2000\\,^\\circ\\text{C}+$, far above Al alloys and superalloys (Slide 41).",
+    "c": "Inverts both properties: CMCs are much lighter than Ni superalloys and operate around $1200\\text{–}2000\\,{}^\\circ\\text{C}+$, far above Al alloys and superalloys (Slide 41).",
     "d": "Contradicts Slide 38: costly, complex, and limited fabrication techniques are the primary disadvantage of CMCs."
    },
    "source_html": "<p>MATERIALS_FINALEXAM_2015_EXTRA.pdf, p. 7 Q5a-b; Session 23, Slides 38-41.</p>",
@@ -49098,7 +49098,7 @@
     },
     {
      "label": "c",
-     "html": "To lower the melting temperature of the ceramic matrix below $200\\,^\\circ\\text{C}$ for easy casting"
+     "html": "To lower the melting temperature of the ceramic matrix below $200\\,{}^\\circ\\text{C}$ for easy casting"
     },
     {
      "label": "d",
@@ -49110,7 +49110,7 @@
    "distractors": {
     "a": "Ceramic fibres do not impart elastomeric compliance or metal-like dislocation plasticity to a ceramic matrix.",
     "b": "Composite phases stay chemically distinct across an interface (Session 21, Slide 2) and never turn ceramic bonds metallic.",
-    "c": "Refractory capability is an essential virtue of CMCs; fibres do not depress matrix melting temperatures to $200\\,^\\circ\\text{C}$."
+    "c": "Refractory capability is an essential virtue of CMCs; fibres do not depress matrix melting temperatures to $200\\,{}^\\circ\\text{C}$."
    },
    "source_html": "<p>MATERIALS_FINALEXAM_2015_EXTRA.pdf, p. 7 Q5c; Session 23, Slide 38; Session 22, Slide 29.</p>",
    "calc": null,
@@ -49274,7 +49274,7 @@
    "options": [
     {
      "label": "a",
-     "html": "Autoclave curing of B-stage epoxy prepreg tapes at $180\\,^\\circ\\text{C}$ and $700\\text{ kPa}$"
+     "html": "Autoclave curing of B-stage epoxy prepreg tapes at $180\\,{}^\\circ\\text{C}$ and $700\\text{ kPa}$"
     },
     {
      "label": "b",
@@ -49286,7 +49286,7 @@
     },
     {
      "label": "d",
-     "html": "Infiltrating a ceramic fibre preform with a sol-gel or preceramic polymer followed by drying and pyrolysis at $800\\text{–}1300\\,^\\circ\\text{C}$ (repeated over several cycles)"
+     "html": "Infiltrating a ceramic fibre preform with a sol-gel or preceramic polymer followed by drying and pyrolysis at $800\\text{–}1300\\,{}^\\circ\\text{C}$ (repeated over several cycles)"
     }
    ],
    "answer": "d",
@@ -49362,7 +49362,7 @@
    "title": "Repeating sol-gel and preceramic polymer infiltration cycles",
    "difficulty": 2,
    "points": 0.5,
-   "statement_html": "<p>In the preform infiltration routes shown (sol-gel and preceramic polymer infiltration followed by pyrolysis at $800\\text{–}1300\\,^\\circ\\text{C}$), why must infiltration, drying/curing, and pyrolysis be repeated 4 to 10 times?</p>\n<div class=\"diagram-card\">\n<figure class=\"slide-figure\" style=\"margin:0\"><img src=\"../../../vault/attachments/T10/s23-sol-gel-infiltration-cycle.png\" alt=\"Reference diagram (s23-sol-gel-infiltration-cycle)\" loading=\"lazy\" style=\"max-width:min(100%,560px);height:auto;display:block;margin:0 auto;background:#fff;border-radius:8px;padding:8px\"></figure>\n<div class=\"diagram-caption\">Figure 2. Reference diagram (s23-sol-gel-infiltration-cycle).</div>\n</div>",
+   "statement_html": "<p>In the preform infiltration routes shown (sol-gel and preceramic polymer infiltration followed by pyrolysis at $800\\text{–}1300\\,{}^\\circ\\text{C}$), why must infiltration, drying/curing, and pyrolysis be repeated 4 to 10 times?</p>\n<div class=\"diagram-card\">\n<figure class=\"slide-figure\" style=\"margin:0\"><img src=\"../../../vault/attachments/T10/s23-sol-gel-infiltration-cycle.png\" alt=\"Reference diagram (s23-sol-gel-infiltration-cycle)\" loading=\"lazy\" style=\"max-width:min(100%,560px);height:auto;display:block;margin:0 auto;background:#fff;border-radius:8px;padding:8px\"></figure>\n<div class=\"diagram-caption\">Figure 2. Reference diagram (s23-sol-gel-infiltration-cycle).</div>\n</div>",
    "options": [
     {
      "label": "a",
@@ -49382,7 +49382,7 @@
     }
    ],
    "answer": "c",
-   "explanation_html": "<p>Session 23, Slide 44: whether starting from a colloidal sol or a liquid preceramic polymer (PIP), converting the precursor into a ceramic during drying/gelation and pyrolysis ($800\\text{–}1300\\,^\\circ\\text{C}$) releases volatile gases and causes large shrinkage, leaving a porous matrix. Repeating infiltration, drying, and pyrolysis 4 to 10 times progressively fills those pores until target density is reached (a densification logic shared with gas-phase CVI, extension).</p>",
+   "explanation_html": "<p>Session 23, Slide 44: whether starting from a colloidal sol or a liquid preceramic polymer (PIP), converting the precursor into a ceramic during drying/gelation and pyrolysis ($800\\text{–}1300\\,{}^\\circ\\text{C}$) releases volatile gases and causes large shrinkage, leaving a porous matrix. Repeating infiltration, drying, and pyrolysis 4 to 10 times progressively fills those pores until target density is reached (a densification logic shared with gas-phase CVI, extension).</p>",
    "distractors": {
     "a": "Pyrolysis irreversibly converts the preceramic polymer or gel <em>into</em> a solid ceramic matrix rather than reversing it to liquid polymer.",
     "b": "Fibres remain intact throughout the cycles; only additional matrix precursor is added into open porosity.",
@@ -49412,23 +49412,23 @@
    "options": [
     {
      "label": "a",
-     "html": "Hot pressing in a graphite die ($800\\text{–}925\\,^\\circ\\text{C}$) $\\to$ passing fibres through matrix slurry tank $\\to$ stacking tapes $\\to$ binder burnout at $500\\,^\\circ\\text{C}$"
+     "html": "Hot pressing in a graphite die ($800\\text{–}925\\,{}^\\circ\\text{C}$) $\\to$ passing fibres through matrix slurry tank $\\to$ stacking tapes $\\to$ binder burnout at $500\\,{}^\\circ\\text{C}$"
     },
     {
      "label": "b",
-     "html": "Passing fibres through a matrix slurry tank $\\to$ winding and stacking impregnated tapes $\\to$ binder burnout at $500\\,^\\circ\\text{C}$ $\\to$ hot pressing in a graphite die ($800\\text{–}925\\,^\\circ\\text{C}$)"
+     "html": "Passing fibres through a matrix slurry tank $\\to$ winding and stacking impregnated tapes $\\to$ binder burnout at $500\\,{}^\\circ\\text{C}$ $\\to$ hot pressing in a graphite die ($800\\text{–}925\\,{}^\\circ\\text{C}$)"
     },
     {
      "label": "c",
-     "html": "Binder burnout at $500\\,^\\circ\\text{C}$ $\\to$ passing fibres through a matrix slurry tank $\\to$ hot pressing in a graphite die $\\to$ winding impregnated tapes"
+     "html": "Binder burnout at $500\\,{}^\\circ\\text{C}$ $\\to$ passing fibres through a matrix slurry tank $\\to$ hot pressing in a graphite die $\\to$ winding impregnated tapes"
     },
     {
      "label": "d",
-     "html": "Winding dry fibres on a mandrel $\\to$ autoclave curing at $180\\,^\\circ\\text{C}$ $\\to$ binder burnout at $500\\,^\\circ\\text{C}$ $\\to$ passing through a slurry tank"
+     "html": "Winding dry fibres on a mandrel $\\to$ autoclave curing at $180\\,{}^\\circ\\text{C}$ $\\to$ binder burnout at $500\\,{}^\\circ\\text{C}$ $\\to$ passing through a slurry tank"
     }
    ],
    "answer": "b",
-   "explanation_html": "<p>Session 23, Slide 45: in slurry processing, continuous fibres are drawn through a tank containing ceramic matrix powder suspended in a liquid slurry with binder, wound to form impregnated tapes, cut and stacked, heated to burn out the organic binder around $500\\,^\\circ\\text{C}$, and finally consolidated by hot pressing inside a graphite die at $800\\text{–}925\\,^\\circ\\text{C}$.</p>",
+   "explanation_html": "<p>Session 23, Slide 45: in slurry processing, continuous fibres are drawn through a tank containing ceramic matrix powder suspended in a liquid slurry with binder, wound to form impregnated tapes, cut and stacked, heated to burn out the organic binder around $500\\,{}^\\circ\\text{C}$, and finally consolidated by hot pressing inside a graphite die at $800\\text{–}925\\,{}^\\circ\\text{C}$.</p>",
    "distractors": {
     "a": "Places final hot pressing at the start before the slurry has even impregnated the fibres or the binder has been removed.",
     "c": "Attempts binder burnout before the slurry and binder have been applied to the fibres, and places stacking after hot pressing.",
@@ -49474,11 +49474,11 @@
     }
    ],
    "answer": "a",
-   "explanation_html": "<p>Session 23, Slides 39-41: on the temperature capability versus thermal conductivity map (Slide 41), Ni-based superalloys sit near $1000\\,^\\circ\\text{C}$, $\\text{SiC}/\\text{SiC}$ CMCs operate near $1400\\text{–}1500\\,^\\circ\\text{C}$ (e.g., turbine vanes and seals), $\\text{C}/\\text{SiC}$ CMCs reach $\\sim 1600\\text{–}1700\\,^\\circ\\text{C}$ (e.g., Vulcain rocket nozzle extensions), and C/C composites along with $\\text{ZrB}_2/\\text{HfB}_2$ UHTCs exceed $2000\\,^\\circ\\text{C}$ (e.g., re-entry nose caps and brake discs).</p>",
+   "explanation_html": "<p>Session 23, Slides 39-41: on the temperature capability versus thermal conductivity map (Slide 41), Ni-based superalloys sit near $1000\\,{}^\\circ\\text{C}$, $\\text{SiC}/\\text{SiC}$ CMCs operate near $1400\\text{–}1500\\,{}^\\circ\\text{C}$ (e.g., turbine vanes and seals), $\\text{C}/\\text{SiC}$ CMCs reach $\\sim 1600\\text{–}1700\\,{}^\\circ\\text{C}$ (e.g., Vulcain rocket nozzle extensions), and C/C composites along with $\\text{ZrB}_2/\\text{HfB}_2$ UHTCs exceed $2000\\,{}^\\circ\\text{C}$ (e.g., re-entry nose caps and brake discs).</p>",
    "distractors": {
     "b": "Places $\\text{SiC}/\\text{SiC}$ CMCs below Ni-based superalloys, overlooking why CMCs replace superalloys in hotter engine sections.",
     "c": "Reverses the entire list, placing the highest-temperature materials first (decreasing order).",
-    "d": "Places C/C and UHTC borides below SiC-matrix CMCs despite their $&gt; 2000\\,^\\circ\\text{C}$ capability for re-entry nose cones."
+    "d": "Places C/C and UHTC borides below SiC-matrix CMCs despite their $&gt; 2000\\,{}^\\circ\\text{C}$ capability for re-entry nose cones."
    },
    "source_html": "<p>Session 23, Slides 39-41.</p>",
    "calc": null,
@@ -49700,7 +49700,7 @@
     },
     {
      "label": "d",
-     "html": "Exclusively inside the pressurized crew cabin, serving as a polymeric thermal insulator below $100\\,^\\circ\\text{C}$"
+     "html": "Exclusively inside the pressurized crew cabin, serving as a polymeric thermal insulator below $100\\,{}^\\circ\\text{C}$"
     }
    ],
    "answer": "c",
@@ -49708,7 +49708,7 @@
    "distractors": {
     "a": "The upper fuselage and bay doors experience lower heating and use coated Nomex felt (FRSI) or low-temperature tiles (LRSI).",
     "b": "The broad lower belly uses black High-Temperature Reusable Surface Insulation (HRSI) silica tiles ($479.7\\text{ m}^2$), not RCC.",
-    "d": "RCC is an extreme-temperature carbon-carbon composite (&gt; $1500\\,^\\circ\\text{C}$), not an internal polymeric cabin insulator."
+    "d": "RCC is an extreme-temperature carbon-carbon composite (&gt; $1500\\,{}^\\circ\\text{C}$), not an internal polymeric cabin insulator."
    },
    "source_html": "<p>Session 23, Slide 61.</p>",
    "calc": null,
@@ -49746,11 +49746,11 @@
     },
     {
      "label": "d",
-     "html": "UHM carbon composites combine high specific stiffness with a near-zero coefficient of thermal expansion, maintaining dimensional stability across $-200$ to $+200\\,^\\circ\\text{C}$ orbital swings"
+     "html": "UHM carbon composites combine high specific stiffness with a near-zero coefficient of thermal expansion, maintaining dimensional stability across $-200$ to $+200\\,{}^\\circ\\text{C}$ orbital swings"
     }
    ],
    "answer": "d",
-   "explanation_html": "<p>Session 23, Slides 46 and 60 (and Session 21, Slide 21): orbital satellites experience severe thermal cycling ($-200$ to $+200\\,^\\circ\\text{C}$) where mirror alignment and structural geometry are critical. Combining low-CTE (slightly negative axial CTE) UHM carbon fibres with a positive-CTE matrix yields a composite with near-zero $\\alpha$ and exceptional specific stiffness, preserving optical dimensional stability at minimal launch mass.</p>",
+   "explanation_html": "<p>Session 23, Slides 46 and 60 (and Session 21, Slide 21): orbital satellites experience severe thermal cycling ($-200$ to $+200\\,{}^\\circ\\text{C}$) where mirror alignment and structural geometry are critical. Combining low-CTE (slightly negative axial CTE) UHM carbon fibres with a positive-CTE matrix yields a composite with near-zero $\\alpha$ and exceptional specific stiffness, preserving optical dimensional stability at minimal launch mass.</p>",
    "distractors": {
     "a": "High-modulus carbon fibres are the <em>most brittle</em> carbon grade, failing well below 1 % strain (Session 21, Slide 40).",
     "b": "Satellite optics require <em>near-zero</em> thermal expansion ($\\alpha \\approx 0$), not high expansion matching aluminium.",
@@ -49888,7 +49888,7 @@
     }
    ],
    "answer": "a",
-   "explanation_html": "<p>Session 22, Slides 3, 5 and 10; Session 23, Slide 55: Session 22 Slide 3 highlights low thermal/electrical conductivity (requiring <strong>additional protection for lightning</strong> and erosion), <strong>water entry in sandwich structures</strong>, and thermoset <strong>moisture absorption</strong> (Slides 4-5). Consequently, Slide 10 explicitly reports reduced <strong>Max (wet) Capability</strong> temperatures (e.g., $180\\,^\\circ\\text{C}$-cured epoxies rated to $100\\,^\\circ\\text{C}+$ wet, toughened BMI dropping from $230\\,^\\circ\\text{C}$ to $180\\,^\\circ\\text{C}$), and military programmes (Slide 55) highlighted moisture pick-up and crack sensitivity.</p>",
+   "explanation_html": "<p>Session 22, Slides 3, 5 and 10; Session 23, Slide 55: Session 22 Slide 3 highlights low thermal/electrical conductivity (requiring <strong>additional protection for lightning</strong> and erosion), <strong>water entry in sandwich structures</strong>, and thermoset <strong>moisture absorption</strong> (Slides 4-5). Consequently, Slide 10 explicitly reports reduced <strong>Max (wet) Capability</strong> temperatures (e.g., $180\\,{}^\\circ\\text{C}$-cured epoxies rated to $100\\,{}^\\circ\\text{C}+$ wet, toughened BMI dropping from $230\\,{}^\\circ\\text{C}$ to $180\\,{}^\\circ\\text{C}$), and military programmes (Slide 55) highlighted moisture pick-up and crack sensitivity.</p>",
    "distractors": {
     "b": "Inverts conductivity: PMCs conduct far worse than aluminium skins and explicitly need metallic mesh/foil lightning protection (Slide 3).",
     "c": "Moisture plasticizes the resin, <em>lowering</em> effective $T_g$ and hot-wet service capability rather than strengthening it.",
@@ -53226,7 +53226,7 @@
    "title": "Temperature effect on adhesive tensile stress-strain curves",
    "difficulty": 2,
    "points": 0.5,
-   "statement_html": "<div class=\"diagram-card\">\n<figure class=\"slide-figure\" style=\"margin:0\"><img src=\"../../../vault/attachments/T11/s24-tensile-characteristics.png\" alt=\"Reference diagram (s24-tensile-characteristics)\" loading=\"lazy\" style=\"max-width:min(100%,560px);height:auto;display:block;margin:0 auto;background:#fff;border-radius:8px;padding:8px\"></figure>\n<div class=\"diagram-caption\">Figure 1. Reference diagram (s24-tensile-characteristics).</div>\n</div>\n<p>Examine the tensile stress-strain curves measured at $-40\\,^\\circ\\text{C}$, ambient temperature, and $+80\\,^\\circ\\text{C}$. How does lowering the service temperature affect the adhesive's mechanical response?</p>",
+   "statement_html": "<div class=\"diagram-card\">\n<figure class=\"slide-figure\" style=\"margin:0\"><img src=\"../../../vault/attachments/T11/s24-tensile-characteristics.png\" alt=\"Reference diagram (s24-tensile-characteristics)\" loading=\"lazy\" style=\"max-width:min(100%,560px);height:auto;display:block;margin:0 auto;background:#fff;border-radius:8px;padding:8px\"></figure>\n<div class=\"diagram-caption\">Figure 1. Reference diagram (s24-tensile-characteristics).</div>\n</div>\n<p>Examine the tensile stress-strain curves measured at $-40\\,{}^\\circ\\text{C}$, ambient temperature, and $+80\\,{}^\\circ\\text{C}$. How does lowering the service temperature affect the adhesive's mechanical response?</p>",
    "options": [
     {
      "label": "a",
@@ -53242,15 +53242,15 @@
     },
     {
      "label": "d",
-     "html": "Cooling to $-40\\,^\\circ\\text{C}$ induces ductile plastic flow beyond 0.14 strain"
+     "html": "Cooling to $-40\\,{}^\\circ\\text{C}$ induces ductile plastic flow beyond 0.14 strain"
     }
    ],
    "answer": "b",
-   "explanation_html": "<p>Session 24, Slide 33: as the plot indicates with the arrow <code>T decreasing</code>, cooling from $+80\\,^\\circ\\text{C}$ through ambient down to $-40\\,^\\circ\\text{C}$ steepens the initial elastic slope (higher modulus) and raises tensile strength (~90 MPa at $-40\\,^\\circ\\text{C}$ vs ~47 MPa at $+80\\,^\\circ\\text{C}$), while shortening fracture strain below ~0.04 (embrittlement).</p>",
+   "explanation_html": "<p>Session 24, Slide 33: as the plot indicates with the arrow <code>T decreasing</code>, cooling from $+80\\,{}^\\circ\\text{C}$ through ambient down to $-40\\,{}^\\circ\\text{C}$ steepens the initial elastic slope (higher modulus) and raises tensile strength (~90 MPa at $-40\\,{}^\\circ\\text{C}$ vs ~47 MPa at $+80\\,{}^\\circ\\text{C}$), while shortening fracture strain below ~0.04 (embrittlement).</p>",
    "distractors": {
-    "a": "Describes increasing temperature toward $+80\\,^\\circ\\text{C}$, where the polymer softens and reaches higher strain (~0.115) at lower stress.",
-    "c": "Peak stress clearly doubles between $+80\\,^\\circ\\text{C}$ (~47 MPa) and $-40\\,^\\circ\\text{C}$ (~90 MPa), falsifying constant strength.",
-    "d": "The highest elongation curve belongs to $+80\\,^\\circ\\text{C}$, whereas $-40\\,^\\circ\\text{C}$ breaks earliest at low strain."
+    "a": "Describes increasing temperature toward $+80\\,{}^\\circ\\text{C}$, where the polymer softens and reaches higher strain (~0.115) at lower stress.",
+    "c": "Peak stress clearly doubles between $+80\\,{}^\\circ\\text{C}$ (~47 MPa) and $-40\\,{}^\\circ\\text{C}$ (~90 MPa), falsifying constant strength.",
+    "d": "The highest elongation curve belongs to $+80\\,{}^\\circ\\text{C}$, whereas $-40\\,{}^\\circ\\text{C}$ breaks earliest at low strain."
    },
    "source_html": "<p>Session 24, Slide 33.</p>",
    "calc": null,
@@ -53318,7 +53318,7 @@
    "title": "Differential thermal mismatch strain after curing",
    "difficulty": 2,
    "points": 0.5,
-   "statement_html": "<p>An epoxy cures at $120\\,^\\circ\\text{C}$ between an aluminium alloy ($\\alpha_{\\text{Al}} = 23 \\times 10^{-6}\\text{ }^\\circ\\text{C}^{-1}$) and a carbon-epoxy composite ($\\alpha_{\\text{CFRP}} = 1 \\times 10^{-6}\\text{ }^\\circ\\text{C}^{-1}$), and then cools by $\\Delta T = 100\\,^\\circ\\text{C}$ to room temperature. What differential free thermal strain $\\Delta\\varepsilon_{\\text{th}} = (\\alpha_{\\text{Al}} - \\alpha_{\\text{CFRP}})\\Delta T$ (in percent) must be accommodated by residual bondline stresses?</p>",
+   "statement_html": "<p>An epoxy cures at $120\\,{}^\\circ\\text{C}$ between an aluminium alloy ($\\alpha_{\\text{Al}} = 23 \\times 10^{-6}\\text{ }^\\circ\\text{C}^{-1}$) and a carbon-epoxy composite ($\\alpha_{\\text{CFRP}} = 1 \\times 10^{-6}\\text{ }^\\circ\\text{C}^{-1}$), and then cools by $\\Delta T = 100\\,{}^\\circ\\text{C}$ to room temperature. What differential free thermal strain $\\Delta\\varepsilon_{\\text{th}} = (\\alpha_{\\text{Al}} - \\alpha_{\\text{CFRP}})\\Delta T$ (in percent) must be accommodated by residual bondline stresses?</p>",
    "options": [
     {
      "label": "a",
@@ -53338,11 +53338,11 @@
     }
    ],
    "answer": "d",
-   "explanation_html": "<p>Session 24, Slides 17 and 32-33 (with thermal strain $\\varepsilon_{\\text{th}} = \\alpha\\Delta T$ from Topic 7): the CTE difference is $\\Delta\\alpha = (23 - 1) \\times 10^{-6}\\text{ }^\\circ\\text{C}^{-1} = 22 \\times 10^{-6}\\text{ }^\\circ\\text{C}^{-1}$. Over $\\Delta T = 100\\,^\\circ\\text{C}$, the differential thermal strain is $\\Delta\\varepsilon_{\\text{th}} = 22 \\times 10^{-6} \\times 100 = 2.2 \\times 10^{-3} = 0.22\\text{ \\%}$.</p>",
+   "explanation_html": "<p>Session 24, Slides 17 and 32-33 (with thermal strain $\\varepsilon_{\\text{th}} = \\alpha\\Delta T$ from Topic 7): the CTE difference is $\\Delta\\alpha = (23 - 1) \\times 10^{-6}\\text{ }^\\circ\\text{C}^{-1} = 22 \\times 10^{-6}\\text{ }^\\circ\\text{C}^{-1}$. Over $\\Delta T = 100\\,{}^\\circ\\text{C}$, the differential thermal strain is $\\Delta\\varepsilon_{\\text{th}} = 22 \\times 10^{-6} \\times 100 = 2.2 \\times 10^{-3} = 0.22\\text{ \\%}$.</p>",
    "distractors": {
     "a": "Drops a factor of 10 in converting the dimensionless strain $2.2 \\times 10^{-3}$ into percent ($0.022\\text{ \\%}$ instead of $0.22\\text{ \\%}$).",
     "b": "Uses an incorrect temperature step or arithmetic slip when multiplying $\\Delta\\alpha$ by $\\Delta T$.",
-    "c": "Doubles the differential thermal strain ($0.44\\text{ \\%}$), corresponding to $\\Delta T = 200\\,^\\circ\\text{C}$ instead of $100\\,^\\circ\\text{C}$."
+    "c": "Doubles the differential thermal strain ($0.44\\text{ \\%}$), corresponding to $\\Delta T = 200\\,{}^\\circ\\text{C}$ instead of $100\\,{}^\\circ\\text{C}$."
    },
    "source_html": "<p>Session 24, Slides 17 and 32-33; Session 15, Slide 45.</p>",
    "calc": "(23e-6 - 1e-6) * 100 * 100",
@@ -55754,7 +55754,7 @@
      "solution_html": "<h4 class=\"step-title\">Gauge length after fracture from %EL</h4>\n<p>From $EL = (l_f - l_0)/l_0$ (as a fraction, 0.110), multiplying by $l_0$ and adding $l_0$:</p>\n<div class=\"math-block\">$$l_f = l_0\\,(1 + EL) = 45.00\\ \\text{mm}\\times(1 + 0.110) = 49.95\\ \\text{mm}$$</div>\n<p>This is the distance between the marks with the two halves fitted together, after the elastic recovery [Session 11 Slide 32].</p>\n<h4 class=\"step-title\">Neck diameter from %RA</h4>\n<p>From $RA = (A_0 - A_f)/A_0$ (0.130 as a fraction), multiplying by $A_0$ and isolating $A_f$:</p>\n<div class=\"math-block\">$$A_f = A_0\\,(1 - RA) = 63.62\\ \\text{mm}^2\\times(1 - 0.130) = 63.62\\ \\text{mm}^2\\times0.870 = 55.35\\ \\text{mm}^2$$</div>\n<p>The area of a circle is $\\pi d^2/4$, so $d_f = \\sqrt{4A_f/\\pi}$; the factor $\\pi/4$ cancels against that of $A_0$, which gives directly</p>\n<div class=\"math-block\">$$d_f = d_0\\,\\sqrt{1 - RA} = 9.00\\ \\text{mm}\\times\\sqrt{0.870} = 9.00\\ \\text{mm}\\times0.9327 = 8.39\\ \\text{mm}$$</div>\n<h4 class=\"step-title\">Diameter at the maximum load from constant volume</h4>\n<p>Up to the maximum load the deformation is uniform and the volume of the gauge length does not change [Session 11 Slide 38]: $A_0 l_0 = A_u l_u$. Isolating the area and writing $l_u/l_0 = 1 + \\varepsilon_u$:</p>\n<div class=\"math-block\">$$A_u = \\frac{A_0\\,l_0}{l_u} = \\frac{A_0}{1 + \\varepsilon_u} = \\frac{63.62\\ \\text{mm}^2}{1.080} = 58.90\\ \\text{mm}^2$$</div>\n<p>and, with $A \\propto d^2$, $d_u = d_0/\\sqrt{1 + \\varepsilon_u} = 9.00\\ \\text{mm}/\\sqrt{1.080} = 8.66$ mm.</p>\n<h4 class=\"step-title\">True stress at the maximum load</h4>\n<p>The true stress is the load over the instantaneous area [Session 11 Slide 37]:</p>\n<div class=\"math-block\">$$\\sigma_{T,u} = \\frac{F_{\\max}}{A_u} = \\frac{16\\,222\\ \\text{N}}{58.90\\ \\text{mm}^2} = 275.4\\ \\text{MPa}$$</div>\n<p>the same as $\\sigma_{TS}(1 + \\varepsilon_u) = 255\\ \\text{MPa}\\times1.080 = 275.4$ MPa, as it must be, since both come from constant volume.</p>"
     }
    ],
-   "interpretation_html": "<ul><li><strong>Consistency of the report.</strong> The neck diameter after fracture (8.39 mm) is smaller than the uniform diameter at the maximum load (8.66 mm): the neck kept thinning after the maximum, as it must [Session 11 Slide 30]. And $l_f = 49.95$ mm is longer than the length at the maximum, $45.00\\times1.080 = 48.60$ mm, because the neck added plastic elongation even though the elastic part was recovered.</li><li><strong>Order of magnitude.</strong> $E = 45$ GPa is the magnesium value of the slide's table [Session 11 Slide 17]; magnesium is hcp, with 6 slip systems against 12 for fcc and bcc [Session 11 Slide 25]. <strong>Extension</strong> (not on the slides): fewer slip systems usually mean less ductility, which fits the small %RA of 13 %.</li><li><strong>Limiting case.</strong> If $RA \\to 0$ (no neck), $d_f \\to d_0$; if $\\varepsilon_u \\to 0$, $d_u \\to d_0$ and $\\sigma_T \\to \\sigma$.</li><li><strong>Dimensions.</strong> $F = \\sigma A_0$ is Pa·m² = N; $l_0(1 + \\varepsilon)$ is m; $d_0\\sqrt{1 - RA}$ is m; $F/A_u$ is Pa.</li><li><strong>Common exam mistake.</strong> Getting the diameter after fracture as $d_0(1 - RA)$ = 7.83 mm: %RA is a reduction of the area, so the diameter scales with the square root.</li></ul>",
+   "interpretation_html": "<ul><li><strong>Consistency of the report.</strong> The neck diameter after fracture (8.39 mm) is smaller than the uniform diameter at the maximum load (8.66 mm): the neck kept thinning after the maximum, as it must [Session 11 Slide 30]. And $l_f = 49.95$ mm is longer than the length at the maximum, $45.00\\times1.080 = 48.60$ mm, because the neck added plastic elongation even though the elastic part was recovered.</li><li><strong>Order of magnitude.</strong> $E = 45$ GPa is the magnesium value of the slide's table [Session 11 Slide 17]; magnesium is hcp, with 3 basal slip systems against 12 for fcc and bcc [Session 4 Slide 37]. <strong>Extension</strong> (not on the slides): fewer slip systems usually mean less ductility, which fits the small %RA of 13 %.</li><li><strong>Limiting case.</strong> If $RA \\to 0$ (no neck), $d_f \\to d_0$; if $\\varepsilon_u \\to 0$, $d_u \\to d_0$ and $\\sigma_T \\to \\sigma$.</li><li><strong>Dimensions.</strong> $F = \\sigma A_0$ is Pa·m² = N; $l_0(1 + \\varepsilon)$ is m; $d_0\\sqrt{1 - RA}$ is m; $F/A_u$ is Pa.</li><li><strong>Common exam mistake.</strong> Getting the diameter after fracture as $d_0(1 - RA)$ = 7.83 mm: %RA is a reduction of the area, so the diameter scales with the square root.</li></ul>",
    "figures": [
     "p16-offset-split"
    ],

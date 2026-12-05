@@ -260,7 +260,7 @@ For $a_0=g/\sqrt3$: (i) compute $T$ at $\theta_e$ and show that the string never
 ### Checkpoint
 
 - $T(\varphi)=mg_{eff}(3\cos\varphi-2\cos30^\circ)$; $T(\theta_e)=mg(2\sqrt3-2)\approx1.46\,mg$; $T_{min}=mg$ at the turning points.
-- Phase 2: $\cos\theta_{max}=1-\sqrt3/6$, $\theta_{max}\approx44.66^\circ$ (the swing is $\pm44.66^\circ$ about the vertical; the first turning point is **behind** the vertical, at $-44.66^\circ$); $T(0)=mg(1+1/\sqrt3)\approx1.58\,mg$.
+- After the switch: $\cos\theta_{max}=1-\sqrt3/6$, $\theta_{max}\approx44.66^\circ$ (the swing is $\pm44.66^\circ$ about the vertical; the first turning point is **behind** the vertical, at $-44.66^\circ$); $T(0)=mg(1+1/\sqrt3)\approx1.58\,mg$.
 
 ### Solution
 

@@ -203,7 +203,7 @@ def page(probs):
       <div class="topic-badge">Topic 4 &middot; Navier-Stokes Equations</div>
       <h1 class="page-title">Solved Problems: Official Collection NS1 to {last}</h1>
       <p class="page-meta">
-        Worked solutions to the Navier-Stokes collection of the Department of Thermal and Fluid Engineering, Universidad Carlos III de Madrid. Every problem restates the official statement word for word, then follows four phases: (1) hypotheses, data, unknowns and degrees of freedom; (2) coordinate system, form of the fields and boundary conditions; (3) the derivation, with continuity and each Navier-Stokes component simplified term by term, the integrations written out and every constant fixed with its boundary condition; (4) interpretation, limiting cases and the dimensional check. Where a computed result differs from the handwritten official solution, the discrepancy is flagged in the problem; anything beyond the course material is marked as an extension. References to Notes.pdf are to Chapter 4 (The Navier-Stokes equations) and Chapter 3 (Conservation laws).
+        Worked solutions to the Navier-Stokes collection of the Department of Thermal and Fluid Engineering, Universidad Carlos III de Madrid. Every problem restates the official statement word for word, then works through hypotheses, data, unknowns and degrees of freedom; coordinate system, form of the fields and boundary conditions; the derivation, with continuity and each Navier-Stokes component simplified term by term, the integrations written out and every constant fixed with its boundary condition; and interpretation, limiting cases and the dimensional check. Where a computed result differs from the handwritten official solution, the discrepancy is flagged in the problem; anything beyond the course material is marked as an extension. References to Notes.pdf are to Chapter 4 (The Navier-Stokes equations) and Chapter 3 (Conservation laws).
       </p>
     </div>
 
@@ -268,7 +268,7 @@ def sync(root, probs):
     svg = ('<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" '
            'stroke-linejoin="round" style="vertical-align: -1px; margin-right: 4px;" aria-hidden="true"><path d="M12 19l7-7 3 3-7 7-3-3z"/>'
            '<path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/></svg>')
-    desc = ("The Navier-Stokes problems of the official collection, each restated word for word and solved in four phases: the form of the "
+    desc = ("The Navier-Stokes problems of the official collection, each restated word for word and solved step by step: the form of the "
             "fields, continuity and each momentum component simplified term by term, the integrations with their boundary conditions, "
             "and the forces, flow rates, trajectories and heat fluxes asked for. Covers flows between and around cylinders and spheres, "
             "porous walls with suction, free-surface films, similarity solutions and the Rayleigh-type cavity.")

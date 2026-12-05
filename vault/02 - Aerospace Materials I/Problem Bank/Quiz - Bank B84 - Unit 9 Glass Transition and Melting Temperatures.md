@@ -27,7 +27,7 @@ tags:
 # Bank B84 — Glass transition and melting temperatures
 
 > [!info] Practice item, not an official exercise
-> Ten test questions written for the bank in the style of Part I of Assessment Test III (four options, one right answer; +0.5 right, -0.15 wrong). Content: Session 19, Slides 23 and 28–30. Kelvin and Celsius: use $0\,^\circ\text{C} = 273\text{ K}$.
+> Ten test questions written for the bank in the style of Part I of Assessment Test III (four options, one right answer; +0.5 right, -0.15 wrong). Content: Session 19, Slides 23 and 28–30. Kelvin and Celsius: use $0\,{}^\circ\text{C} = 273\text{ K}$.
 
 ## Q84.1 Physical origin of Tg and Tm
 
@@ -191,7 +191,7 @@ Session 19, Slides 24 and 28.
 - asks: calculation
 - calc: (87 + 273) / (204 + 273)
 
-Polyvinyl chloride (PVC) has a glass transition temperature $T_g = 87\,^\circ\text{C}$ and a melting temperature $T_m = 204\,^\circ\text{C}$. Using $0\,^\circ\text{C} = 273\text{ K}$, what is the ratio $T_g / T_m$ on the absolute kelvin scale?
+Polyvinyl chloride (PVC) has a glass transition temperature $T_g = 87\,{}^\circ\text{C}$ and a melting temperature $T_m = 204\,{}^\circ\text{C}$. Using $0\,{}^\circ\text{C} = 273\text{ K}$, what is the ratio $T_g / T_m$ on the absolute kelvin scale?
 
 a) $0.755$
 b) $0.426$
@@ -208,7 +208,7 @@ Converting both temperatures to kelvin gives $T_g = 87 + 273 = 360\text{ K}$ and
 
 - b) Computed directly in Celsius ($87 / 204 = 0.426$) without converting to the absolute kelvin scale.
 - c) Inverted ratio $T_m / T_g = 477 / 360 = 1.325$, which exceeds unity and violates $T_g < T_m$.
-- d) Corresponds to polypropylene ($T_g = -20\,^\circ\text{C} = 253\text{ K}$, $T_m = 166\,^\circ\text{C} = 439\text{ K}$), not PVC.
+- d) Corresponds to polypropylene ($T_g = -20\,{}^\circ\text{C} = 253\text{ K}$, $T_m = 166\,{}^\circ\text{C} = 439\text{ K}$), not PVC.
 
 ### Source
 
@@ -234,9 +234,9 @@ d
 
 ### Explanation
 
-Both $T_g$ and $T_m$ measure the thermal energy required to activate chain-segment rotation and crystal melting, respectively, so their ratio is meaningful only on an absolute scale starting at zero thermal energy (kelvin). In Celsius, polymers like polyethylene ($T_g = -110\,^\circ\text{C}$) or polypropylene ($T_g = -20\,^\circ\text{C}$) give negative ratios that break the $0.5\text{–}0.8$ rule.
+Both $T_g$ and $T_m$ measure the thermal energy required to activate chain-segment rotation and crystal melting, respectively, so their ratio is meaningful only on an absolute scale starting at zero thermal energy (kelvin). In Celsius, polymers like polyethylene ($T_g = -110\,{}^\circ\text{C}$) or polypropylene ($T_g = -20\,{}^\circ\text{C}$) give negative ratios that break the $0.5\text{–}0.8$ rule.
 
-- a) Fails immediately whenever $T_g < 0\,^\circ\text{C}$ (for example, PE and PP), which would produce a negative ratio.
+- a) Fails immediately whenever $T_g < 0\,{}^\circ\text{C}$ (for example, PE and PP), which would produce a negative ratio.
 - b) Degrees Fahrenheit is an arbitrary shifted scale whose zero does not correspond to zero thermal energy.
 - c) Mixing Celsius and kelvin in a dimensionless ratio yields unit-inconsistent, physically meaningless numbers.
 

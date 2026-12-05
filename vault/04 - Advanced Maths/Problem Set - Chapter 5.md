@@ -2,7 +2,7 @@
 type: problem-set
 subject: Advanced Maths
 unit: 5
-topic: "Tema 5: Coupled Nonlinear Systems and the Phase Plane"
+topic: "Topic 5: Coupled Nonlinear Systems and the Phase Plane"
 tags:
   - problem-set
   - solved-problems

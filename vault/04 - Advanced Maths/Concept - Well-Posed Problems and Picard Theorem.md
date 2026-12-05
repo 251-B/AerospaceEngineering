@@ -2,7 +2,7 @@
 type: concept
 subject: Advanced Maths
 unit: 1
-topic: "Tema 1: Introduction, Modeling and Classification of ODEs"
+topic: "Topic 1: Introduction, Modeling and Classification of ODEs"
 tags:
   - theory
   - key-concept

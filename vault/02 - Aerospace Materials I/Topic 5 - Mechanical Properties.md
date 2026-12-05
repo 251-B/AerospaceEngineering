@@ -267,12 +267,12 @@ Permanent plastic deformation takes place when atoms slip between them, and the 
 | :--- | :--- | :--- | :--- | :--- |
 | BCC | $\{110\}$ | $\langle\bar{1}11\rangle$ | $6 \times 2 = 12$ | $\alpha$-Fe, Mo, W |
 | FCC | $\{111\}$ | $\langle\bar{1}10\rangle$ | $4 \times 3 = 12$ | Al, Cu, $\gamma$-Fe, Ni |
-| HCP | $(0001)$ | $\langle 110\rangle$ | $2 \times 3 = 6$ | Cd, Mg, $\alpha$-Ti, Zn |
+| HCP | $(0001)$ | $\langle 2\bar1\bar10\rangle$ | $1 \times 3 = 3$ | Cd, Mg, $\alpha$-Ti, Zn |
 
 The slide also shows the slip bands of a cadmium single crystal (hcp) under tension.
 
-> [!warning] Printed direction for HCP
-> The slide prints the HCP slip direction as $\langle 110\rangle$, as printed. Check the notation against the lecturer's notes before using it in an exam.
+> [!warning] HCP row of Slide 25
+> Session 11 Slide 25 prints the HCP row as $\langle 110\rangle$ and $2 \times 3 = 6$. The HCP row above follows Session 4 Slide 37 (Topic 2), which gives the basal system $(0001)\langle 2\bar1\bar10\rangle$: one basal plane times three close-packed directions, $1 \times 3 = 3$ slip systems. Use 3 in the exam.
 
 ---
 

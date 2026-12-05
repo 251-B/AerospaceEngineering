@@ -1,13 +1,13 @@
 ---
 type: problem
 subject: Advanced Maths
-topic: "Unit 4: nonlinear planar systems, competing species"
+topic: "Unit 5: nonlinear planar systems, competing species"
 bank_id: P08
 title: "Two competing species with a competition parameter b: equilibria, Jacobians, the threshold b = 4/3 between coexistence and competitive exclusion"
 category: midterm_2_problem
 archetype: nonlinear-systems-stability
 level: conceptual
-unit: 4
+unit: 5
 difficulty: 3
 points: 5.0
 time_minutes: 45

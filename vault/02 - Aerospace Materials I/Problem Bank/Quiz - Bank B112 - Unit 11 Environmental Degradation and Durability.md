@@ -70,12 +70,12 @@ Session 24, Slides 32-33.
 
 ![[attachments/T11/s24-tensile-characteristics.png]]
 
-Examine the tensile stress-strain curves measured at $-40\,^\circ\text{C}$, ambient temperature, and $+80\,^\circ\text{C}$. How does lowering the service temperature affect the adhesive's mechanical response?
+Examine the tensile stress-strain curves measured at $-40\,{}^\circ\text{C}$, ambient temperature, and $+80\,{}^\circ\text{C}$. How does lowering the service temperature affect the adhesive's mechanical response?
 
 a) Both tensile strength and elastic modulus fall sharply while fracture strain triples
 b) Elastic modulus and tensile strength increase, whereas strain at fracture decreases (more brittle)
 c) Strength stays constant across all three temperatures, changing only elastic modulus
-d) Cooling to $-40\,^\circ\text{C}$ induces ductile plastic flow beyond 0.14 strain
+d) Cooling to $-40\,{}^\circ\text{C}$ induces ductile plastic flow beyond 0.14 strain
 
 ### Answer
 
@@ -83,11 +83,11 @@ b
 
 ### Explanation
 
-Session 24, Slide 33: as the plot indicates with the arrow `T decreasing`, cooling from $+80\,^\circ\text{C}$ through ambient down to $-40\,^\circ\text{C}$ steepens the initial elastic slope (higher modulus) and raises tensile strength (~90 MPa at $-40\,^\circ\text{C}$ vs ~47 MPa at $+80\,^\circ\text{C}$), while shortening fracture strain below ~0.04 (embrittlement).
+Session 24, Slide 33: as the plot indicates with the arrow `T decreasing`, cooling from $+80\,{}^\circ\text{C}$ through ambient down to $-40\,{}^\circ\text{C}$ steepens the initial elastic slope (higher modulus) and raises tensile strength (~90 MPa at $-40\,{}^\circ\text{C}$ vs ~47 MPa at $+80\,{}^\circ\text{C}$), while shortening fracture strain below ~0.04 (embrittlement).
 
-- a) Describes increasing temperature toward $+80\,^\circ\text{C}$, where the polymer softens and reaches higher strain (~0.115) at lower stress.
-- c) Peak stress clearly doubles between $+80\,^\circ\text{C}$ (~47 MPa) and $-40\,^\circ\text{C}$ (~90 MPa), falsifying constant strength.
-- d) The highest elongation curve belongs to $+80\,^\circ\text{C}$, whereas $-40\,^\circ\text{C}$ breaks earliest at low strain.
+- a) Describes increasing temperature toward $+80\,{}^\circ\text{C}$, where the polymer softens and reaches higher strain (~0.115) at lower stress.
+- c) Peak stress clearly doubles between $+80\,{}^\circ\text{C}$ (~47 MPa) and $-40\,{}^\circ\text{C}$ (~90 MPa), falsifying constant strength.
+- d) The highest elongation curve belongs to $+80\,{}^\circ\text{C}$, whereas $-40\,{}^\circ\text{C}$ breaks earliest at low strain.
 
 ### Source
 
@@ -131,7 +131,7 @@ Session 24, Slides 31-33.
 - asks: calculation
 - calc: (23e-6 - 1e-6) * 100 * 100
 
-An epoxy cures at $120\,^\circ\text{C}$ between an aluminium alloy ($\alpha_{\text{Al}} = 23 \times 10^{-6}\text{ }^\circ\text{C}^{-1}$) and a carbon-epoxy composite ($\alpha_{\text{CFRP}} = 1 \times 10^{-6}\text{ }^\circ\text{C}^{-1}$), and then cools by $\Delta T = 100\,^\circ\text{C}$ to room temperature. What differential free thermal strain $\Delta\varepsilon_{\text{th}} = (\alpha_{\text{Al}} - \alpha_{\text{CFRP}})\Delta T$ (in percent) must be accommodated by residual bondline stresses?
+An epoxy cures at $120\,{}^\circ\text{C}$ between an aluminium alloy ($\alpha_{\text{Al}} = 23 \times 10^{-6}\text{ }^\circ\text{C}^{-1}$) and a carbon-epoxy composite ($\alpha_{\text{CFRP}} = 1 \times 10^{-6}\text{ }^\circ\text{C}^{-1}$), and then cools by $\Delta T = 100\,{}^\circ\text{C}$ to room temperature. What differential free thermal strain $\Delta\varepsilon_{\text{th}} = (\alpha_{\text{Al}} - \alpha_{\text{CFRP}})\Delta T$ (in percent) must be accommodated by residual bondline stresses?
 
 a) 0.022 %
 b) 0.12 %
@@ -144,11 +144,11 @@ d
 
 ### Explanation
 
-Session 24, Slides 17 and 32-33 (with thermal strain $\varepsilon_{\text{th}} = \alpha\Delta T$ from Topic 7): the CTE difference is $\Delta\alpha = (23 - 1) \times 10^{-6}\text{ }^\circ\text{C}^{-1} = 22 \times 10^{-6}\text{ }^\circ\text{C}^{-1}$. Over $\Delta T = 100\,^\circ\text{C}$, the differential thermal strain is $\Delta\varepsilon_{\text{th}} = 22 \times 10^{-6} \times 100 = 2.2 \times 10^{-3} = 0.22\text{ \%}$.
+Session 24, Slides 17 and 32-33 (with thermal strain $\varepsilon_{\text{th}} = \alpha\Delta T$ from Topic 7): the CTE difference is $\Delta\alpha = (23 - 1) \times 10^{-6}\text{ }^\circ\text{C}^{-1} = 22 \times 10^{-6}\text{ }^\circ\text{C}^{-1}$. Over $\Delta T = 100\,{}^\circ\text{C}$, the differential thermal strain is $\Delta\varepsilon_{\text{th}} = 22 \times 10^{-6} \times 100 = 2.2 \times 10^{-3} = 0.22\text{ \%}$.
 
 - a) Drops a factor of 10 in converting the dimensionless strain $2.2 \times 10^{-3}$ into percent ($0.022\text{ \%}$ instead of $0.22\text{ \%}$).
 - b) Uses an incorrect temperature step or arithmetic slip when multiplying $\Delta\alpha$ by $\Delta T$.
-- c) Doubles the differential thermal strain ($0.44\text{ \%}$), corresponding to $\Delta T = 200\,^\circ\text{C}$ instead of $100\,^\circ\text{C}$.
+- c) Doubles the differential thermal strain ($0.44\text{ \%}$), corresponding to $\Delta T = 200\,{}^\circ\text{C}$ instead of $100\,{}^\circ\text{C}$.
 
 ### Source
 

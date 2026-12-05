@@ -2,7 +2,7 @@
 type: problem
 subject: Advanced Maths
 unit: 7
-topic: "Tema 7: Heat, Wave and Laplace Equations"
+topic: "Topic 7: Heat, Wave and Laplace Equations"
 sources: "probls_ch7_2627.pdf - Exercise 5"
 difficulty: 2
 id: "e5"

@@ -1,13 +1,13 @@
 ---
 type: problem
 subject: Advanced Maths
-topic: "Unit 6: heat equation with non-homogeneous boundary data"
+topic: "Unit 7: heat equation with non-homogeneous boundary data"
 bank_id: P12
 title: "Heat equation with a constant source and fixed, different end temperatures: steady state, separation of variables for the deviation, series solution and the time constant of the slowest mode"
 category: midterm_2_problem
 archetype: pde-separation-heat-wave
 level: standard
-unit: 6
+unit: 7
 difficulty: 2
 points: 5.0
 time_minutes: 45

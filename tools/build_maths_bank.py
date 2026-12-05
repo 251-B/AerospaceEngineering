@@ -60,8 +60,8 @@ ARCHETYPES = {
 }
 LEVELS = emb.LEVELS
 UNITS = {1: "Unit 1 · Introduction and modelling", 2: "Unit 2 · First-order ODEs", 3: "Unit 3 · Second-order linear ODEs",
-         4: "Unit 4 · Systems of ODEs", 5: "Unit 5 · Fourier series and separation of variables",
-         6: "Unit 6 · Heat, wave and Laplace equations"}
+         4: "Unit 4 · Linear systems of ODEs", 5: "Unit 5 · Nonlinear systems and the phase plane",
+         6: "Unit 6 · Sturm-Liouville problems and Fourier series", 7: "Unit 7 · Heat, wave and Laplace equations"}
 REQUIRED = emb.REQUIRED
 _NAME = re.compile(r"Problem - Bank (P\d{2}) - .+\.md$")
 _EMOJI = re.compile("[\U0001F300-\U0001FAFF☀-➿]")
@@ -92,7 +92,7 @@ def parse_note(path):
     if meta["level"] not in LEVELS:
         raise bpb.BankError(f"{where}: unknown level {meta['level']!r}")
     if meta["unit"] not in UNITS or meta["difficulty"] not in (1, 2, 3):
-        raise bpb.BankError(f"{where}: unit must be 1-6 and difficulty 1-3")
+        raise bpb.BankError(f"{where}: unit must be 1-7 and difficulty 1-3")
 
     body = body.split("**Back to:**")[0]
     # Display math written as "$$" / formula / "$$" on three lines becomes one line, which is what the shared parser reads.

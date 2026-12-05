@@ -1,13 +1,13 @@
 ---
 type: problem
 subject: Advanced Maths
-topic: "Unit 6: heat equation, separation of variables with Neumann conditions"
+topic: "Unit 7: heat equation, separation of variables with Neumann conditions"
 bank_id: P22
 title: "Heat equation in a rod with insulated ends: conservation of the total heat, the zero eigenvalue, a cosine-power initial profile and the time for the midpoint to settle"
 category: final_problem
 archetype: pde-separation-heat-wave
 level: standard
-unit: 6
+unit: 7
 difficulty: 2
 points: 2.5
 time_minutes: 50

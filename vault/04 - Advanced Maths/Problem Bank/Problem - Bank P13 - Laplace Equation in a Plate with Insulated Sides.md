@@ -1,13 +1,13 @@
 ---
 type: problem
 subject: Advanced Maths
-topic: "Unit 6: Laplace's equation in a rectangle"
+topic: "Unit 7: Laplace's equation in a rectangle"
 bank_id: P13
 title: "Laplace's equation in a rectangle with Neumann conditions on the vertical sides and Dirichlet data given by finite cosine sums: the zero mode, cosh and sinh modes, flux balance and uniqueness"
 category: midterm_2_problem
 archetype: pde-separation-laplace
 level: standard
-unit: 6
+unit: 7
 difficulty: 2
 points: 5.0
 time_minutes: 45

@@ -38,7 +38,7 @@ tags:
 * **Deep Conceptual Notes:**
   * [[05 - Business Management/Concept - Corporate Strategy, Diversification and Vertical Integration|Concept: Corporate Strategy, Diversification and Vertical Integration]]
   * [[05 - Business Management/Concept - Competitive Advantage, Cost Leadership and Differentiation|Concept: Competitive Advantage — Cost Leadership vs Differentiation]]
-  * [[05 - Business Management/Concept - External Environment Analysis (PESTEL and Porters 5 Forces)|Concept: External Environment Analysis — PESTEL and Porter's Five Forces]]
+  * [[05 - Business Management/Concept - External Environment Analysis (Generic Environment and Porters 5 Forces)|Concept: External Environment Analysis — Generic Environment and Porter's Five Forces]]
   * [[05 - Business Management/Concept - Porters Value Chain Analysis|Concept: Porter's Value Chain Analysis (Primary & Support Activities)]]
 * **Practical Laboratory Sessions:**
   * [[05 - Business Management/Practical 2 - Business Environment and Porter 5 Forces Analysis|Practice 2: Sector Environment Analysis and Porter's 5 Forces]]

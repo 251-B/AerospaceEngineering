@@ -1,13 +1,13 @@
 ---
 type: problem
 subject: Advanced Maths
-topic: "Unit 5: Fourier series and their convergence"
+topic: "Unit 6: Fourier series and their convergence"
 bank_id: P11
 title: "Half-range sine and cosine series of f(x) = x^2 on (0, pi): continuity of the extensions, decay of the coefficients, values of the series and three numerical sums"
 category: midterm_2_problem
 archetype: fourier-series-convergence
 level: standard
-unit: 5
+unit: 6
 difficulty: 2
 points: 5.0
 time_minutes: 45

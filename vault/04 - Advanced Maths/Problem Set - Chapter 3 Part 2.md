@@ -2,7 +2,7 @@
 type: problem-set
 subject: Advanced Maths
 unit: 3
-topic: "Tema 3: Second-Order Linear ODEs General Theory and Constant Coefficients"
+topic: "Topic 3: Second-Order Linear ODEs General Theory and Constant Coefficients"
 tags:
   - problem-set
   - solved-problems

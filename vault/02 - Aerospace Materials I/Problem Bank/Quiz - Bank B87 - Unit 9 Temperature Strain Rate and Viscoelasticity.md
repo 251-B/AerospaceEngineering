@@ -71,7 +71,7 @@ MATERIALS_FINALEXAM_2012_ORD.pdf, p. 3 Q9; MATERIALS_FINALEXAM_2012_EXTRA.pdf, p
 
 ![[attachments/T9/s19-temperature-pmma.png]]
 
-In the tensile stress–strain curves of PMMA ($T_g$ in the $86\text{–}104\,^\circ\text{C}$ range), what transition occurs as the test temperature rises above $104\,^\circ\text{C}$?
+In the tensile stress–strain curves of PMMA ($T_g$ in the $86\text{–}104\,{}^\circ\text{C}$ range), what transition occurs as the test temperature rises above $104\,{}^\circ\text{C}$?
 
 a) PMMA transforms from a flexible elastomer into a rigid glass with higher elastic modulus
 b) PMMA loses all viscoelastic time dependence and fractures instantaneously at zero strain
@@ -84,10 +84,10 @@ c
 
 ### Explanation
 
-Session 19, Slide 42: below $T_g$ ($-40\,^\circ\text{C}$ to $86\,^\circ\text{C}$), PMMA has frozen amorphous segments, so it displays a steep initial slope, high strength, and brittle fracture at low strain. Above $T_g$ ($104\,^\circ\text{C}$ to $140\,^\circ\text{C}$), chain segments move freely, lowering $E$ and yield stress while allowing extensive plastic deformation and necking.
+Session 19, Slide 42: below $T_g$ ($-40\,{}^\circ\text{C}$ to $86\,{}^\circ\text{C}$), PMMA has frozen amorphous segments, so it displays a steep initial slope, high strength, and brittle fracture at low strain. Above $T_g$ ($104\,{}^\circ\text{C}$ to $140\,{}^\circ\text{C}$), chain segments move freely, lowering $E$ and yield stress while allowing extensive plastic deformation and necking.
 
 - a) Inverts the direction of the transition: heating *above* $T_g$ softens a glass rather than turning an elastomer into a glass.
-- b) Above $T_g$ PMMA becomes *more* ductile (huge elongation at $140\,^\circ\text{C}$), not instantaneously brittle at zero strain.
+- b) Above $T_g$ PMMA becomes *more* ductile (huge elongation at $140\,{}^\circ\text{C}$), not instantaneously brittle at zero strain.
 - d) Heating above $T_g$ never creates a rigid crystal with higher strength; strength and modulus both decrease as $T$ rises.
 
 ### Source
@@ -227,7 +227,7 @@ Session 19, Slide 47.
 
 ![[attachments/T9/s19-relaxation-modulus-vs-temperature.png]]
 
-For atactic polystyrene shown in the plot of $E_r(10)$ versus temperature ($T_g = 100\,^\circ\text{C}$), which regime spans the sharp three-decade modulus drop around $T_g$ (from $\sim 10^3\text{ MPa}$ down toward $\sim 1\text{ MPa}$), and which regime forms the flat region around $120\text{–}150\,^\circ\text{C}$?
+For atactic polystyrene shown in the plot of $E_r(10)$ versus temperature ($T_g = 100\,{}^\circ\text{C}$), which regime spans the sharp three-decade modulus drop around $T_g$ (from $\sim 10^3\text{ MPa}$ down toward $\sim 1\text{ MPa}$), and which regime forms the flat region around $120\text{–}150\,{}^\circ\text{C}$?
 
 a) Glassy drop; Viscous flow plateau
 b) Viscous flow drop; Glassy plateau
@@ -240,7 +240,7 @@ c
 
 ### Explanation
 
-Session 19, Slide 49: as temperature rises across $T_g = 100\,^\circ\text{C}$, the amorphous polymer leaves the `Glassy` plateau ($> 10^3\text{ MPa}$), plunges roughly three orders of magnitude through the `Leathery` transition region, settles onto a temporary `Rubbery` plateau near $0.3\text{–}0.7\text{ MPa}$ ($120\text{–}150\,^\circ\text{C}$), and then enters `Rubbery flow` and `Viscous flow (liquid)` as chains slip completely.
+Session 19, Slide 49: as temperature rises across $T_g = 100\,{}^\circ\text{C}$, the amorphous polymer leaves the `Glassy` plateau ($> 10^3\text{ MPa}$), plunges roughly three orders of magnitude through the `Leathery` transition region, settles onto a temporary `Rubbery` plateau near $0.3\text{–}0.7\text{ MPa}$ ($120\text{–}150\,{}^\circ\text{C}$), and then enters `Rubbery flow` and `Viscous flow (liquid)` as chains slip completely.
 
 - a) Mislabels the transition around $T_g$ as glassy (glassy lies *below* the drop) and the plateau as viscous flow (viscous flow drops sharply at the right).
 - b) Completely inverts the temperature order of viscous flow and glassy states.
@@ -272,7 +272,7 @@ b
 
 ### Explanation
 
-Session 19, Slides 45–46 and 49 (and Problems T9 Q5–Q6): curve A stays stiff ($10^2\text{–}10^3\text{ MPa}$) above $T_g$ because crystalline isotactic regions hold the structure rigid until they melt at $T_m \approx 240\,^\circ\text{C}$. Curve B drops at $T_g$ like an amorphous polymer, but covalent crosslinks keep it on a flat rubbery plateau with no viscous flow (lightly crosslinked atactic). Curve C plunges at $T_g$ and proceeds to viscous flow (linear amorphous polystyrene).
+Session 19, Slides 45–46 and 49 (and Problems T9 Q5–Q6): curve A stays stiff ($10^2\text{–}10^3\text{ MPa}$) above $T_g$ because crystalline isotactic regions hold the structure rigid until they melt at $T_m \approx 240\,{}^\circ\text{C}$. Curve B drops at $T_g$ like an amorphous polymer, but covalent crosslinks keep it on a flat rubbery plateau with no viscous flow (lightly crosslinked atactic). Curve C plunges at $T_g$ and proceeds to viscous flow (linear amorphous polystyrene).
 
 - a) Swaps crystalline isotactic (which resists softening up to $T_m$) with amorphous atactic (which drops three decades at $T_g$ and flows).
 - c) Swaps the high-modulus semicrystalline curve A with the soft rubbery-plateau curve B.

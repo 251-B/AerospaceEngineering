@@ -1,13 +1,13 @@
 ---
 type: problem
 subject: Advanced Maths
-topic: "Unit 5: Fourier series and pointwise convergence"
+topic: "Unit 6: Fourier series and pointwise convergence"
 bank_id: P10
 title: "Full Fourier series on (-pi, pi) of the function equal to 0 on the left half and x^2 on the right half: coefficients, Dirichlet values and two numerical series"
 category: midterm_2_problem
 archetype: fourier-series-convergence
 level: standard
-unit: 5
+unit: 6
 difficulty: 2
 points: 5.0
 time_minutes: 45

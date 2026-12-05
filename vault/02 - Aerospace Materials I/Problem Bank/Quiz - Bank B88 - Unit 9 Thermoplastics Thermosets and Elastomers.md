@@ -163,12 +163,12 @@ Session 20, Slide 10.
 
 ![[attachments/T9/s20-engineering-thermoplastic-structures.png]]
 
-Polysulfone ($T_m = 315\,^\circ\text{C}$), polycarbonate ($T_m = 270\,^\circ\text{C}$), and nylon 6,6 ($T_m = 250\text{–}266\,^\circ\text{C}$) qualify as engineering thermoplastics with good properties between $0$ and $100\,^\circ\text{C}$ because their chemical structures contain:
+Polysulfone ($T_m = 315\,{}^\circ\text{C}$), polycarbonate ($T_m = 270\,{}^\circ\text{C}$), and nylon 6,6 ($T_m = 250\text{–}266\,{}^\circ\text{C}$) qualify as engineering thermoplastics with good properties between $0$ and $100\,{}^\circ\text{C}$ because their chemical structures contain:
 
 a) rigid aromatic rings and polar sulfone, carbonate, or amide linkages raising stiffness
 b) flexible aliphatic $\mathrm{-CH_2-}$ chains lightly vulcanized by covalent sulfur bridges
 c) random copolymer sequences of non-polar vinyl branches that suppress crystallization
-d) low molecular weight oligomers designed to melt below $100\,^\circ\text{C}$ for easy casting
+d) low molecular weight oligomers designed to melt below $100\,{}^\circ\text{C}$ for easy casting
 
 ### Answer
 
@@ -176,11 +176,11 @@ a
 
 ### Explanation
 
-Session 20, Slides 3 and 9: the repeat units show phenylene (aromatic) rings in polysulfone and polycarbonate plus strongly polar sulfone ($\mathrm{-SO_2-}$), carbonate ($\mathrm{-O{-}CO{-}O-}$), and hydrogen-bonding amide ($\mathrm{-CO{-}NH-}$) groups. These structural features stiffen the backbone and increase intermolecular forces, driving melting points into the $250\text{–}315\,^\circ\text{C}$ engineering range.
+Session 20, Slides 3 and 9: the repeat units show phenylene (aromatic) rings in polysulfone and polycarbonate plus strongly polar sulfone ($\mathrm{-SO_2-}$), carbonate ($\mathrm{-O{-}CO{-}O-}$), and hydrogen-bonding amide ($\mathrm{-CO{-}NH-}$) groups. These structural features stiffen the backbone and increase intermolecular forces, driving melting points into the $250\text{–}315\,{}^\circ\text{C}$ engineering range.
 
 - b) Describes vulcanized elastomers/polyethylene rather than uncrosslinked engineering thermoplastics containing heteroatoms and benzene rings.
 - c) Random branching and non-polar side groups *lower* crystallinity and $T_m$ instead of producing high-melting engineering plastics.
-- d) Melting points of $250\text{–}315\,^\circ\text{C}$ are far *above* $100\,^\circ\text{C}$, and engineering thermoplastics require high molecular weight.
+- d) Melting points of $250\text{–}315\,{}^\circ\text{C}$ are far *above* $100\,{}^\circ\text{C}$, and engineering thermoplastics require high molecular weight.
 
 ### Source
 

@@ -55,7 +55,7 @@ b
 June 2015 extraordinary final exam, Q5a-b (and Session 23, Slides 38-41): common CMC matrices are silica-based glass, silicon carbide (SiC), silicon nitride ($\text{Si}_3\text{N}_4$), alumina ($\text{Al}_2\text{O}_3$), carbon, and ultra-high-temperature borides ($\text{ZrB}_2$, $\text{HfB}_2$). Their key advantages are high fracture toughness (crack resistance), low density, high specific strength and stiffness, oxidation stability at high temperature, wear resistance, and survival under extreme thermal conditions (above Ni superalloys).
 
 - a) Epoxy and BMI are thermosetting *polymer* matrices (Session 22, Slide 7), not ceramic matrices.
-- c) Inverts both properties: CMCs are much lighter than Ni superalloys and operate around $1200\text{–}2000\,^\circ\text{C}+$, far above Al alloys and superalloys (Slide 41).
+- c) Inverts both properties: CMCs are much lighter than Ni superalloys and operate around $1200\text{–}2000\,{}^\circ\text{C}+$, far above Al alloys and superalloys (Slide 41).
 - d) Contradicts Slide 38: costly, complex, and limited fabrication techniques are the primary disadvantage of CMCs.
 
 ### Source
@@ -74,7 +74,7 @@ Unlike polymer matrix composites—where fibres mainly stiffen and strengthen a 
 
 a) To lower the elastic modulus and make the ceramic matrix deform plastically like an elastomer
 b) To dissolve into the ceramic lattice and convert covalent bonds into metallic bonds
-c) To lower the melting temperature of the ceramic matrix below $200\,^\circ\text{C}$ for easy casting
+c) To lower the melting temperature of the ceramic matrix below $200\,{}^\circ\text{C}$ for easy casting
 d) To increase fracture toughness by absorbing fracture energy through interfacial debonding, crack deflection, crack bridging, and fibre pull-out
 
 ### Answer
@@ -87,7 +87,7 @@ June 2015 extraordinary final exam, Q5c (and Session 23, Slide 38; Session 22, S
 
 - a) Ceramic fibres do not impart elastomeric compliance or metal-like dislocation plasticity to a ceramic matrix.
 - b) Composite phases stay chemically distinct across an interface (Session 21, Slide 2) and never turn ceramic bonds metallic.
-- c) Refractory capability is an essential virtue of CMCs; fibres do not depress matrix melting temperatures to $200\,^\circ\text{C}$.
+- c) Refractory capability is an essential virtue of CMCs; fibres do not depress matrix melting temperatures to $200\,{}^\circ\text{C}$.
 
 ### Source
 
@@ -195,10 +195,10 @@ Session 23, Slide 38; Session 22, Slide 29.
 
 Which manufacturing route is specifically tailored to ceramic matrix composites to form a refractory matrix inside a fibre preform without melting high-$T_m$ ceramics?
 
-a) Autoclave curing of B-stage epoxy prepreg tapes at $180\,^\circ\text{C}$ and $700\text{ kPa}$
+a) Autoclave curing of B-stage epoxy prepreg tapes at $180\,{}^\circ\text{C}$ and $700\text{ kPa}$
 b) Rheocasting by stirring ceramic particles into a semi-solid aluminium mushy zone
 c) Compression moulding of chopped glass-fibre polyester Sheet Moulding Compound (SMC)
-d) Infiltrating a ceramic fibre preform with a sol-gel or preceramic polymer followed by drying and pyrolysis at $800\text{–}1300\,^\circ\text{C}$ (repeated over several cycles)
+d) Infiltrating a ceramic fibre preform with a sol-gel or preceramic polymer followed by drying and pyrolysis at $800\text{–}1300\,{}^\circ\text{C}$ (repeated over several cycles)
 
 ### Answer
 
@@ -253,7 +253,7 @@ Session 23, Slide 43.
 - format: diagram-reading
 - asks: figure-reading
 
-In the preform infiltration routes shown (sol-gel and preceramic polymer infiltration followed by pyrolysis at $800\text{–}1300\,^\circ\text{C}$), why must infiltration, drying/curing, and pyrolysis be repeated 4 to 10 times?
+In the preform infiltration routes shown (sol-gel and preceramic polymer infiltration followed by pyrolysis at $800\text{–}1300\,{}^\circ\text{C}$), why must infiltration, drying/curing, and pyrolysis be repeated 4 to 10 times?
 
 ![[attachments/T10/s23-sol-gel-infiltration-cycle.png]]
 
@@ -268,7 +268,7 @@ c
 
 ### Explanation
 
-Session 23, Slide 44: whether starting from a colloidal sol or a liquid preceramic polymer (PIP), converting the precursor into a ceramic during drying/gelation and pyrolysis ($800\text{–}1300\,^\circ\text{C}$) releases volatile gases and causes large shrinkage, leaving a porous matrix. Repeating infiltration, drying, and pyrolysis 4 to 10 times progressively fills those pores until target density is reached (a densification logic shared with gas-phase CVI, extension).
+Session 23, Slide 44: whether starting from a colloidal sol or a liquid preceramic polymer (PIP), converting the precursor into a ceramic during drying/gelation and pyrolysis ($800\text{–}1300\,{}^\circ\text{C}$) releases volatile gases and causes large shrinkage, leaving a porous matrix. Repeating infiltration, drying, and pyrolysis 4 to 10 times progressively fills those pores until target density is reached (a densification logic shared with gas-phase CVI, extension).
 
 - a) Pyrolysis irreversibly converts the preceramic polymer or gel *into* a solid ceramic matrix rather than reversing it to liquid polymer.
 - b) Fibres remain intact throughout the cycles; only additional matrix precursor is added into open porosity.
@@ -287,10 +287,10 @@ Session 23, Slide 44.
 
 Which option gives the correct sequence of steps in the slurry processing route for fibre-reinforced CMCs?
 
-a) Hot pressing in a graphite die ($800\text{–}925\,^\circ\text{C}$) $\to$ passing fibres through matrix slurry tank $\to$ stacking tapes $\to$ binder burnout at $500\,^\circ\text{C}$
-b) Passing fibres through a matrix slurry tank $\to$ winding and stacking impregnated tapes $\to$ binder burnout at $500\,^\circ\text{C}$ $\to$ hot pressing in a graphite die ($800\text{–}925\,^\circ\text{C}$)
-c) Binder burnout at $500\,^\circ\text{C}$ $\to$ passing fibres through a matrix slurry tank $\to$ hot pressing in a graphite die $\to$ winding impregnated tapes
-d) Winding dry fibres on a mandrel $\to$ autoclave curing at $180\,^\circ\text{C}$ $\to$ binder burnout at $500\,^\circ\text{C}$ $\to$ passing through a slurry tank
+a) Hot pressing in a graphite die ($800\text{–}925\,{}^\circ\text{C}$) $\to$ passing fibres through matrix slurry tank $\to$ stacking tapes $\to$ binder burnout at $500\,{}^\circ\text{C}$
+b) Passing fibres through a matrix slurry tank $\to$ winding and stacking impregnated tapes $\to$ binder burnout at $500\,{}^\circ\text{C}$ $\to$ hot pressing in a graphite die ($800\text{–}925\,{}^\circ\text{C}$)
+c) Binder burnout at $500\,{}^\circ\text{C}$ $\to$ passing fibres through a matrix slurry tank $\to$ hot pressing in a graphite die $\to$ winding impregnated tapes
+d) Winding dry fibres on a mandrel $\to$ autoclave curing at $180\,{}^\circ\text{C}$ $\to$ binder burnout at $500\,{}^\circ\text{C}$ $\to$ passing through a slurry tank
 
 ### Answer
 
@@ -298,7 +298,7 @@ b
 
 ### Explanation
 
-Session 23, Slide 45: in slurry processing, continuous fibres are drawn through a tank containing ceramic matrix powder suspended in a liquid slurry with binder, wound to form impregnated tapes, cut and stacked, heated to burn out the organic binder around $500\,^\circ\text{C}$, and finally consolidated by hot pressing inside a graphite die at $800\text{–}925\,^\circ\text{C}$.
+Session 23, Slide 45: in slurry processing, continuous fibres are drawn through a tank containing ceramic matrix powder suspended in a liquid slurry with binder, wound to form impregnated tapes, cut and stacked, heated to burn out the organic binder around $500\,{}^\circ\text{C}$, and finally consolidated by hot pressing inside a graphite die at $800\text{–}925\,{}^\circ\text{C}$.
 
 - a) Places final hot pressing at the start before the slurry has even impregnated the fibres or the binder has been removed.
 - c) Attempts binder burnout before the slurry and binder have been applied to the fibres, and places stacking after hot pressing.
@@ -328,11 +328,11 @@ a
 
 ### Explanation
 
-Session 23, Slides 39-41: on the temperature capability versus thermal conductivity map (Slide 41), Ni-based superalloys sit near $1000\,^\circ\text{C}$, $\text{SiC}/\text{SiC}$ CMCs operate near $1400\text{–}1500\,^\circ\text{C}$ (e.g., turbine vanes and seals), $\text{C}/\text{SiC}$ CMCs reach $\sim 1600\text{–}1700\,^\circ\text{C}$ (e.g., Vulcain rocket nozzle extensions), and C/C composites along with $\text{ZrB}_2/\text{HfB}_2$ UHTCs exceed $2000\,^\circ\text{C}$ (e.g., re-entry nose caps and brake discs).
+Session 23, Slides 39-41: on the temperature capability versus thermal conductivity map (Slide 41), Ni-based superalloys sit near $1000\,{}^\circ\text{C}$, $\text{SiC}/\text{SiC}$ CMCs operate near $1400\text{–}1500\,{}^\circ\text{C}$ (e.g., turbine vanes and seals), $\text{C}/\text{SiC}$ CMCs reach $\sim 1600\text{–}1700\,{}^\circ\text{C}$ (e.g., Vulcain rocket nozzle extensions), and C/C composites along with $\text{ZrB}_2/\text{HfB}_2$ UHTCs exceed $2000\,{}^\circ\text{C}$ (e.g., re-entry nose caps and brake discs).
 
 - b) Places $\text{SiC}/\text{SiC}$ CMCs below Ni-based superalloys, overlooking why CMCs replace superalloys in hotter engine sections.
 - c) Reverses the entire list, placing the highest-temperature materials first (decreasing order).
-- d) Places C/C and UHTC borides below SiC-matrix CMCs despite their $> 2000\,^\circ\text{C}$ capability for re-entry nose cones.
+- d) Places C/C and UHTC borides below SiC-matrix CMCs despite their $> 2000\,{}^\circ\text{C}$ capability for re-entry nose cones.
 
 ### Source
 

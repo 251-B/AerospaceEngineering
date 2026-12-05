@@ -2,7 +2,7 @@
 type: topic
 subject: Advanced Maths
 unit: 4
-topic: "Tema 4: Systems of First-Order ODEs and the Phase Plane"
+topic: "Topic 4: Systems of First-Order ODEs and the Phase Plane"
 tags:
   - moc-topic
   - advanced-maths

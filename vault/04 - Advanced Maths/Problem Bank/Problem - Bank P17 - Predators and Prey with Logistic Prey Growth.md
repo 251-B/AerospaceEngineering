@@ -1,13 +1,13 @@
 ---
 type: problem
 subject: Advanced Maths
-topic: "Unit 4: nonlinear systems, linearisation and stability"
+topic: "Unit 5: nonlinear systems, linearisation and stability"
 bank_id: P17
 title: "Predators and prey with logistic prey growth: equilibria, Jacobians, the focus-node threshold of the coexistence point and the long-time outcome"
 category: final_problem
 archetype: nonlinear-systems-stability
 level: standard
-unit: 4
+unit: 5
 difficulty: 2
 points: 2.5
 time_minutes: 50

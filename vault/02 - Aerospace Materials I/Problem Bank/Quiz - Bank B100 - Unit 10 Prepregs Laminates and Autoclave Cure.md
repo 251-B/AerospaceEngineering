@@ -56,7 +56,7 @@ Assessment Test III, Model B Q9 (`MATERIALS_THIRDPARTIAL_2020.pdf`, p. 2) and Se
 
 - b) True: Slide 4 defines prepregs verbatim as resin-impregnated fibre forms (tape or fabric) produced with a controlled amount of resin.
 - c) True: Session 21, Slide 37 defines laminates as piled laminae stacked with changing fibre orientation across layers.
-- d) True: Slide 5 states that thermosetting prepregs stored in the B-stage have a limited shelf life and require cold storage at $-18\,^\circ\text{C}$.
+- d) True: Slide 5 states that thermosetting prepregs stored in the B-stage have a limited shelf life and require cold storage at $-18\,{}^\circ\text{C}$.
 
 ### Source
 
@@ -103,7 +103,7 @@ MATERIALS_FINALEXAM_2014_ORD.pdf, p. 5 Q3b; MATERIALS_FINALEXAM_COMPILATION_2013
 Regarding B-stage thermosetting epoxy prepregs used for aircraft structures, which one of the following statements is TRUE:
 
 a) B-stage prepregs are fully cured before lay-up so they require no subsequent autoclave heating
-b) The resin is partially cured (around 15 % for hand lay-up and 25 % for automated lay-up) and requires storage at $-18\,^\circ\text{C}$
+b) The resin is partially cured (around 15 % for hand lay-up and 25 % for automated lay-up) and requires storage at $-18\,{}^\circ\text{C}$
 c) Thermoset prepregs have unlimited shelf life at room temperature because crosslinking stops permanently once backing paper is applied
 d) The main role of the B-stage resin is to allow the resin to flow freely like water at room temperature during storage
 
@@ -113,7 +113,7 @@ b
 
 ### Explanation
 
-Session 23, Slides 3 and 5: B-stage epoxy prepregs are partially cured (~15 % of full cure for hand lay-up and ~25 % for automated lay-up) so the resin does not flow at room temperature yet remains capable of fusing and completing crosslinking during cure. Because slow curing continues at ambient temperature, they must be stored around $-18\,^\circ\text{C}$ and have a limited shelf life.
+Session 23, Slides 3 and 5: B-stage epoxy prepregs are partially cured (~15 % of full cure for hand lay-up and ~25 % for automated lay-up) so the resin does not flow at room temperature yet remains capable of fusing and completing crosslinking during cure. Because slow curing continues at ambient temperature, they must be stored around $-18\,{}^\circ\text{C}$ and have a limited shelf life.
 
 - a) Confuses B-stage (partially cured intermediate) with a fully cured laminate (C-stage); full cure happens later in the autoclave.
 - c) Assigns the room-temperature shelf stability of thermoplastic prepregs (Session 22, Slide 13) to reactive thermoset prepregs.
@@ -226,7 +226,7 @@ For complex structural aerospace laminates, thermoset prepregs are cured inside 
 
 a) atmospheric vacuum alone reverses the thermosetting crosslinking reaction unless nitrogen gas permeates the fibres
 b) vacuum pressure pulls the laminate away from the tool surface, whereas autoclave pressure holds the mould closed
-c) autoclave gas cools the resin below $-18\,^\circ\text{C}$ during cure so B-stage viscosity increases
+c) autoclave gas cools the resin below $-18\,{}^\circ\text{C}$ during cure so B-stage viscosity increases
 d) external autoclave pressure above 1 atm acts together with internal bag vacuum to consolidate plies tightly and collapse trapped air or volatile voids
 
 ### Answer
@@ -252,12 +252,12 @@ Session 23, Slides 12 and 25-26.
 - format: diagram-reading
 - asks: figure-reading
 
-On the typical autoclave temperature-time curve shown for a thermoset epoxy composite, what occurs during the 1 h intermediate hold at $135\,^\circ\text{C}$ before ramping to $180\,^\circ\text{C}$?
+On the typical autoclave temperature-time curve shown for a thermoset epoxy composite, what occurs during the 1 h intermediate hold at $135\,{}^\circ\text{C}$ before ramping to $180\,{}^\circ\text{C}$?
 
 ![[attachments/T10/s23-autoclave-cure-cycle-chart.png]]
 
 a) Resin viscosity drops so air bubbles and voids escape under applied pressure before full curing
-b) The epoxy fully vitrifies into a rigid solid and cooling begins immediately at $1\,^\circ\text{C/min}$
+b) The epoxy fully vitrifies into a rigid solid and cooling begins immediately at $1\,{}^\circ\text{C/min}$
 c) Backing paper melts into the laminate to act as an interleaving toughening layer
 d) The polymer matrix melts reversibly because thermosets are consolidated without chemical reaction
 
@@ -267,9 +267,9 @@ a
 
 ### Explanation
 
-Session 23, Slide 26: a typical autoclave cure uses two stages—first heating (here at $3\,^\circ\text{C/min}$ to $135\,^\circ\text{C}$ for 1 h) to reduce resin viscosity, consolidate the plies under pressure, and eliminate voids and air bubbles; then raising temperature to the cure plateau ($180\,^\circ\text{C}$ for 2 h) to complete crosslinking, followed by slow cooling ($1\,^\circ\text{C/min}$) to limit residual thermal stresses.
+Session 23, Slide 26: a typical autoclave cure uses two stages—first heating (here at $3\,{}^\circ\text{C/min}$ to $135\,{}^\circ\text{C}$ for 1 h) to reduce resin viscosity, consolidate the plies under pressure, and eliminate voids and air bubbles; then raising temperature to the cure plateau ($180\,{}^\circ\text{C}$ for 2 h) to complete crosslinking, followed by slow cooling ($1\,{}^\circ\text{C/min}$) to limit residual thermal stresses.
 
-- b) Full cure takes place on the second, higher plateau ($180\,^\circ\text{C}$ for 2 h), after which slow cooling occurs.
+- b) Full cure takes place on the second, higher plateau ($180\,{}^\circ\text{C}$ for 2 h), after which slow cooling occurs.
 - c) Backing paper is always stripped off during lay-up (Slide 19), never melted into structural aerospace laminates.
 - d) Consolidation without chemical reaction describes thermoplastics (Session 22, Slide 4), whereas epoxy undergoes irreversible curing.
 

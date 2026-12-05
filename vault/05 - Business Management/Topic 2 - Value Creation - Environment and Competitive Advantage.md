@@ -223,4 +223,4 @@ Reference: Porter, M. E., *Competitive Advantage*, The Free Press, New York, 198
 
 **Back to:** [[Business Management MOC]]
 
-**Related notes:** [[Concept - External Environment Analysis (PESTEL and Porters 5 Forces)]] · [[Concept - Competitive Advantage, Cost Leadership and Differentiation]] · [[Concept - Corporate Strategy, Diversification and Vertical Integration]] · [[Concept - Porters Value Chain Analysis]] · [[Practical 2 - Business Environment and Porter 5 Forces Analysis]] · Previous: [[Topic 1 - The Firm - Types and Objectives]] · Next: [[Topic 3 - Financial Management I - Financial Statements]]
+**Related notes:** [[Concept - External Environment Analysis (Generic Environment and Porters 5 Forces)]] · [[Concept - Competitive Advantage, Cost Leadership and Differentiation]] · [[Concept - Corporate Strategy, Diversification and Vertical Integration]] · [[Concept - Porters Value Chain Analysis]] · [[Practical 2 - Business Environment and Porter 5 Forces Analysis]] · Previous: [[Topic 1 - The Firm - Types and Objectives]] · Next: [[Topic 3 - Financial Management I - Financial Statements]]

@@ -24,7 +24,7 @@ summary: "Explains plastic deformation by sequential dislocation glide along clo
 - $E_{\text{theoretical}} > E_{\text{exp}}$ [Session 11 Slide 23].
 - A **slip system** is a slip plane together with a slip direction [Session 11 Slide 23].
 - The energy to move a dislocation is $E \propto |\vec{b}|^2$. FCC compact direction [110]: $b = 2R$, $E_b \propto 4R^2$. FCC non-compact [100]: $b = 2\sqrt{2}\,R$, $E_b \propto 8R^2$ [Session 11 Slide 24].
-- Slip systems: BCC $\{110\}\langle\bar{1}11\rangle$, 12 systems; FCC $\{111\}\langle\bar{1}10\rangle$, 12 systems; HCP $(0001)\langle 110\rangle$, 6 systems (printed direction, to be checked) [Session 11 Slide 25].
+- Slip systems: BCC $\{110\}\langle\bar{1}11\rangle$, 12 systems; FCC $\{111\}\langle\bar{1}10\rangle$, 12 systems; HCP $(0001)\langle 2\bar1\bar10\rangle$, $1 \times 3 = 3$ systems [Session 4 Slide 37]. Session 11 Slide 25 prints the HCP row as $\langle 110\rangle$, $2 \times 3 = 6$; the course follows Session 4 Slide 37 (see [[Topic 2 - Structure of Materials and Crystalline Defects]]).
 - Dislocation motion is parallel to the direction of maximum packing [Session 11 Slide 24].
 - The movement of dislocations is the mechanism of plastic deformation [Session 12 Slide 2].
 

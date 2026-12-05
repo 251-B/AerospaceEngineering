@@ -1,13 +1,13 @@
 ---
 type: problem
 subject: Advanced Maths
-topic: "Unit 6: wave equation for a string with fixed ends"
+topic: "Unit 7: wave equation for a string with fixed ends"
 bank_id: P14
 title: "Vibrating string with fixed ends started from the rest position with a parabolic initial velocity: modes, coefficients from the velocity, d'Alembert check at the midpoint, energy of each mode and periodicity"
 category: midterm_2_problem
 archetype: pde-separation-heat-wave
 level: standard
-unit: 6
+unit: 7
 difficulty: 2
 points: 5.0
 time_minutes: 45

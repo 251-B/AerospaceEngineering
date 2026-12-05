@@ -2,7 +2,7 @@
 type: problem
 subject: Advanced Maths
 unit: 4
-topic: "Tema 4: Systems of First-Order ODEs and the Phase Plane"
+topic: "Topic 4: Systems of First-Order ODEs and the Phase Plane"
 sources: "probls_ch4-i_2627_v2.pdf - Exercise 3"
 difficulty: 2
 id: "e3"

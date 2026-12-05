@@ -2,7 +2,7 @@
 type: topic
 subject: Advanced Maths
 unit: 2
-topic: "Tema 2: First-Order ODEs and Qualitative Dynamics"
+topic: "Topic 2: First-Order ODEs and Qualitative Dynamics"
 tags:
   - moc-topic
   - advanced-maths

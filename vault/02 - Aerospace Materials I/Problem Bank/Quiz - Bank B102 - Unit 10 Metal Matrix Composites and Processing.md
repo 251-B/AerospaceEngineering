@@ -312,7 +312,7 @@ Problems T10_CompositeMaterials.pdf, Q12; Session 22, Slide 27; Session 23, Slid
 
 Which pairing correctly matches a metal matrix composite system with its typical aerospace or engineering application?
 
-a) Graphite/epoxy: turbine combustion chambers above $1600\,^\circ\text{C}$
+a) Graphite/epoxy: turbine combustion chambers above $1600\,{}^\circ\text{C}$
 b) Alumina/lead: jet-engine fan blades requiring ultra-low density
 c) Boron/titanium and boron/aluminium: jet-engine fan blades, compressor blades, and structural supports
 d) SiC/aluminium: flexible elastomeric seals for fuel tanks
@@ -325,7 +325,7 @@ c
 
 Session 23, Slide 65: boron fibres in titanium are used for jet-engine fan blades, and boron/aluminium serves in compressor blades and structural supports; graphite/Al or Mg is used for satellite, missile, and helicopter structures; $\text{Al}_2\text{O}_3/\text{Mg}$ is used in helicopter transmissions; and SiC or Mo/W in superalloys targets high-temperature engine components.
 
-- a) Graphite/epoxy is a PMC limited to roughly $100\text{–}180\,^\circ\text{C}$ (Session 22, Slide 10), far below $1600\,^\circ\text{C}$ where CMCs operate.
+- a) Graphite/epoxy is a PMC limited to roughly $100\text{–}180\,{}^\circ\text{C}$ (Session 22, Slide 10), far below $1600\,{}^\circ\text{C}$ where CMCs operate.
 - b) Alumina/lead is used for storage-battery plates (Slide 65), not low-density rotating fan blades.
 - d) SiC/Al is a rigid, high-temperature structural MMC (Slide 65), not a compliant elastomeric seal.
 

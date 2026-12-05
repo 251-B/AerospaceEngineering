@@ -73,7 +73,7 @@ MATERIALS_THIRDPARTIAL_2020_V2.pdf, p. 4 Paper B Q3; Session 20, Slides 18, 20, 
 Referring to the polymer extrusion process for thermoplastics, which one of the following statements is TRUE:
 
 a) Pellets are melted by heaters and screw shear, pressurized, and forced continuously through a die
-b) A pre-measured thermoset charge is placed in a heated cavity ($\sim 200\,^\circ\text{C}$) and pressed by a plunger to cure
+b) A pre-measured thermoset charge is placed in a heated cavity ($\sim 200\,{}^\circ\text{C}$) and pressed by a plunger to cure
 c) A clamped thermoplastic sheet is heated above $T_g$ and drawn onto a mold cavity by vacuum suction
 d) Dry polymer powder inside a biaxially rotating oven fuses evenly onto heated mold walls without pressure
 
@@ -165,7 +165,7 @@ Session 20, Slides 20–21 and 33–34.
 Why is conventional thermoplastic screw injection molding well suited for high-speed production of complex thermoplastic components, whereas it is generally unsuitable for thermosetting resins?
 
 a) Thermoplastics must undergo covalent crosslinking inside the heated screw barrel before entering the mold cavity
-b) Thermoplastics reach lower viscosities than thermosets after being cooled down below $0\,^\circ\text{C}$ inside the die
+b) Thermoplastics reach lower viscosities than thermosets after being cooled down below $0\,{}^\circ\text{C}$ inside the die
 c) Thermosets fail to flow at elevated temperatures because their precursors start as dense ceramic powders
 d) Thermoplastics melt reversibly in the barrel and freeze in the mold, whereas thermosets cure in the barrel
 
@@ -178,7 +178,7 @@ d
 Session 20, Slides 17, 20 and 38 (Q4): in screw injection molding, material stays hot inside the heated barrel/cylinder across cycles. Thermoplastics tolerate residence in the melt and solidify reversibly in the cooled mold, whereas a thermoset heated in the barrel would undergo irreversible crosslinking reaction and clog the machine.
 
 - a) Thermoplastics do not crosslink at all; crosslinking inside a screw barrel would freeze the machine solid.
-- b) Irrelevant and incorrect: mold solidification occurs by cooling below $T_m$ or $T_g$, not below $0\,^\circ\text{C}$.
+- b) Irrelevant and incorrect: mold solidification occurs by cooling below $T_m$ or $T_g$, not below $0\,{}^\circ\text{C}$.
 - c) Uncured thermoset precursors are flowable liquids or fusible molding powders before crosslinking (hence they are processed by compression or transfer molding).
 
 ### Source
@@ -317,7 +317,7 @@ Session 20, Slides 25 and 34.
 Which of the following statements comparing blow molding and rotational molding for hollow thermoplastic parts is TRUE:
 
 a) Blow molding uses air pressure for fast bottle output; rotational molding melts powder for large hollow shapes
-b) Rotational molding uses internal air above $10\text{ MPa}$ on a parison, whereas blow molding spins powder at $25\,^\circ\text{C}$
+b) Rotational molding uses internal air above $10\text{ MPa}$ on a parison, whereas blow molding spins powder at $25\,{}^\circ\text{C}$
 c) Blow molding targets batches of 10 to 100 parts, whereas rotational molding dominates runs of $10^6$ to $10^7$ parts
 d) Rotational molding yields tighter tolerances and much higher production rates than screw injection molding
 

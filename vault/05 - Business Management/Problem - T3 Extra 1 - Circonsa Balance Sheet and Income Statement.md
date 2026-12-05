@@ -55,7 +55,7 @@ The financial director of CIRCONSA is working on its financial statements (balan
 3. Overheads are paid two months later: January-April are paid, **May and June** are unpaid.
 4. The renting is paid at 120 days: none of the April-June instalments has been paid at 30/06.
 5. Simple interest, prorated by months. Tax: 20% of income before taxes, left unpaid.
-6. Machine 1: its useful life is not given; it is deduced from the opening balance (Phase 3, Step 5).
+6. Machine 1: its useful life is not given; it is deduced from the opening balance (Derivation, Step 5).
 
 ## Frames: classification of every operation
 
@@ -77,7 +77,7 @@ The three questions of the method (income statement? cash? open balance item at 
 | xi. Machine 2 | Depreciation 1,250 | −8,000 | Machine 12,000 − 1,250; debt 4,000 |
 | xii. Tax | 266 | 0 | Taxes payable 266 |
 
-Each figure is derived in Phase 3.
+Each figure is derived in the Derivation below.
 
 ## Derivation
 

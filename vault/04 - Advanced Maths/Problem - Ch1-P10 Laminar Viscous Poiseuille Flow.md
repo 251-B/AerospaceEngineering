@@ -2,7 +2,7 @@
 type: problem
 subject: Advanced Maths
 unit: 1
-topic: "Tema 1: Introduction, Modeling and Classification of ODEs"
+topic: "Topic 1: Introduction, Modeling and Classification of ODEs"
 sources: "ProblemsCh1.pdf — Exercise 1.10"
 difficulty: 3
 tags:

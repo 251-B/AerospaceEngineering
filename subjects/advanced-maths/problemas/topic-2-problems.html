@@ -695,7 +695,7 @@
       <h1 class="article-title">Chapter 2 Problem Set: First-Order ODEs and Qualitative Dynamics</h1>
       <p class="article-lead">
         Worked solutions to the 17 exercises of <code>ProblemsCh2.pdf</code>, each stated in full as in the official sheet and solved
-        in four phases: classification and hypotheses, choice of method and change of variables, step-by-step derivation, and
+        step by step: classification and hypotheses, choice of method and change of variables, step-by-step derivation, and
         verification with limits. Topics: direct integration, separable equations, integrating factors, exact equations, Bernoulli
         substitutions, Picard uniqueness and its failure, phase lines, and finite-time blow-up.
       </p>
@@ -741,7 +741,7 @@
       </div>
 
       <div class="phase-section">
-        <div class="phase-badge-title phase-1-badge">Phase 1: Classification, Hypotheses and Domain</div>
+        <div class="phase-badge-title phase-1-badge">Classification, Hypotheses and Domain</div>
         <p>Each equation is first order, explicit once the coefficient of $y'$ is divided out, and the unknown $y$ does not appear on the right-hand side:</p>
         $$ \frac{dy}{dx} = f(x). $$
         <ul style="margin-left: 20px;">
@@ -755,7 +755,7 @@
       </div>
 
       <div class="phase-section">
-        <div class="phase-badge-title phase-2-badge">Phase 2: Choice of Method and Change of Variables</div>
+        <div class="phase-badge-title phase-2-badge">Choice of Method and Change of Variables</div>
         <p>Why this method: when $y' = f(x)$ with $f$ continuous on an interval, the Fundamental Theorem of Calculus gives an antiderivative $F$, and two antiderivatives on an interval differ by a constant (a function with zero derivative on an interval is constant, by the Mean Value Theorem). So direct integration produces all solutions.</p>
         <p>Change of variables: none is needed for the equation itself. Where an integral is not immediate, a substitution is written explicitly: $u = 3x$ in (i), $u = x^2$ in (iii), $u = 1+x^2$ in (v), and a polynomial division (rewriting $x = (1+x) - 1$) in (iv). Constants of integration are attached separately on each interval of continuity.</p>
         $$ y(x) = \int f(x)\,dx = F(x) + C. $$
@@ -768,7 +768,7 @@
       </div>
 
       <div class="phase-section">
-        <div class="phase-badge-title phase-3-badge">Phase 3: Step-by-Step Derivation</div>
+        <div class="phase-badge-title phase-3-badge">Step-by-Step Derivation</div>
         <div class="sub-case-card">
           <div class="sub-case-header">Part (i): $y' = e^{3x} - x$</div>
         <p>Integrate term by term:</p>
@@ -808,7 +808,7 @@
       </div>
 
       <div class="phase-section">
-        <div class="phase-badge-title phase-4-badge">Phase 4: Verification, Limits and Interpretation</div>
+        <div class="phase-badge-title phase-4-badge">Verification, Limits and Interpretation</div>
         <p>Check each result by differentiating (chain rule written out):</p>
         <ul style="margin-left: 20px;">
           <li>(i) $\frac{d}{dx}\left[\tfrac13 e^{3x} - \tfrac{x^2}{2} + C\right] = \tfrac13\cdot 3e^{3x} - x = e^{3x} - x$.</li>
@@ -864,7 +864,7 @@
       </div>
 
       <div class="phase-section">
-        <div class="phase-badge-title phase-1-badge">Phase 1: Classification, Hypotheses and Domain</div>
+        <div class="phase-badge-title phase-1-badge">Classification, Hypotheses and Domain</div>
         <p>All five equations have the separable form $\dot{x} = g(t)\,h(x)$ (the letters $x(t)$, $y(x)$ or $y(t)$ are used as in the statement).</p>
         <ul style="margin-left: 20px;">
           <li>(i) $g(t) = t^3$, $h(x) = 1-x$. $f(t,x) = t^3(1-x)$ and $\partial f/\partial x = -t^3$ are continuous on $\mathbb{R}^2$, so the IVP has a unique local solution (Robinson, Theorem <a class="src-cite" data-srclink href="../../../sources/cuatrimestre-1/04-advanced-maths/J__C__Robinson__An_Introduction_to_Ordinary_Differential_Equations__Cambridge_University_Press__2004__2_.pdf#page=56" target="_blank" rel="noopener" title="Open Robinson (2004).pdf at page 56">6.2</a>). The only equilibrium is $x \equiv 1$; since $x(0)=3 \neq 1$ and solutions cannot cross an equilibrium (uniqueness), $x(t) &gt; 1$ for all $t$.</li>
@@ -876,7 +876,7 @@
       </div>
 
       <div class="phase-section">
-        <div class="phase-badge-title phase-2-badge">Phase 2: Choice of Method and Change of Variables</div>
+        <div class="phase-badge-title phase-2-badge">Choice of Method and Change of Variables</div>
         <p>Why this method: if $\dot{x} = g(t)h(x)$ and $h(x_0) \neq 0$, then near the initial point $\frac{1}{h(x)}\dot{x} = g(t)$, and integrating both sides in $t$ (the left side by the substitution $x = x(t)$, $dx = \dot{x}\,dt$) gives $H(x(t)) - H(x_0) = G(t) - G(t_0)$, with $H' = 1/h$ and $G' = g$. This requires $h \neq 0$ along the solution (equilibria $h(x^*) = 0$ are treated separately and are excluded from the division) and $g$, $1/h$ continuous (Robinson, Section <a class="src-cite" data-srclink href="../../../sources/cuatrimestre-1/04-advanced-maths/J__C__Robinson__An_Introduction_to_Ordinary_Differential_Equations__Cambridge_University_Press__2004__2_.pdf#page=80" target="_blank" rel="noopener" title="Open Robinson (2004).pdf at page 80">8.4</a>).</p>
         <p>Procedure used throughout, written explicitly each time:</p>
         <ul style="margin-left: 20px;">
@@ -894,7 +894,7 @@
       </div>
 
       <div class="phase-section">
-        <div class="phase-badge-title phase-3-badge">Phase 3: Step-by-Step Derivation</div>
+        <div class="phase-badge-title phase-3-badge">Step-by-Step Derivation</div>
         <div class="sub-case-card">
           <div class="sub-case-header">Part (i): $\dot{x} = t^3(1-x)$, $x(0)=3$</div>
         <p>Equilibrium: $1-x=0$, i.e. $x \equiv 1$. The initial value $x(0)=3 &gt; 1$, so $1-x &lt; 0$ along the solution. Separate and integrate from $(0,3)$ with Barrow's rule:</p>
@@ -947,7 +947,7 @@
       </div>
 
       <div class="phase-section">
-        <div class="phase-badge-title phase-4-badge">Phase 4: Verification, Limits and Interpretation</div>
+        <div class="phase-badge-title phase-4-badge">Verification, Limits and Interpretation</div>
         <p>Substitution checks:</p>
         <ul style="margin-left: 20px;">
           <li>(i) $\dot{x} = 2e^{-t^4/4}\cdot\left(-\frac{4t^3}{4}\right) = -2t^3 e^{-t^4/4}$ and $t^3(1-x) = t^3\left(-2e^{-t^4/4}\right)$. They agree, and $x(0) = 1+2 = 3$. As $t \to \pm\infty$, $x \to 1$ (the equilibrium), approached from above.</li>
@@ -1003,7 +1003,7 @@
       </div>
 
       <div class="phase-section">
-        <div class="phase-badge-title phase-1-badge">Phase 1: Classification, Hypotheses and Domain</div>
+        <div class="phase-badge-title phase-1-badge">Classification, Hypotheses and Domain</div>
         <p>All eight equations are linear first order, so they have the standard form</p>
         $$ \frac{dx}{dt} + p(t)\,x = q(t), $$
         <p>with the coefficient of the derivative equal to $1$. If $p$ and $q$ are continuous on an interval $I$, the right-hand side $f(t,x) = q(t) - p(t)x$ and $\partial f/\partial x = -p(t)$ are continuous, so there is exactly one solution through each $(t_0, x_0)$, and linearity makes it exist on all of $I$.</p>
@@ -1023,7 +1023,7 @@
       </div>
 
       <div class="phase-section">
-        <div class="phase-badge-title phase-2-badge">Phase 2: Choice of Method and Change of Variables</div>
+        <div class="phase-badge-title phase-2-badge">Choice of Method and Change of Variables</div>
         <p>Why this method: for a linear equation $\dot{x} + p x = q$ with $p$ continuous, choose $\mu(t) = \exp\left(\int p(t)\,dt\right)$. Since $\mu' = p\mu$, the product rule gives $(\mu x)' = \mu\dot{x} + p\mu x = \mu(\dot{x} + p x) = \mu q$, so the left side is an exact derivative and the equation can be integrated directly. Only continuity of $p$ and $q$ is needed (Robinson, Section <a class="src-cite" data-srclink href="../../../sources/cuatrimestre-1/04-advanced-maths/J__C__Robinson__An_Introduction_to_Ordinary_Differential_Equations__Cambridge_University_Press__2004__2_.pdf#page=92" target="_blank" rel="noopener" title="Open Robinson (2004).pdf at page 92">9.2</a>).</p>
         <p>Procedure: (1) read off $p$ and $q$; (2) compute $P(t) = \int p\,dt$ explicitly, any antiderivative will do, and set $\mu = e^{P}$; (3) write $(\mu x)' = \mu q$; (4) integrate, using Barrow's rule $\left[\mu x\right]_{t_0}^{t} = \int_{t_0}^{t}\mu q\,ds$ when an initial condition is given; (5) divide by $\mu$.</p>
         <p>Formula: $\displaystyle x(t) = \frac{1}{\mu(t)}\left[\mu(t_0)x_0 + \int_{t_0}^{t}\mu(s)q(s)\,ds\right]$.</p>
@@ -1036,7 +1036,7 @@
       </div>
 
       <div class="phase-section">
-        <div class="phase-badge-title phase-3-badge">Phase 3: Step-by-Step Derivation</div>
+        <div class="phase-badge-title phase-3-badge">Step-by-Step Derivation</div>
         <div class="sub-case-card">
           <div class="sub-case-header">Part (i): $y' + y/x = x^2$</div>
         <p>Here $p = 1/x$, $q = x^2$. An antiderivative of $1/x$ is $\ln\lvert x\rvert$, so $\mu = e^{\ln\lvert x\rvert} = \lvert x\rvert$. Any nonzero constant multiple of $\mu$ also works, and on each half-line $\mu = x$ or $\mu = -x$ are both valid; we use $\mu = x$ on both half-lines (check: $(xy)' = xy' + y = x(y' + y/x)$ for any $x \neq 0$). Multiply the equation by $x$:</p>
@@ -1122,7 +1122,7 @@
       </div>
 
       <div class="phase-section">
-        <div class="phase-badge-title phase-4-badge">Phase 4: Verification, Limits and Interpretation</div>
+        <div class="phase-badge-title phase-4-badge">Verification, Limits and Interpretation</div>
         <p>Substitution checks (each solution inserted into its equation):</p>
         <ul style="margin-left: 20px;">
           <li>(i) $y = x^3/4 + C/x$: $y' = \frac{3x^2}{4} - \frac{C}{x^2}$, $\frac{y}{x} = \frac{x^2}{4} + \frac{C}{x^2}$; the sum is $x^2$.</li>
@@ -1182,7 +1182,7 @@
       </div>
 
       <div class="phase-section">
-        <div class="phase-badge-title phase-1-badge">Phase 1: Classification, Hypotheses and Domain</div>
+        <div class="phase-badge-title phase-1-badge">Classification, Hypotheses and Domain</div>
         <p>Each equation is written in the form</p>
         $$ M(x,y) + N(x,y)\,\frac{dy}{dx} = 0, \qquad\text{equivalently}\qquad M\,dx + N\,dy = 0. $$
         <p>The equation is exact if there is a function $F(x,y)$ of class $C^2$ with $F_x = M$ and $F_y = N$. Along any solution $y(x)$ one then has $\frac{d}{dx}F(x,y(x)) = F_x + F_y y' = M + N y' = 0$, so $F(x,y(x)) = C$.</p>
@@ -1200,7 +1200,7 @@
       </div>
 
       <div class="phase-section">
-        <div class="phase-badge-title phase-2-badge">Phase 2: Choice of Method and Change of Variables</div>
+        <div class="phase-badge-title phase-2-badge">Choice of Method and Change of Variables</div>
         <p>Why this method: if the exactness criterion $M_y = N_x$ holds, a potential $F$ exists and the solution curves are the level sets $F = C$, so no integrating factor or substitution is needed.</p>
         <p>Construction of $F$, applied identically in each part:</p>
         <ul style="margin-left: 20px;">
@@ -1217,7 +1217,7 @@
       </div>
 
       <div class="phase-section">
-        <div class="phase-badge-title phase-3-badge">Phase 3: Step-by-Step Derivation</div>
+        <div class="phase-badge-title phase-3-badge">Step-by-Step Derivation</div>
         <div class="sub-case-card">
           <div class="sub-case-header">Part (i): $M = 2xy - \sec^2 x$, $N = x^2 + 2y$</div>
         <p>(a) $M_y = 2x$ and $N_x = 2x$. They coincide, so the equation is exact.</p>
@@ -1258,7 +1258,7 @@
       </div>
 
       <div class="phase-section">
-        <div class="phase-badge-title phase-4-badge">Phase 4: Verification, Limits and Interpretation</div>
+        <div class="phase-badge-title phase-4-badge">Verification, Limits and Interpretation</div>
         <p>Check $F_x = M$ and $F_y = N$ for each potential:</p>
         <ul style="margin-left: 20px;">
           <li>(i) $F = x^2y - \tan x + y^2$: $F_x = 2xy - \sec^2 x = M$, $F_y = x^2 + 2y = N$.</li>
@@ -1306,7 +1306,7 @@
       </div>
 
       <div class="phase-section">
-        <div class="phase-badge-title phase-1-badge">Phase 1: Classification, Hypotheses and Domain</div>
+        <div class="phase-badge-title phase-1-badge">Classification, Hypotheses and Domain</div>
         <p>Write the equation as $M + N\,y' = 0$ with</p>
         $$ M(x,y) = 3xy + y^2, \qquad N(x,y) = x^2 + xy = x(x+y). $$
         <p>$M$, $N$ and their partial derivatives are polynomials, hence continuous on $\mathbb{R}^2$. Exactness test:</p>
@@ -1315,7 +1315,7 @@
       </div>
 
       <div class="phase-section">
-        <div class="phase-badge-title phase-2-badge">Phase 2: Choice of Method and Change of Variables</div>
+        <div class="phase-badge-title phase-2-badge">Choice of Method and Change of Variables</div>
         <p>Why this method: multiplying the equation by a nonzero function does not change its solution set (on the region where the factor is nonzero) but can restore exactness. The requirement is $(\mu M)_y = (\mu N)_x$. If $\mu$ depends only on $x$, then $(\mu M)_y = \mu M_y$ and $(\mu N)_x = \mu' N + \mu N_x$, so the condition becomes</p>
         $$ \mu M_y = \mu' N + \mu N_x \quad\Longleftrightarrow\quad \frac{\mu'}{\mu} = \frac{M_y - N_x}{N}. $$
         <p>This ordinary differential equation for $\mu(x)$ is solvable only if the right-hand side depends on $x$ alone (otherwise no integrating factor of the form $\mu(x)$ exists). Then we integrate it, and continue with the standard exact-equation construction $F_x = \mu M$, $F_y = \mu N$.</p>
@@ -1326,7 +1326,7 @@
       </div>
 
       <div class="phase-section">
-        <div class="phase-badge-title phase-3-badge">Phase 3: Step-by-Step Derivation</div>
+        <div class="phase-badge-title phase-3-badge">Step-by-Step Derivation</div>
         <div class="sub-case-card">
           <div class="sub-case-header">Step 1: find $\mu(x)$</div>
         <p>Compute the quotient, factoring $N = x(x+y)$:</p>
@@ -1359,7 +1359,7 @@
       </div>
 
       <div class="phase-section">
-        <div class="phase-badge-title phase-4-badge">Phase 4: Verification, Limits and Interpretation</div>
+        <div class="phase-badge-title phase-4-badge">Verification, Limits and Interpretation</div>
         <p>Check the potential: $F = x^3y + \tfrac12 x^2y^2$ has $F_x = 3x^2y + xy^2 = x(3xy + y^2) = xM$ and $F_y = x^3 + x^2y = x(x^2 + xy) = xN$, as required.</p>
         <p>Check along a solution curve: implicit differentiation of $x^3y + \tfrac12x^2y^2 = C$ gives $(3x^2y + xy^2) + (x^3 + x^2y)y' = 0$. Dividing by $x \neq 0$ gives back $(3xy + y^2) + (x^2 + xy)y' = 0$, the original equation. The division by $x$ is why the line $x = 0$ must be excluded from the region of validity.</p>
         <p>Numeric spot check of the explicit branch: with $K = 3$ and $x = 1$, $y = -1 + \sqrt{1 + 3} = 1$; then $F = 1 + \tfrac12 = \tfrac32 = K/2$, consistent. The slope from the ODE is $y' = -\frac{3xy + y^2}{x^2 + xy} = -\frac{4}{2} = -2$, and the derivative of $y = -x + \sqrt{x^4+3}/x$ is $-1 + \frac{x^4 - 3}{x^2\sqrt{x^4+3}}$, which equals $-1 + \frac{-2}{1\cdot 2} = -2$ at $x = 1$.</p>
@@ -1398,7 +1398,7 @@
       </div>
 
       <div class="phase-section">
-        <div class="phase-badge-title phase-1-badge">Phase 1: Classification, Hypotheses and Domain</div>
+        <div class="phase-badge-title phase-1-badge">Classification, Hypotheses and Domain</div>
         <p>General form: $M(x,y) + N(x,y)\,y' = 0$ with $M = f(x)$ depending on $x$ only and $N = g(y)$ depending on $y$ only. Assume $f$ continuous on an interval $I_x$ and $g$ continuous on an interval $I_y$, so that $M$ and $N$ are continuous on the rectangle $\Omega = I_x \times I_y$ (a simply connected set).</p>
         <ul style="margin-left: 20px;">
           <li>(i) $f(x) = V'(x)$, with $V \in C^1$ so that $V'$ is continuous; $g(y) = 2y$. Rectangle: $I_x$ any interval, $I_y = \mathbb{R}$.</li>
@@ -1407,7 +1407,7 @@
       </div>
 
       <div class="phase-section">
-        <div class="phase-badge-title phase-2-badge">Phase 2: Choice of Method and Change of Variables</div>
+        <div class="phase-badge-title phase-2-badge">Choice of Method and Change of Variables</div>
         <p>Why this method: the exactness criterion $M_y = N_x$ (Robinson, Section <a class="src-cite" data-srclink href="../../../sources/cuatrimestre-1/04-advanced-maths/J__C__Robinson__An_Introduction_to_Ordinary_Differential_Equations__Cambridge_University_Press__2004__2_.pdf#page=105" target="_blank" rel="noopener" title="Open Robinson (2004).pdf at page 105">10.1</a>) is the hypothesis for a potential function $F$ with $F_x = M$, $F_y = N$ to exist on $\Omega$. Here both partial derivatives are trivial, so the criterion can be checked at once, and the potential can be constructed by integrating each variable separately.</p>
         <p>Construction: integrate $F_x = f(x)$ in $x$, then fix the $y$-dependent integration function $h(y)$ from $F_y = g(y)$. Level sets of $F$ are the solutions.</p>
         <div class="note-box">
@@ -1417,7 +1417,7 @@
       </div>
 
       <div class="phase-section">
-        <div class="phase-badge-title phase-3-badge">Phase 3: Step-by-Step Derivation</div>
+        <div class="phase-badge-title phase-3-badge">Step-by-Step Derivation</div>
         <div class="sub-case-card">
           <div class="sub-case-header">General case</div>
         <p>$M = f(x)$ does not depend on $y$, and $N = g(y)$ does not depend on $x$:</p>
@@ -1448,7 +1448,7 @@
       </div>
 
       <div class="phase-section">
-        <div class="phase-badge-title phase-4-badge">Phase 4: Verification, Limits and Interpretation</div>
+        <div class="phase-badge-title phase-4-badge">Verification, Limits and Interpretation</div>
         <p>Check by implicit differentiation:</p>
         <ul style="margin-left: 20px;">
           <li>General case: $\frac{d}{dx}\left[\int_{x_0}^{x}f\,ds + \int_{y_0}^{y(x)}g\,dr\right] = f(x) + g(y)\,y'$, using the Fundamental Theorem of Calculus and the chain rule; this vanishes by the ODE.</li>
@@ -1488,13 +1488,13 @@
       </div>
 
       <div class="phase-section">
-        <div class="phase-badge-title phase-1-badge">Phase 1: Classification, Hypotheses and Domain</div>
+        <div class="phase-badge-title phase-1-badge">Classification, Hypotheses and Domain</div>
         <p>Right-hand side: $f(x,y) = y + x/y$. It is continuous for $y \neq 0$, and $\partial f/\partial y = 1 - x/y^2$ is continuous for $y \neq 0$. The initial point $(0,1)$ lies in the region $y &gt; 0$, so Theorem 6.2 gives a unique local solution. The line $y = 0$ is excluded from the domain, so the solution cannot cross it: while it exists it keeps the sign of $y(0) = 1$, that is $y(x) &gt; 0$.</p>
         <p>The equation is non-linear in $y$ because of the term $x\,y^{-1}$. It has Bernoulli form $y' - y = x\,y^{-1}$ with exponent $\alpha = -1$ (see Problem 2.8).</p>
       </div>
 
       <div class="phase-section">
-        <div class="phase-badge-title phase-2-badge">Phase 2: Choice of Method and Change of Variables</div>
+        <div class="phase-badge-title phase-2-badge">Choice of Method and Change of Variables</div>
         <p>Why this substitution: multiplying the equation by $y$ gives $y\,y' = y^2 + x$, and the left side is $\frac{1}{2}\frac{d}{dx}(y^2)$. In terms of $z = y^2$ the right side $y^2 + x = z + x$ is linear, so the problem becomes a linear first-order equation, solvable with an integrating factor.</p>
         <p>Change of variables written explicitly: $z = y^2$, $\ z' = 2y\,y'$ (chain rule), $\ z(0) = y(0)^2 = 1$. Back-substitution: since $y &gt; 0$, $y = +\sqrt{z}$.</p>
         <div class="note-box">
@@ -1504,7 +1504,7 @@
       </div>
 
       <div class="phase-section">
-        <div class="phase-badge-title phase-3-badge">Phase 3: Step-by-Step Derivation</div>
+        <div class="phase-badge-title phase-3-badge">Step-by-Step Derivation</div>
         <div class="sub-case-card">
           <div class="sub-case-header">Step 1: transform the equation</div>
         <p>Multiply $y' = y + x/y$ by $2y$ (allowed since $y \neq 0$):</p>
@@ -1534,7 +1534,7 @@
       </div>
 
       <div class="phase-section">
-        <div class="phase-badge-title phase-4-badge">Phase 4: Verification, Limits and Interpretation</div>
+        <div class="phase-badge-title phase-4-badge">Verification, Limits and Interpretation</div>
         <p>Substitute back into the original equation. Differentiate $y = \sqrt{z}$: $y' = \dfrac{z'}{2y} = \dfrac{3e^{2x} - 1}{2y}$. The right-hand side is</p>
         $$ y + \frac{x}{y} = \frac{y^2 + x}{y} = \frac{z + x}{y} = \frac{\frac32 e^{2x} - \frac12}{y} = \frac{3e^{2x} - 1}{2y}. $$
         <p>They agree. Initial condition: $z(0) = \frac32 - 0 - \frac12 = 1$, so $y(0) = 1$.</p>
@@ -1574,13 +1574,13 @@
       </div>
 
       <div class="phase-section">
-        <div class="phase-badge-title phase-1-badge">Phase 1: Classification, Hypotheses and Domain</div>
+        <div class="phase-badge-title phase-1-badge">Classification, Hypotheses and Domain</div>
         <p>Assume $a$ and $b$ are continuous on an interval $I$ and $\alpha \in \mathbb{R}$, $\alpha \neq 0, 1$. The power $y^{\alpha}$ and $y^{1-\alpha}$ must make sense, so we work with $y &gt; 0$ (for rational $\alpha$ with odd denominators other branches can be treated analogously). On $y &gt; 0$, $f(x,y) = a y + b y^{\alpha}$ and $\partial f/\partial y = a + \alpha b\,y^{\alpha-1}$ are continuous, so IVPs with $y(x_0) = y_0 &gt; 0$ have unique local solutions.</p>
         <p>The equation is non-linear because $y^{\alpha}$ with $\alpha \neq 0, 1$ is not affine in $y$. When $\alpha &gt; 0$, $y \equiv 0$ is also a solution; it is excluded by the assumption $y &gt; 0$ and has to be added by hand (for $0 &lt; \alpha &lt; 1$ uniqueness at $y = 0$ may fail, as in Problem 2.14).</p>
       </div>
 
       <div class="phase-section">
-        <div class="phase-badge-title phase-2-badge">Phase 2: Choice of Method and Change of Variables</div>
+        <div class="phase-badge-title phase-2-badge">Choice of Method and Change of Variables</div>
         <p>Why this substitution: dividing by $y^{\alpha}$ gives $y^{-\alpha}y' = a\,y^{1-\alpha} + b$, where the left side is, up to a constant factor, the derivative of $y^{1-\alpha}$ and the right side contains $y^{1-\alpha}$ linearly. So the natural unknown is $z = y^{1-\alpha}$.</p>
         <p>Change of variables written explicitly: $z = y^{1-\alpha}$, $\ z' = (1-\alpha)\,y^{-\alpha}\,y'$ (chain rule), $\ y = z^{1/(1-\alpha)}$.</p>
         <div class="note-box">
@@ -1590,7 +1590,7 @@
       </div>
 
       <div class="phase-section">
-        <div class="phase-badge-title phase-3-badge">Phase 3: Step-by-Step Derivation</div>
+        <div class="phase-badge-title phase-3-badge">Step-by-Step Derivation</div>
         <div class="sub-case-card">
           <div class="sub-case-header">Step 1: derive the linear equation</div>
         <p>Differentiate $z = y^{1-\alpha}$ with the chain rule and substitute the equation for $y'$:</p>
@@ -1624,7 +1624,7 @@
       </div>
 
       <div class="phase-section">
-        <div class="phase-badge-title phase-4-badge">Phase 4: Verification, Limits and Interpretation</div>
+        <div class="phase-badge-title phase-4-badge">Verification, Limits and Interpretation</div>
         <p>Check the general solution by differentiation. Put $B(x) = z_0 + (1-\alpha)\int_{x_0}^{x} b\,e^{-(1-\alpha)A}\,ds$, so $z = e^{(1-\alpha)A}B$ and</p>
         $$ z' = (1-\alpha)a\,e^{(1-\alpha)A}B + e^{(1-\alpha)A}(1-\alpha)\,b\,e^{-(1-\alpha)A} = (1-\alpha)a\,z + (1-\alpha)b. $$
         <p>This is the linear equation of Step 1, and $z(x_0) = e^0 z_0 = z_0$. Undoing the change of variables is reversible for $y &gt; 0$, so $y = z^{1/(1-\alpha)}$ solves the Bernoulli equation.</p>
@@ -1666,7 +1666,7 @@
       </div>
 
       <div class="phase-section">
-        <div class="phase-badge-title phase-1-badge">Phase 1: Classification, Hypotheses and Domain</div>
+        <div class="phase-badge-title phase-1-badge">Classification, Hypotheses and Domain</div>
         <p>Each equation is autonomous: $\dot{x} = f(x)$ with initial condition $x(0) = x_0 \geq 0$.</p>
         <p>Uniqueness criterion used (Robinson, Theorem <a class="src-cite" data-srclink href="../../../sources/cuatrimestre-1/04-advanced-maths/J__C__Robinson__An_Introduction_to_Ordinary_Differential_Equations__Cambridge_University_Press__2004__2_.pdf#page=56" target="_blank" rel="noopener" title="Open Robinson (2004).pdf at page 56">6.2</a>): if $f$ and $\partial f/\partial x$ are continuous in an open neighborhood of $(t_0, x_0)$, then the IVP has a unique solution on some open interval containing $t_0$. This is a sufficient condition, not a necessary one: a more general sufficient condition is that $f$ be locally Lipschitz in $x$, $\lvert f(x) - f(y)\rvert \leq L\lvert x - y\rvert$. When the condition fails at a point, uniqueness there must be examined directly.</p>
         <div class="table-container"><table class="data-table">
@@ -1682,7 +1682,7 @@
       </div>
 
       <div class="phase-section">
-        <div class="phase-badge-title phase-2-badge">Phase 2: Choice of Method and Change of Variables</div>
+        <div class="phase-badge-title phase-2-badge">Choice of Method and Change of Variables</div>
         <p>Why this method: for each $f$, check where $f$ and $f'$ are continuous. On those sets Theorem 6.2 applies. At any point $x_0 \geq 0$ where it does not apply (here only $x_0 = 0$ in (iii) and (iv), where $f'$ is unbounded), decide uniqueness by constructing two solutions (separation of variables) or by showing that they cannot exist.</p>
         <p>For a decisive non-uniqueness test at $x_0 = 0$ with $f(0) = 0$ and $f &gt; 0$ for $x &gt; 0$: the constant $x \equiv 0$ is always a solution, and by separation of variables, $t = \int_0^x ds/f(s)$ defines a second solution $x(t) &gt; 0$ for $t &gt; 0$ whenever the integral $\int_0^{\varepsilon} ds/f(s)$ is finite (the time needed to leave $0$ is then finite).</p>
         <div class="note-box">
@@ -1693,7 +1693,7 @@
       </div>
 
       <div class="phase-section">
-        <div class="phase-badge-title phase-3-badge">Phase 3: Step-by-Step Derivation</div>
+        <div class="phase-badge-title phase-3-badge">Step-by-Step Derivation</div>
         <div class="sub-case-card">
           <div class="sub-case-header">Part (i): $\dot{x} = x(1 - x^2)$</div>
         <p>$f(x) = x - x^3$ and $f'(x) = 1 - 3x^2$ are polynomials, continuous everywhere. Theorem 6.2 applies at every $x_0 \geq 0$. Answer: unique solution for all $x_0 \geq 0$.</p>
@@ -1723,7 +1723,7 @@
       </div>
 
       <div class="phase-section">
-        <div class="phase-badge-title phase-4-badge">Phase 4: Verification, Limits and Interpretation</div>
+        <div class="phase-badge-title phase-4-badge">Verification, Limits and Interpretation</div>
         <p>Summary of the criterion check and numerical cross-checks: for (iii), with $x(t) = (2t/3)^{3/2}$ the residual $\dot{x} - x^{1/3}$ evaluated at $t = 0.7, 1.3, 5$ is of order $10^{-17}$ (rounding); for (iv), sympy gives $T'(x)\,f(x) = 1$ identically; for (ii) and (v) the closed forms give residual $0$ symbolically.</p>
         <p>Non-uniqueness and the Lipschitz condition are consistent: in (iii) and (iv), $\frac{\lvert f(x) - f(0)\rvert}{x} = x^{-2/3}$ and $\sim x^{-1/2}$ respectively, which are unbounded as $x \to 0^+$, so no Lipschitz constant exists near $0$. (For (iii) and (iv) the integral $\int_0 ds/f(s)$ converges, which is exactly what allows the solution to leave $0$ in finite time.) By contrast, in (i), (ii), (v) $f$ is Lipschitz on every bounded interval, and uniqueness holds.</p>
         <div class="result-box">
@@ -1766,13 +1766,13 @@
       </div>
 
       <div class="phase-section">
-        <div class="phase-badge-title phase-1-badge">Phase 1: Classification, Hypotheses and Domain</div>
+        <div class="phase-badge-title phase-1-badge">Classification, Hypotheses and Domain</div>
         <p>Data: $p$ continuous on an open interval $I \ni t_0$; $y_0 \in \mathbb{R}$ arbitrary. A solution is a differentiable function $y: J \to \mathbb{R}$ on an interval $J \subseteq I$ containing $t_0$ with $y' = -p(t)\,y$ and $y(t_0) = y_0$. Linearity of the equation means that no non-linear terms can cause finite-time blow-up, so we may expect solutions on all of $I$.</p>
         <p>We must prove two statements: (a) any solution is given by one explicit formula (this gives uniqueness), (b) that formula really is a solution (existence). Picard's theorem is not to be used; only the Fundamental Theorem of Calculus and the fact that a function with zero derivative on an interval is constant (Mean Value Theorem) are allowed.</p>
       </div>
 
       <div class="phase-section">
-        <div class="phase-badge-title phase-2-badge">Phase 2: Choice of Method and Change of Variables</div>
+        <div class="phase-badge-title phase-2-badge">Choice of Method and Change of Variables</div>
         <p>Why this method (the hint): the function $P(t) = \int_{t_0}^{t}p(s)\,ds$ is differentiable with $P' = p$ because $p$ is continuous (Fundamental Theorem of Calculus). The function $e^{P(t)}$ is exactly an integrating factor $\mu$ for $y' + p y = 0$. For any solution $y$, the product $z = y\,e^{P}$ should have zero derivative, which forces $z$ to be constant.</p>
         <p>Change of unknown, written explicitly: $z(t) = y(t)\,e^{P(t)}$, $P(t) = \int_{t_0}^{t}p(s)\,ds$, $P(t_0) = 0$, hence $z(t_0) = y_0$.</p>
         <div class="note-box">
@@ -1782,7 +1782,7 @@
       </div>
 
       <div class="phase-section">
-        <div class="phase-badge-title phase-3-badge">Phase 3: Step-by-Step Derivation</div>
+        <div class="phase-badge-title phase-3-badge">Step-by-Step Derivation</div>
         <div class="sub-case-card">
           <div class="sub-case-header">Uniqueness</div>
         <p>Let $y$ be any solution. Differentiate $z = y\,e^{P}$ with the product rule and the chain rule ($\frac{d}{dt}e^{P} = P'\,e^{P} = p\,e^{P}$):</p>
@@ -1802,7 +1802,7 @@
       </div>
 
       <div class="phase-section">
-        <div class="phase-badge-title phase-4-badge">Phase 4: Verification, Limits and Interpretation</div>
+        <div class="phase-badge-title phase-4-badge">Verification, Limits and Interpretation</div>
         <p>Check with $p(t) = 2t$, $t_0 = 0$, $y_0 = 3$: $P = t^2$, $y = 3e^{-t^2}$, $y' = -6t\,e^{-t^2} = -2t\,y$. Correct.</p>
         <p>The same formula follows from the integrating-factor method (Problem 2.3): $\mu = e^{P}$, $(\mu y)' = 0$. The point of this exercise is that the argument above proves uniqueness directly, i.e. it does not presuppose the formula.</p>
         <p>Interval of existence: the solution exists on the whole interval $I$ where $p$ is continuous, in agreement with the explicit formula, which is finite wherever $p$ is continuous. This contrasts with non-linear equations such as Problem 2.13, where solutions can blow up in finite time.</p>
@@ -1837,13 +1837,13 @@
       </div>
 
       <div class="phase-section">
-        <div class="phase-badge-title phase-1-badge">Phase 1: Classification, Hypotheses and Domain</div>
+        <div class="phase-badge-title phase-1-badge">Classification, Hypotheses and Domain</div>
         <p>Assume $p$ is continuous on an interval $I$, and $y_1, y_2$ are differentiable solutions on $I$: $y_i' = -p\,y_i$ for $i = 1, 2$. The ratio $r(t) = y_1(t)/y_2(t)$ is defined only where $y_2(t) \neq 0$. So we first have to settle where $y_2$ can vanish.</p>
         <p>Fact needed: a solution of this equation either vanishes identically or has no zeros. This follows from uniqueness (Problem 2.10): if $y_2(t_1) = 0$ at some $t_1$, then $y_2$ and the zero function solve the same IVP at $t_1$, so $y_2 \equiv 0$. We assume $y_2 \not\equiv 0$ (otherwise the ratio is meaningless), hence $y_2(t) \neq 0$ on all of $I$.</p>
       </div>
 
       <div class="phase-section">
-        <div class="phase-badge-title phase-2-badge">Phase 2: Choice of Method and Change of Variables</div>
+        <div class="phase-badge-title phase-2-badge">Choice of Method and Change of Variables</div>
         <p>Why this method: to show that a function is constant on an interval it is enough to show that its derivative is zero (Mean Value Theorem). The derivative of a quotient can be computed with the quotient rule, and the ODE lets us replace $y_1'$ and $y_2'$ by $-p\,y_1$ and $-p\,y_2$ without solving anything.</p>
         <div class="note-box">
           <div class="note-box-title">Method of the class notes <span class="cite">[Notes, p. <a class="src-cite" data-srclink href="../../../sources/cuatrimestre-1/04-advanced-maths/teoria/Notes.pdf#page=3" target="_blank" rel="noopener" title="Open Notes.pdf at page 3">3</a>]</span></div>
@@ -1852,7 +1852,7 @@
       </div>
 
       <div class="phase-section">
-        <div class="phase-badge-title phase-3-badge">Phase 3: Step-by-Step Derivation</div>
+        <div class="phase-badge-title phase-3-badge">Step-by-Step Derivation</div>
         <p>Apply the quotient rule to $r = y_1/y_2$, on $I$ where $y_2 \neq 0$:</p>
         $$ r'(t) = \frac{y_1'(t)\,y_2(t) - y_1(t)\,y_2'(t)}{y_2(t)^2}. $$
         <p>Substitute $y_1' = -p\,y_1$ and $y_2' = -p\,y_2$:</p>
@@ -1862,10 +1862,10 @@
       </div>
 
       <div class="phase-section">
-        <div class="phase-badge-title phase-4-badge">Phase 4: Verification, Limits and Interpretation</div>
+        <div class="phase-badge-title phase-4-badge">Verification, Limits and Interpretation</div>
         <p>Consistency with the explicit solution (Problem 2.10): $y_i = y_i(t_0)\,e^{-P(t)}$ with $P(t) = \int_{t_0}^{t}p\,ds$, so $y_1/y_2 = y_1(t_0)/y_2(t_0)$, independent of $t$. Example: $p = 2t$, $y_1 = 3e^{-t^2}$, $y_2 = e^{-t^2}$, ratio $3$.</p>
         <p>Interpretation: the solution set of $y' + p y = 0$ is a one-dimensional linear space, spanned by $e^{-P}$. Any two non-trivial solutions are proportional.</p>
-        <p>Limits: the result requires $y_2 \neq 0$ on the interval, which is guaranteed by the Fact in Phase 1. Without linearity (for example $y' = y^2$) the argument breaks down: the term $-p\,y_i$ is replaced by a non-proportional expression and $r'$ does not vanish.</p>
+        <p>Limits: the result requires $y_2 \neq 0$ on the interval, which is guaranteed by the Fact stated in the classification above. Without linearity (for example $y' = y^2$) the argument breaks down: the term $-p\,y_i$ is replaced by a non-proportional expression and $r'$ does not vanish.</p>
         <div class="result-box">
           <div class="result-box-title">Result</div>
           <p>$\dfrac{d}{dt}\left(\dfrac{y_1}{y_2}\right) = 0$, hence $y_1/y_2 \equiv c$ is constant.</p>
@@ -1900,14 +1900,14 @@
       </div>
 
       <div class="phase-section">
-        <div class="phase-badge-title phase-1-badge">Phase 1: Classification, Hypotheses and Domain</div>
+        <div class="phase-badge-title phase-1-badge">Classification, Hypotheses and Domain</div>
         <p>Hypothesis of the theorem: $f$ and $\partial f/\partial y$ are continuous on an open set $\Omega \subseteq \mathbb{R}^2$ containing the graphs of all the solutions considered. Then through every point $(t_*, y_*) \in \Omega$ passes exactly one solution (on its maximal interval of existence).</p>
         <p>Consequence used below (no-crossing principle): if two solutions $u, v$ of this ODE satisfy $u(t_*) = v(t_*)$ at some time $t_*$ in the common interval, then they solve the same IVP at $t_*$, so $u \equiv v$ on the common interval. Contrapositive: two different solutions never meet. Hence $u - v$ has no zeros on the common interval.</p>
         <p>The function $f$ is not given explicitly, and we only use that the theorem applies. All conclusions are therefore restricted to the common interval of existence $J \ni 0$ of the solutions involved (a connected interval containing $t = 0$).</p>
       </div>
 
       <div class="phase-section">
-        <div class="phase-badge-title phase-2-badge">Phase 2: Choice of Method and Change of Variables</div>
+        <div class="phase-badge-title phase-2-badge">Choice of Method and Change of Variables</div>
         <p>Why this method: the Intermediate Value Theorem states that a continuous function with no zeros on an interval has constant sign there. Apply it to $u - v$ for two solutions that never meet. The sign at $t = 0$, known from the initial data, then fixes the sign on all of $J$. This gives bounds without knowing $f$.</p>
         <div class="note-box">
           <div class="note-box-title">Method of the class notes <span class="cite">[Notes, p. <a class="src-cite" data-srclink href="../../../sources/cuatrimestre-1/04-advanced-maths/teoria/Notes.pdf#page=3" target="_blank" rel="noopener" title="Open Notes.pdf at page 3">3</a>]</span></div>
@@ -1916,7 +1916,7 @@
       </div>
 
       <div class="phase-section">
-        <div class="phase-badge-title phase-3-badge">Phase 3: Step-by-Step Derivation</div>
+        <div class="phase-badge-title phase-3-badge">Step-by-Step Derivation</div>
         <div class="sub-case-card">
           <div class="sub-case-header">Part (i): $y_1 \equiv -2$ and a different solution $y$ with $y(0) = 0$</div>
         <p>$y_1$ is a solution and $y \not\equiv y_1$ (indeed $y(0) = 0 \neq -2 = y_1(0)$). Define $d(t) = y(t) - y_1(t) = y(t) + 2$. By the no-crossing principle, $d(t) \neq 0$ for all $t \in J$. $d$ is continuous and $d(0) = 0 + 2 = 2 &gt; 0$. By the Intermediate Value Theorem, a continuous function that changes sign must vanish somewhere between; since $d$ never vanishes, it keeps the sign it has at $t=0$:</p>
@@ -1933,7 +1933,7 @@
       </div>
 
       <div class="phase-section">
-        <div class="phase-badge-title phase-4-badge">Phase 4: Verification, Limits and Interpretation</div>
+        <div class="phase-badge-title phase-4-badge">Verification, Limits and Interpretation</div>
         <p>Sanity check of the geometry: in (i), the line $y = -2$ and the curve $y(t)$ with $y(0) = 0$ are separated by a vertical gap $2$ at $t = 0$; the gap is positive for all $t$. In (ii), the vertical gap between $y_1$ and $y_2$ at $t=0$ is $2$ and $y(0) = 0$ lies strictly inside; at $t = 1$ the bounds are $-2 &lt; y(1) &lt; 2$, and at $t = -1$ they are $0 &lt; y(-1) &lt; 2$.</p>
         <p>Limits of the conclusion: it holds only on the common interval of existence $J$; the bounds alone do not say how large $J$ is. Erratum: if $f$ satisfies the hypotheses of the theorem on the whole region $\mathbb{R}^2$ (continuous with $\partial f/\partial y$ continuous), then in (ii) the solution cannot blow up in finite time, since it is trapped between $y_1$ and $y_2$, which are bounded on every bounded interval; hence $y$ is defined for all $t \in \mathbb{R}$ (in (i) there is only a lower bound, so blow-up to $+\infty$ is not excluded). If $f$ is only defined on a smaller region, $J$ may be smaller. If $f$ were not Lipschitz (for example $y' = 3y^{2/3}$, Problem 2.14), different solutions could touch or merge, and the bounds would be lost.</p>
         <p>The data in (ii) are a consistency condition for $f$ as well: two solutions that do not meet can coexist, whereas two that cross (say $y_1 = t$, $y_2 = -t$ intersecting at $t = 0$) would contradict the uniqueness hypothesis.</p>
@@ -1974,7 +1974,7 @@
       </div>
 
       <div class="phase-section">
-        <div class="phase-badge-title phase-1-badge">Phase 1: Classification, Hypotheses and Domain</div>
+        <div class="phase-badge-title phase-1-badge">Classification, Hypotheses and Domain</div>
         <p>Autonomous equation $\dot{y} = f(y)$ with the cubic polynomial</p>
         $$ f(y) = y(y-2)(y-3) = y^3 - 5y^2 + 6y, \qquad f'(y) = 3y^2 - 10y + 6. $$
         <p>Both $f$ and $f'$ are continuous on all of $\mathbb{R}$, so the existence and uniqueness theorem holds at every initial point: through each $(0, y_0)$ passes exactly one solution, defined on a maximal open interval of existence.</p>
@@ -1982,7 +1982,7 @@
       </div>
 
       <div class="phase-section">
-        <div class="phase-badge-title phase-2-badge">Phase 2: Choice of Method and Change of Variables</div>
+        <div class="phase-badge-title phase-2-badge">Choice of Method and Change of Variables</div>
         <p>Why this method: by uniqueness, two different solutions of the same autonomous equation never touch. A non-constant solution therefore cannot reach an equilibrium value in finite time, so it stays in one of the four intervals</p>
         $$ I_1 = (-\infty, 0),\quad I_2 = (0, 2),\quad I_3 = (2, 3),\quad I_4 = (3, \infty) $$
         <p>determined by the equilibria. Inside an interval $f$ has a constant sign, so $y(t)$ is strictly monotone. A monotone function that stays in a bounded interval has a limit, and this limit must be an equilibrium. If the interval is unbounded, the solution may escape to infinity; whether this happens in finite time is decided by separating variables.</p>
@@ -2005,7 +2005,7 @@
       </div>
 
       <div class="phase-section">
-        <div class="phase-badge-title phase-3-badge">Phase 3: Step-by-Step Derivation</div>
+        <div class="phase-badge-title phase-3-badge">Step-by-Step Derivation</div>
         <div class="sub-case-card">
           <div class="sub-case-header">Separation of variables with partial fractions</div>
         <p>For $y \neq 0, 2, 3$ write $\dfrac{dy}{y(y-2)(y-3)} = dt$ and decompose:</p>
@@ -2052,7 +2052,7 @@
       </div>
 
       <div class="phase-section">
-        <div class="phase-badge-title phase-4-badge">Phase 4: Verification, Limits and Interpretation</div>
+        <div class="phase-badge-title phase-4-badge">Verification, Limits and Interpretation</div>
         <p>Numerical checks (computed): the partial-fraction decomposition from sympy is $\frac{1}{6y} - \frac{1}{2(y-2)} + \frac{1}{3(y-3)}$, matching $A, B, C$. An independent fourth-order Runge-Kutta integration of $\dot{y} = y(y-2)(y-3)$ with step $1.5\times 10^{-6}$ reaches $\lvert y\rvert &gt; 10^{7}$ at $t \approx 0.115526$ for $y_0 = 4$ (formula: $0.115525$) and at $t \approx 0.087210$ for $y_0 = -1$ (formula: $0.087208$).</p>
         <p>Time scale: the correct statement for $y_0 = -1$ and $y_0 = 4$ is not $y \to \pm\infty$ as $t \to \infty$; the solutions cease to exist at $T^* \approx 0.087$ and $T^* \approx 0.116$ respectively, so a limit $t \to \infty$ is meaningless for them. By contrast, for $y_0 = 1$ the solution is global and the limit $t \to \infty$ is $2$.</p>
         <p>Dimensional remark: if $y$ is a non-dimensional state and $t$ is measured in units of a characteristic time $\tau$, then $T^*$ is a number of such units; the equation $\dot{y} = f(y)$ requires $[f] = [y]/[t]$, and the coefficients $2, 3$ carry the dimensions of $y$.</p>
@@ -2095,14 +2095,14 @@
       </div>
 
       <div class="phase-section">
-        <div class="phase-badge-title phase-1-badge">Phase 1: Classification, Hypotheses and Domain</div>
+        <div class="phase-badge-title phase-1-badge">Classification, Hypotheses and Domain</div>
         <p>Right-hand side $f(y,t) = 3y^{2/3}$, where $y^{2/3} = (y^{1/3})^2 = \lvert y\rvert^{2/3} \geq 0$ is defined for all real $y$ (real cube root). It is continuous on $R$. Its partial derivative is</p>
         $$ \frac{\partial f}{\partial y} = 2\,y^{-1/3} \quad (y \neq 0), $$
         <p>which is unbounded as $y \to 0$ and not defined at $y = 0$, which is precisely the initial value $y(0) = 0$. So the hypotheses of Picard's theorem (continuity of $f$ and $\partial f/\partial y$ near the initial point, or a Lipschitz condition in $y$) are not satisfied at $(0,0)$.</p>
       </div>
 
       <div class="phase-section">
-        <div class="phase-badge-title phase-2-badge">Phase 2: Choice of Method and Change of Variables</div>
+        <div class="phase-badge-title phase-2-badge">Choice of Method and Change of Variables</div>
         <p>Why this method: to show that a candidate is a solution of an IVP we verify the ODE and the initial condition by direct substitution. To decide whether the non-uniqueness contradicts Picard's theorem, we test the Lipschitz condition $\lvert f(y,t) - f(\tilde{y},t)\rvert \leq L\lvert y - \tilde{y}\rvert$ near $y = 0$; if it fails, the theorem does not apply and no contradiction arises.</p>
         <div class="note-box">
           <div class="note-box-title">Method of the class notes <span class="cite">[Notes, p. <a class="src-cite" data-srclink href="../../../sources/cuatrimestre-1/04-advanced-maths/teoria/Notes.pdf#page=3" target="_blank" rel="noopener" title="Open Notes.pdf at page 3">3</a>]</span></div>
@@ -2111,7 +2111,7 @@
       </div>
 
       <div class="phase-section">
-        <div class="phase-badge-title phase-3-badge">Phase 3: Step-by-Step Derivation</div>
+        <div class="phase-badge-title phase-3-badge">Step-by-Step Derivation</div>
         <div class="sub-case-card">
           <div class="sub-case-header">Verification of $y_1(t) = t^3$</div>
         <p>Initial condition: $y_1(0) = 0$. Derivative: $y_1'(t) = 3t^2$. Right-hand side with the real cube root: $y_1^{1/3} = (t^3)^{1/3} = t$, so $y_1^{2/3} = t^2$ and $3y_1^{2/3} = 3t^2$. Both sides agree for all $t$. The graph stays in $R$ for $\lvert t\rvert \leq 1$, since $\lvert y_1\rvert = \lvert t\rvert^3 \leq 1$.</p>
@@ -2136,7 +2136,7 @@
       </div>
 
       <div class="phase-section">
-        <div class="phase-badge-title phase-4-badge">Phase 4: Verification, Limits and Interpretation</div>
+        <div class="phase-badge-title phase-4-badge">Verification, Limits and Interpretation</div>
         <p>Answer to the question: no contradiction. Picard's theorem (Robinson, Theorem <a class="src-cite" data-srclink href="../../../sources/cuatrimestre-1/04-advanced-maths/J__C__Robinson__An_Introduction_to_Ordinary_Differential_Equations__Cambridge_University_Press__2004__2_.pdf#page=56" target="_blank" rel="noopener" title="Open Robinson (2004).pdf at page 56">6.2</a>) guarantees uniqueness only if $f$ and $\partial f/\partial y$ are continuous (or $f$ is Lipschitz in $y$) near the initial point. Here $f$ is continuous but $\partial f/\partial y = 2y^{-1/3}$ is not defined at $y = 0$ and the Lipschitz quotient is unbounded, so the hypotheses fail exactly at the initial point $(0,0)$. The theorem is silent in that case, and non-uniqueness is possible.</p>
         <p>Contrast: for any initial value $y_0 \neq 0$ with $t_0 \in (-1,1)$, $f$ and $\partial f/\partial y$ are continuous in a neighborhood and the solution is unique; the branching occurs only from the equilibrium $y = 0$ (compare Problem 2.9 (iii) and (iv)).</p>
         <p>Why the solution can leave $y=0$: the time to travel from $0$ to $y$ is $\int_0^{y} ds/(3s^{2/3}) = y^{1/3}$, which is finite and tends to $0$ as $y \to 0$. For Lipschitz right-hand sides this integral diverges (compare $f = y$, where $\int_0 ds/s = \infty$), so an equilibrium cannot be left in finite time.</p>
@@ -2171,13 +2171,13 @@
       </div>
 
       <div class="phase-section">
-        <div class="phase-badge-title phase-1-badge">Phase 1: Classification, Hypotheses and Domain</div>
+        <div class="phase-badge-title phase-1-badge">Classification, Hypotheses and Domain</div>
         <p>Right-hand side $f(y,t) = (2y+1)/t$. It is continuous, together with $\partial f/\partial y = 2/t$, on each of the half-planes $t &gt; 0$ and $t &lt; 0$, but it is not defined on the line $t = 0$. So the equation is singular at $t = 0$; any solution of the differential equation in the usual sense is defined on $t &gt; 0$ or on $t &lt; 0$ separately. On each half-plane Theorem 6.2 gives a unique solution through every point.</p>
         <p>Equilibrium on $t \neq 0$: $2y + 1 = 0$, i.e. $y \equiv -\frac12$.</p>
       </div>
 
       <div class="phase-section">
-        <div class="phase-badge-title phase-2-badge">Phase 2: Choice of Method and Change of Variables</div>
+        <div class="phase-badge-title phase-2-badge">Choice of Method and Change of Variables</div>
         <p>Why this method: the equation is separable ($g(t) = 1/t$, $h(y) = 2y+1$) and also linear. We solve it by separation of variables on each half-line $t \neq 0$, and use the integrating-factor method as an independent check. Then we study what happens at $t = 0$, where the hypotheses of the uniqueness theorem fail.</p>
         <p>Change of variables written explicitly: $u = 2y + 1$, $du = 2\,dy$, which reduces the equation to $du/dt = 2u/t$.</p>
         <div class="note-box">
@@ -2188,7 +2188,7 @@
       </div>
 
       <div class="phase-section">
-        <div class="phase-badge-title phase-3-badge">Phase 3: Step-by-Step Derivation</div>
+        <div class="phase-badge-title phase-3-badge">Step-by-Step Derivation</div>
         <div class="sub-case-card">
           <div class="sub-case-header">General solution by separation of variables</div>
         <p>Equilibrium $y \equiv -\frac12$. For $y \neq -\frac12$ and $t \neq 0$, separate:</p>
@@ -2209,7 +2209,7 @@
       </div>
 
       <div class="phase-section">
-        <div class="phase-badge-title phase-4-badge">Phase 4: Verification, Limits and Interpretation</div>
+        <div class="phase-badge-title phase-4-badge">Verification, Limits and Interpretation</div>
         <p>Substitution check: for $y = -\frac12 + k\,t^2$, $y' = 2kt$, and $\frac{2y+1}{t} = \frac{2kt^2}{t} = 2kt$. Equal for $t \neq 0$.</p>
         <p>Does this contradict the uniqueness theorem? No. The theorem requires $f(y,t)$ and $\partial f/\partial y$ to be continuous in a neighborhood of the initial point $(t_0, y_0) = (0, -\frac12)$. Here $f = (2y+1)/t$ is not even defined at $t = 0$, and $\partial f/\partial y = 2/t$ is unbounded as $t \to 0$; no neighborhood of $(0,-\frac12)$ lies inside a region where the hypotheses hold. The multiple solutions all pass through the singular point of the equation. For any initial time $t_0 \neq 0$ the solution is unique, in agreement with the theorem.</p>
         <p>Domain of definition: a genuine solution of $y' = (2y+1)/t$ lives on $t &gt; 0$ or $t &lt; 0$. The functions above are solutions of the equation on each half-line and extend to $t = 0$ as solutions of the equivalent form $t\,y' = 2y + 1$, whose coefficient of $y'$ vanishes at $t = 0$; this is why uniqueness is lost there.</p>
@@ -2248,14 +2248,14 @@
       </div>
 
       <div class="phase-section">
-        <div class="phase-badge-title phase-1-badge">Phase 1: Classification, Hypotheses and Domain</div>
+        <div class="phase-badge-title phase-1-badge">Classification, Hypotheses and Domain</div>
         <p>Autonomous equation $\dot{x} = f(x)$ with $f(x) = x(\kappa^2 - x^2) = \kappa^2 x - x^3$ and parameter $\kappa &gt; 0$. We have</p>
         $$ f'(x) = \kappa^2 - 3x^2. $$
         <p>Both $f$ and $f'$ are polynomials, hence continuous on $\mathbb{R}$: the IVP has a unique solution for every $x_0 \in \mathbb{R}$, on a maximal interval of existence. The right-hand side is odd, $f(-x) = -f(x)$, so if $x(t)$ is a solution then $-x(t)$ is also a solution (symmetry $x \to -x$).</p>
       </div>
 
       <div class="phase-section">
-        <div class="phase-badge-title phase-2-badge">Phase 2: Choice of Method and Change of Variables</div>
+        <div class="phase-badge-title phase-2-badge">Choice of Method and Change of Variables</div>
         <p>Why these methods: (a) the phase line (sign of $f$ between equilibria) and the no-crossing consequence of uniqueness give the qualitative picture for every $x_0$ without solving; (b) the equation is a Bernoulli equation ($\alpha = 3$, see Problem 2.8), so the substitution $w = x^{-2}$ turns it into a linear equation and gives the exact solution to confirm the qualitative picture and to find timescales.</p>
         <p>Change of variables written explicitly: $w = x^{1-\alpha} = x^{-2}$ (valid for $x \neq 0$), $\ w' = -2x^{-3}x'$, $\ w(0) = 1/x_0^2$.</p>
         <div class="note-box">
@@ -2265,7 +2265,7 @@
       </div>
 
       <div class="phase-section">
-        <div class="phase-badge-title phase-3-badge">Phase 3: Step-by-Step Derivation</div>
+        <div class="phase-badge-title phase-3-badge">Step-by-Step Derivation</div>
         <div class="sub-case-card">
           <div class="sub-case-header">Part (i): stationary solutions</div>
         <p>Solve $f(x^*) = x^*(\kappa - x^*)(\kappa + x^*) = 0$ using $\kappa^2 - x^2 = (\kappa - x)(\kappa + x)$:</p>
@@ -2320,7 +2320,7 @@
       </div>
 
       <div class="phase-section">
-        <div class="phase-badge-title phase-4-badge">Phase 4: Verification, Limits and Interpretation</div>
+        <div class="phase-badge-title phase-4-badge">Verification, Limits and Interpretation</div>
         <p>Check the ODE by differentiating the explicit solution. With $D(t) = x_0^2 + (\kappa^2 - x_0^2)e^{-2\kappa^2 t}$: $x = \kappa x_0 D^{-1/2}$, $x' = -\frac12\kappa x_0 D^{-3/2}D'$, and $D' = -2\kappa^2(\kappa^2 - x_0^2)e^{-2\kappa^2 t}$. Also $\kappa^2 - x^2 = \kappa^2 - \frac{\kappa^2 x_0^2}{D} = \frac{\kappa^2(D - x_0^2)}{D} = \frac{\kappa^2(\kappa^2 - x_0^2)e^{-2\kappa^2 t}}{D}$, so $x(\kappa^2 - x^2) = \kappa x_0 D^{-1/2}\cdot\frac{\kappa^2(\kappa^2 - x_0^2)e^{-2\kappa^2 t}}{D}$. This equals $x'$: $-\frac12\kappa x_0 D^{-3/2}\cdot\left(-2\kappa^2(\kappa^2 - x_0^2)e^{-2\kappa^2 t}\right) = \kappa x_0 D^{-3/2}\kappa^2(\kappa^2 - x_0^2)e^{-2\kappa^2 t}$. They agree.</p>
         <p>Numerical check (computed): for $\kappa = 1$, a fourth-order Runge-Kutta integration over $t \in [0, 5]$ (20000 steps) matches the closed form to better than $10^{-14}$ for $x_0 = 0.3,\ 2,\ -0.5,\ -3$. At $t = 5$ the distance to $\kappa = 1$ is $2.3\times 10^{-4}$ for $x_0 = 0.3$ and $1.7\times 10^{-5}$ for $x_0 = 2$, consistent with the time constant $1/(2\kappa^2) = 0.5$.</p>
         <p>Time scale and dimensions: the linearization at $x = \pm\kappa$ has rate $f'(\pm\kappa) = -2\kappa^2$, so the approach to $\pm\kappa$ is exponential with time constant $1/(2\kappa^2)$ (visible in the factor $e^{-2\kappa^2 t}$), and at $x = 0$ the repulsion rate is $\kappa^2$. The equation is written in non-dimensional form: $\kappa^2$ is a rate with units $[t]^{-1}$, and $x$ is measured in units for which the cubic coefficient equals $1$.</p>
@@ -2356,13 +2356,13 @@
       </div>
 
       <div class="phase-section">
-        <div class="phase-badge-title phase-1-badge">Phase 1: Classification, Hypotheses and Domain</div>
+        <div class="phase-badge-title phase-1-badge">Classification, Hypotheses and Domain</div>
         <p>Data: a constant $a \in \mathbb{R}$ (of either sign), an initial time $t_0$ and an initial value $y_0 \in \mathbb{R}$. A solution is a differentiable function $y: \mathbb{R} \to \mathbb{R}$ with $y' + a y = 0$ and $y(t_0) = y_0$. This is a special case of $y' + p(t)y = 0$ with $p \equiv a$ continuous, so the result also follows from Problem 2.10 or from Picard's theorem; here we are asked for a direct proof.</p>
         <p>We prove two statements: (E) a solution exists, (U) two solutions of the same IVP coincide. Tools allowed: differentiation, linearity of the derivative, and the fact that a function with zero derivative on an interval is constant (Mean Value Theorem).</p>
       </div>
 
       <div class="phase-section">
-        <div class="phase-badge-title phase-2-badge">Phase 2: Choice of Method and Change of Variables</div>
+        <div class="phase-badge-title phase-2-badge">Choice of Method and Change of Variables</div>
         <p>Existence by inspection: the exponential function reproduces itself under differentiation up to a constant factor, which is exactly the behavior required by $y' = -a\,y$. We propose $y(t) = y_0 e^{-a(t - t_0)}$ and verify it.</p>
         <p>Uniqueness by the difference: since the equation is linear and homogeneous, the difference of two solutions solves the same equation with zero initial data. So it is enough to prove that the only solution of $w' + a w = 0$, $w(t_0) = 0$, is $w \equiv 0$. Two routes are given.</p>
         <ul style="margin-left: 20px;">
@@ -2378,7 +2378,7 @@
       </div>
 
       <div class="phase-section">
-        <div class="phase-badge-title phase-3-badge">Phase 3: Step-by-Step Derivation</div>
+        <div class="phase-badge-title phase-3-badge">Step-by-Step Derivation</div>
         <div class="sub-case-card">
           <div class="sub-case-header">Existence</div>
         <p>Candidate: $y(t) = y_0\,e^{-a(t - t_0)}$. Initial condition: $y(t_0) = y_0 e^{0} = y_0$. Differentiate with the chain rule, $\frac{d}{dt}\left[-a(t - t_0)\right] = -a$:</p>
@@ -2410,7 +2410,7 @@
       </div>
 
       <div class="phase-section">
-        <div class="phase-badge-title phase-4-badge">Phase 4: Verification, Limits and Interpretation</div>
+        <div class="phase-badge-title phase-4-badge">Verification, Limits and Interpretation</div>
         <p>Numerical sanity check: $a = 2$, $t_0 = 1$, $y_0 = 3$: $y(t) = 3e^{-2(t-1)}$, $y(1) = 3$, $y'(t) = -6e^{-2(t-1)} = -2y$. For $a = -1.5$ the same formula gives exponential growth, and the uniqueness argument is unchanged.</p>
         <p>Why the restriction to the difference is legitimate: linearity. For a non-linear equation, the difference of two solutions would not solve the same equation and more work (a Lipschitz estimate or Gronwall's inequality) would be needed, which is the content of Picard's theorem.</p>
         <p>Relation to other exercises: Approach B is exactly the proof of Problem 2.10 with $p \equiv a$ and $y_0 = 0$; Approach A uses the quantity $w^2$, the one-dimensional analogue of an energy functional.</p>

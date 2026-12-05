@@ -15,6 +15,22 @@
  */
 window.AE_UPDATES = [
   {
+    "id": "2026-12-05-materials-hcp-degrees",
+    "date": "2026-12-05",
+    "tag": "Aerospace Materials I",
+    "title": "HCP slip systems corrected and degree signs fixed",
+    "text": "HCP metals now show their 3 basal slip systems everywhere, as in Session 4 Slide 37. Temperatures in degrees on the Midterm 3 test and the formula sheet display correctly again.",
+    "link": "subjects/aerospace-materials-1/teoria/topic-5-mechanical-properties.html"
+  },
+  {
+    "id": "2026-12-05-portal-step-titles",
+    "date": "2026-12-05",
+    "tag": "Portal",
+    "title": "Worked solutions drop the old Phase labels",
+    "text": "The problem pages of Advanced Maths, Aerospace Materials I, Fluid Mechanics and Business Management now title each step by what it does, without Phase 1 to 4.",
+    "link": "subjects/advanced-maths/problemas/index.html"
+  },
+  {
     "id": "2026-12-04-materials-mt3-pdfs",
     "date": "2026-12-04",
     "tag": "Aerospace Materials I",

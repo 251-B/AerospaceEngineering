@@ -2,7 +2,7 @@
 type: problem
 subject: Advanced Maths
 unit: 6
-topic: "Tema 6: The Heat Equation, Sturm-Liouville Problems and Fourier Series"
+topic: "Topic 6: The Heat Equation, Sturm-Liouville Problems and Fourier Series"
 sources: "probls_ch6_2627.pdf - Exercise 4"
 difficulty: 2
 id: "e4"

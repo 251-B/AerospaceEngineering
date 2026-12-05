@@ -2,7 +2,7 @@
 type: problem-set
 subject: Advanced Maths
 unit: 6
-topic: "Tema 6: The Heat Equation, Sturm-Liouville Problems and Fourier Series"
+topic: "Topic 6: The Heat Equation, Sturm-Liouville Problems and Fourier Series"
 tags:
   - problem-set
   - solved-problems

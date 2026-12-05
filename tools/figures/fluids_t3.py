@@ -996,7 +996,7 @@ def cl1_statement():
             "from U at the edges to U over 2 at the centreline",
             "Statement figure (redrawn from CL1.pdf, p. 1): uniform profile $U$ upstream; bounding streamlines from "
             "$y = \\pm y_{-\\infty}$ to $y = \\pm y_0$; wake profile at $x = x_0$ falling linearly from $U$ at $|y| = y_0$ to "
-            "$U/2$ on the centreline (the profile formulas written beside the original figure are given in Phase 1)")
+            "$U/2$ on the centreline (the profile formulas written beside the original figure are given under Hypotheses, Data and Unknowns)")
 
 
 def cl1_cv():

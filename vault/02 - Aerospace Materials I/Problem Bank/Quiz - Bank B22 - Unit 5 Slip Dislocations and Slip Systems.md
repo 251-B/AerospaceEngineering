@@ -244,8 +244,8 @@ Session 11, Slides 23 and 25; Session 12, Slide 10.
 Considering the primary $\{110\}$, $\{111\}$ and basal $(0001)$ slip planes, the numbers of slip systems in BCC, FCC and HCP metals are, in that order:
 
 a) 6, 12 and 12
-b) 12, 6 and 6
-c) 12, 12 and 6
+b) 12, 6 and 3
+c) 12, 12 and 3
 d) 12, 12 and 12
 
 ### Answer
@@ -254,24 +254,24 @@ c
 
 ### Explanation
 
-Session 11, Slide 25: BCC $\{110\}$ $6 \times 2 = 12$; FCC $\{111\}$ $4 \times 3 = 12$; HCP $(0001)$ $2 \times 3 = 6$.
+Session 4, Slide 37: BCC $\{110\}$ $6 \times 2 = 12$; FCC $\{111\}$ $4 \times 3 = 12$; HCP $(0001)\langle 2\bar1\bar10\rangle$ $1 \times 3 = 3$.
 
 - a) BCC and HCP were swapped: BCC has $6 \times 2 = 12$ systems.
-- b) FCC was given the value of HCP: FCC has $4 \times 3 = 12$ systems.
-- d) HCP has only $2 \times 3 = 6$ primary systems on its basal plane, half of the cubic structures.
+- b) FCC was given the BCC plane count: FCC has $4 \times 3 = 12$ systems.
+- d) HCP has only $1 \times 3 = 3$ primary systems: one basal plane and three close-packed directions in it.
 
 ### Source
 
-Session 11, Slide 25.
+Session 4, Slide 37 (Session 11, Slide 25 prints the HCP row as $2 \times 3 = 6$; the course follows Slide 37).
 
-## Q22.9 Metal with six slip systems
+## Q22.9 Metal with three slip systems
 
 - id: B22-Q9
 - concept_id: u5-slip-systems-structures
 - format: identify
 - asks: application
 
-Which of the following metals has an HCP crystal structure with only six primary slip systems?
+Which of the following metals has an HCP crystal structure with only three primary slip systems?
 
 a) Nickel
 b) Alpha iron
@@ -284,7 +284,7 @@ d
 
 ### Explanation
 
-Session 11, Slide 25: the HCP examples are Cd, Mg, $\alpha$-Ti and Zn, with $2 \times 3 = 6$ slip systems; Al, Cu, $\gamma$-Fe and Ni are FCC and $\alpha$-Fe, Mo and W are BCC.
+Session 11, Slide 25: the HCP examples are Cd, Mg, $\alpha$-Ti and Zn, with $1 \times 3 = 3$ basal slip systems (Session 4, Slide 37); Al, Cu, $\gamma$-Fe and Ni are FCC and $\alpha$-Fe, Mo and W are BCC.
 
 - a) Nickel is FCC, with 12 slip systems.
 - b) $\alpha$-Fe is BCC, with 12 slip systems.
@@ -314,11 +314,11 @@ d
 
 ### Explanation
 
-Session 11, Slide 25: FCC $\{111\}\langle\bar110\rangle$, 12 systems; BCC $\{110\}\langle\bar111\rangle$, 12 systems; HCP (0001), 6 systems.
+Session 11, Slide 25: FCC $\{111\}\langle\bar110\rangle$, 12 systems; BCC $\{110\}\langle\bar111\rangle$, 12 systems; HCP (0001), 3 systems (Session 4, Slide 37).
 
 - a) BCC metals slip on $\{110\}$ planes; $\{111\}$ are the FCC slip planes.
 - b) Slip "occurs along specific crystallographic planes that depend on the structure" (Slide 25).
-- c) HCP has 6 slip systems, half of BCC and FCC.
+- c) HCP has only 3 slip systems, a quarter of BCC and FCC.
 
 ### Source
 

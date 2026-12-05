@@ -44,7 +44,7 @@ Three entrepreneurs established INFOPYMES on 1/01/2016 to provide on-line inform
 **Hypotheses:**
 1. The statement says the results are declared "after having made all payments and receipts", so the 300,000 € of revenues are **collected** and all 2016 costs are **paid** within 2016.
 2. The balance is drawn at 24:00, **after** paying tax, interest, the 20,000 € instalment and dividends: none of them remains as a liability.
-3. For 2017 the statement gives no operating data; we assume the **same revenues and operating costs as in 2016**, which is the only reading that lets requirement 4 be computed. With retained earnings unchanged, the whole 2017 profit must have been paid out as dividends (shown in Phase 3).
+3. For 2017 the statement gives no operating data; we assume the **same revenues and operating costs as in 2016**, which is the only reading that lets requirement 4 be computed. With retained earnings unchanged, the whole 2017 profit must have been paid out as dividends (shown in the Derivation, Step 5).
 
 ## Frames: classification of every operation (2016)
 

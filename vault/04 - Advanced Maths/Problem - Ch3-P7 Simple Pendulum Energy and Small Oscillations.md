@@ -2,7 +2,7 @@
 type: problem
 subject: Advanced Maths
 unit: 3
-topic: "Tema 3: Second-Order Linear ODEs General Theory and Constant Coefficients"
+topic: "Topic 3: Second-Order Linear ODEs General Theory and Constant Coefficients"
 sources: "ProblemsCh3.pdf — Exercise 7"
 difficulty: 2
 tags:

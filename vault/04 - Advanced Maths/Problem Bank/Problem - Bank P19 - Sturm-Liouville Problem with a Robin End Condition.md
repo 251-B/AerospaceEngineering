@@ -1,13 +1,13 @@
 ---
 type: problem
 subject: Advanced Maths
-topic: "Unit 5: Sturm-Liouville eigenvalue problems"
+topic: "Unit 6: Sturm-Liouville eigenvalue problems"
 bank_id: P19
 title: "Sturm-Liouville problem with a Dirichlet end and a Robin end: positivity, the transcendental eigenvalue equation, large eigenvalues, orthogonality and norms"
 category: final_problem
 archetype: sturm-liouville-eigenproblems
 level: standard
-unit: 5
+unit: 6
 difficulty: 3
 points: 2.5
 time_minutes: 50

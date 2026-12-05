@@ -85,7 +85,7 @@ $$\%E = \frac{14{,}000}{34{,}000} = 41.2\%, \qquad \%L = \frac{20{,}000}{34{,}00
 ## Check against the official key
 
 > [!info] Official solution, `T3_Financial Statements_SOLUTIONS.pdf`, p. 4
-> The balance sheet coincides with the key in every block: current assets 19,500; non-current assets 14,500; current liabilities 17,000; non-current liabilities 3,000; owners' equity 14,000; total 34,000. The key asks only for the balance sheet, so the leverage figures in Phase 4 are an addition based on Slide 36.
+> The balance sheet coincides with the key in every block: current assets 19,500; non-current assets 14,500; current liabilities 17,000; non-current liabilities 3,000; owners' equity 14,000; total 34,000. The key asks only for the balance sheet, so the leverage figures under Interpretation and checks are an addition based on Slide 36.
 
 ---
 

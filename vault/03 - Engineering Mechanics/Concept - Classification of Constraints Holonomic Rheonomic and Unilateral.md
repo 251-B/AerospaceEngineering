@@ -42,7 +42,7 @@ A **scleronomic** constraint has $\frac{\partial f}{\partial t} = 0$ (zero smoot
 
 * **Normal Velocity in Rheonomic Constraints:**
   $$\boxed{\frac{df}{dt} = \nabla f \cdot \mathbf{v}_0^P + \frac{\partial f}{\partial t} = 0 \implies \nabla f \cdot \mathbf{v}_0^P = -\frac{\partial f}{\partial t} \neq 0}$$
-* **Examples:** A bead on a rotating wire loop ($\theta = \omega t$), a particle suspended from a string being wound onto a motorized spool at speed $c$ ($z(t) = L_0 - ct$).
+* **Examples:** A bead on a rotating wire loop ($\theta = \omega t$), a particle hanging below a spool at the origin, with the string wound in at speed $c$ ($z$ upward, so $z(t) = ct - L_0$, the string length being $L_0 - ct$; worked in [[Topic 3 - Constraints and Reaction Forces#Example 1 Rheonomic Constraint — Spool Reeling String (Slide 22)|Topic 3, Example 1]]).
 
 ---
 

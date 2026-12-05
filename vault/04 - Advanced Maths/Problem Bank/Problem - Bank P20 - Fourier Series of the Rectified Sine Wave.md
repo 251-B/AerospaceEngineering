@@ -1,13 +1,13 @@
 ---
 type: problem
 subject: Advanced Maths
-topic: "Unit 5: Fourier series and their convergence"
+topic: "Unit 6: Fourier series and their convergence"
 bank_id: P20
 title: "Fourier series of the full-wave rectified sine |sin x|: coefficients by product-to-sum formulas, uniform convergence with an error bound, and two numerical series"
 category: final_problem
 archetype: fourier-series-convergence
 level: standard
-unit: 5
+unit: 6
 difficulty: 2
 points: 2.5
 time_minutes: 50

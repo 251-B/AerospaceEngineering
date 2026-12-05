@@ -57,7 +57,7 @@ Source: NS3.pdf (page 1). Notes.pdf, Chapter 4: continuity Eq. 4.40, momentum Eq
 - Field form: $\bar{v} = v_r(r,t)\,\bar{e}_r$, $p = p(r,t)$.
 
 ![[attachments/FM-T4/ns3-setup.svg]]
-*Balloon of radius $R(t)$ in the liquid: radial velocity $v_r(r,t) = R^2\dot{R}/r^2$, liquid at rest with pressure $p_\infty$ far from the balloon, and the (dashed) control volume of the energy balance of Phase 3*
+*Balloon of radius $R(t)$ in the liquid: radial velocity $v_r(r,t) = R^2\dot{R}/r^2$, liquid at rest with pressure $p_\infty$ far from the balloon, and the (dashed) control volume of the energy balance of the derivation*
 
 | Location | Condition | Origin |
 | :--- | :--- | :--- |

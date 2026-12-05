@@ -117,7 +117,7 @@ $$ \rho\frac{v_\theta}{r}\frac{\partial v_\theta}{\partial\theta} = -\frac{1}{r}
 
 $$ 0 = -\frac{1}{r\sin\theta}\frac{\partial p}{\partial\phi} \;\Longrightarrow\; \frac{\partial p}{\partial\phi} = 0 \tag{6} $$
 
-*Boundary conditions* (table of Phase 2): $v_\theta(\kappa R,\theta) = 0$, $v_\theta(R,\theta) = 0$, $p = p_i$ at $\theta = \epsilon$ and $p = p_o$ at $\theta = \pi - \epsilon$. Writing $p' = p - p_o$ (so $dp' = dp$), these are $p'(\theta = \epsilon) = \Delta p$ and $p'(\theta = \pi - \epsilon) = 0$.
+*Boundary conditions* (table of the previous section): $v_\theta(\kappa R,\theta) = 0$, $v_\theta(R,\theta) = 0$, $p = p_i$ at $\theta = \epsilon$ and $p = p_o$ at $\theta = \pi - \epsilon$. Writing $p' = p - p_o$ (so $dp' = dp$), these are $p'(\theta = \epsilon) = \Delta p$ and $p'(\theta = \pi - \epsilon) = 0$.
 
 *Volume flux.* Through the equatorial section $\theta = \pi/2$, the annulus $\kappa R \leq r \leq R$ with area element $2\pi r\,dr$:
 

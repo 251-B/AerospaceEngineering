@@ -2,7 +2,7 @@
 type: problem-set
 subject: Advanced Maths
 unit: 7
-topic: "Tema 7: Heat, Wave and Laplace Equations"
+topic: "Topic 7: Heat, Wave and Laplace Equations"
 tags:
   - problem-set
   - solved-problems

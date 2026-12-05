@@ -1,13 +1,13 @@
 ---
 type: problem
 subject: Advanced Maths
-topic: "Unit 6: Laplace's equation, separation of variables in polar coordinates"
+topic: "Unit 7: Laplace's equation, separation of variables in polar coordinates"
 bank_id: P21
 title: "Laplace's equation in a circular wedge with one edge held at zero and the other insulated: angular eigenfunctions, bounded radial powers and a datum that is a hidden finite sum"
 category: final_problem
 archetype: pde-separation-laplace
 level: standard
-unit: 6
+unit: 7
 difficulty: 2
 points: 2.5
 time_minutes: 50

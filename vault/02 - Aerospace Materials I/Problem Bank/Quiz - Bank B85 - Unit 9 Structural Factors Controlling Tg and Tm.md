@@ -39,7 +39,7 @@ tags:
 - asks: cause
 - origin: official-exam
 
-In the series polyethylene ($\mathrm{-CH_2{-}CH_2-}$, $T_g = -120\,^\circ\text{C}$), polypropylene ($\mathrm{-CH_2{-}CH(CH_3)-}$, $T_g = -15\,^\circ\text{C}$), and polyvinyl chloride ($\mathrm{-CH_2{-}CHCl-}$, $T_g = 90\,^\circ\text{C}$), the strong rise in $T_g$ is caused primarily by:
+In the series polyethylene ($\mathrm{-CH_2{-}CH_2-}$, $T_g = -120\,{}^\circ\text{C}$), polypropylene ($\mathrm{-CH_2{-}CH(CH_3)-}$, $T_g = -15\,{}^\circ\text{C}$), and polyvinyl chloride ($\mathrm{-CH_2{-}CHCl-}$, $T_g = 90\,{}^\circ\text{C}$), the strong rise in $T_g$ is caused primarily by:
 
 a) longer backbone covalent bonds from PE to PVC lowering the conformational energy barrier
 b) increasing density of covalent crosslinks formed between adjacent vinyl chains
@@ -52,7 +52,7 @@ c
 
 ### Explanation
 
-January 2017 ordinary final exam, Q8(a) (and Session 19, Slide 29): replacing an $-\text{H}$ atom in PE with a larger $-\text{CH}_3$ pendant group in PP sterically hinders backbone C–C rotation (raising conformational energy and $T_g$), and introducing the polar $-\text{Cl}$ group in PVC adds strong dipolar intermolecular attractions and steric hindrance, pushing $T_g$ to $\approx 87\text{–}90\,^\circ\text{C}$.
+January 2017 ordinary final exam, Q8(a) (and Session 19, Slide 29): replacing an $-\text{H}$ atom in PE with a larger $-\text{CH}_3$ pendant group in PP sterically hinders backbone C–C rotation (raising conformational energy and $T_g$), and introducing the polar $-\text{Cl}$ group in PVC adds strong dipolar intermolecular attractions and steric hindrance, pushing $T_g$ to $\approx 87\text{–}90\,{}^\circ\text{C}$.
 
 - a) Raising $T_g$ requires *higher* conformational energy barriers to rotation, not lower ones, and the backbone remains C–C single bonds.
 - b) PE, PP, and PVC are linear/branched thermoplastics held together by secondary forces, not covalently crosslinked networks.
@@ -119,10 +119,10 @@ d
 
 ### Explanation
 
-Session 19, Slide 29 gives the exact values: HDPE ($\mathrm{-H}$, $-110\,^\circ\text{C}$) $<$ PP ($\mathrm{-CH_3}$, $-20\,^\circ\text{C}$) $<$ PVC ($\mathrm{-Cl}$, $87\,^\circ\text{C}$) $<$ PS ($\mathrm{-C_6H_5}$, $100\,^\circ\text{C}$) $<$ PAN ($\mathrm{-C{\equiv}N}$, $150\,^\circ\text{C}$). Bulky phenyl rings and strongly polar nitrile groups raise rotational barriers and interchain attractions even further than chlorine.
+Session 19, Slide 29 gives the exact values: HDPE ($\mathrm{-H}$, $-110\,{}^\circ\text{C}$) $<$ PP ($\mathrm{-CH_3}$, $-20\,{}^\circ\text{C}$) $<$ PVC ($\mathrm{-Cl}$, $87\,{}^\circ\text{C}$) $<$ PS ($\mathrm{-C_6H_5}$, $100\,{}^\circ\text{C}$) $<$ PAN ($\mathrm{-C{\equiv}N}$, $150\,{}^\circ\text{C}$). Bulky phenyl rings and strongly polar nitrile groups raise rotational barriers and interchain attractions even further than chlorine.
 
-- a) Swaps PS ($100\,^\circ\text{C}$) and PVC ($87\,^\circ\text{C}$).
-- b) Swaps HDPE ($-110\,^\circ\text{C}$) and PP ($-20\,^\circ\text{C}$).
+- a) Swaps PS ($100\,{}^\circ\text{C}$) and PVC ($87\,{}^\circ\text{C}$).
+- b) Swaps HDPE ($-110\,{}^\circ\text{C}$) and PP ($-20\,{}^\circ\text{C}$).
 - c) Reverses the low-$T_g$ polyolefin sequence and swaps PS with PAN.
 
 ### Source
@@ -138,7 +138,7 @@ Session 19, Slide 29.
 
 ![[attachments/T9/s19-tg-structures.png]]
 
-Comparing the repeat units and glass transition temperatures shown in the diagram, why does polyvinylcarbazole (PVK) reach $T_g = 210\,^\circ\text{C}$ compared with $100\,^\circ\text{C}$ for polystyrene (PS) and $-120\,^\circ\text{C}$ for polyethylene (PE)?
+Comparing the repeat units and glass transition temperatures shown in the diagram, why does polyvinylcarbazole (PVK) reach $T_g = 210\,{}^\circ\text{C}$ compared with $100\,{}^\circ\text{C}$ for polystyrene (PS) and $-120\,{}^\circ\text{C}$ for polyethylene (PE)?
 
 a) PVK achieves higher crystallinity than PE because its pendant rings fold neatly into lamellae
 b) The massive tricyclic carbazole pendant group strongly blocks C–C backbone rotation
@@ -151,7 +151,7 @@ b
 
 ### Explanation
 
-Session 19, Slides 16 and 29: conformational changes occur by rotation around C–C single bonds. Bulky pendant groups sterically obstruct this rotation, raising the conformational energy barrier. PVK's rigid tricyclic carbazole side group impedes backbone rotation far more severely than PS's single phenyl group or PE's tiny hydrogen atoms, elevating $T_g$ to $210\,^\circ\text{C}$.
+Session 19, Slides 16 and 29: conformational changes occur by rotation around C–C single bonds. Bulky pendant groups sterically obstruct this rotation, raising the conformational energy barrier. PVK's rigid tricyclic carbazole side group impedes backbone rotation far more severely than PS's single phenyl group or PE's tiny hydrogen atoms, elevating $T_g$ to $210\,{}^\circ\text{C}$.
 
 - a) Bulky irregular side groups *reduce* crystallinity rather than raising it; PVK's high $T_g$ is due to steric hindrance of amorphous segment rotation.
 - c) The diagram explicitly shows the identical $\mathrm{-[CH_2{-}CH]-}$ carbon–carbon backbone in all four polymers.
@@ -228,7 +228,7 @@ Session 19, Slides 29–30.
 - format: complete-sentence
 - asks: cause
 
-Nylon 6,6 ($T_m \approx 250\text{–}266\,^\circ\text{C}$) and polysulfone ($T_m \approx 315\,^\circ\text{C}$) possess substantially higher melting temperatures than polyethylene ($T_m \approx 110\text{–}137\,^\circ\text{C}$) because:
+Nylon 6,6 ($T_m \approx 250\text{–}266\,{}^\circ\text{C}$) and polysulfone ($T_m \approx 315\,{}^\circ\text{C}$) possess substantially higher melting temperatures than polyethylene ($T_m \approx 110\text{–}137\,{}^\circ\text{C}$) because:
 
 a) amide H-bonding in nylon and aromatic/sulfone links in polysulfone strengthen chains
 b) both polymers consist of non-polar $\mathrm{-CH_2-}$ segments coiled randomly in amorphous matrices
@@ -241,7 +241,7 @@ a
 
 ### Explanation
 
-Session 19, Slide 26 and Session 20, Slides 8–9: nylon 6,6 is a linear polyamide whose polar amide ($\mathrm{-CO{-}NH-}$) groups form strong hydrogen bonds between neighbouring chains, raising crystallinity and $T_m$ to $250\text{–}266\,^\circ\text{C}$. Polysulfone combines rigid phenylene rings with polar sulfone ($\mathrm{-SO_2-}$) linkages, pushing $T_m$ to $315\,^\circ\text{C}$.
+Session 19, Slide 26 and Session 20, Slides 8–9: nylon 6,6 is a linear polyamide whose polar amide ($\mathrm{-CO{-}NH-}$) groups form strong hydrogen bonds between neighbouring chains, raising crystallinity and $T_m$ to $250\text{–}266\,{}^\circ\text{C}$. Polysulfone combines rigid phenylene rings with polar sulfone ($\mathrm{-SO_2-}$) linkages, pushing $T_m$ to $315\,{}^\circ\text{C}$.
 
 - b) Incorrect chemistry: PE is the non-polar $\mathrm{-CH_2-}$ polymer, whereas nylon and polysulfone carry polar heteroatom linkages.
 - c) Nylon 6,6 and polysulfone are engineering *thermoplastics* with reversible melting temperatures, not thermosets.
@@ -301,7 +301,7 @@ c
 
 ### Explanation
 
-Problems T9 Q4(c)–(d) and Session 20, Slide 8: in Pair I, syndiotactic PP crystallizes regularly (whereas atactic PP is amorphous and shows no $T_m$), and also has higher $M_w$. In Pair II, syndiotactic PVC carries polar $\mathrm{-Cl}$ groups creating stronger interchain forces (and has higher $M_n$), giving $T_m \approx 204\,^\circ\text{C}$ vs. $110\text{–}137\,^\circ\text{C}$ for PE.
+Problems T9 Q4(c)–(d) and Session 20, Slide 8: in Pair I, syndiotactic PP crystallizes regularly (whereas atactic PP is amorphous and shows no $T_m$), and also has higher $M_w$. In Pair II, syndiotactic PVC carries polar $\mathrm{-Cl}$ groups creating stronger interchain forces (and has higher $M_n$), giving $T_m \approx 204\,{}^\circ\text{C}$ vs. $110\text{–}137\,{}^\circ\text{C}$ for PE.
 
 - a) Inverts both pairs: atactic PP cannot crystallize and non-polar PE melts well below polar PVC.
 - b) Correctly picks syndiotactic PP in Pair I, but wrongly predicts non-polar PE melts higher than polar PVC.
@@ -318,12 +318,12 @@ Problems T9_Polymers.pdf, Problem 4(c)–(d); Session 19, Slides 26–27; Sessio
 - format: ordering
 - asks: application
 
-Order the three polymers **polyethylene (PE)**, **polyvinyl chloride (PVC)**, and **cured epoxy resin** from lowest to highest glass transition temperature $T_g$, matching the approximate values $-110\,^\circ\text{C}$, $80\,^\circ\text{C}$, and $140\,^\circ\text{C}$:
+Order the three polymers **polyethylene (PE)**, **polyvinyl chloride (PVC)**, and **cured epoxy resin** from lowest to highest glass transition temperature $T_g$, matching the approximate values $-110\,{}^\circ\text{C}$, $80\,{}^\circ\text{C}$, and $140\,{}^\circ\text{C}$:
 
-a) $\text{PVC } (-110\,^\circ\text{C}) < \text{PE } (80\,^\circ\text{C}) < \text{epoxy resin } (140\,^\circ\text{C})$
-b) $\text{PE } (-110\,^\circ\text{C}) < \text{PVC } (80\,^\circ\text{C}) < \text{epoxy resin } (140\,^\circ\text{C})$
-c) $\text{PE } (-110\,^\circ\text{C}) < \text{epoxy resin } (80\,^\circ\text{C}) < \text{PVC } (140\,^\circ\text{C})$
-d) $\text{epoxy resin } (-110\,^\circ\text{C}) < \text{PE } (80\,^\circ\text{C}) < \text{PVC } (140\,^\circ\text{C})$
+a) $\text{PVC } (-110\,{}^\circ\text{C}) < \text{PE } (80\,{}^\circ\text{C}) < \text{epoxy resin } (140\,{}^\circ\text{C})$
+b) $\text{PE } (-110\,{}^\circ\text{C}) < \text{PVC } (80\,{}^\circ\text{C}) < \text{epoxy resin } (140\,{}^\circ\text{C})$
+c) $\text{PE } (-110\,{}^\circ\text{C}) < \text{epoxy resin } (80\,{}^\circ\text{C}) < \text{PVC } (140\,{}^\circ\text{C})$
+d) $\text{epoxy resin } (-110\,{}^\circ\text{C}) < \text{PE } (80\,{}^\circ\text{C}) < \text{PVC } (140\,{}^\circ\text{C})$
 
 ### Answer
 
@@ -331,11 +331,11 @@ b
 
 ### Explanation
 
-2014 extraordinary final exam, Q5(a) (and Session 19, Slide 29; Session 20, Slide 11): PE has a simple flexible $\mathrm{-CH_2-CH_2-}$ backbone with weak dispersion forces ($T_g \approx -110\,^\circ\text{C}$); PVC adds polar $\mathrm{-Cl}$ side groups raising interchain forces ($T_g \approx 80\text{–}87\,^\circ\text{C}$); and epoxy resin is a heavily crosslinked 3D covalent network with aromatic rings restricting segmental motion ($T_g \approx 140\,^\circ\text{C}$).
+2014 extraordinary final exam, Q5(a) (and Session 19, Slide 29; Session 20, Slide 11): PE has a simple flexible $\mathrm{-CH_2-CH_2-}$ backbone with weak dispersion forces ($T_g \approx -110\,{}^\circ\text{C}$); PVC adds polar $\mathrm{-Cl}$ side groups raising interchain forces ($T_g \approx 80\text{–}87\,{}^\circ\text{C}$); and epoxy resin is a heavily crosslinked 3D covalent network with aromatic rings restricting segmental motion ($T_g \approx 140\,{}^\circ\text{C}$).
 
 - a) Swaps PE and PVC, overlooking the stiffening and polar attraction of the chlorine substituent in PVC.
 - c) Places linear thermoplastic PVC above a densely crosslinked epoxy network.
-- d) Assigns $-110\,^\circ\text{C}$ to a rigid crosslinked thermoset, which works below $T_g$ at room temperature.
+- d) Assigns $-110\,{}^\circ\text{C}$ to a rigid crosslinked thermoset, which works below $T_g$ at room temperature.
 
 ### Source
 

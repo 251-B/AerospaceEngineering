@@ -96,7 +96,7 @@ $$W_L = \frac{C_\alpha - C_0}{C_\alpha - C_L} \qquad W_\alpha = \frac{C_0 - C_L}
 6. Check $\sum W = 1$ and the mass balance of the composition.
 
 ### Pattern: Eutectic system, phases and microconstituents
-Eutectic reaction $L \rightarrow \alpha + \beta$ at $T_E$, with $C_\alpha < C_e < C_\beta$ (Pb-Sn: $T_E = 183\,^\circ$C, $C_\alpha = 18.3$, $C_e = 61.9$, $C_\beta = 97.8$ wt% Sn) [Session 7 Slides 28-32].
+Eutectic reaction $L \rightarrow \alpha + \beta$ at $T_E$, with $C_\alpha < C_e < C_\beta$ (Pb-Sn: $T_E = 183\,{}^\circ$C, $C_\alpha = 18.3$, $C_e = 61.9$, $C_\beta = 97.8$ wt% Sn) [Session 7 Slides 28-32].
 
 | Alloy | Microconstituents just below $T_E$ | Phases just below $T_E$ |
 | :--- | :--- | :--- |
@@ -171,7 +171,7 @@ Just below the eutectoid line, with $C_\alpha = 0.022$, $C_E = 0.76$ and $C_{\te
 - Check, 1.2 % C steel: primary Fe$_3$C $= 0.074$, pearlite $= 0.926$, total Fe$_3$C $= 0.177$.
 
 ### Pattern: Cast irons
-Use the eutectic tie lines: $\gamma\,(2.14)$ to $L\,(4.30)$ for hypoeutectic and $L\,(4.30)$ to Fe$_3$C $(6.67)$ for hypereutectic alloys, at $1147\,^\circ$C $+\ \Delta T$.
+Use the eutectic tie lines: $\gamma\,(2.14)$ to $L\,(4.30)$ for hypoeutectic and $L\,(4.30)$ to Fe$_3$C $(6.67)$ for hypereutectic alloys, at $1147\,{}^\circ$C $+\ \Delta T$.
 - **Hypoeutectic ($2.14 < C_0 < 4.30$), just above 1147 $^\circ$C:** $W_{\gamma,p} = \dfrac{4.30 - C_0}{4.30 - 2.14}$, $W_L = \dfrac{C_0 - 2.14}{4.30 - 2.14}$.
 - **Hypereutectic ($4.30 < C_0 < 6.67$), just above 1147 $^\circ$C:** $W_{\text{Fe}_3\text{C},p} = \dfrac{C_0 - 4.30}{6.67 - 4.30}$, $W_L = \dfrac{6.67 - C_0}{6.67 - 4.30}$.
 - **Just below 1147 $^\circ$C (phases):** $W_{\text{Fe}_3\text{C}} = \dfrac{C_0 - 2.14}{6.67 - 2.14}$, $W_\gamma = \dfrac{6.67 - C_0}{6.67 - 2.14}$.
@@ -347,7 +347,7 @@ $$\rho_{total} = \rho_T + \rho_r \qquad \rho_r = \rho_i + \rho_d \qquad \rho_T =
 - $\rho_T$ comes from the lattice vibrations and grows linearly with $T$; $\rho_r$ is the residual part from impurities ($\rho_i$) and deformation defects ($\rho_d$) and does **not** depend on temperature [Session 13 Slides 14-16].
 - $\rho_0$ is the resistivity **at 0 $^\circ$C** and $\Delta T$ is the temperature in $^\circ$C.
 - **Solve for a temperature:** $T = \dfrac{\rho_T - \rho_0}{\rho_0\,\alpha_T}$; two metals with the same resistivity: $\rho_{0,1}(1 + \alpha_1T_1) = \rho_{0,2}(1 + \alpha_2T_2)$.
-- Example (Problem T6-01): $\rho_{Al,45} = 2.7\times10^{-6}(1 + 0.0039\times45) = 3.173\times10^{-6}\ \Omega\cdot\text{cm}$ and $T_{Ag} = (3.173 - 1.47)/(1.47\times0.0038) = 304.9\,^\circ$C with the rounded $3.173$ (the key gives $305\,^\circ$C).
+- Example (Problem T6-01): $\rho_{Al,45} = 2.7\times10^{-6}(1 + 0.0039\times45) = 3.173\times10^{-6}\ \Omega\cdot\text{cm}$ and $T_{Ag} = (3.173 - 1.47)/(1.47\times0.0038) = 304.9\,{}^\circ$C with the rounded $3.173$ (the key gives $305\,{}^\circ$C).
 
 | Metal | $\rho_0$ ($\mu\Omega\cdot\text{cm}$) | $\alpha_T$ ($^\circ\text{C}^{-1}$) |
 | :--- | ---: | ---: |

@@ -2,7 +2,7 @@
 type: concept
 subject: Advanced Maths
 unit: 4
-topic: "Tema 4: Systems of First-Order ODEs and the Phase Plane (lecture of Oct 13)"
+topic: "Topic 4: Systems of First-Order ODEs and the Phase Plane (lecture of Oct 13)"
 tags:
   - theory
   - key-concept

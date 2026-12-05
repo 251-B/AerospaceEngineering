@@ -294,7 +294,7 @@ def page(probs):
       <div class="topic-badge">Topic 3 &middot; Conservation Laws</div>
       <h1 class="page-title">Solved Problems: Official Collection CL1 to {last}</h1>
       <p class="page-meta">
-        Worked solutions to the conservation-laws collection of the Department of Thermal and Fluid Engineering, Universidad Carlos III de Madrid. Every problem restates the official statement, then follows four phases: (1) hypotheses, data and unknowns; (2) frames, control volume and its surfaces; (3) the balances; (4) interpretation, limits and dimensional check. The balances follow the method used in class: each one is written in full with the vanishing terms crossed out and the reason underneath, every surface integral is then evaluated surface by surface (the vertical line drawn under each integral), the wall terms are grouped (boxed) as the force on the body, and each result is boxed and numbered. Discrepancies found in the handwritten official solutions are flagged in the corresponding problem, and anything beyond the course material is marked as an extension. References to Notes.pdf are to Chapter 3 (Conservation laws).
+        Worked solutions to the conservation-laws collection of the Department of Thermal and Fluid Engineering, Universidad Carlos III de Madrid. Every problem restates the official statement, then works through hypotheses, data and unknowns; frames, control volume and its surfaces; the balances; and interpretation, limits and dimensional check. The balances follow the method used in class: each one is written in full with the vanishing terms crossed out and the reason underneath, every surface integral is then evaluated surface by surface (the vertical line drawn under each integral), the wall terms are grouped (boxed) as the force on the body, and each result is boxed and numbered. Discrepancies found in the handwritten official solutions are flagged in the corresponding problem, and anything beyond the course material is marked as an extension. References to Notes.pdf are to Chapter 3 (Conservation laws).
       </p>
     </div>
 
@@ -333,7 +333,7 @@ def sync(root, probs):
 
     s = (root / PROBLEMS_INDEX).read_text(encoding="utf-8")
     s = re.sub(r"Solved Problems: Conservation Laws \(CL1 to CL\d+\)", f"Solved Problems: Conservation Laws (CL1 to {last})", s)
-    desc = ("The 22 problems of the official conservation-laws collection, each restated and solved in four phases with the method used in class: every balance written in full with the vanishing terms crossed out, each surface integral evaluated surface by surface, and the wall terms grouped as the force on the body.")
+    desc = ("The 22 problems of the official conservation-laws collection, each restated and solved step by step with the method used in class: every balance written in full with the vanishing terms crossed out, each surface integral evaluated surface by surface, and the wall terms grouped as the force on the body.")
     s = re.sub(r'(<a href="topic-3-conservation-laws.html" class="topic-card">.*?<p class="topic-desc">).*?(</p>)', lambda m: m.group(1) + desc + m.group(2), s, flags=re.S)
     s = re.sub(r'(<a href="topic-3-conservation-laws.html".*?</svg>)\d+ Solved Problems', lambda m: m.group(1) + f"{n} Solved Problems", s, flags=re.S)
     write(root, PROBLEMS_INDEX, s)

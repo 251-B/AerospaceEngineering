@@ -43,6 +43,7 @@ _PROB_UNIT_RE = re.compile(r"\bT(\d+)\b")
 
 _CARD_RE = re.compile(r'<(?:article|div|details|section)\s+class="(?:problem-card|problem-box)[^"]*"\s+id="([^"]+)"(.{0,2500}?)class="problem-title"[^>]*>(.*?)</', re.S)
 _TAG_RE = re.compile(r"<[^>]+>")
+_AM_NOTE_RE = re.compile(r"^Problem - Ch(\d+)(?:-(I{1,2}))?-P(\d+)\b")
 _PROBLEM_NOTE_RE = re.compile(r"^Problem - (?:Bank\s+)?([A-Za-z]{0,4}\d+[a-z]?)\s+(.*)$")
 
 MAX_CHUNK_CHARS = 1400
@@ -201,6 +202,15 @@ def page_index(slug):
         if stem.startswith("Problem - EM-") and meta and meta.get("id"):   # Engineering Mechanics: id prob-NN / rb-NN is the card id
             hits = cards_by_id.get(meta["id"].lower(), [])
             return hits[0][1] if len(hits) == 1 else ""
+        am = _AM_NOTE_RE.match(stem)   # Advanced Maths: Ch4-I-P3 -> topic-4-part-1.html#e3, Ch2-P5 -> topic-2-problems.html#p5
+        if am:
+            ch, part, k = am.groups()
+            page = f"subjects/{slug}/problemas/topic-{ch}-" + (f"part-{len(part)}.html" if part else "problems.html")
+            for cid in (f"p{k}", f"e{k}"):
+                hit = [w for _, w in cards_by_id.get(cid, []) if w.startswith(page + "#")]
+                if hit:
+                    return hit[0]
+            return ""
         if kind == "theory" and stem.lower().startswith("topic ") and len(by_unit.get(unit, [])) == 1:
             return by_unit[unit][0]
         m = _PROBLEM_NOTE_RE.match(stem)

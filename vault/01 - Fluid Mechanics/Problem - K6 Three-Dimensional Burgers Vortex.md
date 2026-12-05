@@ -2,7 +2,7 @@
 type: problem
 subject: Fluid Mechanics
 unit: 2
-topic: "Tema 2: Flow Kinematics"
+topic: "Topic 2: Flow Kinematics"
 tags:
   - exam-problem
   - kinematics

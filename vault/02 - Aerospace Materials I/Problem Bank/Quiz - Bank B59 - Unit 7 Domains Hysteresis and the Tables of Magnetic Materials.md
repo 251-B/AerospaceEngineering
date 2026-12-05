@@ -61,7 +61,7 @@ b
 
 January 2016 ordinary final exam, Q7 (and Session 15, Slides 18-19 and 23-24): at 500 °C, any candidate must have $T_c > 500$ °C to remain ferromagnetic (ruling out Nanoperm at 475 °C). To withstand fields above 600 Oe, coercivity must satisfy $H_c > 600$ Oe (ruling out Alnico 1 at 440 Oe). Between Alnico 5 and Co₅Sm, Co₅Sm provides both far greater coercivity margin (9 500 Oe vs 640 Oe) and over four times the maximum energy product $(BH)_{\max}$ (25 000 000 vs 6 000 000 G·Oe) for energy storage.
 
-- a) Fails the temperature requirement: Nanoperm has the highest $(BH)_{\max}$ and $H_c$ in the table, but $T_c = 475\,^\circ\text{C} < 500\,^\circ\text{C}$, so it is paramagnetic at the service temperature.
+- a) Fails the temperature requirement: Nanoperm has the highest $(BH)_{\max}$ and $H_c$ in the table, but $T_c = 475\,{}^\circ\text{C} < 500\,{}^\circ\text{C}$, so it is paramagnetic at the service temperature.
 - c) Meets $T_c$ and barely meets $H_c > 600$ Oe, yet stores more than four times less magnetic energy per unit volume than Co₅Sm ($6\times10^6$ vs $25\times10^6$ G·Oe).
 - d) Fails the coercivity requirement: its $H_c = 440$ Oe is below the 600 Oe working field, so it would demagnetize.
 

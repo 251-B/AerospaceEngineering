@@ -25,10 +25,10 @@ Start here. This vault is the single source of truth of the repository: official
 | Subject | Notes | Words | Map | Study path (MOC) |
 | :--- | ---: | ---: | :--- | :--- |
 | Fluid Mechanics | 116 | 223.4k w | [[Map - Fluid Mechanics]] | [[Fluid Mechanics MOC]] |
-| Aerospace Materials I | 328 | 555.3k w | [[Map - Aerospace Materials I]] | [[Aerospace Materials I MOC]] |
+| Aerospace Materials I | 328 | 555.4k w | [[Map - Aerospace Materials I]] | [[Aerospace Materials I MOC]] |
 | Engineering Mechanics | 183 | 729.4k w | [[Map - Engineering Mechanics]] | [[Engineering Mechanics MOC]] |
 | Advanced Maths | 164 | 293.9k w | [[Map - Advanced Maths]] | [[Advanced Maths MOC]] |
-| Business Management | 130 | 152.6k w | [[Map - Business Management]] | [[Business Management MOC]] |
+| Business Management | 130 | 152.7k w | [[Map - Business Management]] | [[Business Management MOC]] |
 
 ## Note types
 

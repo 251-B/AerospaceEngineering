@@ -2,7 +2,7 @@
 type: problem
 subject: Advanced Maths
 unit: 5
-topic: "Tema 5: Coupled Nonlinear Systems and the Phase Plane"
+topic: "Topic 5: Coupled Nonlinear Systems and the Phase Plane"
 sources: "probls_ch5_2627.pdf - Exercise 3"
 difficulty: 2
 id: "e3"
