@@ -15,6 +15,14 @@
  */
 window.AE_UPDATES = [
   {
+    "id": "2026-12-06-step-titles-with-formulas",
+    "date": "2026-12-06",
+    "tag": "Portal",
+    "title": "Step buttons with formulas no longer show them twice",
+    "text": "On problem pages, a step whose title holds a formula could show that formula twice on its button. Step titles are now read once the page has finished loading.",
+    "link": "subjects/fluid-mechanics/problemas/topic-7-viscous-flow.html"
+  },
+  {
     "id": "2026-12-06-mechanics-problem-audit",
     "date": "2026-12-06",
     "tag": "Engineering Mechanics",

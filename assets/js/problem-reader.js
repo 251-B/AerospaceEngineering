@@ -82,14 +82,32 @@
     return [].filter.call(card.querySelectorAll(STEP), function (b) {
       return !b.parentElement.closest(STEP) && !b.matches('.mcq-item') && !b.querySelector(STATEMENT);
     }).map(function (block, i) {
-      // the first heading that names the step; an old "Phase 2 ·" prefix is left out of the chip
-      var title = '';
-      STEP_HEAD.split(', ').some(function (sel) {
-        var head = block.querySelector(sel);
-        title = textOf(head).replace(/^phase\s*\d+\s*[\u00b7:.\-\u2013\u2014]?\s*/i, '');
-        return !!title;
+      var step = { el: block, n: i };
+      stepTitle(step);
+      return step;
+    });
+  }
+
+  /* The first heading that names the step; an old "Phase 2 ·" prefix is left out of the chip. */
+  function stepTitle(step) {
+    var title = '';
+    STEP_HEAD.split(', ').some(function (sel) {
+      title = textOf(step.el.querySelector(sel)).replace(/^phase\s*\d+\s*[\u00b7:.\-\u2013\u2014]?\s*/i, '');
+      return !!title;
+    });
+    step.title = title || 'Step ' + (step.n + 1);
+  }
+
+  /* This script can run before KaTeX typesets the page (theme.js injects it, and it may run between the end
+     of parsing and the deferred auto-render), so a heading with math gave its raw "$...$" to a chip that
+     KaTeX then typeset. Once the page has loaded, the titles are read again from the typeset headings. */
+  function retitle() {
+    problems.forEach(function (p) {
+      p.steps.forEach(function (step) {
+        stepTitle(step);
+        if (step.chipText) { step.chipText.textContent = step.title; step.chip.title = step.title; }
       });
-      return { el: block, title: title || 'Step ' + (i + 1) };
+      if (p.steps.length) p.answer = answerIndex(p.steps);
     });
   }
 
@@ -122,6 +140,7 @@
       var t = document.createElement('span');
       t.className = 'pr-chip__t';
       t.textContent = step.title;
+      step.chipText = t;
       b.appendChild(n);
       b.appendChild(t);
       b.title = step.title;
@@ -419,8 +438,8 @@
     if (problems.length >= 2) buildRail();
     setMode(initialMode());
     document.addEventListener('keydown', onKey);
-    window.addEventListener('load', function () { recount(); kit.balanceAll(); });
-    if (document.readyState === 'complete') recount();
+    window.addEventListener('load', function () { retitle(); recount(); update(); kit.balanceAll(); });
+    if (document.readyState === 'complete') { retitle(); recount(); }
     window.addEventListener('resize', kit.balanceAll);
     setTimeout(kit.balanceAll, 800);   // after the formulas are typeset
     update();
