@@ -18,7 +18,7 @@ def _pt(r, deg):
         r"Plane $Ox_1y_1$, fixed in $S_1$, drawn at the configuration of part (i) ($\varphi = 30^\circ$, $\theta = -60^\circ$). "
         r"For $P$ the hypotenuse of the shaded triangle is $a$, the leg adjacent to $\varphi$ is $a\cos\varphi$ (along "
         r"$\mathbf i_1$) and the opposite one $a\sin\varphi$ (along $\mathbf j_1$); $Q$ works the same way with $2a$ and "
-        r"$\theta$ (here negative, below $Ox_1$). Polar bases $\mathbf e_r, \mathbf e_\varphi$ and $\mathbf e_r^Q, "
+        r"$\theta$ (here negative, below $Ox_1$). Polar bases $\mathbf e_r^P, \mathbf e_\varphi$ and $\mathbf e_r^Q, "
         r"\mathbf e_\theta$ in orange")
 def wire_plane():
     sc = Scene(720, 760, (360, 400), 140)
@@ -51,9 +51,9 @@ def wire_plane():
     unit(sc, B1, 90, 0.45, S(bold("j"), "1"), off=(-16, 6))
     sc.note(B1, "basis " + S("B", "1"), "TEXT", "start", 13, dx=4, dy=22)
     # polar bases
-    unit(sc, P, PHI, 0.55, S(bold("e"), "r"), "ACC", off=(10, -6))
+    unit(sc, P, PHI, 0.55, S(bold("e"), "r", "P"), "ACC", off=(10, -6))
     unit(sc, P, PHI + 90, 0.55, S(bold("e"), "φ"), "ACC", off=(-14, -2))
-    unit(sc, Q, THETA, 0.55, S(bold("e"), "r") + S("", "", "Q"), "ACC", off=(14, 14))
+    unit(sc, Q, THETA, 0.55, S(bold("e"), "r", "Q"), "ACC", off=(14, 14))
     unit(sc, Q, THETA + 90, 0.55, S(bold("e"), "θ"), "ACC", off=(16, -2))
     sc.mass(P, "P", r=7, name_off=(-18, 4))
     sc.mass(Q, "Q", r=7, name_off=(20, 8))
@@ -141,7 +141,7 @@ def fbd():
     e = _pt(1.0, PHI)
     n1 = (P[0] + 1.5 * e[0], P[1] + 1.5 * e[1])
     sc.vec(P, n1, None, "PINK", 2.8, head=11)
-    sc.label(n1, S(bold("N"), "1") + " " + S(bold("e"), "r", "P"), "PINK", "start", 16, weight="700", dx=8, dy=-14)
+    sc.label(n1, S("N", "1") + " " + S(bold("e"), "r", "P"), "PINK", "start", 16, dx=8, dy=-14)
     sc.note(n1, "(sign unknown)", "PINK", "start", 13, dx=8, dy=2)
     c1 = (P[0] + 1.4, P[1])
     _dvec(sc, P, c1, "PINK", 2.6)
@@ -157,7 +157,7 @@ def fbd():
     e2 = _pt(1.0, THETA)
     n3 = (Q[0] + 0.85 * e2[0], Q[1] + 0.85 * e2[1])
     sc.vec(Q, n3, None, "PINK", 2.8, head=11)
-    sc.label(n3, S(bold("N"), "3") + " " + S(bold("e"), "r", "Q"), "PINK", "start", 16, weight="700", dx=8, dy=0)
+    sc.label(n3, S("N", "3") + " " + S(bold("e"), "r", "Q"), "PINK", "start", 16, dx=8, dy=0)
     sc.note(n3, "(sign unknown)", "PINK", "start", 13, dx=8, dy=16)
     c2 = (Q[0] + 1.3, Q[1])
     _dvec(sc, Q, c2, "PINK", 2.6)
@@ -189,14 +189,14 @@ def fbd():
              weight="700", dx=-6, dy=-18)
     sc.label((Pc[0], Pc[1] + ln), "(inertia; drawn for φ̇ > 0)", "PINK", "end", 14, dx=-6, dy=-2)
     sc.vec(Pc, (Pc[0], Pc[1] - ln), None, "PINK", 2.8, head=11)
-    sc.label((Pc[0], Pc[1] - ln), S(bold("N"), "2") + " " + S(bold("k"), "1"), "PINK", "end", 16, weight="700", dx=-8, dy=6)
+    sc.label((Pc[0], Pc[1] - ln), S("N", "2") + " " + S(bold("k"), "1"), "PINK", "end", 16, dx=-8, dy=6)
     # Q: Coriolis down the page (dashed, theta = -60 deg and a positive rate), N4 up; labels to the right
     _dvec(sc, Qc, (Qc[0], Qc[1] - ln), "PINK", 2.6)
     sc.label((Qc[0], Qc[1] - ln), S(bold("F"), "COR", "Q") + " = −4 m Ω a θ̇ sin θ " + S(bold("k"), "1"), "PINK", "start", 16,
              weight="700", dx=10, dy=6)
     sc.label((Qc[0], Qc[1] - ln), "(inertia; drawn for θ̇ > 0)", "PINK", "start", 14, dx=10, dy=22)
     sc.vec(Qc, (Qc[0], Qc[1] + ln), None, "PINK", 2.8, head=11)
-    sc.label((Qc[0], Qc[1] + ln), S(bold("N"), "4") + " " + S(bold("k"), "1"), "PINK", "start", 16, weight="700", dx=10, dy=-4)
+    sc.label((Qc[0], Qc[1] + ln), S("N", "4") + " " + S(bold("k"), "1"), "PINK", "start", 16, dx=10, dy=-4)
     sc.mass(Pc, "P", r=6, name_off=(-14, -10))
     sc.mass(Qc, "Q", r=6, name_off=(14, -10))
     sc.note(R(-1.85, 0.95), "seen from above", "TEXT", "start", 13)

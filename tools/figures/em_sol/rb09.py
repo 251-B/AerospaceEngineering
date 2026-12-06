@@ -129,7 +129,7 @@ def fbd():
     sc.mass(O1, None, r=5, col="HEAD")
     sc.label(O1, S("O", "1"), "HEAD", "middle", 17, dx=-16, dy=-8)
     # forces
-    sc.vec(G, (G[0], G[1] - 0.7), "mg", "PINK", 3.4, name_off=(22, 4), size=17, head=12)
+    sc.vec(G, (G[0], G[1] - 0.7), "mg", "PINK", 3.4, name_off=(-22, 4), size=17, head=12)
     sc.vec(C, (C[0], C[1] + 0.6), "N", "PINK", 3.4, name_off=(16, 6), size=17, head=12)
     u = (-A[0], -A[1])
     n = math.hypot(*u)
@@ -137,11 +137,13 @@ def fbd():
     sc.vec(A, tip, None, "PINK", 3.4, head=12)
     sc.label(add(A, u, 0.5 / n), "k|" + S(bold("r"), "0", "A") + "|", "PINK", "end", 17, weight="700", dx=-4, dy=28)
     sc.dotp(G, 4.0)
-    sc.label(G, "G", "HEAD", "middle", 17, dx=18, dy=-6)
+    sc.label(G, "G", "HEAD", "middle", 17, dx=-16, dy=-8)
     for p, nm, dx, dy in ((A, "A", 14, 22), (B, "B", -10, -10), (C, "C", 16, 22), (D, "D", 16, 4)):
         sc.label(p, nm, "HEAD", "middle", 17, dx=dx, dy=dy)
     # positive sense of theta at G
     sc.line(G, (G[0] + 0.55, G[1]), "EDGE", 1.0, "4 3")
+    sc.line(G, add(G, iB, 0.55), "EDGE", 1.0, "4 3")          # x_B ray: theta runs from the horizontal to it
+    sc.label(add(G, iB, 0.55), _ax("x", "B"), "TEXT", "middle", 15, weight="700", dx=12, dy=-6)
     sc.arc(G, 0.30, 0, th, "GREEN", 1.7, head=True)
     sc.label(add(G, d(th / 2), 0.30), "θ", "GREEN", "middle", 16, dx=16, dy=0)
     return sc

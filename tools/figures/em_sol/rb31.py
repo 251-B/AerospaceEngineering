@@ -185,7 +185,9 @@ def out_sym(sc, p, kind, name, col, off, size=15):
         "the weights and the cylindrical joint of the cone.",
         r"Exploded view: the cone acts on the ball with $\mathbf F_I = N_I\mathbf n + F_{Ij}\mathbf j_1 + F_{It}\mathbf e_t$ "
         r"and the ball on the cone with $-\mathbf F_I$; the frame acts with $\mathbf F_Q$ and $\mathbf F_P$; the joint holds "
-        r"the cone normal to its axis only.")
+        r"the cone normal to its axis only. Each green arrow carries the name of a force on the ball, drawn in its sense "
+        r"(the wall pushes with $-N_P\mathbf i_1$, so the arrow of $N_P$ points along $-\mathbf i_1$); each orange arrow is "
+        r"its reaction, drawn reversed and named with a minus sign.")
 def exploded():
     sc = Scene(900, 600, (290, 300), 52)
     cx, fx, fz = -2.4, 1.6, -1.6                         # cone shifted by -1.2R, frame by (+0.8R, -0.8R)

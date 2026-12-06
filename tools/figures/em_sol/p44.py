@@ -44,9 +44,9 @@ def launch():
     # local horizontal (tangent plane), dashed through L
     sc.line((0.0, -1.2), (0.0, 1.95), "EDGE", 1.3, "7 5")
     sc.label((0.0, -1.2), "local horizontal (tangent plane)", "TEXT", "start", 14, italic=False, dx=10, dy=4)
-    sc.label((0.0, 0.93), V0 + " cos γ", "TEXT", "start", 15, italic=False, dx=14)
+    sc.label((0.0, 0.93), S("v", "0") + " cos γ", "TEXT", "start", 15, dx=14)
     sc.label((0.0, 0.75), "(adjacent, horizontal)", "TEXT", "start", 13, italic=False, dx=12)
-    sc.label((vt / 2 + 0.2, hz), V0 + " sin γ (opposite, vertical)", "TEXT", "middle", 15, italic=False, dy=-12)
+    sc.label((vt / 2 + 0.2, hz), S("v", "0") + " sin γ (opposite, vertical)", "TEXT", "middle", 15, dy=-12)
     # basis at L
     sc.vec(L, (1.4, 0.0), None, "BLUE", 2.8, head=11)
     sc.label((1.4, 0.0), ER + " = local vertical", "BLUE", "start", 16, dx=12, dy=-10)
@@ -98,7 +98,7 @@ def fbd():
     sc.label((-0.45, 0.45), K_, "HEAD", "start", 16, dx=14, dy=5)
     sc.line(O, P, "EDGE", 1.2, "6 5")
     arrow(sc, P, (-c, -s), RED, 3.6, 13, 0.8)
-    sc.label((1.6 * c, 1.6 * s), "F = −(μ m / " + S("r", None, "2") + ") " + ER + ",  μ = G M", RED, "start", 15, dx=12, dy=34)
+    sc.label((1.6 * c, 1.6 * s), bold("F") + " = −(μ m / " + S("r", None, "2") + ") " + ER + ",  μ = G M", RED, "start", 15, dx=12, dy=34)
     for d, nm, dx, dy, anc in (((c, s), ER, 8, 14, "start"), ((-s, c), ETH, -8, -6, "end")):
         tip = (P[0] + 0.6 * d[0], P[1] + 0.6 * d[1])
         sc.vec(P, tip, None, "BLUE", 2.6, head=10)
@@ -163,9 +163,9 @@ def orbit():
         arrow_head(sc.c, a, b, DARK, 12)
     # short axes i, j and k
     sc.vec(O, (1.5, 0.0), None, "EDGE", 1.3, head=8)
-    sc.label((1.5, 0.0), "i", "TEXT", "middle", 15, weight="700", dx=10, dy=-2)
+    sc.label((1.5, 0.0), I_, "TEXT", "middle", 15, weight="700", dx=10, dy=-2)
     sc.vec(O, (0.0, 0.6), None, "EDGE", 1.3, head=8)
-    sc.label((0.0, 0.6), "j", "TEXT", "end", 15, weight="700", dx=-8, dy=4)
+    sc.label((0.0, 0.6), J_, "TEXT", "end", 15, weight="700", dx=-8, dy=4)
     axis_out(sc, O, None)
     sc.label(O, K_, "HEAD", "end", 16, dx=-14, dy=-10)
     # launch point and velocity

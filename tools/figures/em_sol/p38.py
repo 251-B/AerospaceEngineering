@@ -103,6 +103,7 @@ def rotation_j():
     # toroidal basis at C (tilted by theta clockwise = th -35), grey copies of i0, k0
     basis_view(sc, C, -THETA, (I0, ""), (I1, K1), col="BLUE", L=1.2, u=1.2, axl=1.3, ang="θ", ra=0.55, rl=0.8,
                legs=("cos θ", None, "cos θ", "sin θ"), ls=14, cf=0.5, one=15, one2=15, l1dx=26)
+    sc.label((0.0, C[1] + 1.3), K0, "TEXT", "end", 16, weight="700", dx=-8, dy=4)   # grey copy of k0, left of the z0 axis
     sc.label((C[0] + 1.2 * math.cos(math.radians(THETA)), C[1] - 1.2 * math.sin(math.radians(THETA))), "−sin θ on " + K0, "TEXT", "middle", 14,
              dx=-8, dy=46)
     # projection of P on this plane

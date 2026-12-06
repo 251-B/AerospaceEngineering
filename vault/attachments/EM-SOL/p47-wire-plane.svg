@@ -33,13 +33,13 @@
 <text x="49.0" y="723.0" fill="#6b7280" font-size="13" font-weight="400" text-anchor="start" font-family="Newsreader, 'Times New Roman', Times, serif" style="font-variant-numeric:lining-nums">basis B<tspan baseline-shift="sub" font-size="70%">1</tspan></text>
 <line x1="481.2" y1="330.0" x2="542.2" y2="294.8" stroke="#f59e0b" stroke-width="2.6"/>
 <path d="M547.9,291.5 L541.3,300.3 L537.0,292.9 Z" fill="#f59e0b"/>
-<text x="557.9" y="285.5" fill="#f59e0b" font-size="17" font-weight="700" text-anchor="middle" font-family="Newsreader, 'Times New Roman', Times, serif" style="font-variant-numeric:lining-nums" font-style="italic"><tspan font-weight="700" font-style="normal">e</tspan><tspan baseline-shift="sub" font-size="70%">r</tspan></text>
+<text x="557.9" y="285.5" fill="#f59e0b" font-size="17" font-weight="700" text-anchor="middle" font-family="Newsreader, 'Times New Roman', Times, serif" style="font-variant-numeric:lining-nums" font-style="italic"><tspan font-weight="700" font-style="normal">e</tspan><tspan baseline-shift="sub" font-size="70%">r</tspan><tspan baseline-shift="super" font-size="70%">P</tspan></text>
 <line x1="481.2" y1="330.0" x2="446.0" y2="269.0" stroke="#f59e0b" stroke-width="2.6"/>
 <path d="M442.7,263.3 L451.5,269.9 L444.1,274.2 Z" fill="#f59e0b"/>
 <text x="428.7" y="261.3" fill="#f59e0b" font-size="17" font-weight="700" text-anchor="middle" font-family="Newsreader, 'Times New Roman', Times, serif" style="font-variant-numeric:lining-nums" font-style="italic"><tspan font-weight="700" font-style="normal">e</tspan><tspan baseline-shift="sub" font-size="70%">φ</tspan></text>
 <line x1="500.0" y1="642.5" x2="535.2" y2="703.5" stroke="#f59e0b" stroke-width="2.6"/>
 <path d="M538.5,709.2 L529.7,702.5 L537.1,698.3 Z" fill="#f59e0b"/>
-<text x="552.5" y="723.2" fill="#f59e0b" font-size="17" font-weight="700" text-anchor="middle" font-family="Newsreader, 'Times New Roman', Times, serif" style="font-variant-numeric:lining-nums" font-style="italic"><tspan font-weight="700" font-style="normal">e</tspan><tspan baseline-shift="sub" font-size="70%">r</tspan><tspan baseline-shift="sub" font-size="70%"></tspan><tspan baseline-shift="super" font-size="70%">Q</tspan></text>
+<text x="552.5" y="723.2" fill="#f59e0b" font-size="17" font-weight="700" text-anchor="middle" font-family="Newsreader, 'Times New Roman', Times, serif" style="font-variant-numeric:lining-nums" font-style="italic"><tspan font-weight="700" font-style="normal">e</tspan><tspan baseline-shift="sub" font-size="70%">r</tspan><tspan baseline-shift="super" font-size="70%">Q</tspan></text>
 <line x1="500.0" y1="642.5" x2="561.0" y2="607.3" stroke="#f59e0b" stroke-width="2.6"/>
 <path d="M566.7,604.0 L560.1,612.8 L555.8,605.3 Z" fill="#f59e0b"/>
 <text x="582.7" y="602.0" fill="#f59e0b" font-size="17" font-weight="700" text-anchor="middle" font-family="Newsreader, 'Times New Roman', Times, serif" style="font-variant-numeric:lining-nums" font-style="italic"><tspan font-weight="700" font-style="normal">e</tspan><tspan baseline-shift="sub" font-size="70%">θ</tspan></text>

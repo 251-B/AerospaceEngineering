@@ -3,7 +3,7 @@
 <polygon points="190.0,250.0 288.1,250.0 288.1,167.7" fill="#eab308" fill-opacity="0.22" stroke="#eab308" stroke-width="0.0" stroke-linejoin="round"/>
 <polygon points="190.0,250.0 190.0,151.9 107.7,151.9" fill="#eab308" fill-opacity="0.22" stroke="#eab308" stroke-width="0.0" stroke-linejoin="round"/>
 <polyline points="278.5,250.0 278.5,240.4 288.1,240.4" fill="none" stroke="#8a94a6" stroke-width="1.1" stroke-linejoin="round"/>
-<polyline points="199.6,151.9 199.6,161.5 190.0,161.5" fill="none" stroke="#8a94a6" stroke-width="1.1" stroke-linejoin="round"/>
+<polyline points="180.4,151.9 180.4,161.5 190.0,161.5" fill="none" stroke="#8a94a6" stroke-width="1.1" stroke-linejoin="round"/>
 <line x1="190.0" y1="250.0" x2="345.2" y2="250.0" stroke="#8a94a6" stroke-width="1.4"/>
 <path d="M350.0,250.0 L342.6,253.1 L342.6,246.9 Z" fill="#8a94a6"/>
 <text x="366.0" y="255.0" fill="#6b7280" font-size="16" font-weight="700" text-anchor="middle" font-family="Newsreader, 'Times New Roman', Times, serif" style="font-variant-numeric:lining-nums" font-style="italic"><tspan font-weight="700" font-style="normal">i</tspan><tspan baseline-shift="sub" font-size="70%">0</tspan></text>

@@ -9,10 +9,10 @@
 <path d="M365.6,204.7 L371.5,194.2 L377.2,201.6 Z" fill="#4b5563"/>
 <line x1="270.0" y1="440.0" x2="490.2" y2="440.0" stroke="#8a94a6" stroke-width="1.3"/>
 <path d="M495.0,440.0 L487.6,443.1 L487.6,436.9 Z" fill="#8a94a6"/>
-<text x="505.0" y="438.0" fill="#6b7280" font-size="15" font-weight="700" text-anchor="middle" font-family="Newsreader, 'Times New Roman', Times, serif" style="font-variant-numeric:lining-nums" font-style="italic">i</text>
+<text x="505.0" y="438.0" fill="#6b7280" font-size="15" font-weight="700" text-anchor="middle" font-family="Newsreader, 'Times New Roman', Times, serif" style="font-variant-numeric:lining-nums" font-style="italic"><tspan font-weight="700" font-style="normal">i</tspan></text>
 <line x1="270.0" y1="440.0" x2="270.0" y2="354.8" stroke="#8a94a6" stroke-width="1.3"/>
 <path d="M270.0,350.0 L273.1,357.4 L266.9,357.4 Z" fill="#8a94a6"/>
-<text x="262.0" y="354.0" fill="#6b7280" font-size="15" font-weight="700" text-anchor="end" font-family="Newsreader, 'Times New Roman', Times, serif" style="font-variant-numeric:lining-nums" font-style="italic">j</text>
+<text x="262.0" y="354.0" fill="#6b7280" font-size="15" font-weight="700" text-anchor="end" font-family="Newsreader, 'Times New Roman', Times, serif" style="font-variant-numeric:lining-nums" font-style="italic"><tspan font-weight="700" font-style="normal">j</tspan></text>
 <circle cx="270.0" cy="440.0" r="9" fill="none" stroke="#4b5563" stroke-width="1.8"/>
 <circle cx="270.0" cy="440.0" r="2.6" fill="#4b5563"/>
 <text x="256.0" y="430.0" fill="#4b5563" font-size="16" font-weight="400" text-anchor="end" font-family="Newsreader, 'Times New Roman', Times, serif" style="font-variant-numeric:lining-nums" font-style="italic"><tspan font-weight="700" font-style="normal">k</tspan></text>

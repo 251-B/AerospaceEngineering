@@ -112,7 +112,7 @@ def rotation_view():
     triangle(sc, [O, (u * c, 0.0), (u * c, u * s)], YELLOW, 0.22)
     triangle(sc, [O, (0.0, u * c), (-u * s, u * c)], YELLOW, 0.22)
     right_angle(sc, (u * c, 0.0), 180, 90, 0.12)
-    right_angle(sc, (0.0, u * c), 0, 270, 0.12)
+    right_angle(sc, (0.0, u * c), 180, 270, 0.12)
     fixed_axis(sc, O, 0, 2.0, S(bold("i"), "0"), off=(16, 5))
     fixed_axis(sc, O, 90, 2.0, S(bold("j"), "0"), off=(0, -10))
     i1 = (2.0 * c, 2.0 * s)
