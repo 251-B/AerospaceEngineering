@@ -112,12 +112,15 @@ def _mirror(root: pathlib.Path, katex: pathlib.Path, tmp: pathlib.Path) -> pathl
 def print_pdf(browser: str, url: str, out: pathlib.Path, budget_ms: int = 25000) -> bool:
     out.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as profile:  # Edge may still hold its lock file
-        proc = subprocess.run(
-            [browser, "--headless=new", "--disable-gpu", "--no-first-run", f"--user-data-dir={profile}",
-             "--allow-file-access-from-files", "--run-all-compositor-stages-before-draw",
-             f"--virtual-time-budget={budget_ms}", "--no-pdf-header-footer", "--print-to-pdf-no-header",
-             f"--print-to-pdf={out}", url],
-            capture_output=True, text=True, timeout=240)
+        try:  # a slow page fails alone instead of aborting the whole run
+            proc = subprocess.run(
+                [browser, "--headless=new", "--disable-gpu", "--no-first-run", f"--user-data-dir={profile}",
+                 "--allow-file-access-from-files", "--run-all-compositor-stages-before-draw",
+                 f"--virtual-time-budget={budget_ms}", "--no-pdf-header-footer", "--print-to-pdf-no-header",
+                 f"--print-to-pdf={out}", url],
+                capture_output=True, text=True, timeout=600)  # the longest problem pages need over 240 s
+        except subprocess.TimeoutExpired:
+            return False
     return proc.returncode == 0 and out.is_file() and out.stat().st_size > 1000
 
 

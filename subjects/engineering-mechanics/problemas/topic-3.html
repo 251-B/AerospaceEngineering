@@ -1538,13 +1538,13 @@ r^2\dot\theta &amp;= a v_0 \to 0 \quad &amp;\text{(the areal constant vanishes)}
   </div>
   <div class="derivation-body">
     <div class="derivation-steps">$$\begin{aligned}
-\dot{\mathbf i}_2 &amp;= \omega\,\mathbf j\times\mathbf i_1 = -\omega\,\mathbf k_1, \quad \dot{\mathbf k}_2 = \omega\,\mathbf j\times\mathbf k_1 = \omega\,\mathbf i_1, \quad \dot{\mathbf j} = \mathbf 0 \quad &amp;\text{($\mathcal B_1$ turns about $\mathbf j$ at the rate $\omega$; $\mathbf j\times\mathbf i_1 = -\mathbf k_1$, $\mathbf j\times\mathbf k_1 = \mathbf i_1$)} \\
-\dot{\mathbf e}_R &amp;= \cos\theta\,\dot\theta\,\mathbf i_1 + \sin\theta\,\dot{\mathbf i}_2 + \sin\theta\,\dot\theta\,\mathbf j \quad &amp;\text{(product rule; chain rule on $\sin\theta$, $-\cos\theta$)} \\
+\dot{\mathbf i}_1 &amp;= \omega\,\mathbf j\times\mathbf i_1 = -\omega\,\mathbf k_1, \quad \dot{\mathbf k}_1 = \omega\,\mathbf j\times\mathbf k_1 = \omega\,\mathbf i_1, \quad \dot{\mathbf j} = \mathbf 0 \quad &amp;\text{($\mathcal B_1$ turns about $\mathbf j$ at the rate $\omega$; $\mathbf j\times\mathbf i_1 = -\mathbf k_1$, $\mathbf j\times\mathbf k_1 = \mathbf i_1$)} \\
+\dot{\mathbf e}_R &amp;= \cos\theta\,\dot\theta\,\mathbf i_1 + \sin\theta\,\dot{\mathbf i}_1 + \sin\theta\,\dot\theta\,\mathbf j \quad &amp;\text{(product rule; chain rule on $\sin\theta$, $-\cos\theta$)} \\
 &amp;= \dot\theta\,\mathbf e_\theta - \omega\sin\theta\,\mathbf k_1 \quad &amp;\text{(grouped with $\mathbf e_\theta$)} \\
-\dot{\mathbf e}_\theta &amp;= -\sin\theta\,\dot\theta\,\mathbf i_1 + \cos\theta\,\dot{\mathbf i}_2 + \cos\theta\,\dot\theta\,\mathbf j = -\dot\theta\,\mathbf e_R - \omega\cos\theta\,\mathbf k_1 \quad &amp;\text{(same rules)} \\
-\dot{\mathbf k}_2 &amp;= \omega\left(\sin\theta\,\mathbf e_R + \cos\theta\,\mathbf e_\theta\right) \quad &amp;\text{($\mathbf i_1$ written in $\mathcal B_2$)}
+\dot{\mathbf e}_\theta &amp;= -\sin\theta\,\dot\theta\,\mathbf i_1 + \cos\theta\,\dot{\mathbf i}_1 + \cos\theta\,\dot\theta\,\mathbf j = -\dot\theta\,\mathbf e_R - \omega\cos\theta\,\mathbf k_1 \quad &amp;\text{(same rules)} \\
+\dot{\mathbf k}_1 &amp;= \omega\left(\sin\theta\,\mathbf e_R + \cos\theta\,\mathbf e_\theta\right) \quad &amp;\text{($\mathbf i_1$ written in $\mathcal B_2$)}
 \end{aligned}$$</div>
-    <div class="derivation-result">$$\boxed{\dot{\mathbf e}_R = \dot\theta\,\mathbf e_\theta - \omega\sin\theta\,\mathbf k_1, \quad \dot{\mathbf e}_\theta = -\dot\theta\,\mathbf e_R - \omega\cos\theta\,\mathbf k_1, \quad \dot{\mathbf k}_2 = \omega\left(\sin\theta\,\mathbf e_R + \cos\theta\,\mathbf e_\theta\right)}$$</div>
+    <div class="derivation-result">$$\boxed{\dot{\mathbf e}_R = \dot\theta\,\mathbf e_\theta - \omega\sin\theta\,\mathbf k_1, \quad \dot{\mathbf e}_\theta = -\dot\theta\,\mathbf e_R - \omega\cos\theta\,\mathbf k_1, \quad \dot{\mathbf k}_1 = \omega\left(\sin\theta\,\mathbf e_R + \cos\theta\,\mathbf e_\theta\right)}$$</div>
   </div>
   <p class="derivation-units"><strong>Units:</strong> $[\dot\theta] = [\omega] = [\mathrm{T^{-1}}]$</p>
   <p class="derivation-foot"><strong>Meaning:</strong> besides turning with $\theta$ inside the plane, the polar vectors are dragged out of the plane by the rotation of the circumference.</p>
@@ -1558,7 +1558,7 @@ r^2\dot\theta &amp;= a v_0 \to 0 \quad &amp;\text{(the areal constant vanishes)}
   <div class="derivation-body">
     <div class="derivation-steps">$$\begin{aligned}
 \mathbf v_0^P &amp;= L\,\dot{\mathbf e}_R = L\dot\theta\,\mathbf e_\theta - L\omega\sin\theta\,\mathbf k_1 \quad &amp;\text{($L$ constant)} \\
-\mathbf a_0^P &amp;= L\ddot\theta\,\mathbf e_\theta + L\dot\theta\,\dot{\mathbf e}_\theta - L\omega\cos\theta\,\dot\theta\,\mathbf k_1 - L\omega\sin\theta\,\dot{\mathbf k}_2 \quad &amp;\text{(product rule; $\omega$ constant; chain rule on $\sin\theta$)} \\
+\mathbf a_0^P &amp;= L\ddot\theta\,\mathbf e_\theta + L\dot\theta\,\dot{\mathbf e}_\theta - L\omega\cos\theta\,\dot\theta\,\mathbf k_1 - L\omega\sin\theta\,\dot{\mathbf k}_1 \quad &amp;\text{(product rule; $\omega$ constant; chain rule on $\sin\theta$)} \\
 &amp;= L\ddot\theta\,\mathbf e_\theta - L\dot\theta^2\,\mathbf e_R - 2L\omega\dot\theta\cos\theta\,\mathbf k_1 - L\omega^2\sin\theta\left(\sin\theta\,\mathbf e_R + \cos\theta\,\mathbf e_\theta\right) \quad &amp;\text{(derivatives of the unit vectors)} \\
 &amp;= -L\left(\dot\theta^2 + \omega^2\sin^2\theta\right)\mathbf e_R + L\left(\ddot\theta - \omega^2\sin\theta\cos\theta\right)\mathbf e_\theta - 2L\omega\dot\theta\cos\theta\,\mathbf k_1 \quad &amp;\text{(grouped)}
 \end{aligned}$$</div>
@@ -1676,7 +1676,7 @@ v^2(\theta_d) &amp;= v_0^2 - 2gL + 2gL\,\frac{2gL - v_0^2}{3gL} = \frac{v_0^2 - 
     <div class="derivation-result">$$\boxed{N(\theta) = \frac{m v_0^2}{L} - mg\left(2 - 3\cos\theta\right), \qquad \cos\theta_d = \frac{2gL - v_0^2}{3gL}}$$</div>
   </div>
   <p class="derivation-units"><strong>Units:</strong> $[m v_0^2/L] = [mg] = [\mathrm{M\,L\,T^{-2}}]$; $\cos\theta_d$ dimensionless: $[gL] = [v_0^2] = [\mathrm{L^2\,T^{-2}}]$</p>
-  <p class="derivation-foot"><strong>Meaning:</strong> contact is lost where the inward reaction would have to become a pull; it can only happen in the upper half, where the weight has an inward component (Eq. 4.37 is printed with $+F_t$; with the tension $-F_t\,\mathbf e_R$ of the notes the term is $-F_t$, as $-N$ here).</p>
+  <p class="derivation-foot"><strong>Meaning:</strong> contact is lost where the inward reaction would have to become a pull; it can only happen in the upper half, where the weight has an inward component.</p>
 </div>
 <div class="derivation-box">
   <div class="derivation-head">

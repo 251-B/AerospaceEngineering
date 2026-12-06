@@ -64,7 +64,7 @@ def polar_basis():
     f2, t2 = (0.0, L * c), (-L * s, L * c)
     triangle(sc, [O, f2, t2], ORANGE, 0.20)
     sc.dashed(f2, t2)
-    right_angle(sc, f2, 270, 0, 0.08)
+    right_angle(sc, f2, 270, 180, 0.08)
     sc.label((L * c / 2, 0.0), "cos θ", "TEXT", "middle", 15, dy=24)
     sc.label((L * c, L * s / 2), "sin θ", "TEXT", "start", 15, dx=10, dy=6)
     sc.label((0.0, L * c / 2), "cos θ", "TEXT", "start", 15, dx=10, dy=6)
@@ -203,12 +203,14 @@ def exploded():
             sc.label(pol(a, 3.3), "−" + nm("N", "A", "d"), ORANGE, "middle", 16, weight="700", dx=-30, dy=8)
             sc.label(pol(a, 4.0, -1.3), "−" + nm("F", "A", "d"), ORANGE, "middle", 16, weight="700", dx=14, dy=18)
         else:
-            sc.label(pol(a, 9.25), "c", "GREEN", "middle", 15, weight="700", dx=-10, dy=-8)
-            sc.label(pol(a, 8.0, 1.3), "c", "GREEN", "middle", 15, weight="700", dx=-8 if who == "B" else 12, dy=-10 if who == "B" else 4)
-            sc.label(pol(a, 5.4), "d", ORANGE, "middle", 15, weight="700", dx=10, dy=12)
-            sc.label(pol(a, 6.0, 1.3), "d", ORANGE, "middle", 15, weight="700", dx=-8, dy=-10)
-            sc.label(pol(a, 3.3), "d", ORANGE, "middle", 15, weight="700", dx=-12, dy=6)
-            sc.label(pol(a, 4.0, -1.3), "d", ORANGE, "middle", 15, weight="700", dx=10, dy=12)
+            # label offsets (px) per bearing, chosen so no label sits on an arrow: N^d, F^d, -N^d, -F^d
+            od = {"B": ((10, 22), (22, 6), (0, 24), (-30, 0)), "C": ((-34, 12), (20, 24), (-30, 8), (4, 26))}[who]
+            sc.label(pol(a, 9.25), nm("N", who, "c"), "GREEN", "middle", 14, weight="700", dx=-10, dy=-8)
+            sc.label(pol(a, 8.0, 1.3), nm("F", who, "c"), "GREEN", "middle", 14, weight="700", dx=-8 if who == "B" else 12, dy=-10 if who == "B" else 4)
+            sc.label(pol(a, 5.4), nm("N", who, "d"), ORANGE, "middle", 14, weight="700", dx=od[0][0], dy=od[0][1])
+            sc.label(pol(a, 6.0, 1.3), nm("F", who, "d"), ORANGE, "middle", 14, weight="700", dx=od[1][0], dy=od[1][1])
+            sc.label(pol(a, 3.3), "−" + nm("N", who, "d"), ORANGE, "middle", 14, weight="700", dx=od[2][0], dy=od[2][1])
+            sc.label(pol(a, 4.0, -1.3), "−" + nm("F", who, "d"), ORANGE, "middle", 14, weight="700", dx=od[3][0], dy=od[3][1])
     sc.note((1.6, 9.9), "cavity, fixed", "TEXT", "start", 14)
     # small basis at bearing A
     b1 = pol(th, 7.6, -2.6)

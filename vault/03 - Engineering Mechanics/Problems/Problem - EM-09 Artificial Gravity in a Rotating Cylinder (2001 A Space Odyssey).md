@@ -239,7 +239,7 @@ The free-body diagram of the astronaut in $S_1$ shows the floor force, the centr
 > $$\boxed{u_\theta = u\cos\gamma = -\omega R = -\sqrt{gR}\ \ (9.90\ \text{m/s}); \quad \text{running only around the hull: } u = \omega R \text{ against the rotation}}$$
 >
 > **Units:** $[\omega R] = [\mathrm{L\,T^{-1}}]$
-> **Meaning:** she must run against the rotation so fast that the part of her running around the hull cancels the speed of the floor; she is then at rest in inertial space (or drifts uniformly along the axis if she also runs along it), no force is needed and the floor slides under her feet. A speed below 9.90 m/s, a sprinter's speed, cannot achieve it.
+> **Meaning:** she must run against the rotation so fast that the part of her running around the hull cancels the speed of the floor; she is then at rest in inertial space (or drifts uniformly along the axis if she also runs along it), no force is needed and the floor slides under her feet. The required 9.90 m/s is close to a sprinter's top speed; any slower running cannot achieve it.
 
 | Part of the statement | Answer |
 | :--- | :--- |

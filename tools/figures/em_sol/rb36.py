@@ -130,7 +130,7 @@ def rot_phi():
     a, b = add(O, nv, 0.95), add(P, nv, 0.95)
     sc.dashed(O, add(O, nv, 1.02))
     sc.dashed(P, add(P, nv, 1.02))
-    sc.dim(a, b, sub("x", "1"), off=(-8, 24))
+    sc.dim(a, b, S("x", "1", "P"), off=(-8, 24))
     sc.mass(A, None, r=4.5, col="BLUE")
     sc.label(A, "A", "HEAD", "middle", 17, dx=18, dy=-10)
     return sc
@@ -187,7 +187,7 @@ def exploded():
     a, b = add(O, nv, 0.6), add(P, nv, 0.6)
     sc.dashed(O, add(O, nv, 0.66))
     sc.dashed(P, add(P, nv, 0.66))
-    sc.dim(a, b, sub("x", "1"), off=(-14, 18))
+    sc.dim(a, b, S("x", "1", "P"), off=(14, 22))
     # particle alone, 1.2 R outside along j1
     P2 = add(P, j1, 1.2 * Rc)
     sc.line(P, P2, "EDGE", 1.3, "6 5")
@@ -199,8 +199,8 @@ def exploded():
     sc.vec(P2, add(P2, d(-90 - gam), 1.4), None, "PINK", 3.4, head=13)
     sc.label(add(P2, d(-90 - gam), 1.4), "mg", "PINK", "start", 18, weight="700", dx=10, dy=14)
     # legend
-    sc.note((-4.2, -4.1), "F1: push of the motor, along the slot", "TEXT", "start", 13)
-    sc.note((-4.2, -4.5), "F2: push of the slot walls, normal to the slot", "TEXT", "start", 13)
+    sc.note((-4.2, -4.1), S("F", "1") + ": reaction of P on the motor, along the slot", "TEXT", "start", 13)
+    sc.note((-4.2, -4.5), S("F", "2") + ": reaction of P on the slot walls, normal to the slot", "TEXT", "start", 13)
     sc.note((P2[0] + 0.4, P2[1] + 0.9), "particle alone", "TEXT", "start", 13)
     sc.note((-2.9, 3.7), "cylinder", "TEXT", "start", 13)
     # bases

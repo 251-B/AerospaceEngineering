@@ -355,7 +355,7 @@ An empty homegeneous [sic] semi-sphere of mass $m$, radius $a$ and negligible th
 | (h) Integral (c), about the vertical through $G$ | $5\dot\psi\sin^2\theta + 8n_0\cos\theta = 12K/(ma^2)$ |
 | (i) Energy integral (d) | $\tfrac12\left(\tfrac{5}{12} + \tfrac14\sin^2\theta\right)a^2\dot\theta^2 + \tfrac{5a^2}{24}\dot\psi^2\sin^2\theta - \tfrac{ga}{2}\cos\theta = E'/m$ |
 
-`Problems.pdf` prints no answer for this problem (see [[Problem Set - Rigid Body Official Key]]), so the results are checked with limiting cases.
+**Check against the official key:** the key prints no answer for this problem (Problems.pdf, pp. 77 to 81 checked; see [[Problem Set - Rigid Body Official Key]]), so the results are checked with limiting cases.
 
 > [!derivation] Check: plane rocking and its small oscillations
 > **Law:** the first integrals with no precession and no spin; derivative of the energy integral with the chain rule; first-order expansion

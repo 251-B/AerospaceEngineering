@@ -28,7 +28,7 @@ where $A = 3B = 6m\ell^2$.
 * **(g)** Find three first integrals of motion (i.e., equations that do not depend on second derivatives). Justify your procedure.
 
 ![[attachments/EM/T7-RB38-figure.png]]
-*Figure: Axisymmetric body b hanging from $O$ by the string $OA$ of length $\ell$, with the centre of mass $G$ on the vertical through $O$, the frames $S_0$ ($\boldsymbol{i}_0$, $\boldsymbol{j}_0$, $\boldsymbol{k}_0$), $S_1$, $S_2$ and $S_b$, the gravity $\boldsymbol{g}$ and the angles $\psi$, $\theta$ and $\varphi$. Source: Problems.pdf, p. 67.*
+*Figure: Axisymmetric body b hanging from $O$ by the string $OA$ of length $\ell$, with the centre of mass $G$ on the vertical through $O$, the frames $S_0$ ($\boldsymbol{i}_0$, $\boldsymbol{j}_0$, $\boldsymbol{k}_0$), $S_1$, $S_2$ and $S_b$, the gravity $\boldsymbol{g}$ and the angles $\psi$ and $\theta$ (the spin angle $\varphi$ is not drawn). Source: Problems.pdf, p. 67.*
 
 ---
 
@@ -311,7 +311,7 @@ where $A = 3B = 6m\ell^2$.
 > **Source:** Notes.pdf, Eq. 12.13; Notes.pdf, Eq. 12.23; [Lecture 10, Slide 14]
 >
 > $$\begin{aligned}
-> 3\,\ddot\psi\,c &= 0 \ \Rightarrow\ \dot\psi = \text{const.} \quad &\text{($\mathbf k_2$ equation with zero rate of $\theta$; $c \neq 0$ for $\theta \lt \pi$)} \\
+> 3\,\ddot\psi\,c &= 0 \ \Rightarrow\ \dot\psi = \text{const.} \quad &\text{($\mathbf k_2$ equation with zero rate of $\theta$; $c \neq 0$ for $0 \lt \theta \lt \pi$, the range of the hanging body)} \\
 > \dot\varphi &= \omega_s + \dot\psi\,s = \text{const.} \quad &\text{(constant spin and constant $\theta$)} \\
 > 6\,\dot\psi^2sc + 2\left(\dot\varphi - \dot\psi\,s\right)\dot\psi\,c &= \frac{2g}{\ell}\,c \quad &\text{(nutation equation with zero rate and acceleration)} \\
 > 2\,\dot\psi^2s + \dot\varphi\,\dot\psi &= \frac{g}{\ell} \quad &\text{(divide by $2c$; $6 - 2 = 4$ times $\dot\psi^2 s$, halved)}
@@ -369,7 +369,7 @@ where $A = 3B = 6m\ell^2$.
 | (f) Constant $\theta$ | $\dot\psi(\dot\varphi + 2\dot\psi\sin\tfrac{\theta}{2}) = g/\ell$, with $\dot\psi$ and $\dot\varphi$ constant |
 | (g) First integrals | $\dot\varphi - \dot\psi\sin\tfrac{\theta}{2} = C_1$; $6\dot\psi\cos^2\tfrac{\theta}{2} - 2C_1\sin\tfrac{\theta}{2} = C_2$; $\tfrac12 m\ell^2[(\cos^2\tfrac{\theta}{2} + \tfrac32)\dot\theta^2 + 6\dot\psi^2\cos^2\tfrac{\theta}{2} + 2C_1^2] - 2mg\ell\sin\tfrac{\theta}{2} = E$ |
 
-`Problems.pdf` prints no answer for this problem (see [[Problem Set - Rigid Body Official Key]]), so the results are checked by consistency and limiting cases.
+**Check against the official key:** the key prints no answer for this problem (Problems.pdf, pp. 77 to 81 checked; see [[Problem Set - Rigid Body Official Key]]), so the results are checked by consistency and limiting cases.
 
 > [!derivation] Check: small swing about the vertical hanging position
 > **Law:** energy integral expanded to second order about the equilibrium; harmonic oscillator

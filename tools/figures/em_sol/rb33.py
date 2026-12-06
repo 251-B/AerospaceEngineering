@@ -123,9 +123,11 @@ def cone():
 
 # ------------------------------------------------------------------------------------------------ rb33-rot-phi
 @figure("rb33-rot-phi",
-        "View along the axle: the body basis i3, k3 turned by phi about j2 from its initial position along C2Q.",
-        r"Rotation about the axle $\mathbf j_2$ (⊗) by $\phi$. At $\phi = 0$, $\mathbf i_3$ points along $C_2Q$, which is "
-        r"$-\mathbf k_2$.")
+        "View along the axle: the body basis i3, k3 turned by phi about minus j2 from its initial position along C2Q.",
+        r"Rotation by $\phi$ about $-\mathbf j_2$ (⊙; the axle $\mathbf j_2$ points into the paper, ⊗), the sense drawn in "
+        r"the official figure: $\mathbf i_3$ turns from $C_2Q$ (that is, $-\mathbf k_2$) towards $+\mathbf i_2$, so "
+        r"$\mathbf i_3 = \sin\phi\,\mathbf i_2 - \cos\phi\,\mathbf k_2$ and "
+        r"$\mathbf k_3 = \cos\phi\,\mathbf i_2 + \sin\phi\,\mathbf k_2$.")
 def rot_phi():
     ph = 35.0
     c, s = math.cos(math.radians(ph)), math.sin(math.radians(ph))
@@ -139,33 +141,36 @@ def rot_phi():
     sc.line(O, (0.0, -R2), "EDGE", 1.2, "5 4")
     sc.mass((0.0, -R2), None, r=4.5, col="ACC")
     sc.label((0.0, -R2), "Q", "HEAD", "middle", 17, dx=14, dy=22)
-    sc.label((0.0, -1.5), S("C", "2") + "Q", "TEXT", "start", 15, dx=8, dy=0)
-    # triangle of i3: adjacent leg along -k2, opposite leg along -i2
-    i3, k3 = (-s, -c), (c, -s)
+    sc.label((0.0, -1.5), S("C", "2") + "Q", "TEXT", "end", 15, dx=-8, dy=0)
+    # triangle of i3: adjacent leg along -k2 (cos), opposite leg along +i2 (sin)
+    i3, k3 = (s, -c), (c, s)
     foot_i, foot_k = (0.0, -c), (c, 0.0)
     triangle(sc, [O, foot_i, i3], ORANGE, 0.20)
     sc.dashed(foot_i, i3)
     right_angle(sc, foot_i, 90, 0, 0.07)
+    # triangle of k3: adjacent leg along +i2 (cos), opposite leg along +k2 (sin)
     triangle(sc, [O, foot_k, k3], ORANGE, 0.20)
     sc.dashed(foot_k, k3)
-    right_angle(sc, foot_k, 180, 270, 0.07)
-    unit(sc, O, -90 - ph, 1.0, I3, "BLUE", off=(-14, 20))
-    unit(sc, O, -ph, 1.0, K3, "BLUE", off=(22, 12))
-    # arcs of phi, clockwise
-    sc.arc(O, 0.55, -90, -90 - ph, "GREEN", 1.7, head=True)
-    sc.arc(O, 0.55, 0, -ph, "GREEN", 1.7, head=True)
-    sc.label(add(O, d(-90 - ph / 2), 0.55), "φ", "GREEN", "middle", 17, dx=-14, dy=10)
-    sc.label(add(O, d(-ph / 2), 0.55), "φ", "GREEN", "middle", 17, dx=8, dy=-6)
-    # leg labels
-    sc.label((-s / 2, -c), "sin φ", "TEXT", "middle", 14, dy=-8)
-    sc.label((0.0, -0.41), "cos φ", "TEXT", "start", 14, dx=8, dy=6)
-    sc.label((c / 2, 0.0), "cos φ", "TEXT", "middle", 14, dy=-8)
-    sc.label((c, -s / 2), "sin φ", "TEXT", "start", 14, dx=8, dy=5)
-    # the axle into the paper
+    right_angle(sc, foot_k, 180, 90, 0.07)
+    unit(sc, O, -90 + ph, 1.0, I3, "BLUE", off=(16, 18))
+    unit(sc, O, ph, 1.0, K3, "BLUE", off=(16, -8))
+    # arcs of phi, counter-clockwise (positive about -j2, out of the paper)
+    sc.arc(O, 0.55, -90, -90 + ph, "GREEN", 1.7, head=True)
+    sc.arc(O, 0.55, 0, ph, "GREEN", 1.7, head=True)
+    sc.label(add(O, d(-90 + ph / 2), 0.55), "φ", "GREEN", "middle", 17, dx=4, dy=22)
+    sc.label(add(O, d(ph / 2), 0.55), "φ", "GREEN", "middle", 17, dx=16, dy=4)
+    # leg labels, outside the triangles
+    sc.label((s / 2, -c), "sin φ", "TEXT", "middle", 14, dy=20)
+    sc.label((0.0, -0.41), "cos φ", "TEXT", "end", 14, dx=-8, dy=5)
+    sc.label((c / 2, 0.0), "cos φ", "TEXT", "middle", 14, dy=20)
+    sc.label((c, s / 2), "sin φ", "TEXT", "start", 14, dx=8, dy=5)
+    # the axle into the paper; the rotation axis -j2 out of it
     axis_in(sc, O, None, "HEAD", 9)
     sc.label(O, J2 + " (⊗)", "HEAD", "end", 16, weight="700", dx=-16, dy=-14)
-    sc.label(O, S("C", "2"), "HEAD", "middle", 17, dx=18, dy=-26)
-    sc.note((-2.9, -2.5), "positive rotation about an axis into the paper looks clockwise", "TEXT", "start", 14)
+    sc.label(O, "−" + J2 + " (⊙)", "GREEN", "end", 16, weight="700", dx=-16, dy=8)
+    sc.label(O, S("C", "2"), "HEAD", "middle", 17, dx=-18, dy=-34)
+    sc.note((-2.9, -2.5), "φ is positive about −" + J2 + ", which points out of the paper: counter-clockwise here",
+            "TEXT", "start", 14)
     return sc
 
 

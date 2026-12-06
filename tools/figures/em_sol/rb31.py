@@ -235,7 +235,7 @@ def exploded():
     force(sc, Qf, (0, -1), 0.9, "−" + sub("N", "Q"), ORANGE, (26, 6))
     force(sc, Qf, (-1, 0), 1.3, "−" + sub("F", "Qx"), ORANGE, (-8, -14))
     out_sym(sc, Qf, "out", "−" + sub("F", "Qy"), ORANGE, (12, -12))
-    force(sc, Pf, (1, 0), 1.2, sub("N", "P"), ORANGE, (0, -12))
+    force(sc, Pf, (1, 0), 1.2, "−" + sub("N", "P"), ORANGE, (0, -12))  # pair label, like the other reactions on the frame
     force(sc, Pf, (0, -1), 1.1, "−" + sub("F", "Pz"), ORANGE, (42, 4))
     out_sym(sc, Pf, "out", "−" + sub("F", "Py"), ORANGE, (-58, 36))
     for p, nm, off in ((A, "A", (-14, -12)), (Q, "Q", (-16, -16)), (P, "P", (-14, -14)), (I_PT, "I", (-12, -12)),

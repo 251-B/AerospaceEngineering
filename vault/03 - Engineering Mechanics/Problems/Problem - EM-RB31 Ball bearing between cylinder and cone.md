@@ -445,7 +445,9 @@ The exploded view separates the ball, the cone and the frame. Each contact force
 | (f) Equations and indeterminacy | 12 equations (ball and cone) for 14 unknowns; $\ddot\theta = 0$, $F_{Qy} = F_{Py} = F_{Ij} = 0$; $F_{It}$ and $F_{Pz}$ free, the rest as in the box of part (f) |
 | (g) Maximum rate without slip | $\dot\theta_{\max} = \sqrt{15\mu g/(4R)}$, with $N_Q = 3mg$, $F_{Qx} = \tfrac45 mR\dot\theta^2$, $N_I = 2mg/\sin\beta$, $N_P = \tfrac{14}{5}mR\dot\theta^2 + 2mg\cot\beta$ |
 
-**Limiting cases and consistency:** the key prints no answer for this problem (Problems.pdf, pp. 77 to 81 checked).
+**Check against the official key:** the key prints no answer for this problem (Problems.pdf, pp. 77 to 81 checked).
+
+**Limiting cases and consistency:**
 
 * **Cylindrical inner race.** With $\beta$ tending to zero the cone becomes a cylinder of radius $R$ touching the ball at the height of $A$; part (d) then gives a ratio of 4 between the rates, the classic ball bearing: the inner race point at $I$ moves at twice the speed of the centre of the ball, whose speed is $2R$ times the rate of $\theta$.
 * **Ratio of the rates.** For $\beta$ equal to 30 degrees, $\kappa$ is about 4.17 (recomputed in part (d)); it is positive for every half-angle between 0 and a right angle, so the cone and the centre of the ball always turn in the same sense.

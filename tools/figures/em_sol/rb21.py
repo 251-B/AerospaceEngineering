@@ -108,7 +108,7 @@ def exploded():
     for sg, Gp, Wp, nm in ((1, G1, W1, "1"), (-1, G2, W2, "2")):
         fa = 160.0 if sg > 0 else 340.0                      # direction of F_i on the wheel
         qa0, qa1 = (330.0, 440.0) if sg > 0 else (150.0, 260.0)    # arc of Q_i on the wheel
-        ra0, ra1 = (100.0, 200.0) if sg > 0 else (280.0, 380.0)    # arc of -Q_i on the rod
+        ra0, ra1 = (200.0, 100.0) if sg > 0 else (380.0, 280.0)    # arc of -Q_i on the rod: opposite (clockwise) sense
         # on the rod: -F_i, -Q_i
         sc.mass(Gp, None, r=4.5, col="BLUE")
         sc.vec(Gp, add(Gp, d(fa + 180.0), 1.2), None, ORANGE, 3.0, head=12)
@@ -125,7 +125,7 @@ def exploded():
                  dy=(-6 if sg > 0 else 16))
         sc.spin(Wp, 0.42, qa0, qa1, "", ORANGE)
         sc.label(add(Wp, d((qa0 + qa1) / 2 + 20 * sg), 0.42), S("Q", nm), ORANGE, "middle", 16, weight="700",
-                 dx=(18 if sg > 0 else -18), dy=(-10 if sg > 0 else 18))
+                 dx=(18 if sg > 0 else 100), dy=(-10 if sg > 0 else 80))
         sc.dashed(Gp, Wp)
         _ellipse_arc(sc, add(Wp, ub, 0.8 * sg), PH, 0.14, 0.62, -110.0, 120.0, "BLUE")
         sc.label(add(Wp, ub, 1.5 * sg), "rate of " + S("φ", nm), "BLUE", "start" if sg > 0 else "end", 15, weight="700",

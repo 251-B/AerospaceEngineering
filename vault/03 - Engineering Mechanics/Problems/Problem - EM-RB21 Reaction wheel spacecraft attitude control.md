@@ -236,7 +236,10 @@ $$\boldsymbol\omega_{b0}(t = 0) = \frac{\Omega}{\sqrt{2}} \left[ \frac{1}{\sqrt{
 > &= \frac{ML^2}{2}\left(-\dot\varphi\,\mathbf j_b + \dot\theta\cos\varphi\,\mathbf k_b\right) \quad &\text{(expand along the first row)} \\
 > \mathbf H_G &= \mathbf H_G^b + \sum_i\left(\mathbf H_{G_i}^{w_i} + M\,\mathbf r_G^{G_i}\times\mathbf v_0^{G_i}\right) \quad &\text{(sum over the three bodies)} \\
 > &= \frac{MR^2}{2}\left(2\dot\theta\sin\varphi + \dot\phi_1 + \dot\phi_2\right)\mathbf i_b + \left(ML^2 + \frac{MR^2}{2}\right)\left(-\dot\varphi\,\mathbf j_b + \dot\theta\cos\varphi\,\mathbf k_b\right) \quad &\text{(part (c); collect)} \\
-> T_0 &= \frac12\,8M\left(v_0^G\right)^2 + \left(\frac{ML^2}{2} + \frac{MR^2}{4}\right)\left(\dot\varphi^2 + \dot\theta^2\cos^2\varphi\right) + \frac{MR^2}{4}\sum_i\left(\dot\theta\sin\varphi + \dot\phi_i\right)^2 \quad &\text{(Eq. 11.31 per body; cross terms in the velocity of $G$ cancel)}
+> T^b &= \frac12\,6M\left(v_0^G\right)^2 + \frac12\,\frac{ML^2}{2}\left(\dot\varphi^2 + \dot\theta^2\cos^2\varphi\right) \quad &\text{(Koenig for the rod: no spin term, its axial moment is zero)} \\
+> T^{w_i} &= \frac12\,M\left|\mathbf v_0^G \pm \frac L2\,\mathbf u\right|^2 + \frac12\,\frac{MR^2}{4}\left(\dot\varphi^2 + \dot\theta^2\cos^2\varphi\right) + \frac12\,\frac{MR^2}{2}\left(\dot\theta\sin\varphi + \dot\phi_i\right)^2 \quad &\text{(Koenig for wheel $i$; plus sign for $G_1$, minus for $G_2$)} \\
+> T^{w_1} + T^{w_2} &= M\left(v_0^G\right)^2 + \frac{ML^2}{4}\left(\dot\varphi^2 + \dot\theta^2\cos^2\varphi\right) + \frac{MR^2}{4}\left(\dot\varphi^2 + \dot\theta^2\cos^2\varphi\right) + \frac{MR^2}{4}\sum_i\left(\dot\theta\sin\varphi + \dot\phi_i\right)^2 \quad &\text{(expand the squares; the cross terms $\pm\tfrac L2\,\mathbf v_0^G\cdot\mathbf u$ cancel; $\mathbf u\cdot\mathbf u$ from its components)} \\
+> T_0 = T^b + T^{w_1} + T^{w_2} &= \frac12\,8M\left(v_0^G\right)^2 + \left(\frac{ML^2}{2} + \frac{MR^2}{4}\right)\left(\dot\varphi^2 + \dot\theta^2\cos^2\varphi\right) + \frac{MR^2}{4}\sum_i\left(\dot\theta\sin\varphi + \dot\phi_i\right)^2 \quad &\text{(sum of the three partial energies, Eq. 11.31)}
 > \end{aligned}$$
 >
 > $$\boxed{\mathbf p_0 = 8M\,\mathbf v_0^G, \quad \mathbf H_G = \frac{MR^2}{2}\left(2\dot\theta\sin\varphi + \dot\phi_1 + \dot\phi_2\right)\mathbf i_b + \left(ML^2 + \frac{MR^2}{2}\right)\left(-\dot\varphi\,\mathbf j_b + \dot\theta\cos\varphi\,\mathbf k_b\right), \quad T_0 = 4M\left(v_0^G\right)^2 + \left(\frac{ML^2}{2} + \frac{MR^2}{4}\right)\left(\dot\varphi^2 + \dot\theta^2\cos^2\varphi\right) + \frac{MR^2}{4}\left[\left(\dot\theta\sin\varphi + \dot\phi_1\right)^2 + \left(\dot\theta\sin\varphi + \dot\phi_2\right)^2\right]}$$
@@ -406,7 +409,7 @@ No external load acts. The exploded view cuts each wheel from the rod at its axl
 | Initial rates (from the data) | $\dot\theta(0) = \Omega/\sqrt2$, $\dot\varphi(0) = -\Omega/\sqrt2$ |
 | Value of the conserved angular momentum | $\mathbf H_G = \tfrac{\sqrt2 M\Omega}{8}[(3R^2 - 2L^2)\,\mathbf i_0 + 2(2L^2 + R^2)\,\mathbf j_0 + (2L^2 + 5R^2)\,\mathbf k_0]$ |
 
-`Problems.pdf` prints no answer for this problem (see [[Problem Set - Rigid Body Official Key]]), so the results are checked with a second route and limiting cases.
+**Check against the official key:** the key prints no answer for this problem (Problems.pdf, pp. 77 to 81 checked; see [[Problem Set - Rigid Body Official Key]]), so the results are checked with a second route and limiting cases.
 
 > [!derivation] Check: total angular momentum with the wheels locked
 > **Law:** angular momentum of one rigid body about its centre of mass, with the tensor of the assembly

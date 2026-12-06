@@ -15,10 +15,10 @@
 <polyline points="260.0,230.6 249.5,230.6 249.5,220.1" fill="none" stroke="#8a94a6" stroke-width="1.1" stroke-linejoin="round"/>
 <line x1="260.0" y1="350.0" x2="384.2" y2="278.3" stroke="#3b82f6" stroke-width="2.6"/>
 <path d="M389.9,275.0 L383.3,283.8 L379.0,276.4 Z" fill="#3b82f6"/>
-<text x="407.9" y="265.0" fill="#3b82f6" font-size="17" font-weight="700" text-anchor="middle" font-family="Newsreader, 'Times New Roman', Times, serif" style="font-variant-numeric:lining-nums" font-style="italic"><tspan font-weight="700" font-style="normal">y</tspan><tspan baseline-shift="sub" font-size="70%">B</tspan></text>
+<text x="407.9" y="265.0" fill="#3b82f6" font-size="17" font-weight="700" text-anchor="middle" font-family="Newsreader, 'Times New Roman', Times, serif" style="font-variant-numeric:lining-nums" font-style="italic"><tspan font-weight="700" font-style="normal">j</tspan><tspan baseline-shift="sub" font-size="70%">B</tspan></text>
 <line x1="260.0" y1="350.0" x2="188.3" y2="225.8" stroke="#3b82f6" stroke-width="2.6"/>
 <path d="M185.0,220.1 L193.8,226.7 L186.4,231.0 Z" fill="#3b82f6"/>
-<text x="179.0" y="206.1" fill="#3b82f6" font-size="17" font-weight="700" text-anchor="middle" font-family="Newsreader, 'Times New Roman', Times, serif" style="font-variant-numeric:lining-nums" font-style="italic"><tspan font-weight="700" font-style="normal">z</tspan><tspan baseline-shift="sub" font-size="70%">B</tspan></text>
+<text x="179.0" y="206.1" fill="#3b82f6" font-size="17" font-weight="700" text-anchor="middle" font-family="Newsreader, 'Times New Roman', Times, serif" style="font-variant-numeric:lining-nums" font-style="italic"><tspan font-weight="700" font-style="normal">k</tspan><tspan baseline-shift="sub" font-size="70%">B</tspan></text>
 <text x="325.0" y="374.0" fill="#6b7280" font-size="15" font-weight="400" text-anchor="middle" font-family="Newsreader, 'Times New Roman', Times, serif" style="font-variant-numeric:lining-nums" font-style="italic">cos φ</text>
 <text x="398.9" y="317.5" fill="#6b7280" font-size="15" font-weight="400" text-anchor="start" font-family="Newsreader, 'Times New Roman', Times, serif" style="font-variant-numeric:lining-nums" font-style="italic">sin φ</text>
 <text x="222.5" y="212.1" fill="#6b7280" font-size="15" font-weight="400" text-anchor="middle" font-family="Newsreader, 'Times New Roman', Times, serif" style="font-variant-numeric:lining-nums" font-style="italic">−sin φ</text>

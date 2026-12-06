@@ -36,7 +36,7 @@ The planar equilateral triangle has side length $a$ and uniform mass $m$. It mov
 
 * **Physical system:** a homogeneous equilateral triangular plate $ABC$ of side $a$ and mass $m$, moving in the vertical plane $Oxy$. The vertex $A$ is tied to $O$ by a spring of stiffness $k$ and zero natural length; the centre of mass $G$ slides without friction along the vertical line through the point at abscissa $2a$. Gravity acts along $-\mathbf j$ (read from the figure).
 * **Fixed frame:** $S_0\{O; \mathcal B_0\}$, $\mathbf i$ horizontal to the right, $\mathbf j$ vertical upwards, $\mathbf k$ out of the paper (⊙). It is inertial.
-* **Body frames:** $S_B\{G; \mathbf i_B, \mathbf j_B, \mathbf k\}$, with $\mathbf j_B$ along the axis of symmetry from $G$ towards $A$ and $\mathbf i_B$ parallel to $BC$, from $B$ towards $C$; and the frame $x_1y_1$ of the left figure, parallel to it, with origin at the midpoint $M$ of $BC$ (read from the figure: $Mx_1$ along $BC$, $My_1$ through $A$).
+* **Body frames:** $S_B\{G; \mathbf i_B, \mathbf j_B, \mathbf k\}$, with $\mathbf j_B$ along the axis of symmetry from $G$ towards $A$ and $\mathbf i_B$ parallel to $BC$, from $B$ towards $C$; and the frame $x_1y_1$ of the left figure (unit vectors $\mathbf i_1$, $\mathbf j_1$), parallel to it, with origin at the midpoint $M$ of $BC$ (read from the figure: $Mx_1$ along $BC$, $My_1$ through $A$).
 * **Coordinates:** the height $y_G$ of $G$ and the angle $\theta$ from $\mathbf i$ to $\mathbf i_B$, positive counterclockwise about $\mathbf k$ (the figure draws it between $OX$ and the line of $GX_B$).
 * **Degrees of freedom:** a rigid body in plane motion has three (two coordinates of $G$ and one angle); the guide fixes the abscissa of $G$, which leaves two, $y_G$ and $\theta$.
 * **Unknowns of the dynamics:** $y_G(t)$, $\theta(t)$ and the guide reaction $R$ (a force along $\mathbf i$, because a smooth guide cannot push along its own direction). Three scalar equations are needed: the two components of the force equation and the component along $\mathbf k$ of the moment equation.
@@ -200,7 +200,7 @@ The planar equilateral triangle has side length $a$ and uniform mass $m$. It mov
 > $$\boxed{\bar{\bar I}_G = \frac{m a^2}{24}\begin{bmatrix} 1 & 0 & 0 \cr 0 & 1 & 0 \cr 0 & 0 & 2 \end{bmatrix}_{BB}, \qquad I_G = I_{z_B} = \frac{m a^2}{12}}$$
 >
 > **Units:** $[\mathrm M][\mathrm L^2]$
-> **Meaning:** the moment of inertia about the axis through $G$ normal to the plate, the one that governs the rotation in the plane, is $ma^2/12$. The two in-plane moments are equal, as they must be for a body with threefold symmetry.
+> **Meaning:** the moment of inertia about the axis through $G$ normal to the plate, the one that governs the rotation in the plane, is $ma^2/12$; the plate moves in its own plane, so its angular velocity lies along $\mathbf k$ and only this moment, $I_G$, enters the equations. The two in-plane moments are equal, as they must be for a body with threefold symmetry.
 
 ### Linear Momentum, Angular Momentum and Kinetic Energy
 

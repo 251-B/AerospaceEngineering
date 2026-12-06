@@ -293,7 +293,9 @@ The exploded view separates the disk and the bar at the pin $C$. The pin acts on
 | (e) Kinetic energies | $T^D = \tfrac{mR^2}{4}\dot\theta^2$; $T^B = mR^2\dot\theta^2 + \tfrac{mL^2}{3}\dot\varphi^2 - mRL\dot\theta\dot\varphi\sin(\varphi - \theta)$ |
 | (f) Equation free of unknowns | $\tfrac54 mR^2\dot\theta^2 + \tfrac{mL^2}{3}\dot\varphi^2 - mRL\dot\theta\dot\varphi\sin(\varphi - \theta) + 2mgR\sin\theta + mgL\cos\varphi + \tfrac k2(R\cos\theta - L\sin\varphi)^2 = \tfrac{mgLh}{\sqrt{R^2 + h^2}} + \tfrac{kR^2}{2}\left(1 - \tfrac{L}{\sqrt{R^2 + h^2}}\right)^2$ |
 
-**Limiting cases and consistency:** the key prints no answer for this problem (Problems.pdf, pp. 77 to 81 checked).
+**Check against the official key:** the key prints no answer for this problem (Problems.pdf, pp. 77 to 81 checked).
+
+**Limiting cases and consistency:**
 
 * **Bar tangent to the disk.** Where the sine of $\theta$ equals $R/h$, part (b) gives a zero rate of $\varphi$: the bar is then tangent to the disk at $C$ (shown in the Meaning line of part (b)), so $C$ moves along the line of the bar and the bar slides over the knob without turning. In the same configuration $\varphi$ equals $\theta$ and the cross term of part (e) vanishes, consistently.
 * **Bar vertical.** With $\theta$ equal to $\pi/2$, $C$ is right below $K$ and part (b) gives $\varphi$ zero, with the distance $s$ equal to the difference of $h$ and $R$.

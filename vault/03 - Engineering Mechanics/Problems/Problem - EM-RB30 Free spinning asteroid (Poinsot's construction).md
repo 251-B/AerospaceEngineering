@@ -209,7 +209,7 @@ $G$ is the centre of mass by the statement, and the tensor at $G$ is given in $\
 > $$\begin{aligned}
 > \mathbf H_{G0}^b &= \bar{\bar I}_G\cdot\boldsymbol\omega_{b0} = m\ell^2\left(2\omega_{xb}\,\mathbf i_b + 4\omega_{yb}\,\mathbf j_b + 8\omega_{zb}\,\mathbf k_b\right) \quad &\text{(Eq. 11.21 at $G$, Eq. 15.9)} \\
 > \mathbf H_{G0}^b(0) &= m\ell^2\left(2\cdot 0\,\mathbf i_b + 4\cdot\frac2\tau\,\mathbf j_b + 8\cdot\frac1\tau\,\mathbf k_b\right) = \frac{m\ell^2}{\tau}\left(8\,\mathbf j_b + 8\,\mathbf k_b\right) \quad &\text{(initial components)} \\
-> \left|\mathbf H_{G0}^b\right| &= \frac{m\ell^2}{\tau}\sqrt{0 + 64 + 64} = 8\sqrt2\,\frac{m\ell^2}{\tau} \quad &\text{(orthonormal basis)} \\
+> \left|\mathbf H_{G0}^b(0)\right| &= \frac{m\ell^2}{\tau}\sqrt{0 + 64 + 64} = 8\sqrt2\,\frac{m\ell^2}{\tau} \quad &\text{(orthonormal basis)} \\
 > \left[\mathbf H_{G0}^b(0)\right]_0 &= [{}_0R_b]_{t = 0}\begin{bmatrix} 0 \cr 8 \cr 8 \end{bmatrix}\frac{m\ell^2}{\tau} = \begin{bmatrix} 0 - 8 + 0 \cr 0 + 0 - 4\sqrt3 \cr 0 + 0 + 4 \end{bmatrix}\frac{m\ell^2}{\tau} \quad &\text{(initial matrix times the body components)}
 > \end{aligned}$$
 >
@@ -353,20 +353,20 @@ No force acts on the asteroid (it floats freely in space): the free-body diagram
 > **Law:** intersection of the energy ellipsoid with the ellipsoid of constant magnitude of the angular momentum
 > **Source:** Notes.pdf, Eq. 15.29; Notes.pdf, Eq. 15.33; Notes.pdf, Sec. 15.4
 >
-> In units of the inverse of $\tau$, the energy gives the first row and the square of the magnitude of the angular momentum (divided by the square of $m\ell^2$) gives the second; the other rows combine them to remove one component at a time.
+> The energy gives the first row and the square of the magnitude of the angular momentum (divided by the square of $m\ell^2$) gives the second; the other rows combine them to remove one component at a time.
 >
 > $$\begin{aligned}
-> 2\omega_{xb}^2 + 4\omega_{yb}^2 + 8\omega_{zb}^2 &= 24 \quad &\text{(twice the energy, divided by $m\ell^2$)} \\
-> 4\omega_{xb}^2 + 16\omega_{yb}^2 + 64\omega_{zb}^2 &= 128 \quad &\text{(square of the magnitude, Eq. 15.33)} \\
-> 3\omega_{xb}^2 + 4\omega_{yb}^2 &= 16 \quad &\text{(8 times the first row minus the second, divided by 4)} \\
-> 8\omega_{zb}^2 - \omega_{xb}^2 &= 8 \quad &\text{(the second row minus 4 times the first, divided by 4)} \\
-> \omega_{yb}^2 + 6\,\omega_{zb}^2 &= 10 \quad &\text{(the second row minus 2 times the first, divided by 8)} \\
-> \omega_{zb}^2 &= 1 + \frac{\omega_{xb}^2}{8} \ge 1, \qquad \omega_{xb}^2 \le \frac{16}{3}, \qquad \omega_{yb}^2 \le 4 \quad &\text{(ranges: squares are non-negative)}
+> 2\omega_{xb}^2 + 4\omega_{yb}^2 + 8\omega_{zb}^2 &= \frac{24}{\tau^2} \quad &\text{(twice the energy, divided by $m\ell^2$)} \\
+> 4\omega_{xb}^2 + 16\omega_{yb}^2 + 64\omega_{zb}^2 &= \frac{128}{\tau^2} \quad &\text{(square of the magnitude, Eq. 15.33)} \\
+> 3\omega_{xb}^2 + 4\omega_{yb}^2 &= \frac{16}{\tau^2} \quad &\text{(8 times the first row minus the second, divided by 4)} \\
+> 8\omega_{zb}^2 - \omega_{xb}^2 &= \frac{8}{\tau^2} \quad &\text{(the second row minus 4 times the first, divided by 4)} \\
+> \omega_{yb}^2 + 6\,\omega_{zb}^2 &= \frac{10}{\tau^2} \quad &\text{(the second row minus 2 times the first, divided by 8)} \\
+> \omega_{zb}^2 &= \frac{1}{\tau^2} + \frac{\omega_{xb}^2}{8} \ge \frac{1}{\tau^2}, \qquad \omega_{xb}^2 \le \frac{16}{3\tau^2}, \qquad \omega_{yb}^2 \le \frac{4}{\tau^2} \quad &\text{(ranges: squares are non-negative)}
 > \end{aligned}$$
 >
 > $$\boxed{\text{polhode: } 3\omega_{xb}^2 + 4\omega_{yb}^2 = \frac{16}{\tau^2}, \quad 1 \le \tau\omega_{zb} \le \sqrt{5/3} \approx 1.291, \quad \left|\tau\omega_{xb}\right| \le \frac{4}{\sqrt3} \approx 2.309, \quad \left|\tau\omega_{yb}\right| \le 2}$$
 >
-> **Units:** $[\mathrm{T^{-2}}]$ in every row (the factors of $\tau$ restored)
+> **Units:** $[\mathrm{T^{-2}}]$ in every row
 > **Meaning:** the third component of the angular velocity never vanishes and keeps the sign it had at the start (positive), so the polhode is a closed curve around plus $\mathbf k_b$, the major axis of inertia (shortest semi-axis of the ellipsoid), whose projection on the plane of $\mathbf i_b$ and $\mathbf j_b$ is the ellipse of the boxed equation. The initial angular velocity sits on it at the end of the $\mathbf j_b$ semi-axis of that ellipse, where the third component takes its smallest value, 1 over $\tau$. The motion is not a rotation about the intermediate axis: the second row minus 4 times the first is 32, positive, which is the sign of a polhode about the major axis (zero would be the separatrix through the intermediate axis). The polhode does not pass through any principal axis, where the right-hand sides of Euler's equations would all vanish, so the tip of the angular velocity never stops on it and travels round it periodically, in the sense from plus $\mathbf j_b$ towards minus $\mathbf i_b$ found in Euler's equations at the start.
 
 > [!derivation] Part (f): the herpolhode lies in an annulus of the plane

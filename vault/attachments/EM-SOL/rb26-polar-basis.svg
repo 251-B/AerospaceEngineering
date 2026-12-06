@@ -28,7 +28,7 @@
 <polyline points="573.9,440.0 573.9,435.0 578.9,435.0" fill="none" stroke="#8a94a6" stroke-width="1.1" stroke-linejoin="round"/>
 <polygon points="450.0,440.0 450.0,311.1 375.6,311.1" fill="#f59e0b" fill-opacity="0.2" stroke="#f59e0b" stroke-width="0.0" stroke-linejoin="round"/>
 <line x1="450.0" y1="311.1" x2="375.6" y2="311.1" stroke="#8a94a6" stroke-width="1.1" stroke-dasharray="5 4"/>
-<polyline points="450.0,316.1 455.0,316.1 455.0,311.1" fill="none" stroke="#8a94a6" stroke-width="1.1" stroke-linejoin="round"/>
+<polyline points="450.0,316.1 445.0,316.1 445.0,311.1" fill="none" stroke="#8a94a6" stroke-width="1.1" stroke-linejoin="round"/>
 <text x="514.4" y="464.0" fill="#6b7280" font-size="15" font-weight="400" text-anchor="middle" font-family="Newsreader, 'Times New Roman', Times, serif" style="font-variant-numeric:lining-nums" font-style="italic">cos θ</text>
 <text x="588.9" y="408.8" fill="#6b7280" font-size="15" font-weight="400" text-anchor="start" font-family="Newsreader, 'Times New Roman', Times, serif" style="font-variant-numeric:lining-nums" font-style="italic">sin θ</text>
 <text x="460.0" y="381.6" fill="#6b7280" font-size="15" font-weight="400" text-anchor="start" font-family="Newsreader, 'Times New Roman', Times, serif" style="font-variant-numeric:lining-nums" font-style="italic">cos θ</text>

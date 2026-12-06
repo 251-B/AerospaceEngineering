@@ -168,12 +168,19 @@ def fbd():
     sc.vec(A, add(A, u, 0.62), None, "PINK", 3.6, head=13)
     sc.label(add(A, u, 0.62), "T " + _ax("e", "AO"), "PINK", "end", 17, weight="700", dx=-10, dy=-8)
     sc.vec(G, (G[0], G[1] - 0.9), "mg", "PINK", 3.6, name_off=(-22, 12), size=17, head=13)
-    sc.vec(G, (G[0] - 0.55, G[1]), None, "PINK", 3.6, head=13)
-    sc.label((G[0] - 0.55, G[1]), S("N", "2") + " " + _ax("j", "1"), "PINK", "end", 17, weight="700", dx=-10, dy=6)
-    # normal component N_1 i_1 (out of the paper), found zero
+    # unknown guide reaction drawn along +j_1 (its sign comes out of the equations)
+    sc.vec(G, (G[0] + 0.72, G[1]), None, "PINK", 3.6, head=13)
+    sc.label((G[0] + 0.72, G[1]), S("N", "2") + " " + _ax("j", "1"), "PINK", "start", 17, weight="700", dx=10, dy=-6)
+    # normal component N_1 i_1, along i_1 (out of the paper), unknown
     P1 = (G[0] + 0.22, G[1] + 0.78)
-    axis_out(sc, P1, None, "HEAD")
-    sc.label(P1, S("N", "1") + " " + _ax("i", "1") + " = 0 (⊙)", "HEAD", "start", 15, weight="700", dx=16, dy=5)
+    axis_out(sc, P1, None, "PINK")
+    sc.label(P1, S("N", "1") + " " + _ax("i", "1") + " (⊙)", "PINK", "start", 15, weight="700", dx=16, dy=5)
+    # basis B_1 of the view: j_1 to the right, k_1 up, i_1 out of the paper
+    Bo = (1.75, -0.75)
+    unit(sc, Bo, 0, 0.45, _ax("j", "1"), off=(16, 6))
+    unit(sc, Bo, 90, 0.45, _ax("k", "1"), off=(14, -2))
+    axis_out(sc, Bo, None, "BLUE")
+    sc.label(Bo, _ax("i", "1") + " (⊙)", "BLUE", "end", 15, weight="700", dx=-12, dy=22)
     # moment about G, clockwise in this view
     sc.spin(G, 0.52, 70, -80, "", "ACC")
     sc.label(add(G, d(-5), 0.52), S(bold("M"), "G") + " = −ℓ T sin θ " + _ax("i", "2"), "ACC", "start", 16, weight="700",

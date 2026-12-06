@@ -73,7 +73,7 @@ def bases():
     f2, t2 = add(C, (0.0, 1.0), Lu * cp), add(add(C, (0.0, 1.0), Lu * cp), (1.0, 0.0), -Lu * sp)
     triangle(sc, [C, f2, t2], ORANGE, 0.20)
     sc.dashed(f2, t2)
-    right_angle(sc, f2, 270, 0, 0.09)
+    right_angle(sc, f2, 270, 180, 0.09)
     sc.label(add(f2, (1.0, 0.0), -Lu * sp / 2), "−sin φ", "TEXT", "middle", 15, dy=-10)
     sc.label(add(f1, (0.0, 1.0), Lu * sp / 2), "sin φ", "TEXT", "start", 15, dx=8, dy=5)
     unit(sc, C, ph, Lu, I1, ORANGE, off=(14, -8))

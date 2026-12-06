@@ -42,7 +42,7 @@ In the following, assume that $\Omega \ll \dot\phi$ and that $k, \lambda$ are ch
 * **Gimbal frame:** $S_b\{G; \mathcal B_b\}$, simple rotation $\theta$ about the gimbal axis.
 * **Disk frame:** $S_d\{G; \mathcal B_d\}$, simple rotation $\phi$ about the spin axle.
 * **Reading of the figure (axes):** the gimbal axis is the horizontal bar that carries the spring and the damper, drawn parallel to $\mathbf i_a$, so the first rotation is about $\mathbf i_a$, which equals $\mathbf i_b$. The angle $\theta$ is drawn at the bearing between a dashed line parallel to $\mathbf j_a$ and $\mathbf j_b$. The middle bar of the gimbal frame, parallel to $\mathbf j_b$, passes through $G$ and is drawn dashed behind the disk: it is read as the spin axle, so the spin axis is $\mathbf j_b$, which equals $\mathbf j_d$, and $\phi$ is the angle drawn in the plane of the disk between the dashed gimbal axis through $G$ (along $\mathbf i_b$) and $\mathbf i_d$. With the other possible reading (disk lying in the plane of the gimbal frame, spin about $\mathbf k_b$) the gyroscopic term of the gimbal equation would carry the sine of $\theta$ instead of its cosine, so it would vanish at small $\theta$ and the device would not measure the yaw rate; the reading used here is the one that makes it a rate gyroscope.
-* **Reading of the figure (senses):** $\mathbf j_b$ is drawn above the dashed line, towards $\mathbf k_a$, which is the positive sense of a rotation about $\mathbf i_a$ by the right-hand rule. The figure marks the angle $\phi$ but no sense of turning (its drawing suggests the opposite sense); it is taken positive by the right-hand rule about $\mathbf j_b$. The opposite sense would replace $\phi$ by minus $\phi$ in every formula below.
+* **Reading of the figure (senses):** $\mathbf j_b$ is drawn above the dashed line, towards $\mathbf k_a$, which is the positive sense of a rotation about $\mathbf i_a$ by the right-hand rule. The figure marks the angle $\phi$ with no arrow, but it draws $\mathbf i_d$ turned from $\mathbf i_b$ towards $\mathbf k_b$, which is a positive rotation about minus $\mathbf j_b$. This solution takes $\phi$ positive about $\mathbf j_b$ (right-hand rule along the spin axle) instead, so the drawn angle is minus $\phi$ here: to read the results with the sense of the figure, replace $\phi$ by minus $\phi$ (and its rates by minus its rates) in every formula below. Nothing else changes, because $\phi$ enters the dynamics only through its rates.
 * **Coordinates and degrees of freedom:** the motion of the aircraft is known (yaw rate $\Omega$, and a translation that does not enter the moment equations about $G$). The gimbal turns only about its axis (one coordinate, $\theta$) and the disk only about its axle relative to the gimbal (one coordinate, $\phi$): two degrees of freedom, $\theta$ and $\phi$.
 
 | Datum | Symbol | SI unit |
@@ -241,7 +241,8 @@ The exploded view separates the disk, the gimbal and the aircraft. The spin axle
 > 2I\dot n + 0 &= 0 \quad &\text{(component along $\mathbf j_b$)} \\
 > I\dot\Omega\cos\theta - I\Omega\dot\theta\sin\theta + 2In\dot\theta - I\Omega\dot\theta\sin\theta &= M_3 \quad &\text{(component along $\mathbf k_b$)} \\
 > \dot n &= \dot\Omega\sin\theta + \Omega\dot\theta\cos\theta + \ddot\phi \quad &\text{(chain rule of part (b))} \\
-> -2I\Omega\cos\theta\left(\Omega\sin\theta + \dot\phi\right) + I\Omega^2\sin\theta\cos\theta &= -I\Omega^2\sin\theta\cos\theta - 2I\Omega\dot\phi\cos\theta \quad &\text{($n$ substituted in the first equation)}
+> -2I\Omega\cos\theta\left(\Omega\sin\theta + \dot\phi\right) + I\Omega^2\sin\theta\cos\theta &= -I\Omega^2\sin\theta\cos\theta - 2I\Omega\dot\phi\cos\theta \quad &\text{($n$ substituted in the first equation)} \\
+> M_3 &= I\dot\Omega\cos\theta - 2I\Omega\dot\theta\sin\theta + 2I\dot\theta\left(\Omega\sin\theta + \dot\phi\right) = I\dot\Omega\cos\theta + 2I\dot\phi\dot\theta \quad &\text{($n$ substituted in the third equation; the terms in $\Omega\dot\theta\sin\theta$ cancel)}
 > \end{aligned}$$
 >
 > $$\boxed{\begin{gathered} I\ddot\theta + \lambda\dot\theta + k\theta - I\Omega^2\sin\theta\cos\theta - 2I\Omega\dot\phi\cos\theta = 0 \\ \ddot\phi + \dot\Omega\sin\theta + \Omega\dot\theta\cos\theta = 0 \\ M_3 = I\dot\Omega\cos\theta + 2I\dot\phi\dot\theta \end{gathered}}$$
@@ -346,7 +347,9 @@ The exploded view separates the disk, the gimbal and the aircraft. The spin axle
 | (f) Linearized equation and steady relation | $I\ddot\theta + \lambda\dot\theta + k\theta = 2I\dot\phi\,\Omega(t)$; for constant $\Omega$, $\theta \to \theta_s = 2I\dot\phi\,\Omega/k$, i.e. $\Omega = k\theta_s/(2I\dot\phi)$ |
 | (g) Critical damping | $\lambda_c = 2\sqrt{kI}$ |
 
-**Limiting cases and consistency:** the key prints no answer for this problem (Problems.pdf, pp. 77 to 81 checked).
+**Check against the official key:** the key prints no answer for this problem (Problems.pdf, pp. 77 to 81 checked).
+
+**Limiting cases and consistency:**
 
 > [!derivation] Check: sign of the steady deflection from the turning angular momentum
 > **Law:** moment equation at $G$ in steady state; derivative of a vector carried by the aircraft

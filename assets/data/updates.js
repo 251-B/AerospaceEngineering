@@ -15,6 +15,14 @@
  */
 window.AE_UPDATES = [
   {
+    "id": "2026-12-06-mechanics-problem-audit",
+    "date": "2026-12-06",
+    "tag": "Engineering Mechanics",
+    "title": "Worked problems checked: fixes to steps, figures and simulators",
+    "text": "Every solved problem was reviewed against the official PDF. We fixed a sign convention in RB-33, several figures, a simulator readout and some unclear steps.",
+    "link": "subjects/engineering-mechanics/problemas/topic-8.html"
+  },
+  {
     "id": "2026-12-05-business-exam-examples",
     "date": "2026-12-05",
     "tag": "Business Management",

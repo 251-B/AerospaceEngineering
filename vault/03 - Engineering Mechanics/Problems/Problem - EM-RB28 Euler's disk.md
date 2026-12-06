@@ -13,7 +13,7 @@ tags: [engineering-mechanics, problem, topic-8]
 
 ## Statement
 
-A heavy, homogeneous coin b [sic] of mass $m$, radius $R$ and negligible thickness rolls on a horizontal plane at rest. The coin never takes off from the plane. We call $C$ the instantaneous contact point between the coin and the plane, and $G$ the center of mass of the coin. An inertial reference frame $S_0 = \{O; B_0\}$, with $O$ a point of the plane and $B_0 = \{\mathbf i_0, \mathbf j_0, \mathbf k_0\}$, is given. We define $r$ and $\psi$, which are the polar coordinates of $C$ in the $Ox_0y_0$ plane, and we call $S_1 = \{C; B_1\}$ the local reference frame associated to these polar coordinates. Lastly, we define $\beta$, $\theta$, $\delta$, which are a set of Euler angles of the coin with respect to $S_1$, positive in the direction shown in the figure (the coin is contained in the $Cy_2z_3$ plane).
+A heavy, homogeneous coin $b$ of mass $m$, radius $R$ and negligible thickness rolls on a horizontal plane at rest. The coin never takes off from the plane. We call $C$ the instantaneous contact point between the coin and the plane, and $G$ the center of mass of the coin. An inertial reference frame $S_0 = \{O; B_0\}$, with $O$ a point of the plane and $B_0 = \{\mathbf i_0, \mathbf j_0, \mathbf k_0\}$, is given. We define $r$ and $\psi$, which are the polar coordinates of $C$ in the $Ox_0y_0$ plane, and we call $S_1 = \{C; B_1\}$ the local reference frame associated to these polar coordinates. Lastly, we define $\beta$, $\theta$, $\delta$, which are a set of Euler angles of the coin with respect to $S_1$, positive in the direction shown in the figure (the coin is contained in the $Cy_2z_3$ plane).
 
 ![[attachments/EM/T8-RB28-figure.png]]
 *Figure: Coin of radius $R$ rolling on the horizontal plane, with the inertial frame $O x_0 y_0 z_0$, the polar coordinates $r$ and $\psi$ of the contact point $C$, the local frame $S_1$ with axes $x_1$, $y_1$, $z_1$, the axes $x_2$, $y_2$, $z_3$, the Euler angles $\beta$, $\theta$, $\delta$, and gravity $\mathbf g$ Source: Problems.pdf, p. 58.*
@@ -178,7 +178,9 @@ NOTE: The moment of inertia of a disk of mass $m$ and radius $R$ about its axis 
 > &= \left(\ddot r - r\dot\psi^2\right)\mathbf i_1 + \left(r\ddot\psi + 2\dot r\dot\psi\right)\mathbf j_1 - R\ddot\theta\,\mathbf x_3 - R\dot\theta^2\,\mathbf z_3 - R\left(\dot\Lambda\sin\theta + 2\Lambda\dot\theta\cos\theta\right)\mathbf y_2 + R\Lambda^2\sin\theta\,\mathbf x_2 \quad &\text{(Poisson for $\mathbf x_3$ and $\mathbf y_2$; collect)}
 > \end{aligned}$$
 >
-> Writing $\mathbf i_1$, $\mathbf j_1$ with the rows of $[{}_1R_2]$ and $\mathbf x_3$, $\mathbf z_3$ with the columns of $[{}_2R_3]$, the components of the acceleration along $\mathbf x_2$, $\mathbf y_2$, $\mathbf k_1$ are
+> Writing $\mathbf i_1$, $\mathbf j_1$ with the rows of $[{}_1R_2]$ and $\mathbf x_3$, $\mathbf z_3$ with the columns of $[{}_2R_3]$, the velocity and the components of the acceleration along $\mathbf x_2$, $\mathbf y_2$, $\mathbf k_1$ are
+>
+> $$\boxed{\mathbf v_0^G = \left(\dot r\cos\beta + r\dot\psi\sin\beta - R\dot\theta\cos\theta\right)\mathbf x_2 + \left(-\dot r\sin\beta + r\dot\psi\cos\beta - R\Lambda\sin\theta\right)\mathbf y_2 - R\dot\theta\sin\theta\,\mathbf k_1}$$
 >
 > $$\boxed{a_{x_2} = \left(\ddot r - r\dot\psi^2\right)\cos\beta + \left(r\ddot\psi + 2\dot r\dot\psi\right)\sin\beta + R\left(\Lambda^2\sin\theta + \dot\theta^2\sin\theta - \ddot\theta\cos\theta\right)}$$
 >
@@ -354,7 +356,7 @@ NOTE: The moment of inertia of a disk of mass $m$ and radius $R$ about its axis 
 > $$\boxed{r = \sqrt{R^2 - h^2}, \qquad \theta = \arccos\frac hR, \qquad N = mg, \qquad F_x = F_y = 0, \qquad h\,\dot\psi^2 = 4g}$$
 >
 > **Units:** $[\mathrm L][\mathrm{T^{-2}}] = [\mathrm{L\,T^{-2}}]$, an acceleration on both sides
-> **Meaning:** the angular velocity is along $CG$: the coin turns about the line joining the contact point and the fixed centre, so $G$ stays at rest and the contact point runs round $O$ on a circle of radius $r$ at the constant rate of $\psi$, while the angular velocity has no component along the normal of the coin (the spin of the coin about its own axis cancels against the part of the rate of $\psi$ along that axis), so the face of the coin turns about the vertical only at the small rate of $\psi$ times one minus the sine of $\theta$. No friction is needed: the weight and the normal reaction form a couple, of arm $r$, that turns the angular momentum about the vertical. The lower $G$, the faster the motion: the rate of $\psi$ grows as one over the square root of $h$ and has no bound as the coin lies down. The energy of this motion is $mgh$ plus one eighth of $mh^2$ times the squared rate of $\psi$, that is $\tfrac32 mgh$: a real coin that loses energy slowly passes through these states with decreasing $h$, so its contact point circles faster and faster, the rising whirr of Euler's disk, until it stops abruptly.
+> **Meaning:** the angular velocity is along $CG$: the coin turns about the line joining the contact point and the fixed centre, so $G$ stays at rest and the contact point runs round $O$ on a circle of radius $r$ at the constant rate of $\psi$, while the angular velocity has no component along the normal of the coin (the spin of the coin about its own axis cancels against the part of the rate of $\psi$ along that axis), so a mark on the face appears to turn, relative to the line of contact, only at the small rate of $\psi$ times one minus the sine of $\theta$ (the vertical component of the angular velocity is the rate of $\psi$ times the square of the cosine of $\theta$). No friction is needed: the weight and the normal reaction form a couple, of arm $r$, that turns the angular momentum about the vertical. The lower $G$, the faster the motion: the rate of $\psi$ grows as one over the square root of $h$ and has no bound as the coin lies down. The energy of this motion is $mgh$ plus one eighth of $mh^2$ times the squared rate of $\psi$, that is $\tfrac32 mgh$: a real coin that loses energy slowly passes through these states with decreasing $h$, so its contact point circles faster and faster, the rising whirr of Euler's disk, until it stops abruptly.
 
 ### Answers and Checks
 
@@ -367,7 +369,7 @@ NOTE: The moment of inertia of a disk of mass $m$ and radius $R$ about its axis 
 | (e) Equations | three Newton equations, three Euler equations (boxes of part (e)) and two rolling conditions; only the mechanical energy $T_0 + mgR\cos\theta$ is conserved |
 | (f) Steady motion | $r = \sqrt{R^2 - h^2}$, $\theta = \arccos(h/R)$, $N = mg$, no friction, $h\dot\psi^2 = 4g$ |
 
-`Problems.pdf` prints no answer for this problem (see [[Problem Set - Rigid Body Official Key]]), so the results are checked with an independent derivation and limiting cases.
+**Check against the official key:** the key prints no answer for this problem (Problems.pdf, pp. 77 to 81 checked; see [[Problem Set - Rigid Body Official Key]]), so the results are checked with an independent derivation and limiting cases.
 
 > [!derivation] Check: the steady motion from the energy and the angular momentum
 > **Law:** angular momentum of the steady motion; its rate of change as a vector turning about the vertical; moment of the weight and the normal reaction about $G$

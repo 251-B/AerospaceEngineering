@@ -195,9 +195,9 @@ def contact():
 
     def pr(v):
         return (v[0] * ex[0] + v[1] * ey[0] + v[2] * ez[0], v[0] * ex[1] + v[1] * ey[1] + v[2] * ez[1])
-    eca = pr((-0.5, 0.35, 0.79))
+    eca = pr((-0.5, -0.35, 0.79))                       # A lies at y1 = -R sin(omega t) < 0
     ecp = pr((0.5, -0.20, -0.84))
-    nb = pr((0.0, -0.75, 0.25))                           # N_b scaled by 5: (0, -0.15, 0.05) x 5
+    nb = pr((0.0, 1.10, 0.10))                            # N_b = -T(e_CA + e_CP) = (0, 0.55, 0.05) T, drawn x 2: N_b.j1 > 0
     C = (0.0, 0.0)
     # bar
     sc.line((-1.9, 0.0), (2.0, 0.0), "HEAD", 5.0)
@@ -223,7 +223,7 @@ def contact():
     aca = math.degrees(math.atan2(eca[1], eca[0]))
     acp = math.degrees(math.atan2(ecp[1], ecp[0]))
     sc.arc(C, 0.62, aca, 180.0, "GREEN", 1.6)
-    sc.label((0.78 * math.cos(math.radians((aca + 180) / 2)), 0.78 * math.sin(math.radians((aca + 180) / 2))), "π − φ", "GREEN",
+    sc.label((0.78 * math.cos(math.radians((aca + 180) / 2)), 0.78 * math.sin(math.radians((aca + 180) / 2))), "φ", "GREEN",
              "middle", 16, dy=5)
     sc.arc(C, 0.62, acp, 0.0, "GREEN", 1.6)
     sc.label((0.80 * math.cos(math.radians(acp / 2)), 0.80 * math.sin(math.radians(acp / 2))), "φ", "GREEN", "middle", 17, dy=5)
@@ -234,12 +234,12 @@ def contact():
     oa = shifted(eca, 0.075)
     op = shifted(ecp, 0.075)
     sc.vec((oa[0], oa[1]), (oa[0] + 0.8 * eca[0], oa[1] + 0.8 * eca[1]), None, "PINK", 2.8, head=11)
-    sc.label((oa[0] + 0.8 * eca[0], oa[1] + 0.8 * eca[1]), "T " + S(bold("e"), "CA"), "PINK", "end", 16, weight="700", dx=-8, dy=-4)
+    sc.label((oa[0] + 0.8 * eca[0], oa[1] + 0.8 * eca[1]), "T " + S(bold("e"), "CA"), "PINK", "end", 16, weight="700", dx=-22, dy=-4)
     sc.vec((op[0], op[1]), (op[0] + 0.8 * ecp[0], op[1] + 0.8 * ecp[1]), None, "PINK", 2.8, head=11)
     sc.label((op[0] + 0.8 * ecp[0], op[1] + 0.8 * ecp[1]), "T " + S(bold("e"), "CP"), "PINK", "start", 16, weight="700", dx=8, dy=6)
     sc.vec(C, nb, None, "PINK", 2.8, head=11)
-    sc.label(nb, S(bold("N"), "b") + " (×5) = −T(" + S(bold("e"), "CA") + " + " + S(bold("e"), "CP") + ")", "PINK", "end", 16,
-             weight="700", dx=-6, dy=30)
+    sc.label(nb, S(bold("N"), "b") + " (×2) = −T(" + S(bold("e"), "CA") + " + " + S(bold("e"), "CP") + ")", "PINK", "start", 16,
+             weight="700", dx=10, dy=-8)
     sc.dotp(C, 4.5)
     sc.label(C, "C", "HEAD", "start", 17, dx=10, dy=-10)
     # frame of the bar

@@ -27,11 +27,11 @@
 <path d="M553.5,246.0 L542.6,246.9 L545.2,238.8 Z" fill="#10b981"/>
 <path d="M540.6,241.8 L529.6,242.7 L532.3,234.6 Z" fill="#10b981"/>
 <text x="567.5" y="262.0" fill="#10b981" font-size="15" font-weight="700" text-anchor="middle" font-family="Newsreader, 'Times New Roman', Times, serif" style="font-variant-numeric:lining-nums" font-style="italic">M<tspan baseline-shift="sub" font-size="70%">d</tspan></text>
-<line x1="465.1" y1="217.2" x2="465.1" y2="253.4" stroke="#ec4899" stroke-width="3.2"/>
-<path d="M465.1,260.6 L460.4,249.6 L469.8,249.6 Z" fill="#ec4899"/>
-<text x="473.1" y="264.6" fill="#ec4899" font-size="17" font-weight="700" text-anchor="start" font-family="Newsreader, 'Times New Roman', Times, serif" style="font-variant-numeric:lining-nums" font-style="italic">2mg</text>
-<text x="406.2" y="179.2" fill="#6b7280" font-size="13" font-weight="400" text-anchor="end" font-family="Newsreader, 'Times New Roman', Times, serif" style="font-variant-numeric:lining-nums">M_d = M1 i_s + M2 j_s,</text>
-<text x="406.2" y="195.2" fill="#6b7280" font-size="13" font-weight="400" text-anchor="end" font-family="Newsreader, 'Times New Roman', Times, serif" style="font-variant-numeric:lining-nums">no component along k_s</text>
+<line x1="465.1" y1="217.2" x2="481.4" y2="249.6" stroke="#ec4899" stroke-width="3.2"/>
+<path d="M484.6,256.0 L475.5,248.2 L483.8,244.0 Z" fill="#ec4899"/>
+<text x="482.6" y="286.0" fill="#ec4899" font-size="17" font-weight="700" text-anchor="middle" font-family="Newsreader, 'Times New Roman', Times, serif" style="font-variant-numeric:lining-nums" font-style="italic">2m<tspan font-weight="700" font-style="normal">g</tspan></text>
+<text x="406.2" y="179.2" fill="#6b7280" font-size="13" font-weight="400" text-anchor="end" font-family="Newsreader, 'Times New Roman', Times, serif" style="font-variant-numeric:lining-nums">M<tspan baseline-shift="sub" font-size="70%">d</tspan> = M<tspan baseline-shift="sub" font-size="70%">1</tspan> <tspan font-weight="700" font-style="normal">i</tspan><tspan baseline-shift="sub" font-size="70%">s</tspan> + M<tspan baseline-shift="sub" font-size="70%">2</tspan> <tspan font-weight="700" font-style="normal">j</tspan><tspan baseline-shift="sub" font-size="70%">s</tspan>,</text>
+<text x="406.2" y="195.2" fill="#6b7280" font-size="13" font-weight="400" text-anchor="end" font-family="Newsreader, 'Times New Roman', Times, serif" style="font-variant-numeric:lining-nums">no component along <tspan font-weight="700" font-style="normal">k</tspan><tspan baseline-shift="sub" font-size="70%">s</tspan></text>
 <line x1="400.0" y1="330.0" x2="290.0" y2="348.7" stroke="#f59e0b" stroke-width="3.6"/>
 <path d="M282.3,350.0 L293.3,343.0 L295.0,353.0 Z" fill="#f59e0b"/>
 <text x="258.3" y="360.0" fill="#f59e0b" font-size="17" font-weight="700" text-anchor="middle" font-family="Newsreader, 'Times New Roman', Times, serif" style="font-variant-numeric:lining-nums" font-style="italic">−R<tspan baseline-shift="sub" font-size="70%">d</tspan></text>
@@ -39,11 +39,11 @@
 <path d="M311.6,301.3 L322.5,300.3 L319.9,308.5 Z" fill="#f59e0b"/>
 <path d="M324.5,305.5 L335.5,304.5 L332.8,312.7 Z" fill="#f59e0b"/>
 <text x="293.6" y="315.3" fill="#f59e0b" font-size="15" font-weight="700" text-anchor="middle" font-family="Newsreader, 'Times New Roman', Times, serif" style="font-variant-numeric:lining-nums" font-style="italic">−M<tspan baseline-shift="sub" font-size="70%">d</tspan></text>
-<line x1="400.0" y1="330.0" x2="400.0" y2="353.8" stroke="#ec4899" stroke-width="3.2"/>
-<path d="M400.0,361.0 L395.3,349.9 L404.7,349.9 Z" fill="#ec4899"/>
-<text x="408.0" y="365.0" fill="#ec4899" font-size="17" font-weight="700" text-anchor="start" font-family="Newsreader, 'Times New Roman', Times, serif" style="font-variant-numeric:lining-nums" font-style="italic">mg</text>
+<line x1="400.0" y1="330.0" x2="410.7" y2="351.3" stroke="#ec4899" stroke-width="3.2"/>
+<path d="M414.0,357.7 L404.8,349.9 L413.2,345.7 Z" fill="#ec4899"/>
+<text x="428.0" y="343.7" fill="#ec4899" font-size="17" font-weight="700" text-anchor="start" font-family="Newsreader, 'Times New Roman', Times, serif" style="font-variant-numeric:lining-nums" font-style="italic">m<tspan font-weight="700" font-style="normal">g</tspan></text>
 <line x1="400.0" y1="330.0" x2="400.0" y2="416.8" stroke="#8a94a6" stroke-width="1.1" stroke-dasharray="5 4"/>
-<text x="394.0" y="391.4" fill="#6b7280" font-size="14" font-weight="400" text-anchor="end" font-family="Newsreader, 'Times New Roman', Times, serif" style="font-variant-numeric:lining-nums" font-style="italic">−R k0</text>
+<text x="354.0" y="375.4" fill="#6b7280" font-size="14" font-weight="400" text-anchor="end" font-family="Newsreader, 'Times New Roman', Times, serif" style="font-variant-numeric:lining-nums" font-style="italic">−R <tspan font-weight="700" font-style="normal">k</tspan><tspan baseline-shift="sub" font-size="70%">0</tspan></text>
 <line x1="400.0" y1="416.8" x2="461.4" y2="429.9" stroke="#10b981" stroke-width="1.8"/>
 <path d="M466.7,431.0 L457.9,432.7 L459.3,425.8 Z" fill="#10b981"/>
 <text x="480.7" y="443.0" fill="#10b981" font-size="15" font-weight="700" text-anchor="middle" font-family="Newsreader, 'Times New Roman', Times, serif" style="font-variant-numeric:lining-nums" font-style="italic">F<tspan baseline-shift="sub" font-size="70%">1</tspan></text>

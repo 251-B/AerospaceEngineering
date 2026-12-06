@@ -81,7 +81,7 @@
 <text x="593.2" y="475.2" fill="#f59e0b" font-size="15" font-weight="700" text-anchor="start" font-family="Newsreader, 'Times New Roman', Times, serif" style="font-variant-numeric:lining-nums" font-style="italic">−F<tspan baseline-shift="sub" font-size="70%">Qy</tspan></text>
 <line x1="685.2" y1="383.2" x2="741.0" y2="383.2" stroke="#f59e0b" stroke-width="2.8"/>
 <path d="M747.6,383.2 L737.5,387.5 L737.5,378.9 Z" fill="#f59e0b"/>
-<text x="747.6" y="371.2" fill="#f59e0b" font-size="15" font-weight="700" text-anchor="middle" font-family="Newsreader, 'Times New Roman', Times, serif" style="font-variant-numeric:lining-nums" font-style="italic">N<tspan baseline-shift="sub" font-size="70%">P</tspan></text>
+<text x="747.6" y="371.2" fill="#f59e0b" font-size="15" font-weight="700" text-anchor="middle" font-family="Newsreader, 'Times New Roman', Times, serif" style="font-variant-numeric:lining-nums" font-style="italic">−N<tspan baseline-shift="sub" font-size="70%">P</tspan></text>
 <line x1="685.2" y1="383.2" x2="685.2" y2="433.8" stroke="#f59e0b" stroke-width="2.8"/>
 <path d="M685.2,440.4 L680.9,430.3 L689.5,430.3 Z" fill="#f59e0b"/>
 <text x="727.2" y="444.4" fill="#f59e0b" font-size="15" font-weight="700" text-anchor="middle" font-family="Newsreader, 'Times New Roman', Times, serif" style="font-variant-numeric:lining-nums" font-style="italic">−F<tspan baseline-shift="sub" font-size="70%">Pz</tspan></text>

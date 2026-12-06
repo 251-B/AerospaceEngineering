@@ -99,7 +99,7 @@ def plate():
     sc.line((px - e, py), (0.0, py), "BLUE", 1.1, "4 3")
     sc.label((px, 0.0), _ax("x", "B"), "BLUE", "middle", 16, weight="700", dy=22)
     sc.label((0.0, py), _ax("y", "B"), "BLUE", "end", 16, weight="700", dx=-8, dy=5)
-    sc.label((px, py), "dm = dx" + S("", "B") + " dy" + S("", "B"), "BLUE", "start", 15, dx=16, dy=-14)
+    sc.label((px, py), "dm = (m/ab) dx" + S("", "B") + " dy" + S("", "B"), "BLUE", "middle", 15, dy=-22)
     # dimensions
     sc.dim((-hb, -ha - 0.20), (hb, -ha - 0.20), "b = √3 a", off=(0, 24), size=16)
     sc.dim((-hb - 0.22, -ha), (-hb - 0.22, ha), "a", off=(-14, 5), size=16)

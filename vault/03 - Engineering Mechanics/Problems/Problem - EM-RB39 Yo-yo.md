@@ -259,7 +259,7 @@ In the following, assume tat [sic] the yo-yo is further constrained to stay with
 > $$\boxed{\Omega_{0,\min} = \sqrt{\frac{8gR}{R^2 + 2a^2}} \approx 2\sqrt{\frac{2g}{R}} \quad (a \ll R), \ \text{clockwise}}$$
 >
 > **Units:** $\sqrt{[\mathrm{L\,T^{-2}}][\mathrm L]/[\mathrm L^2]} = [\mathrm{T^{-1}}]$
-> **Meaning:** the weight takes away the same kinetic energy for every metre of climb, so the climb stops after a fixed height whatever the speed. The symbol $\Omega$ of the statement is read here as the initial spin $\Omega_0$, and the graph shows its minimum value against $R$. With $a$ much smaller than $R$, the minimum spin falls like one over the square root of $R$ (graph below): a large yo-yo stores more rotational energy per unit of spin. With the minimum value the yo-yo arrives at the origin with zero spin and then falls again.
+> **Meaning:** the weight takes away the same kinetic energy for every metre of climb, so the height of the climb is set by the initial spin, the square of $\Omega_0$ times the sum of $R^2$ and $2a^2$ divided by $4g$ (previous rows). The symbol $\Omega$ of the statement is read here as the initial spin $\Omega_0$, and the graph shows its minimum value against $R$. With $a$ much smaller than $R$, the minimum spin falls like one over the square root of $R$ (graph below): a large yo-yo stores more rotational energy per unit of spin. With the minimum value the yo-yo arrives at the origin with zero spin and then falls again.
 
 ![[attachments/EM-SOL/rb39-graph-omega.svg]]
 
@@ -274,7 +274,7 @@ In the following, assume tat [sic] the yo-yo is further constrained to stay with
 | (e) Initial acceleration with $\theta = 0$ | $\ddot\xi_0 = 2g/(2 + (R/a)^2)$: $2g/3$ at $R/a = 1$, decreasing to zero like $2g\,a^2/R^2$ |
 | (f) Minimum initial spin from $\xi_0 = 2R$ | $\Omega_{0,\min} = \sqrt{8gR/(R^2 + 2a^2)} \approx \sqrt{8g/R}$ for $a \ll R$, clockwise (winding up) |
 
-`Problems.pdf` prints no answer for this problem (see [[Problem Set - Rigid Body Official Key]]), so the results are checked with a second route and limiting cases.
+**Check against the official key:** the key prints no answer for this problem (Problems.pdf, pp. 77 to 81 checked; see [[Problem Set - Rigid Body Official Key]]), so the results are checked with a second route and limiting cases.
 
 > [!derivation] Check: part (f) from the constant acceleration of part (e)
 > **Law:** integration of a constant acceleration (multiply by the rate and integrate); Barrow's rule

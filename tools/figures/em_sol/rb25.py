@@ -73,7 +73,7 @@ def rotation_phi():
     def post(sc):
         sc.note((0.0, -0.6), "end face, radius l/3 (not to scale)", "TEXT", "middle", 13, dy=20)
 
-    return rotation_view2(660, 520, (260, 350), 150, PHI, _ax("j", "2"), _ax("k", "2"), _ax("y", "B"), _ax("z", "B"),
+    return rotation_view2(660, 520, (260, 350), 150, PHI, _ax("j", "2"), _ax("k", "2"), _ax("j", "B"), _ax("k", "B"),
                           _ax("i", "2") + " = " + _ax("i", "B") + " (⊙) at G", ("φ", ""), pre=pre, post=post,
                           out_off=(-16, 28), arc_r=0.30, cy=0.72, lab_r=0.50)
 

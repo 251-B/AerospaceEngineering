@@ -33,7 +33,7 @@ The particle $P$ moves along a fixed straight line, the axis $Ox$ of an inertial
 | Applied force | $\mathbf F = -c\,x^3\,\mathbf i$ (statement) |
 | Data | $m$ [kg] mass; $c \gt  0$ [kg m$^{-2}$ s$^{-2}$] force constant; $a \gt  0$ [m] release distance |
 | Initial conditions | $x(0) = -a$, $\dot x(0) = 0$ (released from rest) |
-| Hypotheses | the particle slides on a smooth straight guide along $Ox$ (or moves freely along it); every other force (the weight of a horizontal axis, the reaction of the guide) is normal to $\mathbf i$, with resultant $\mathbf R_\perp = R_y\,\mathbf j + R_z\,\mathbf k$ |
+| Hypotheses | the particle slides on a smooth straight guide along $Ox$ (or moves freely along it); every other force (the weight, when the axis $Ox$ is horizontal, and the reaction of the guide) is normal to $\mathbf i$, with resultant $\mathbf R_\perp = R_y\,\mathbf j + R_z\,\mathbf k$ |
 | Constraints | $y = 0$, $z = 0$ (two holonomic, bilateral, smooth constraints) |
 | Degrees of freedom | 3 Cartesian coordinates minus 2 constraints leave 1, the coordinate $x$ |
 

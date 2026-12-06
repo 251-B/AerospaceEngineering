@@ -287,13 +287,14 @@ The exploded view cuts each cord at the probe. A cord is massless and straight b
 > \ddot\theta &= \frac{d\omega}{du}\,\frac{du}{dt} = -\frac{2\omega_0}{\left(1 + u\right)^2}\cdot 2K\omega_0^2 t = -\frac{4K\omega_0^3 t}{\left(1 + K\omega_0^2 t^2\right)^2} \quad &\text{(chain rule)} \\
 > T_c &= -\frac{I\ddot\theta}{2R} = \frac{2KI\omega_0^3 t}{R\left(1 + K\omega_0^2 t^2\right)^2} \quad &\text{(probe equation)} \\
 > \frac{d}{dt}\left[\frac{t}{\left(1 + u\right)^2}\right] &= \frac{\left(1 + u\right) - 4u}{\left(1 + u\right)^3} = 0 \;\Rightarrow\; u = \frac13 \quad &\text{(quotient and chain rules; maximum)} \\
-> T_{c,\max} &= \frac{2KI\omega_0^3}{R}\cdot\frac{1}{\omega_0\sqrt{3K}}\cdot\frac{9}{16} = \frac{3\sqrt3}{8}\,\sqrt K\,\frac{I\omega_0^2}{R} \quad &\text{(time of the maximum; value of the bracket at $u$ one third)}
+> T_{c,\max} &= \frac{2KI\omega_0^3}{R}\cdot\frac{1}{\omega_0\sqrt{3K}}\cdot\frac{9}{16} = \frac{3\sqrt3}{8}\,\sqrt K\,\frac{I\omega_0^2}{R} \quad &\text{(time of the maximum; value of the bracket at $u$ one third)} \\
+> K\omega_0^2 t_f^2 &= K\phi_f^2 = \frac{\omega_0 - \omega_f}{\omega_0 + \omega_f} \ge \frac13 \iff \omega_f \le \frac{\omega_0}{2} \quad &\text{(the peak lies before the release only if $u$ reaches one third; otherwise $T_c$ grows up to $t_f$ and its maximum is $T_c(t_f)$)}
 > \end{aligned}$$
 >
-> $$\boxed{T_c(t) = \frac{2KI\omega_0^3\,t}{R\left(1 + K\omega_0^2 t^2\right)^2} \quad (0 \le t \le t_f), \qquad T_{c,\max} = \frac{3\sqrt3}{8}\sqrt K\,\frac{I\omega_0^2}{R} \ \text{ at } \ t = \frac{1}{\omega_0\sqrt{3K}}}$$
+> $$\boxed{T_c(t) = \frac{2KI\omega_0^3\,t}{R\left(1 + K\omega_0^2 t^2\right)^2} \quad (0 \le t \le t_f), \qquad T_{c,\max} = \frac{3\sqrt3}{8}\sqrt K\,\frac{I\omega_0^2}{R} \ \text{ at } \ t = \frac{1}{\omega_0\sqrt{3K}} \ \text{ if } \ \omega_f \le \frac{\omega_0}{2}; \ \text{ else } \ T_{c,\max} = T_c(t_f)}$$
 >
 > **Units:** $[\mathrm{M\,L^2}][\mathrm{T^{-3}}][\mathrm T]/[\mathrm L] = [\mathrm{M\,L\,T^{-2}}]$, N
-> **Meaning:** the tension starts at zero, is positive for every later time (the cords stay taut, as assumed), peaks and then decays; it vanishes after the release of the cords. With $K$ equal to one half the peak is about 0.459 times the ratio of $I$ times the square of $\omega_0$ to $R$, at $\omega_0 t$ about 0.816 (graph below).
+> **Meaning:** the tension starts at zero, is positive for every later time (the cords stay taut, as assumed), peaks and then decays (the peak is reached before the release only when the target spin is at most half the initial one); it vanishes after the release of the cords. With $K$ equal to one half the peak is about 0.459 times the ratio of $I$ times the square of $\omega_0$ to $R$, at $\omega_0 t$ about 0.816 (graph below).
 
 ![[attachments/EM-SOL/rb20-graph.svg]]
 
@@ -303,7 +304,7 @@ The exploded view cuts each cord at the probe. A cord is massless and straight b
 | :--- | :--- |
 | (a) Motion and spin of the probe | $G$ at rest; cords unwind at the constant rate $\dot\phi = \omega_0$, $\phi = \omega_0 t$; $\omega(t) = \omega_0(1 - K\omega_0^2t^2)/(1 + K\omega_0^2t^2)$ with $K = mR^2/(I + mR^2)$; $\theta = \theta_0 + (2/\sqrt K)\arctan(\sqrt K\omega_0 t) - \omega_0 t$; masses on the involute $\mathbf r^P = R\,\mathbf e_r - R\omega_0 t\,\mathbf e_t$ |
 | (b) Cord length | $L^2 = (I + mR^2)(\omega_0 - \omega_f)/[m(\omega_0 + \omega_f)]$, released at $t_f = L/(R\omega_0)$ |
-| (c) Tension of each cord | $T_c = 2KI\omega_0^3 t/[R(1 + K\omega_0^2t^2)^2]$ for $0 \le t \le t_f$; maximum $\tfrac{3\sqrt3}{8}\sqrt K\,I\omega_0^2/R$ at $t = 1/(\omega_0\sqrt{3K})$ |
+| (c) Tension of each cord | $T_c = 2KI\omega_0^3 t/[R(1 + K\omega_0^2t^2)^2]$ for $0 \le t \le t_f$; maximum $\tfrac{3\sqrt3}{8}\sqrt K\,I\omega_0^2/R$ at $t = 1/(\omega_0\sqrt{3K})$ when the target spin is at most half the initial one; otherwise the maximum is the value at $t_f$ |
 
 > [!derivation] Check: power of the cord pairs and the tension from the mass equation
 > **Law:** power of the forces of a pair on two bodies; tangential equation of the mass with the motion of part (a)

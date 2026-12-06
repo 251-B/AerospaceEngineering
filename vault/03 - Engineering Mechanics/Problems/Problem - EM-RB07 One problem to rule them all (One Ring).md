@@ -36,7 +36,7 @@ where $B$, and $D$ are considered as constants.
 *...One Ring to rule them all*
 
 ![[attachments/EM/T7-RB07-figure.png]]
-*Figure: Ring with the inertial frame $S_0$ (axes $x$, $y$, $z$) and the body frame $S_B$ (axes $x_B$, $y_B$, $z_B$, centre $G$), with the contact point $C$, shown in an oblique view and in side and top views. Source: Problems.pdf, p. 41.*
+*Figure: Ring with the inertial frame $S_0$ (axes $x$, $y$, $z$) and the body frame $S_B$ (axes $x_B$, $y_B$, $z_B$, centre $G$), with the contact point $C$, shown in an oblique view and in front, side and top views. Source: Problems.pdf, p. 41.*
 
 ---
 

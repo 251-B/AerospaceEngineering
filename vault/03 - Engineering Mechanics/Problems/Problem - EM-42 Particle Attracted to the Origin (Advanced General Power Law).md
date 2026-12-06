@@ -512,7 +512,7 @@ The free-body diagram of $P$ shows a single force, the attraction towards $O$. $
 > $$\boxed{u_0' = -\sqrt{K - 1}\,u_0: \ u = u_0\,e^{-\lambda\theta} \to 0 \ \text{and} \ t \to \infty \ \text{as} \ \theta \to \infty: \ \text{outward spiral that reaches infinity only asymptotically}}$$
 >
 > **Units:** $[\lambda\,h\,u_0^2] = [\mathrm{L^2\,T^{-1}}][\mathrm{L^{-2}}] = [\mathrm{T^{-1}}]$, so $[t] = [\mathrm{T}]$
-> **Meaning:** on the boundary between fall and escape the particle sits on top of the flat-topped barrier of zero level: it spirals outwards with infinitely many turns and never arrives at a finite angle or a finite time; it neither falls nor oscillates.
+> **Meaning:** on the boundary between fall and escape the particle sits on top of the flat-topped barrier of zero level: it spirals outwards with infinitely many turns, and $u$ reaches zero only as $\theta$ grows without bound, whereas for $C_1$ negative it vanishes at the finite angle $\theta_e$. Infinity is reached only as $t$ grows without bound in both cases, as in every escape; it neither falls nor oscillates.
 
 > [!derivation] Exponent 3 with K equal to 1: reciprocal spiral
 > **Law:** equation of part (b) with the linear term cancelled; Barrow's rule twice
@@ -603,7 +603,7 @@ The free-body diagram of $P$ shows a single force, the attraction towards $O$. $
 | (c) First integral | $u'^2 + W(u) = E^*$, $W(u) = u^2 - \dfrac{2\mu}{h^2}\Phi(u)$, $\Phi = \dfrac{u^{\alpha-1}}{\alpha - 1}$ ($\alpha \ne 1$) or $\ln(u/u_0)$ ($\alpha = 1$), $E^* = u_0'^2 + W(u_0)$ ($= 2E_0/(mh^2)$ for $\alpha = 2, 3, 4$); motion only where $W(u) \le E^*$, turning points at $W(u) = E^*$ |
 | (c) $\alpha = 1$ | (i) never; (ii) never; (iii) always, between the two roots of $u^2 - \frac{2\mu}{h^2}\ln(u/u_0) = u_0'^2 + u_0^2$ (circle $r = h/\sqrt\mu$ if $u_0 = \sqrt\mu/h$, $u_0' = 0$) |
 | (c) $\alpha = 2$ | $u = \frac{\mu}{h^2}[1 + e\cos(\theta - \theta_p)]$, $e = \sqrt{1 + E^*h^4/\mu^2}$, $E^* = u_0'^2 + u_0^2 - 2\frac{\mu}{h^2}u_0$: (i) iff $E^* \ge 0$; (ii) never; (iii) iff $-\mu^2/h^4 \lt E^* \lt 0$, between $\frac{\mu}{h^2}(1 \mp e)$; circle $u = \mu/h^2$ iff $E^* = -\mu^2/h^4$ |
-| (c) $\alpha = 3$ | $\mu/h^2 \lt 1$: (i) always. $\mu/h^2 \gt 1$: (ii) iff $u_0' \gt -\sqrt{\mu/h^2 - 1}\,u_0$, (i) iff $u_0' \lt -\sqrt{\mu/h^2 - 1}\,u_0$; boundary $u_0' = -\sqrt{\mu/h^2 - 1}\,u_0$: $u = u_0e^{-\sqrt{\mu/h^2 - 1}\,\theta}$, outward spiral reaching infinity only as $\theta \to \infty$ (infinite time). $\mu/h^2 = 1$: (ii) if $u_0' \gt 0$, (i) if $u_0' \lt 0$, circle if $u_0' = 0$. (iii) never |
+| (c) $\alpha = 3$ | $\mu/h^2 \lt 1$: (i) always. $\mu/h^2 \gt 1$: (ii) iff $u_0' \gt -\sqrt{\mu/h^2 - 1}\,u_0$, (i) iff $u_0' \lt -\sqrt{\mu/h^2 - 1}\,u_0$; boundary $u_0' = -\sqrt{\mu/h^2 - 1}\,u_0$: $u = u_0e^{-\sqrt{\mu/h^2 - 1}\,\theta}$, outward spiral reaching infinity only as $\theta \to \infty$ (the time is infinite, as in every escape; here the angle is unbounded too). $\mu/h^2 = 1$: (ii) if $u_0' \gt 0$, (i) if $u_0' \lt 0$, circle if $u_0' = 0$. (iii) never |
 | (c) $\alpha = 4$ | with $E^* = u_0'^2 + u_0^2 - \frac{2\mu}{3h^2}u_0^3$, $W_{\max} = \frac{h^4}{3\mu^2}$, $u_b = \frac{h^2}{\mu}$: (i) if $0 \lt E^* \lt W_{\max}$ and $u_0 \lt u_b$, or $E^* \ge W_{\max}$ and $u_0' \lt 0$ (with $u_0 \lt u_b$ when $E^* = W_{\max}$); (ii) if $E^* \le 0$, or $0 \lt E^* \lt W_{\max}$ and $u_0 \gt u_b$, or $E^* \ge W_{\max}$ and $u_0' \gt 0$ (with $u_0 \gt u_b$ when $E^* = W_{\max}$); separatrix $E^* = W_{\max}$ with $u_0 \lt u_b$, $u_0' \gt 0$ or $u_0 \gt u_b$, $u_0' \lt 0$: asymptotic approach to the unstable circle $u = u_b$ (none of the three); circle if $u_0 = u_b$, $u_0' = 0$; (iii) never |
 
 **Check against the official key:** Problems.pdf, p. 76 lists item 42 with no answer, so there is no key to compare with. Independent checks: the first integral was obtained from the equation of part (b) itself and agrees with the energy of part (a) (check box above); the classification is confirmed by integrating the equation of part (b) numerically (fourth-order Runge-Kutta, step $10^{-4}$ rad, the ratio $\mu/h^2$ set to 1 unless stated, "blow-up" meaning $u$ above $10^6$):
@@ -611,7 +611,7 @@ The free-body diagram of $P$ shows a single force, the attraction towards $O$. $
 | Exponent | Data $(u_0, u_0')$ | Predicted | Numerical result |
 | :---: | :--- | :--- | :--- |
 | 2 | $(1.5, 0)$, $E^* = -0.75$ | (iii) between $0.5$ and $1.5$ | $u \in [0.5000, 1.5000]$ over 60 rad |
-| 2 | $(0.5, -0.9)$, $E^* = 0.06$ | (i) | $u = 0$ at $\theta = 0.824$ |
+| 2 | $(0.5, -0.9)$, $E^* = 0.06$ | (i) | $u = 0$ at $\theta = 0.823$ |
 | 1 | $(0.5, 0.3)$, $E^* = 0.34$ | (iii) | $u \in [0.4714, 1.6526]$ over 100 rad |
 | 3, $\mu/h^2 = 1/2$ | $(1, 0)$ | (i) at $\theta_e = \pi/(2\sqrt{1/2}) = 2.2214$ | $u = 0$ at $\theta = 2.2214$ |
 | 3, $\mu/h^2 = 2$ | $(1, -1.5)$, $C_1 = -0.25$ | (i) at $\theta_e = \frac12\ln 5 = 0.8047$ | $u = 0$ at $\theta = 0.8047$ |

@@ -12,7 +12,7 @@
 <line x1="407.7" y1="206.0" x2="340.0" y2="206.0" stroke="#3b82f6" stroke-width="1.1" stroke-dasharray="4 3"/>
 <text x="413.6" y="262.0" fill="#3b82f6" font-size="16" font-weight="700" text-anchor="middle" font-family="Newsreader, 'Times New Roman', Times, serif" style="font-variant-numeric:lining-nums" font-style="italic"><tspan font-weight="700" font-style="normal">x</tspan><tspan baseline-shift="sub" font-size="70%">B</tspan></text>
 <text x="332.0" y="211.0" fill="#3b82f6" font-size="16" font-weight="700" text-anchor="end" font-family="Newsreader, 'Times New Roman', Times, serif" style="font-variant-numeric:lining-nums" font-style="italic"><tspan font-weight="700" font-style="normal">y</tspan><tspan baseline-shift="sub" font-size="70%">B</tspan></text>
-<text x="429.6" y="192.0" fill="#3b82f6" font-size="15" font-weight="400" text-anchor="start" font-family="Newsreader, 'Times New Roman', Times, serif" style="font-variant-numeric:lining-nums" font-style="italic">dm = dx<tspan baseline-shift="sub" font-size="70%">B</tspan> dy<tspan baseline-shift="sub" font-size="70%">B</tspan></text>
+<text x="413.6" y="184.0" fill="#3b82f6" font-size="15" font-weight="400" text-anchor="middle" font-family="Newsreader, 'Times New Roman', Times, serif" style="font-variant-numeric:lining-nums" font-style="italic">dm = (m/ab) dx<tspan baseline-shift="sub" font-size="70%">B</tspan> dy<tspan baseline-shift="sub" font-size="70%">B</tspan></text>
 <line x1="192.8" y1="359.0" x2="487.2" y2="359.0" stroke="#8a94a6" stroke-width="1.1"/>
 <path d="M192.8,359.0 L199.2,356.3 L199.2,361.7 Z" fill="#8a94a6"/>
 <path d="M487.2,359.0 L480.8,361.7 L480.8,356.3 Z" fill="#8a94a6"/>

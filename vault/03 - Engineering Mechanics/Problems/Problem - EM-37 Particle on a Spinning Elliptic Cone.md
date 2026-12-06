@@ -278,7 +278,7 @@ A heavy particle $P$ of mass $m$ moves without friction on a cone of elliptic cr
 > \left(\mathbf r_1^P\times\mathbf N\right)\cdot\mathbf k_1 &= \frac{N}{\sqrt{5 + 3\cos^2\beta}}\left[\zeta\cos\beta\left(-\sin\beta\right) - 2\zeta\sin\beta\left(-2\cos\beta\right)\right] = \frac{3N\zeta\sin\beta\cos\beta}{\sqrt{5 + 3\cos^2\beta}} \quad &\text{(components of the position and of the normal)}
 > \end{aligned}$$
 >
-> $$\boxed{M_{O} \cdot\mathbf k_1 = \frac{3N\zeta\sin\beta\cos\beta}{\sqrt{5 + 3\cos^2\beta}} \ne 0 \text{ in general}}$$
+> $$\boxed{\mathbf M_O\cdot\mathbf k_1 = \frac{3N\zeta\sin\beta\cos\beta}{\sqrt{5 + 3\cos^2\beta}} \ne 0 \text{ in general}}$$
 >
 > **Units:** $[N\zeta] = [\mathrm{M\,L^2\,T^{-2}}]$
 > **Meaning:** only on the principal planes of the cone, where the product of the sine and cosine vanishes, does the reaction pass through the axis; on a circular cone it always would.

@@ -25,7 +25,7 @@ The homogeneous box, whose mass is $m$, is placed horizontally on the semicylind
 
 ### Reference Frames, Bases and Degrees of Freedom
 
-* **Physical system:** a homogeneous box $b$ of mass $m$, width $b$ and height $h$, resting on the fixed semicylindrical surface of radius $R$ and rolling on it without slipping, in the vertical plane of the figure. Gravity acts downwards. The box is a prism; its depth $c$ normal to the paper is not given and cancels from every result.
+* **Physical system:** a homogeneous box of mass $m$, width $b$ and height $h$, resting on the fixed semicylindrical surface of radius $R$ and rolling on it without slipping, in the vertical plane of the figure. Gravity acts downwards. The box is a prism; its depth $c$ normal to the paper is not given and cancels from every result.
 * **Fixed frame:** $S_0\{O; \mathcal B_0\}$ with origin $O$ at the centre of the semicircular section (the foot of the radius $R$ in the figure), $\mathbf i$ horizontal to the right, $\mathbf j$ vertical upwards and $\mathbf k$ out of the paper (⊙). The cylinder is at rest, so $S_0$ is inertial.
 * **Body frame:** $S_B\{G; \mathbf i_B, \mathbf j_B, \mathbf k\}$, with $\mathbf i_B$ parallel to the bottom face (along the width $b$, to the right in the initial position) and $\mathbf j_B$ normal to it, from the bottom face towards the top face.
 * **Points:** $T$ is the top of the cylinder (the initial contact point), $M$ is the body point at the middle of the bottom face (the body point that touches $T$ at the start) and $C$ is the current contact point.
@@ -123,7 +123,7 @@ The homogeneous box, whose mass is $m$, is placed horizontally on the semicylind
 > $$\boxed{\mathbf v_0^{C(B)} = \mathbf 0 = \mathbf v_0^{C(\mathrm{cyl})}}$$
 >
 > **Units:** $[\mathrm{L\,T^{-1}}]$
-> **Meaning:** the body point of the box at the contact has the velocity of the fixed cylinder there, zero, which is Eq. 13.5. With the opposite sign of the segment from $M$ to $C$ the result would be $2R\varphi\dot\varphi\,\mathbf j_B$ plus a tangential term, a slipping contact; this confirms the choice of the previous box.
+> **Meaning:** the body point of the box at the contact has the velocity of the fixed cylinder there, zero, which is Eq. 13.5. With the opposite sign of the segment from $M$ to $C$ the terms along $\mathbf j_B$ would cancel and those along $\mathbf i_B$ would add, giving $-2R\dot\varphi\,\mathbf i_B$, a tangential velocity of the contact body point (slipping); this confirms the choice of the previous box.
 
 > [!derivation] Position, velocity and acceleration of G
 > **Law:** position vector as a sum of segments; time derivatives with the product rule and Poisson's formula
@@ -263,7 +263,7 @@ The forces on the box, in the inertial frame (no inertia forces):
 | Contact forces (by-product) | $F = mg\sin\varphi - m\left(\tfrac h2\ddot\varphi + R\varphi\dot\varphi^2\right)$ along $\mathbf i_B$; $N = mg\cos\varphi + m\left(R\varphi\ddot\varphi + (R - \tfrac h2)\dot\varphi^2\right)$ along $\mathbf j_B$ |
 | Validity | the contact stays on the bottom face while $R\lvert\varphi\rvert \lt b/2$; $N \gt 0$ and enough friction |
 
-`Problems.pdf` prints no answer for this problem (see [[Problem Set - Rigid Body Official Key]]), so the equation is checked with the energy integral and with limiting cases.
+**Check against the official key:** the key prints no answer for this problem (Problems.pdf, pp. 77 to 81 checked; see [[Problem Set - Rigid Body Official Key]]), so the equation is checked with the energy integral and with limiting cases.
 
 > [!derivation] Check: conservation of the mechanical energy gives the same equation
 > **Law:** the contact force acts at a body point at rest and does no work; the weight is conservative

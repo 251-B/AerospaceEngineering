@@ -16,7 +16,7 @@ tags: [engineering-mechanics, problem, topic-7]
 A heavy fire door is a rectangular plate with mass $m$. The door is suspended from the ceiling by two rigid links with negligible mass. The door is also tied to the wall by a cable. In case of an emergency, this cable is severed and the door swings under the restraint of the rigid links. Derive the first-order differential equation of motion that governs the angle of inclination $\theta$ of the rigid links. Also derive the expressions for the forces exerted by the links on the plate.
 
 ![[attachments/EM/T7-RB10-figure.png]]
-*Figure: Fire door of height $h$ and width $b$ hung from the ceiling by two rigid links of length $L$ at the points $A$ and $B$, with the angle $\theta$ measured from the vertical, and the cable to the wall at the right. Source: Problems.pdf, p. 44.*
+*Figure: Fire door of height $h$, with the distance $b$ between the pins $A$ and $B$ of its top edge, hung from the ceiling by two rigid links of length $L$ at the points $A$ and $B$, with the angle $\theta$ measured from the vertical, and the cable to the wall at the right. Source: Problems.pdf, p. 44.*
 
 ---
 
@@ -225,7 +225,7 @@ The inertia tensor of the door about $G$ is not needed: the angular momentum abo
 > $$\boxed{T_A = \frac m2\left(g\cos\theta + L\,\dot\theta^2\right)\left(1 + \frac hb\tan\theta\right), \qquad T_B = \frac m2\left(g\cos\theta + L\,\dot\theta^2\right)\left(1 - \frac hb\tan\theta\right)}$$
 >
 > **Units:** kg times m/s$^2$: N
-> **Meaning:** at $\theta$ equal to zero each link carries half the load. The right link goes slack (and the model with taut links fails) if the tangent of the angle exceeds the ratio of the pin spacing to the height.
+> **Meaning:** at $\theta$ equal to zero each link carries half the load. If the tangent of the angle exceeds the ratio of the pin spacing to the height, the force of the right link changes sign: the link is rigid, so it is then in compression and pushes the door; the model stays valid (only a cable or string in its place would go slack).
 
 #### First-order equation of motion
 

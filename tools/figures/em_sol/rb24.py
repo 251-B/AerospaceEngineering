@@ -119,12 +119,13 @@ def steiner():
     # parallel axes at O (blue)
     sc.vec(O, (0.9, 0.0), None, "BLUE", 2.4, head=10)
     sc.label((0.9, 0.0), _ax("x", "B") + "′", "BLUE", "middle", 16, weight="700", dx=18, dy=5)
-    sc.vec(O, (0.0, -0.45), None, "BLUE", 2.4, head=10)
-    sc.label((0.0, -0.45), _ax("z", "B") + "′", "BLUE", "middle", 16, weight="700", dx=18, dy=4)
+    # z_B' has the sense of z_B (parallel axes) and lies on the same line, the symmetry axis
+    sc.vec(O, (0.0, 0.42), None, "BLUE", 2.4, head=10)
+    sc.label((0.0, 0.42), _ax("z", "B") + "′", "BLUE", "start", 16, weight="700", dx=10, dy=4)
     sc.note((0.9, 0.0), "parallel axes at O", "BLUE", "start", 13, dx=-30, dy=48)
-    # r_O^G
-    sc.vec((0.0, 0.03), (0.0, ELL - 0.03), None, "ACC", 3.2, head=12)
-    sc.label((0.0, ELL / 2), S(bold("r"), "O", "G") + " = ℓ " + _ax("k", "B"), "ACC", "end", 17, weight="700", dx=-12, dy=5)
+    # r_O^G, drawn just beside the axis so that it does not hide z_B'
+    sc.vec((-0.09, 0.03), (-0.09, ELL - 0.03), None, "ACC", 3.2, head=12)
+    sc.label((-0.09, ELL * 0.62), S(bold("r"), "O", "G") + " = ℓ " + _ax("k", "B"), "ACC", "end", 17, weight="700", dx=-12, dy=5)
     sc.dim((0.55, 0.0), (0.55, ELL), "")
     sc.label((0.55, ELL / 2), "ℓ", "TEXT", "start", 17, dx=10, dy=5)
     sc.line((0.0, ELL), (0.6, ELL), "EDGE", 0.8, "2 4")
@@ -135,8 +136,8 @@ def steiner():
     # j_B into the paper
     axis_in(sc, (-1.3, 1.85), None, "HEAD")
     sc.label((-1.3, 1.85), _ax("j", "B"), "HEAD", "start", 16, weight="700", dx=16, dy=5)
-    sc.note((-1.95, -0.05), "Steiner: + m ℓ² on x_B and y_B,", "TEXT", "start", 13)
-    sc.note((-1.95, -0.05), "+ 0 on z_B", "TEXT", "start", 13, dy=18)
+    sc.note((-1.95, -0.05), "Steiner: + m ℓ² on " + _ax("x", "B") + " and " + _ax("y", "B") + ",", "TEXT", "start", 13)
+    sc.note((-1.95, -0.05), "+ 0 on " + _ax("z", "B"), "TEXT", "start", 13, dy=18)
     return sc
 
 

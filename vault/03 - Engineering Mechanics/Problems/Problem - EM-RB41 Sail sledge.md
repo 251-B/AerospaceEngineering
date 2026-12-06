@@ -13,7 +13,7 @@ tags: [engineering-mechanics, problem, topic-8]
 
 ## Statement
 
-A sail sledge is a special vehicle designed to slide over ice on blades, equipped with a vertical sail to catch the wind and propel itself. The sledge is moving on a horizontal plane of ice. We model it as a heavy rigid body $b$ of mass $m$ and moment of inertia $I$ about its center of mass $G$, which is located at a negligible height with respect to the ice. The contact points? [sic] of the blades with the ice are points $A$, $B$ and $C$, which form an equilateral triangle of side $\sqrt{3}\,\ell$ and center below $G$ as shown. The configuration of the sledge is defined by the $x$ and $y$ coordinates of its center of mass in $S_0$, and the attitude angle $\psi$. The blades at $A$ and $B$ are oriented parallel to $\mathbf{i}_b$, while the blade at $C$ forms an angle $\theta$ with this direction. Each blade may slide along the direction parallel to it without friction, but it cannot slip in the direction perpendicular to it.
+A sail sledge is a special vehicle designed to slide over ice on blades, equipped with a vertical sail to catch the wind and propel itself. The sledge is moving on a horizontal plane of ice. We model it as a heavy rigid body $b$ of mass $m$ and moment of inertia $I$ about its center of mass $G$, which is located at a negligible height with respect to the ice. The contact points of the blades with the ice are points $A$, $B$ and $C$, which form an equilateral triangle of side $\sqrt{3}\,\ell$ and center below $G$ as shown. The configuration of the sledge is defined by the $x$ and $y$ coordinates of its center of mass in $S_0$, and the attitude angle $\psi$. The blades at $A$ and $B$ are oriented parallel to $\mathbf{i}_b$, while the blade at $C$ forms an angle $\theta$ with this direction. Each blade may slide along the direction parallel to it without friction, but it cannot slip in the direction perpendicular to it.
 
 The (horizontal) aerodynamic forces on the sail are a lift force $\mathbf{L}$ and a drag force $\mathbf{D}$, respectively perpendicular and parallel to the upstream wind velocity $\mathbf{u}_b^w$ relative to $S_b$. The point of application of these forces is the center of pressure $P$ of the sail, which is found at a distance $\ell$ above $G$, and their magnitudes are:
 
@@ -22,7 +22,7 @@ $$L = b_L\left(u_b^w\right)^2; \qquad D = b_D\left(u_b^w\right)^2;$$
 where $b_L$ and $b_D$ are two known constants (we can assume the sail is automatically readjusted to keep them constant under all conditions). Wind blows in the direction of the arrow with a groundspeed $u_0^w = U_\infty$ relative to $S_0$.
 
 ![[attachments/EM/T8-RB41-figure.png]]
-*Figure: Photograph of a sail sledge on ice (left) and schematic of the sledge with the blades $A$, $B$ and $C$, the centre of mass $G$, the frames $S_0$ and $S_b$, the angles $\psi$ and $\theta$, the centre of pressure $P$ and the wind $U_\infty$ (right) Source: Problems.pdf, p. 70.*
+*Figure: Photograph of a sail sledge on ice (left) and schematic of the sledge with the blades $A$, $B$ and $C$, the centre of mass $G$, the frames $S_0$ and $S_b$, the angles $\psi$ and $\theta$, gravity $\mathbf g$ normal to the paper (⊗) and the wind $U_\infty$ (right) Source: Problems.pdf, p. 70.*
 
 * **(a)** Find the general expression for the position, velocity, and acceleration of $G$, and the angular velocity and acceleration of the body $b$, with respect to $S_0$, in terms of $x$, $y$, $\psi$, and their derivatives.
 * **(b)** Find the position $\mathbf{r}_b^I$ of the instantaneous center of rotation $I$ of $b$ as a function of $\theta$.
@@ -315,7 +315,7 @@ No blade exerts a force along its own direction (no friction along the blades).
 | (e) No tipping from rest | $U_\infty \le \sqrt{mg/(2b_L)}$ (then $N_C = (mg - 2L)/3 \ge 0$) |
 | (f) Largest steady speed | $v_{\max} = b_L U_\infty/b_D$ |
 
-`Problems.pdf` prints no answer for this problem (see [[Problem Set - Rigid Body Official Key]]), so the results are checked with a second route and limiting cases.
+**Check against the official key:** the key prints no answer for this problem (Problems.pdf, pp. 77 to 81 checked; see [[Problem Set - Rigid Body Official Key]]), so the results are checked with a second route and limiting cases.
 
 > [!derivation] Check: the tipping limit from moments about the line AB
 > **Law:** moment equation about a point of the line $AB$ with the inertia term of an accelerating pole

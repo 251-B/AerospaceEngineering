@@ -203,6 +203,8 @@ The free-body diagram of the particle in $S_1$ shows, in the plane of the wire, 
 > **Units:** $[mg] = [\mathrm{M\,L\,T^{-2}}]$
 > **Meaning:** the weight keeps the same components in the turning frame, because it lies along the axis of the rotation.
 
+#### Equation of motion
+
 > [!derivation] Newton's second law in the turning frame, projected on the wire basis
 > **Law:** Newton's second law in a non-inertial frame with the inertia forces; reaction of a smooth curve
 > **Source:** Notes.pdf, Eq. 4.63; Notes.pdf, Eq. 6.16; Notes.pdf, Eq. 6.17; Notes.pdf, Eq. 6.18; Notes.pdf, Eq. 6.19; [Lecture 5, Slide 28]

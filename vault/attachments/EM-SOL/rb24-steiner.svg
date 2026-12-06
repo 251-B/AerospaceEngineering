@@ -10,13 +10,13 @@
 <line x1="400.0" y1="520.0" x2="529.0" y2="520.0" stroke="#3b82f6" stroke-width="2.4"/>
 <path d="M535.0,520.0 L525.8,523.9 L525.8,516.1 Z" fill="#3b82f6"/>
 <text x="553.0" y="525.0" fill="#3b82f6" font-size="16" font-weight="700" text-anchor="middle" font-family="Newsreader, 'Times New Roman', Times, serif" style="font-variant-numeric:lining-nums" font-style="italic"><tspan font-weight="700" font-style="normal">x</tspan><tspan baseline-shift="sub" font-size="70%">B</tspan>′</text>
-<line x1="400.0" y1="520.0" x2="400.0" y2="581.5" stroke="#3b82f6" stroke-width="2.4"/>
-<path d="M400.0,587.5 L396.1,578.3 L403.9,578.3 Z" fill="#3b82f6"/>
-<text x="418.0" y="591.5" fill="#3b82f6" font-size="16" font-weight="700" text-anchor="middle" font-family="Newsreader, 'Times New Roman', Times, serif" style="font-variant-numeric:lining-nums" font-style="italic"><tspan font-weight="700" font-style="normal">z</tspan><tspan baseline-shift="sub" font-size="70%">B</tspan>′</text>
+<line x1="400.0" y1="520.0" x2="400.0" y2="463.0" stroke="#3b82f6" stroke-width="2.4"/>
+<path d="M400.0,457.0 L403.9,466.2 L396.1,466.2 Z" fill="#3b82f6"/>
+<text x="410.0" y="461.0" fill="#3b82f6" font-size="16" font-weight="700" text-anchor="start" font-family="Newsreader, 'Times New Roman', Times, serif" style="font-variant-numeric:lining-nums" font-style="italic"><tspan font-weight="700" font-style="normal">z</tspan><tspan baseline-shift="sub" font-size="70%">B</tspan>′</text>
 <text x="505.0" y="568.0" fill="#3b82f6" font-size="13" font-weight="400" text-anchor="start" font-family="Newsreader, 'Times New Roman', Times, serif" style="font-variant-numeric:lining-nums">parallel axes at O</text>
-<line x1="400.0" y1="515.5" x2="400.0" y2="381.7" stroke="#f59e0b" stroke-width="3.2"/>
-<path d="M400.0,374.5 L404.7,385.6 L395.3,385.6 Z" fill="#f59e0b"/>
-<text x="388.0" y="450.0" fill="#f59e0b" font-size="17" font-weight="700" text-anchor="end" font-family="Newsreader, 'Times New Roman', Times, serif" style="font-variant-numeric:lining-nums" font-style="italic"><tspan font-weight="700" font-style="normal">r</tspan><tspan baseline-shift="sub" font-size="70%">O</tspan><tspan baseline-shift="super" font-size="70%">G</tspan> = ℓ <tspan font-weight="700" font-style="normal">k</tspan><tspan baseline-shift="sub" font-size="70%">B</tspan></text>
+<line x1="386.5" y1="515.5" x2="386.5" y2="381.7" stroke="#f59e0b" stroke-width="3.2"/>
+<path d="M386.5,374.5 L391.2,385.6 L381.8,385.6 Z" fill="#f59e0b"/>
+<text x="374.5" y="432.0" fill="#f59e0b" font-size="17" font-weight="700" text-anchor="end" font-family="Newsreader, 'Times New Roman', Times, serif" style="font-variant-numeric:lining-nums" font-style="italic"><tspan font-weight="700" font-style="normal">r</tspan><tspan baseline-shift="sub" font-size="70%">O</tspan><tspan baseline-shift="super" font-size="70%">G</tspan> = ℓ <tspan font-weight="700" font-style="normal">k</tspan><tspan baseline-shift="sub" font-size="70%">B</tspan></text>
 <line x1="482.5" y1="520.0" x2="482.5" y2="370.0" stroke="#8a94a6" stroke-width="1.1"/>
 <path d="M482.5,520.0 L479.8,513.6 L485.2,513.6 Z" fill="#8a94a6"/>
 <path d="M482.5,370.0 L485.2,376.4 L479.8,376.4 Z" fill="#8a94a6"/>
@@ -30,6 +30,6 @@
 <circle cx="205.0" cy="242.5" r="9" fill="none" stroke="#4b5563" stroke-width="1.8"/>
 <path d="M199.4,236.9 L210.6,248.1 M199.4,248.1 L210.6,236.9" stroke="#4b5563" stroke-width="1.6" fill="none"/>
 <text x="221.0" y="247.5" fill="#4b5563" font-size="16" font-weight="700" text-anchor="start" font-family="Newsreader, 'Times New Roman', Times, serif" style="font-variant-numeric:lining-nums" font-style="italic"><tspan font-weight="700" font-style="normal">j</tspan><tspan baseline-shift="sub" font-size="70%">B</tspan></text>
-<text x="107.5" y="527.5" fill="#6b7280" font-size="13" font-weight="400" text-anchor="start" font-family="Newsreader, 'Times New Roman', Times, serif" style="font-variant-numeric:lining-nums">Steiner: + m ℓ² on x_B and y_B,</text>
-<text x="107.5" y="545.5" fill="#6b7280" font-size="13" font-weight="400" text-anchor="start" font-family="Newsreader, 'Times New Roman', Times, serif" style="font-variant-numeric:lining-nums">+ 0 on z_B</text>
+<text x="107.5" y="527.5" fill="#6b7280" font-size="13" font-weight="400" text-anchor="start" font-family="Newsreader, 'Times New Roman', Times, serif" style="font-variant-numeric:lining-nums">Steiner: + m ℓ² on <tspan font-weight="700" font-style="normal">x</tspan><tspan baseline-shift="sub" font-size="70%">B</tspan> and <tspan font-weight="700" font-style="normal">y</tspan><tspan baseline-shift="sub" font-size="70%">B</tspan>,</text>
+<text x="107.5" y="545.5" fill="#6b7280" font-size="13" font-weight="400" text-anchor="start" font-family="Newsreader, 'Times New Roman', Times, serif" style="font-variant-numeric:lining-nums">+ 0 on <tspan font-weight="700" font-style="normal">z</tspan><tspan baseline-shift="sub" font-size="70%">B</tspan></text>
 </g></svg>

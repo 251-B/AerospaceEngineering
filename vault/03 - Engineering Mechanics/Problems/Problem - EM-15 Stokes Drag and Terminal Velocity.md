@@ -111,7 +111,7 @@ The free-body diagram shows the weight, the buoyancy and the drag, drawn for a s
 > **Law:** weight in a uniform gravity field; hydrostatic buoyancy; Stokes drag opposite to the velocity relative to the fluid
 > **Source:** Problems.pdf, p. 9; Notes.pdf, Eq. 4.4
 >
-> The drag points along minus the unit vector of the velocity. The box of the sign of the velocity, below, proves that the velocity component is positive for every positive time, so that unit vector is $\mathbf i$.
+> The drag points along minus the unit vector of the velocity. The Stokes law makes it minus $6\pi\mu r$ times the velocity for either sign of the velocity component, and the box of the sign of the velocity, below, shows that this component is positive for every positive time.
 >
 > $$\begin{aligned}
 > \mathbf F_g &= m\,g\,\mathbf i = \tfrac83\pi\rho_0 r^3 g\,\mathbf i \quad &\text{(weight; mass $\rho_s V$ with $\rho_s = 2\rho_0$)} \\
@@ -164,27 +164,24 @@ The free-body diagram shows the weight, the buoyancy and the drag, drawn for a s
 > **Meaning:** the terminal velocity grows with the square of the radius and falls with the viscosity; the rate constant is the inverse of the time scale on which the speed approaches it.
 
 > [!derivation] Sign of the velocity during the fall
-> **Law:** Newton's second law with the drag written for either sign of the velocity; uniqueness for a smooth right-hand side (extension, not in Notes.pdf)
-> **Source:** Notes.pdf, Eq. 4.6; Problems.pdf, p. 9
+> **Law:** Newton's second law with the linear Stokes drag, valid for either sign of the velocity; uniqueness for a smooth right-hand side (extension, not in Notes.pdf)
+> **Source:** Notes.pdf, Eq. 4.4; Problems.pdf, p. 9
 >
-> The drag of the statement is minus its magnitude times the unit vector of the velocity, so for a velocity $v\,\mathbf i$ of either sign it is minus the factor $\tfrac12\rho S C_D$ times $|v|$ times $v$ along $\mathbf i$. The law below uses no assumption on the sign of $v$.
+> The Stokes drag is minus $6\pi\mu r$ times the velocity, so the law below makes no assumption on the sign of $v$.
 >
 > $$\begin{aligned}
-> m\,\frac{dv}{dt} &= m g - \tfrac12\rho S C_D\,|v|\,v \quad &\text{($\mathbf i$ component of the second law; $\mathbf F_D = -\tfrac12\rho v^2 S C_D\,v\,\mathbf i/|v|$)} \\
-> \frac{dv}{dt} &= g - \frac{\rho S C_D}{2m}\,|v|\,v \quad &\text{(division by $m$)} \\
-> v \le 0 \ \Rightarrow\ \frac{dv}{dt} &= g + \frac{\rho S C_D}{2m}\,v^2 \ge g \gt 0 \quad &\text{($|v|\,v = -v^2$; the velocity cannot become or stay non-positive)} \\
-> v(0) = 0,\ \ \frac{dv}{dt}\Big|_{t = 0} &= g \gt 0 \ \Rightarrow\ v(t) \gt 0 \ \text{for small}\ t \gt 0 \quad &\text{(initial condition; positive initial rate)} \\
-> v(t_1) = 0,\ t_1 \gt 0 \ \Rightarrow\ \frac{dv}{dt}\Big|_{t_1} &\le 0 \quad &\text{(a first return to zero from positive values; contradicts the third line)} \\
-> v(t) \gt 0 \ \Rightarrow\ |v|\,v &= v^2, \quad \frac{dv}{dt} = g - \frac{\rho S C_D}{2m}\,v^2 = \frac{g}{v_t^2}\left(v_t^2 - v^2\right) \quad &\text{(only now the $v^2$ form; terminal speed box)} \\
+> \mathbf F_D &= -6\pi\mu r\,|v|\,\frac{v\,\mathbf i}{|v|} = -6\pi\mu r\,v\,\mathbf i \quad &\text{(magnitude times minus the unit vector of the velocity; the same for $v \gt 0$ and $v \lt 0$)} \\
+> \frac{dv}{dt} &= \gamma\left(v_t - v\right) \quad &\text{($\mathbf i$ component of the second law; rate constant and terminal velocity box)} \\
 > v(t) &\equiv v_t \ \text{solves this equation} \quad &\text{(zero right-hand side)} \\
 > v(0) = 0 \lt v_t \ \Rightarrow\ v(t) &\lt v_t \ \text{for every}\ t \quad &\text{(two solutions of the same equation cannot cross: uniqueness, extension)} \\
-> \frac{dv}{dt} &= \frac{g}{v_t^2}\left(v_t^2 - v^2\right) \gt 0 \quad &\text{(positive right-hand side for $0 \lt v \lt v_t$: the speed grows)}
+> \frac{dv}{dt} &= \gamma\left(v_t - v\right) \gt 0 \quad &\text{(positive right-hand side while $v \lt v_t$: $v$ grows from its initial value $0$)} \\
+> v(0) = 0,\ \ \frac{dv}{dt} \gt 0 \ \Rightarrow\ v(t) &\gt 0 \ \text{for every}\ t \gt 0 \quad &\text{(an increasing function that starts at zero)}
 > \end{aligned}$$
 >
 > $$\boxed{0 \lt v(t) \lt v_t \quad \text{for every } t \gt 0}$$
 >
-> **Units:** $[\mathrm{L\,T^{-1}}]$ for $v$ and $v_t$; $[\mathrm{L\,T^{-2}}]$ for $g$ and every rate $dv/dt$
-> **Meaning:** the ball always falls, so the drag always points up as written in the box of the forces, and the ratio of $v$ to $v_t$ stays inside the interval where the inverse hyperbolic tangent is defined.
+> **Units:** $[\mathrm{L\,T^{-1}}]$ for $v$ and $v_t$; $[\mathrm{T^{-1}}][\mathrm{L\,T^{-1}}] = [\mathrm{L\,T^{-2}}]$ for every rate $dv/dt$
+> **Meaning:** the sphere always falls, so the drag always points up as drawn in the free-body diagram, and the difference between $v_t$ and $v$ stays positive, as the logarithm of the integration below requires.
 
 ### Answers and Checks
 

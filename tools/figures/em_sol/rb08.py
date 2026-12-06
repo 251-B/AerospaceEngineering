@@ -160,19 +160,19 @@ def strip():
 def fbd():
     sc = Scene(720, 560, (110, 90), 105)
     th = 45.0
-    G = (2.0, -2.0)
+    G = (2.0, -1.55)  # generic height: O, A and G not collinear, so the spring force has an arm about G
     A, B, C, iB, jB = _tri(G, th)
     O = (0.0, 0.0)
     sc.spring(O, A, coils=7, amp=7.0, col="EDGE", w=1.4)
-    sc.line((2.0, 0.3), (2.0, -2.9), "EDGE", 1.2, DASHDOT)
+    sc.line((2.0, 0.3), (2.0, -2.6), "EDGE", 1.2, DASHDOT)
     _outline(sc, A, B, C, 1.8)
     sc.mass(O, None, r=5, col="HEAD")
     sc.label(O, "O", "HEAD", "middle", 17, dx=-14, dy=-10)
     # forces
-    sc.vec(G, (2.0, -2.0 - 0.9), "mg", "PINK", 3.4, name_off=(-18, 6), size=17, head=12)
-    sc.vec(G, (2.0 + 0.9, -2.0), "R", "PINK", 3.4, name_off=(4, 20), size=17, head=12)
-    n = math.sqrt(2.0) / 2
-    tip = add(A, (-n, n), 1.25)
+    sc.vec(G, (2.0, G[1] - 0.9), "mg", "PINK", 3.4, name_off=(-18, 6), size=17, head=12)
+    sc.vec(G, (2.0 + 0.9, G[1]), "R", "PINK", 3.4, name_off=(4, 20), size=17, head=12)
+    la = math.hypot(*A)
+    tip = add(A, (-A[0] / la, -A[1] / la), 1.25)
     sc.vec(A, tip, None, "PINK", 3.4, head=12)
     sc.label(tip, "k|" + S(bold("r"), "0", "A") + "|", "PINK", "start", 17, weight="700", dx=14, dy=-6)
     # guide label, G, vertices

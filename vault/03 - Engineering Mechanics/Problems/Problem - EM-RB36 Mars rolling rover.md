@@ -185,7 +185,7 @@ The exploded view separates the particle and the cylinder. On the particle act i
 > **Law:** Newton's second law for the particle; Newton's third law
 > **Source:** Notes.pdf, Eq. 12.8; Notes.pdf, Eq. 13.9; Problems.pdf, p. 65
 >
-> The components along the slot ($F_1$, the push of the motor) and normal to it ($F_2$, the slot walls) use the dot products of the bases: $\mathbf i_0\cdot\mathbf i_1$ is the cosine of $\varphi$, $\mathbf j_0\cdot\mathbf i_1$ minus its sine, $\mathbf i_0\cdot\mathbf j_1$ its sine and $\mathbf j_0\cdot\mathbf j_1$ its cosine.
+> $\mathbf F$ is the force of the particle on the cylinder: $F_1$, its component along the slot, is the reaction of the particle on the motor (the push of the motor on $P$ is $-F_1\,\mathbf i_1$), and $F_2$, normal to the slot, is the reaction of the particle on the slot walls. The projections use the dot products of the bases: $\mathbf i_0\cdot\mathbf i_1$ is the cosine of $\varphi$, $\mathbf j_0\cdot\mathbf i_1$ minus its sine, $\mathbf i_0\cdot\mathbf j_1$ its sine and $\mathbf j_0\cdot\mathbf j_1$ its cosine.
 >
 > $$\begin{aligned}
 > m\,\mathbf a_0^P &= -mg\left(\sin\gamma\,\mathbf i_0 + \cos\gamma\,\mathbf j_0\right) - \mathbf F \quad &\text{(Eq. 12.8 for $P$)} \\
@@ -208,7 +208,7 @@ The exploded view separates the particle and the cylinder. On the particle act i
 > $$\begin{aligned}
 > \mathbf F^b &= -Mg\left(\sin\gamma\,\mathbf i_0 + \cos\gamma\,\mathbf j_0\right) + f_A\,\mathbf i_0 + N_A\,\mathbf j_0 + \mathbf F \quad &\text{(sum of the three loads)} \\
 > \overrightarrow{CA}\times\left(f_A\,\mathbf i_0 + N_A\,\mathbf j_0\right) &= \begin{vmatrix} \mathbf i_0 & \mathbf j_0 & \mathbf k_0 \cr 0 & -R & 0 \cr f_A & N_A & 0 \end{vmatrix} = \mathbf k_0\left(0 + R f_A\right) = R f_A\,\mathbf k_0 \quad &\text{(expand along the first row)} \\
-> \overrightarrow{CP}\times\mathbf F &= \begin{vmatrix} \mathbf i_1 & \mathbf j_1 & \mathbf k_0 \cr x_1^P & 0 & 0 \cr F_1 & F_2 & 0 \end{vmatrix} = x_1^P F_2\,\mathbf k_0 \quad &\text{(expand along the first row; the push $F_1$ along the slot has no arm)}
+> \overrightarrow{CP}\times\mathbf F &= \begin{vmatrix} \mathbf i_1 & \mathbf j_1 & \mathbf k_0 \cr x_1^P & 0 & 0 \cr F_1 & F_2 & 0 \end{vmatrix} = x_1^P F_2\,\mathbf k_0 \quad &\text{(expand along the first row; the component $F_1$ along the slot has no arm)}
 > \end{aligned}$$
 >
 > $$\boxed{\mathbf F^b = \left(f_A - Mg\sin\gamma\right)\mathbf i_0 + \left(N_A - Mg\cos\gamma\right)\mathbf j_0 + \mathbf F, \qquad \mathbf M_C^b = \left(R f_A + x_1^P F_2\right)\mathbf k_0}$$
@@ -250,7 +250,10 @@ The exploded view separates the particle and the cylinder. On the particle act i
 > 0 &= N_A - Mg + \mathbf F\cdot\mathbf j_0 = N_A - Mg - mg - m\,\mathbf a_0^P\cdot\mathbf j_0 \quad &\text{(cylinder, $\mathbf j_0$; $C$ at constant height)} \\
 > -I_z\ddot\varphi &= R f_A + x_1^P F_2 \quad &\text{(cylinder, moment about $C$; parts (c) and the momenta)} \\
 > F_2 &= -mg\cos\varphi - mR\ddot\varphi\sin\varphi + m\left(2\dot x_1^P\dot\varphi + x_1^P\ddot\varphi\right) \quad &\text{(part (b) with $\gamma$ zero; rolling)} \\
-> 0 &= \left(I_z + MR^2\right)\ddot\varphi + mR\,\mathbf a_0^P\cdot\mathbf i_0 + x_1^P F_2 \quad &\text{(friction of the first equation into the moment equation)}
+> 0 &= \left(I_z + MR^2\right)\ddot\varphi + mR\,\mathbf a_0^P\cdot\mathbf i_0 + x_1^P F_2 \quad &\text{(friction of the first equation into the moment equation)} \\
+> mR\,\mathbf a_0^P\cdot\mathbf i_0 &= mR^2\ddot\varphi - mR\,x_1^P\sin\varphi\,\ddot\varphi + mR\left(\ddot x_1^P - x_1^P\dot\varphi^2\right)\cos\varphi - 2mR\,\dot x_1^P\dot\varphi\sin\varphi \quad &\text{(first row times $mR$; distribute)} \\
+> x_1^P F_2 &= m\left(x_1^P\right)^2\ddot\varphi - mR\,x_1^P\sin\varphi\,\ddot\varphi + 2m\,x_1^P\dot x_1^P\dot\varphi - mg\,x_1^P\cos\varphi \quad &\text{(sixth row times $x_1^P$; distribute)} \\
+> 0 &= \left[I_z + MR^2 + m\left(R^2 - 2R\,x_1^P\sin\varphi + \left(x_1^P\right)^2\right)\right]\ddot\varphi + mR\left(\ddot x_1^P - x_1^P\dot\varphi^2\right)\cos\varphi - 2mR\,\dot x_1^P\dot\varphi\sin\varphi + 2m\,x_1^P\dot x_1^P\dot\varphi - mg\,x_1^P\cos\varphi \quad &\text{(add both rows to the last one; collect the terms in the second rate of $\varphi$)}
 > \end{aligned}$$
 >
 > Expanding the last row with the first and the sixth, and collecting the terms in the second rate of $\varphi$:

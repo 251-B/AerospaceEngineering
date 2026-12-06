@@ -104,14 +104,14 @@ def block_basis():
     fixed_axis(sc, G, 90, 2.1, J, off=(12, 4))
     Lu = 1.3
     # triangle of i_B: adjacent along i, opposite along j
-    f1, t1 = (Lu * c, 0.0), d(ph)
+    f1, t1 = (Lu * c, 0.0), (Lu * c, Lu * s)
     triangle(sc, [G, f1, t1], ORANGE, 0.22)
     sc.dashed(f1, t1)
     right_angle(sc, f1, 180, 90, 0.08)
     f2, t2 = (0.0, Lu * c), (-Lu * s, Lu * c)
     triangle(sc, [G, f2, t2], ORANGE, 0.22)
     sc.dashed(f2, t2)
-    right_angle(sc, f2, 270, 0, 0.08)
+    right_angle(sc, f2, 270, 180, 0.08)
     sc.label((f1[0] / 2, 0.0), "cos φ", "TEXT", "middle", 15, dy=22)
     sc.label((f1[0], t1[1] / 2), "sin φ", "TEXT", "start", 15, dx=8, dy=6)
     sc.label((0.0, f2[1] / 2), "cos φ", "TEXT", "start", 15, dx=8, dy=6)

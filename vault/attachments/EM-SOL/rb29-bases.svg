@@ -29,7 +29,7 @@
 <polyline points="654.8,317.9 654.8,310.7 662.0,310.7" fill="none" stroke="#8a94a6" stroke-width="1.1" stroke-linejoin="round"/>
 <polygon points="525.5,317.9 525.5,181.5 368.5,181.5" fill="#f59e0b" fill-opacity="0.2" stroke="#f59e0b" stroke-width="0.0" stroke-linejoin="round"/>
 <line x1="525.5" y1="181.5" x2="368.5" y2="181.5" stroke="#8a94a6" stroke-width="1.1" stroke-dasharray="5 4"/>
-<polyline points="525.5,188.7 532.7,188.7 532.7,181.5" fill="none" stroke="#8a94a6" stroke-width="1.1" stroke-linejoin="round"/>
+<polyline points="525.5,188.7 518.3,188.7 518.3,181.5" fill="none" stroke="#8a94a6" stroke-width="1.1" stroke-linejoin="round"/>
 <text x="447.0" y="171.5" fill="#6b7280" font-size="15" font-weight="400" text-anchor="middle" font-family="Newsreader, 'Times New Roman', Times, serif" style="font-variant-numeric:lining-nums" font-style="italic">−sin φ</text>
 <text x="670.0" y="244.4" fill="#6b7280" font-size="15" font-weight="400" text-anchor="start" font-family="Newsreader, 'Times New Roman', Times, serif" style="font-variant-numeric:lining-nums" font-style="italic">sin φ</text>
 <line x1="525.5" y1="317.9" x2="657.7" y2="165.9" stroke="#f59e0b" stroke-width="2.6"/>

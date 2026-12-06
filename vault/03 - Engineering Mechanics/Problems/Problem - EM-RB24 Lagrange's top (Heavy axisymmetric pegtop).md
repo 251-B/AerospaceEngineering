@@ -28,7 +28,7 @@ The orientation of the body fixed reference frame $Gx_By_Bz_B$ with respect to t
 * **(g)** Assuming that $\psi(t)$, $\theta(t)$ and $\varphi(t)$ are known, explain how you would obtain the value of the reaction at $O$. You do not need to obtain the final result, but the procedure needs to be sufficiently clear.
 
 ![[attachments/EM/T7-RB24-figure.png]]
-*Figure: Heavy axisymmetric pegtop with fixed point $O$ and centre of mass $G$ on the symmetry axis $Gz_2 \equiv Gz_B$, the Euler angles $\psi$ (about $Oz \equiv Oz_1$) and $\theta$ (between $z$ and $z_2$), the frames $Oxyz$, $Ox_1y_1z_1$ and $Ox_2y_2z_2$, and the gravity $g$. Source: Problems.pdf, p. 54.*
+*Figure: Heavy axisymmetric pegtop with fixed point $O$ and centre of mass $G$ on the symmetry axis $Gz_2 \equiv Gz_B$, the Euler angles $\psi$ (about $Oz \equiv Oz_1$) and $\theta$ (between $z$ and $z_2$), the frame $Oxyz$ with the axes $Ox_1 \equiv Ox_2$ (line of nodes) and $Oz_2 \equiv Oz_B$, and the gravity $g$. Source: Problems.pdf, p. 54.*
 
 ---
 

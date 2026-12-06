@@ -141,9 +141,9 @@ def exploded():
     er, et = d(70.0), d(160.0)
     T = (R_ * er[0], R_ * er[1])
     Tp = (-T[0], -T[1])
+    # the cord leaves the rim tangentially at T, along -e_t: the mass is pulled out along that tangent
     P0 = _P(PHI)
-    u = (P0[0] / math.hypot(*P0), P0[1] / math.hypot(*P0))
-    Ps = (P0[0] + u[0], P0[1] + u[1])
+    Ps = add(T, et, -(math.hypot(P0[0] - T[0], P0[1] - T[1]) + 1.0))
     Pp = (-Ps[0], -Ps[1])
     sc.poly(circle_pts(G, R_), "HEAD", 2.0, fill="EDGE", close=True, opacity=0.12)
     # cords, cut
@@ -151,7 +151,7 @@ def exploded():
     sc.line(Tp, Pp, "EDGE", 1.4, "7 5")
     for a, b, sg in ((T, Ps, 1), (Tp, Pp, -1)):
         m = ((a[0] + b[0]) / 2, (a[1] + b[1]) / 2)
-        n = (0.34, 0.94)
+        n = er
         sc.line(add(m, n, -0.12), add(m, n, 0.12), "EDGE", 1.6)
         sc.label(m, "pair", "TEXT", "middle", 13, italic=False, dx=0, dy=-14 * sg + (4 if sg < 0 else 0))
     # points
@@ -162,7 +162,7 @@ def exploded():
         sc.mass(p, None, r=7, col="BLUE")
         sc.label(p, nm, "HEAD", "middle", 17, dx=o[0], dy=o[1])
     # forces: cord on the probe at T (-Tc et) and at T' (+Tc et); on the masses (+Tc et at P, -Tc et at P')
-    for p, sg, nm, dy, an in ((T, -1, "−", 28, "start"), (Tp, 1, "", -18, "end"), (Ps, 1, "", -18, "middle"),
+    for p, sg, nm, dy, an in ((T, -1, "−", -16, "start"), (Tp, 1, "", -18, "end"), (Ps, 1, "", -18, "middle"),
                               (Pp, -1, "−", 28, "middle")):
         sc.vec(p, add(p, et, 1.5 * sg), None, "GREEN", 3.0, head=12)
         mid = add(p, et, 0.75 * sg)
