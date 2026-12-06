@@ -50,7 +50,7 @@ A heavy particle $P$ of mass $m_P$ moves without friction on a vertically standi
 | Constraints | $P$ on the torus (1 equation, holonomic, stationary, smooth, bilateral: it cannot separate); $Q$ on the plane, $z_Q = 0$ (1 equation, holonomic, stationary, smooth, bilateral) ([Lecture 3, Slide 21]) |
 | Degrees of freedom (a) | 6 coordinates of two particles minus 2 constraint equations: 4, namely $\theta$, $\phi$, $\xi$, $\eta$ ([Lecture 3, Slide 4]) |
 | Data | $m_P = 1$, $m_Q = 2$, $k = 2$, lengths as in the equations of the torus; read as SI units (kg, N m$^{-1}$, m); $g$ [m s$^{-2}$] |
-| Initial conditions | $\mathbf r_0^P = 2\mathbf i_0 + \mathbf j_0 + 4\mathbf k_0$, $\mathbf v_0^P = -\mathbf k_0$; $\mathbf r_0^Q = 3\mathbf i_0 + \mathbf j_0$, $\mathbf v_0^Q = -\mathbf i_0 + \mathbf j_0$ |
+| Initial conditions (at $t_0$) | $\mathbf r_0^P(t_0) = 2\mathbf i_0 + \mathbf j_0 + 4\mathbf k_0$, $\mathbf v_0^P(t_0) = -\mathbf k_0$; $\mathbf r_0^Q(t_0) = 3\mathbf i_0 + \mathbf j_0$, $\mathbf v_0^Q(t_0) = -\mathbf i_0 + \mathbf j_0$ |
 | Applied forces | weights $-m_Pg\,\mathbf k_0$ and $-m_Qg\,\mathbf k_0$; mutual attraction $k\overrightarrow{PQ}$ on $P$ and $-k\overrightarrow{PQ}$ on $Q$ (a zero-length spring, Notes.pdf, Sec. 7.5) |
 | Constraint forces | normal reaction of the torus $N\,\mathbf k_2$ on $P$ (one unknown, Notes.pdf, Sec. 6.4); normal reaction of the plane $N_Q\,\mathbf k_0$ on $Q$ |
 
@@ -132,7 +132,7 @@ A heavy particle $P$ of mass $m_P$ moves without friction on a vertically standi
 > \xi_0 &= 3, \quad \eta_0 = 1, \quad \dot\xi_0 = -1, \quad \dot\eta_0 = 1 \quad &\text{(position and velocity of $Q$)}
 > \end{aligned}$$
 >
-> $$\boxed{\theta_0 = \phi_0 = \tfrac{\pi}{2}, \quad \dot\theta_0 = \tfrac12, \quad \dot\phi_0 = 0; \qquad \xi_0 = 3, \quad \eta_0 = 1, \quad \dot\xi_0 = -1, \quad \dot\eta_0 = 1}$$
+> $$\boxed{\text{at } t = t_0:\quad \theta_0 = \phi_0 = \tfrac{\pi}{2}, \quad \dot\theta_0 = \tfrac12, \quad \dot\phi_0 = 0; \qquad \xi_0 = 3, \quad \eta_0 = 1, \quad \dot\xi_0 = -1, \quad \dot\eta_0 = 1}$$
 >
 > **Units:** angles in rad, rates in $[\mathrm{T^{-1}}]$; $[\xi] = [\mathrm{L}]$
 > **Meaning:** $P$ starts at the meridian angle $\theta = \pi/2$, where its tube section is the horizontal circle centred at $(2, 0, 4)$; the angle $\phi = \pi/2$ is the point of that circle farthest along $+\mathbf j_0$. The normal there is $\mathbf j_0$, perpendicular to the initial velocity $-\mathbf k_0$ (as it must be), and $P$ starts moving straight down along the toroidal direction $\mathbf i_1$, which is $-\mathbf k_0$ at that instant.

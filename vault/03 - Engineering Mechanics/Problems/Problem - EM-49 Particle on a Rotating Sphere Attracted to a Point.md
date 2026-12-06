@@ -308,6 +308,7 @@ A particle $P$ of mass $m$ slides without friction on a sphere of radius $a$ cen
 >
 > $$\begin{aligned}
 > \Omega \to 0:\quad \mathcal E_1 &= \tfrac12 ma^2\left(\dot\phi^2 + \sin^2\phi\,\dot\theta^2\right) - 2ka^2\cos\phi \quad &\text{(fixed sphere: only the attraction works)} \\
+> \Omega = 0:\quad -2k\sin\phi &= 0 \;\Rightarrow\; \phi = 0 \text{ or } \phi = \pi \quad &\text{(non-rotating sphere: $\mathbf e_\theta$ equation holds identically; only $E_1$ and $E_2$ exist)} \\
 > \Lambda \to 2^+:\quad \cos\phi^* &= -\frac{2}{\Lambda} \to -1 \quad &\text{($E_3$ and $E_4$ merge with $E_2$)} \\
 > \Lambda \to \infty:\quad \cos\phi^* &\to 0, \quad \mathbf r_1^P \to \pm a\,\mathbf k_1 \quad &\text{($E_3$, $E_4$ tend to the top and bottom of the sphere)} \\
 > E_3:\quad \left|\mathbf r_1^P\right|^2 &= \frac{4a^2}{\Lambda^2} + a^2\left(1 - \frac{4}{\Lambda^2}\right) = a^2 \quad &\text{(check: on the sphere)}

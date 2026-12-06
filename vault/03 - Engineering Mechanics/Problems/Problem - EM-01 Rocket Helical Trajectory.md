@@ -371,10 +371,10 @@ The meridian plane of $\mathbf i_0$ and $\mathbf k_0$ at that instant shows $P$,
 > \mathbf v_0^P &= -a\omega\sin\omega t\,\mathbf i_0 + a\omega\cos\omega t\,\mathbf j_0 + v_z\,\mathbf k_0 \quad &\text{(Cartesian velocity)} \\
 > \mathbf a_0^P &= -a\omega^2\cos\omega t\,\mathbf i_0 - a\omega^2\sin\omega t\,\mathbf j_0 \quad &\text{(Cartesian acceleration)} \\
 > \text{(b)}\quad \mathbf r_0^P &= a\,\mathbf e_R + v_z t\,\mathbf e_z,\ \ \mathbf v_0^P = a\omega\,\mathbf e_\theta + v_z\,\mathbf e_z,\ \ \mathbf a_0^P = -a\omega^2\,\mathbf e_R \quad &\text{(cylindrical)} \\
-> \text{(c)}\quad \mathbf v_0^P &= \dot s\,\mathbf e_t,\ \ \mathbf a_0^P = \frac{\dot s^2}{\rho}\,\mathbf e_n,\ \ \rho = a + \frac{v_z^2}{a\omega^2} \quad &\text{(intrinsic, $\ddot s$ is zero)} \
+> \text{(c)}\quad \mathbf v_0^P &= \dot s\,\mathbf e_t,\ \ \mathbf a_0^P = \frac{\dot s^2}{\rho}\,\mathbf e_n,\ \ \rho = a + \frac{v_z^2}{a\omega^2} \quad &\text{(intrinsic, $\ddot s$ is zero)} \\
 > \mathbf e_t &= \frac{a\omega\,\mathbf e_\theta + v_z\,\mathbf e_z}{\sqrt{a^2\omega^2 + v_z^2}},\ \ \mathbf e_n = -\mathbf e_R,\ \ \mathbf e_b = \frac{-v_z\,\mathbf e_\theta + a\omega\,\mathbf e_z}{\sqrt{a^2\omega^2 + v_z^2}} \quad &\text{(intrinsic basis)} \\
 > \text{(d)}\quad v &= \sqrt{a^2\omega^2 + v_z^2} \quad &\text{(speed)} \\
-> \text{(e)}\quad s &= \sqrt{a^2\omega^2 + v_z^2}\;t \quad &\text{(time law)} \
+> \text{(e)}\quad s &= \sqrt{a^2\omega^2 + v_z^2}\;t \quad &\text{(time law)} \\
 > \text{(f)}\quad \mathbf r_0^P(s) &= a\cos\frac{\omega s}{V}\,\mathbf i_0 + a\sin\frac{\omega s}{V}\,\mathbf j_0 + \frac{v_z s}{V}\,\mathbf k_0,\ \ V = \sqrt{a^2\omega^2 + v_z^2} \quad &\text{(trajectory in the arc length)} \\
 > \text{(g)}\quad C &= \left(-v_z^2/(a\omega^2),\,0,\,0\right) \quad &\text{(centre of curvature)}
 > \end{aligned}$$

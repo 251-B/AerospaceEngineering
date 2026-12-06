@@ -253,10 +253,10 @@ The exploded view separates the particle and the cylinder. On the particle act i
 > 0 &= \left(I_z + MR^2\right)\ddot\varphi + mR\,\mathbf a_0^P\cdot\mathbf i_0 + x_1^P F_2 \quad &\text{(friction of the first equation into the moment equation)} \\
 > mR\,\mathbf a_0^P\cdot\mathbf i_0 &= mR^2\ddot\varphi - mR\,x_1^P\sin\varphi\,\ddot\varphi + mR\left(\ddot x_1^P - x_1^P\dot\varphi^2\right)\cos\varphi - 2mR\,\dot x_1^P\dot\varphi\sin\varphi \quad &\text{(first row times $mR$; distribute)} \\
 > x_1^P F_2 &= m\left(x_1^P\right)^2\ddot\varphi - mR\,x_1^P\sin\varphi\,\ddot\varphi + 2m\,x_1^P\dot x_1^P\dot\varphi - mg\,x_1^P\cos\varphi \quad &\text{(sixth row times $x_1^P$; distribute)} \\
-> 0 &= \left[I_z + MR^2 + m\left(R^2 - 2R\,x_1^P\sin\varphi + \left(x_1^P\right)^2\right)\right]\ddot\varphi + mR\left(\ddot x_1^P - x_1^P\dot\varphi^2\right)\cos\varphi - 2mR\,\dot x_1^P\dot\varphi\sin\varphi + 2m\,x_1^P\dot x_1^P\dot\varphi - mg\,x_1^P\cos\varphi \quad &\text{(add both rows to the last one; collect the terms in the second rate of $\varphi$)}
+> 0 &= \left[I_z + MR^2 + m\left(R^2 - 2R\,x_1^P\sin\varphi + \left(x_1^P\right)^2\right)\right]\ddot\varphi + mR\left(\ddot x_1^P - x_1^P\dot\varphi^2\right)\cos\varphi - 2mR\,\dot x_1^P\dot\varphi\sin\varphi + 2m\,x_1^P\dot x_1^P\dot\varphi - mg\,x_1^P\cos\varphi \quad &\text{(substitute both rows into the seventh row; collect the terms in the second rate of $\varphi$)}
 > \end{aligned}$$
 >
-> Expanding the last row with the first and the sixth, and collecting the terms in the second rate of $\varphi$:
+> The boxed system collects the equations of motion:
 >
 > $$\boxed{\begin{gathered} \left[I_z + MR^2 + m\left(R^2 - 2R\,x_1^P\sin\varphi + \left(x_1^P\right)^2\right)\right]\ddot\varphi + mR\left(\ddot x_1^P - x_1^P\dot\varphi^2\right)\cos\varphi - 2mR\,\dot x_1^P\dot\varphi\sin\varphi + 2m\,x_1^P\dot x_1^P\dot\varphi - mg\,x_1^P\cos\varphi = 0 \\ f_A = MR\ddot\varphi + m\,\mathbf a_0^P\cdot\mathbf i_0, \qquad N_A = \left(M + m\right)g + m\,\mathbf a_0^P\cdot\mathbf j_0, \qquad x_1^P = \frac R2\sin\Omega t \end{gathered}}$$
 >

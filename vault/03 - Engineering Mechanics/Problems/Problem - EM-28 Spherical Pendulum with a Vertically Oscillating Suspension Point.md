@@ -101,7 +101,7 @@ A particle $P$ of mass $m$ hangs from a massless cord of length $L$ fixed at the
 
 ![[attachments/EM-SOL/p28-azimuth.svg]]
 
-> [!derivation] Spherical basis: rotation by theta about k, then by phi; matrix and partial derivatives
+> [!derivation] Spherical basis: matrix, orthonormality and partial derivatives
 > **Law:** unit vectors as normalised partial derivatives of the position; change of basis matrix, its determinant by cofactors, orthonormality; partial derivatives of each component
 > **Source:** Notes.pdf, Eq. 1.13; Notes.pdf, Eq. 1.15; Notes.pdf, Eq. 2.32; Notes.pdf, Eq. 2.34; Problems.pdf, p. 16
 >
@@ -261,7 +261,7 @@ The free-body diagram of $P$ in $S_1$ shows the pull of the cord towards $A$, th
 > **Law:** the same method with the polar axis pointing down
 > **Source:** Notes.pdf, Eq. 4.63; Problems.pdf, p. 16
 >
-> If $\varphi$ is measured from the downward vertical (the particle below $A$, as in a hanging pendulum), the radial vector has the vertical component minus $\cos\varphi$, the derivative relations of the basis are the same, so the relative acceleration keeps the form of part (a), and the vertical in the new basis is minus $\cos\varphi$ times the radial vector plus $\sin\varphi$ times the new $\mathbf e_\varphi$.
+> If $\varphi$ is measured from the downward vertical (the particle below $A$, as in a hanging pendulum), the radial vector has the vertical component minus $\cos\varphi$, the derivative relations of the basis are the same, so the relative acceleration keeps the form of part (a), and the vertical in the new basis is minus $\cos\varphi$ times the radial vector plus $\sin\varphi$ times the new $\mathbf e_\varphi$. Note that the orthonormal triad $\{\mathbf e_r', \mathbf e_\varphi', \mathbf e_\theta\}$ is left-handed, because the polar axis points along $-\mathbf k$ while $\theta$ keeps its sense about $+\mathbf k$; only projections onto its orthonormal unit vectors are used below (no cross product).
 >
 > $$\begin{aligned}
 > \mathbf e_r' &= \sin\varphi\cos\theta\,\mathbf i + \sin\varphi\sin\theta\,\mathbf j - \cos\varphi\,\mathbf k, \quad \mathbf e_\varphi' = \frac{\partial\mathbf e_r'}{\partial\varphi} = \cos\varphi\cos\theta\,\mathbf i + \cos\varphi\sin\theta\,\mathbf j + \sin\varphi\,\mathbf k \quad &\text{(polar axis along $-\mathbf k$)} \\

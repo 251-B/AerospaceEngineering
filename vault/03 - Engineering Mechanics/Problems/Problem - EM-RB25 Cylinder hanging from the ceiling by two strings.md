@@ -123,7 +123,9 @@ $$ \overline{\overline{I}}_G = ml^2 \begin{bmatrix} \lambda & 0 & 0 \\ 0 & \mu &
 > $$\begin{aligned}
 > \mathbf j_B &= \cos\phi\,\mathbf j_2 + \sin\phi\,\mathbf k_2 \quad &\text{(hypotenuse 1: adjacent leg along $\mathbf j_2$, opposite leg along $\mathbf k_2$)} \\
 > \mathbf k_B &= -\sin\phi\,\mathbf j_2 + \cos\phi\,\mathbf k_2 \quad &\text{($\mathbf k_2$ turned counterclockwise about $\mathbf i_2$ (⊙) leans to negative $\mathbf j_2$)} \\
-> \mathbf i_B &= \mathbf i_2, \qquad \det[{}_2R_B] = \cos^2\phi + \sin^2\phi = 1 \quad &\text{(the rotation axis does not move; expand along the first row)}
+> \mathbf i_B &= \mathbf i_2, \qquad [{}_2R_B] = \begin{bmatrix} 1 & 0 & 0 \cr 0 & \cos\phi & -\sin\phi \cr 0 & \sin\phi & \cos\phi \end{bmatrix} \quad &\text{(columns: $\mathbf i_B$, $\mathbf j_B$, $\mathbf k_B$ in $\mathcal B_2$)} \\
+> \det[{}_2R_B] &= 1\cdot\left(\cos^2\phi + \sin^2\phi\right) = 1 \quad &\text{(expand along the first row)} \\
+> [{}_2R_B][{}_2R_B]^T &= \begin{bmatrix} 1 & 0 & 0 \cr 0 & \cos^2\phi + \sin^2\phi & \cos\phi\sin\phi - \sin\phi\cos\phi \cr 0 & \sin\phi\cos\phi - \cos\phi\sin\phi & \sin^2\phi + \cos^2\phi \end{bmatrix} = [U] \quad &\text{(row by row products)}
 > \end{aligned}$$
 >
 > $$\boxed{[{}_2R_B] = \begin{bmatrix} 1 & 0 & 0 \cr 0 & \cos\phi & -\sin\phi \cr 0 & \sin\phi & \cos\phi \end{bmatrix}}$$
@@ -289,7 +291,9 @@ $$ \overline{\overline{I}}_G = ml^2 \begin{bmatrix} \lambda & 0 & 0 \\ 0 & \mu &
 > \mathbf M_G &= \left(-l\,\mathbf i_2\right)\times\left[-\frac{T_C}{l}\left(\mathbf r_0^G - l\,\mathbf i_2\right)\right] + l\,\mathbf i_2\times\frac{T_D}{l}\left(3l\,\mathbf j - \mathbf r_0^G - l\,\mathbf i_2\right) \quad &\text{(Eq. 12.14 with the forces of the table)} \\
 > &= \left(T_C - T_D\right)\mathbf i_2\times\mathbf r_0^G + 3l\,T_D\,\mathbf i_2\times\mathbf j \quad &\text{($\mathbf i_2\times\mathbf i_2 = \mathbf 0$; collect)} \\
 > \mathbf i_2\times\mathbf r_0^G &= \begin{vmatrix} \mathbf i_2 & \mathbf j_2 & \mathbf k_2 \cr 1 & 0 & 0 \cr \mathbf r_0^G\cdot\mathbf i_2 & \rho_2 & \rho_3 \end{vmatrix} = -\rho_3\,\mathbf j_2 + \rho_2\,\mathbf k_2 \quad &\text{(expand along the first row)} \\
-> \mathbf i_2\times\mathbf j &= \begin{vmatrix} \mathbf i_2 & \mathbf j_2 & \mathbf k_2 \cr 1 & 0 & 0 \cr \cos\theta\sin\beta & \cos\beta & \sin\theta\sin\beta \end{vmatrix} = -\sin\theta\sin\beta\,\mathbf j_2 + \cos\beta\,\mathbf k_2 \quad &\text{(expand along the first row)}
+> \mathbf i_2\times\mathbf j &= \begin{vmatrix} \mathbf i_2 & \mathbf j_2 & \mathbf k_2 \cr 1 & 0 & 0 \cr \cos\theta\sin\beta & \cos\beta & \sin\theta\sin\beta \end{vmatrix} = -\sin\theta\sin\beta\,\mathbf j_2 + \cos\beta\,\mathbf k_2 \quad &\text{(expand along the first row)} \\
+> \mathbf M_G &= \left[\left(T_D - T_C\right)\rho_3 - 3l\,T_D\sin\theta\sin\beta\right]\mathbf j_2 + \left[\left(T_C - T_D\right)\rho_2 + 3l\,T_D\cos\beta\right]\mathbf k_2 \quad &\text{(substitute the two vector products)} \\
+> \left(T_C - T_D\right)\rho_2 &= \left(T_C - T_D\right)\left(-x_G\sin\beta + y_G\cos\beta\right) = \left(T_D - T_C\right)\left(x_G\sin\beta - y_G\cos\beta\right) \quad &\text{(substitute $\rho_2$ from the inverse box)}
 > \end{aligned}$$
 >
 > $$\boxed{\mathbf M_G = \left[\left(T_D - T_C\right)\rho_3 - 3l\,T_D\sin\theta\sin\beta\right]\mathbf j_2 + \left[\left(T_D - T_C\right)\left(x_G\sin\beta - y_G\cos\beta\right) + 3l\,T_D\cos\beta\right]\mathbf k_2, \qquad \rho_3 = x_G\sin\theta\cos\beta + y_G\sin\theta\sin\beta + z_G\cos\theta}$$

@@ -195,6 +195,7 @@ The second limit (infinite friction) needs the kinematics of parts (c) and (d), 
 > \mathbf v_0^{I(c)} &= \dot\phi\,\mathbf k_1\times\left(R\left(2 - \cos\beta\right)\mathbf i_1 + R\sin\beta\,\mathbf k_1\right) = R\left(2 - \cos\beta\right)\dot\phi\,\mathbf j_1 \quad &\text{(Eq. 9.3 from $O$; $\mathbf k_1\times\mathbf i_1 = \mathbf j_1$)} \\
 > \left(\mathbf v_0^{I(b)} - \mathbf v_0^{I(c)}\right)\cdot\mathbf e_t &= 0 - 0 = 0 \quad &\text{(both are along $\mathbf j_1$: identically satisfied)} \\
 > \left(\mathbf v_0^{I(b)} - \mathbf v_0^{I(c)}\right)\cdot\mathbf j_1 &= 2R\dot\theta\left(1 + \sin\beta + \cos\beta\right) - R\left(2 - \cos\beta\right)\dot\phi = 0 \quad &\text{(no slip, Eq. 13.2)} \\
+> 2 - \cos\beta &\ge 1 \gt 0 \;\Rightarrow\; \dot\phi = \frac{2\left(1 + \sin\beta + \cos\beta\right)}{2 - \cos\beta}\,\dot\theta \quad &\text{(division valid for every $\beta$, since $\cos\beta \le 1$)} \\
 > \left[\phi\right]_{\phi_0}^{\phi} &= \kappa\left[\theta\right]_{\theta_0}^{\theta} \;\Rightarrow\; \phi - \phi_0 = \kappa\left(\theta - \theta_0\right) \quad &\text{(integrate the relation from $0$ to $t$ with constant $\kappa$; Barrow's rule)}
 > \end{aligned}$$
 >

@@ -5336,7 +5336,7 @@ $$ \frac{\partial\mathbf{e}_r}{\partial\varphi} = \mathbf{e}_\varphi, \quad \fra
 </div>
 <div class="derivation-box">
   <div class="derivation-head">
-    <span class="derivation-title">Spherical basis: rotation by theta about k, then by phi; matrix and partial derivatives</span>
+    <span class="derivation-title">Spherical basis: matrix, orthonormality and partial derivatives</span>
     <span class="derivation-law"><strong>Law:</strong> unit vectors as normalised partial derivatives of the position; change of basis matrix, its determinant by cofactors, orthonormality; partial derivatives of each component</span>
     <span class="derivation-source"><strong>Source:</strong> Notes.pdf, Eq. <a class="src-cite" data-srclink href="../../../sources/cuatrimestre-1/03-engineering-mechanics/teoria/Notes.pdf#page=15" target="_blank" rel="noopener" title="Open Notes.pdf at page 15">1.13</a>; Notes.pdf, Eq. <a class="src-cite" data-srclink href="../../../sources/cuatrimestre-1/03-engineering-mechanics/teoria/Notes.pdf#page=15" target="_blank" rel="noopener" title="Open Notes.pdf at page 15">1.15</a>; Notes.pdf, Eq. 2.32; Notes.pdf, Eq. 2.34; Problems.pdf, p. 16</span>
   </div>
@@ -5549,7 +5549,7 @@ m\,\mathbf a_1^P(0) &amp;= -mg\,\mathbf k + ma\omega^2\sin 0\,\mathbf k = -mg\,\
     <span class="derivation-source"><strong>Source:</strong> Notes.pdf, Eq. <a class="src-cite" data-srclink href="../../../sources/cuatrimestre-1/03-engineering-mechanics/teoria/Notes.pdf#page=54" target="_blank" rel="noopener" title="Open Notes.pdf at page 54">4.63</a>; Problems.pdf, p. 16</span>
   </div>
   <div class="derivation-body">
-    <p>If $\varphi$ is measured from the downward vertical (the particle below $A$, as in a hanging pendulum), the radial vector has the vertical component minus $\cos\varphi$, the derivative relations of the basis are the same, so the relative acceleration keeps the form of part (a), and the vertical in the new basis is minus $\cos\varphi$ times the radial vector plus $\sin\varphi$ times the new $\mathbf e_\varphi$.</p>
+    <p>If $\varphi$ is measured from the downward vertical (the particle below $A$, as in a hanging pendulum), the radial vector has the vertical component minus $\cos\varphi$, the derivative relations of the basis are the same, so the relative acceleration keeps the form of part (a), and the vertical in the new basis is minus $\cos\varphi$ times the radial vector plus $\sin\varphi$ times the new $\mathbf e_\varphi$. Note that the orthonormal triad $\{\mathbf e_r', \mathbf e_\varphi', \mathbf e_\theta\}$ is left-handed, because the polar axis points along $-\mathbf k$ while $\theta$ keeps its sense about $+\mathbf k$; only projections onto its orthonormal unit vectors are used below (no cross product).</p>
     <div class="derivation-steps">$$\begin{aligned}
 \mathbf e_r' &amp;= \sin\varphi\cos\theta\,\mathbf i + \sin\varphi\sin\theta\,\mathbf j - \cos\varphi\,\mathbf k, \quad \mathbf e_\varphi' = \frac{\partial\mathbf e_r'}{\partial\varphi} = \cos\varphi\cos\theta\,\mathbf i + \cos\varphi\sin\theta\,\mathbf j + \sin\varphi\,\mathbf k \quad &amp;\text{(polar axis along $-\mathbf k$)} \\
 \mathbf k &amp;= -\cos\varphi\,\mathbf e_r' + \sin\varphi\,\mathbf e_\varphi' \quad &amp;\text{(vertical components $-\cos\varphi$ and $\sin\varphi$)} \\
@@ -10037,7 +10037,7 @@ N_4 &amp;= 4m\Omega a\dot\theta\sin\theta \quad &amp;\text{($\mathbf k_1$ equati
     <div class="derivation-result">$$\boxed{\begin{gathered} \mathbf N^P(t) = \left\{-ma\dot\varphi^2 + mg\sin\varphi - ka\left[1 - 2\cos\left(\varphi - \theta\right)\right] - m\Omega^2a\cos^2\varphi\right\}\mathbf e_r^P + 2m\Omega a\dot\varphi\sin\varphi\,\mathbf k_1 \cr \mathbf N^Q(t) = \left\{-2ma\dot\theta^2 + mg\sin\theta - ka\left[2 - \cos\left(\varphi - \theta\right)\right] - 2m\Omega^2a\cos^2\theta\right\}\mathbf e_r^Q + 4m\Omega a\dot\theta\sin\theta\,\mathbf k_1 \end{gathered}}$$</div>
   </div>
   <p class="derivation-units"><strong>Units:</strong> every term $[\mathrm{M\,L\,T^{-2}}]$</p>
-  <p class="derivation-foot"><strong>Meaning:</strong> with the solution of part (f) substituted, each reaction is an explicit function of time; the components normal to the plane come only from the Coriolis forces.</p>
+  <p class="derivation-foot"><strong>Meaning:</strong> with the solution of part (f) substituted, each reaction is an explicit function of time; the components normal to the plane come only from the Coriolis forces. Each out-of-plane component changes sign if the rotation sense of $\Omega$ is reversed, and also changes sign with the angular rate or the sine of the angle; in particular, for $\theta$ in $(-\pi, 0)$ with positive $\Omega$ and positive rate of $\theta$, $N_4$ is negative and points along minus $\mathbf k_1$.</p>
 </div>
 </div><div class="phase-block">
 <h3 class="phase-heading">Answers and Checks</h3>
@@ -10613,6 +10613,7 @@ E_3, E_4:\quad N &amp;= -\left[ka\left(-\frac{4}{\Lambda} - 1\right) + m\Omega^2
   <div class="derivation-body">
     <div class="derivation-steps">$$\begin{aligned}
 \Omega \to 0:\quad \mathcal E_1 &amp;= \tfrac12 ma^2\left(\dot\phi^2 + \sin^2\phi\,\dot\theta^2\right) - 2ka^2\cos\phi \quad &amp;\text{(fixed sphere: only the attraction works)} \\
+\Omega = 0:\quad -2k\sin\phi &amp;= 0 \;\Rightarrow\; \phi = 0 \text{ or } \phi = \pi \quad &amp;\text{(non-rotating sphere: $\mathbf e_\theta$ equation holds identically; only $E_1$ and $E_2$ exist)} \\
 \Lambda \to 2^+:\quad \cos\phi^* &amp;= -\frac{2}{\Lambda} \to -1 \quad &amp;\text{($E_3$ and $E_4$ merge with $E_2$)} \\
 \Lambda \to \infty:\quad \cos\phi^* &amp;\to 0, \quad \mathbf r_1^P \to \pm a\,\mathbf k_1 \quad &amp;\text{($E_3$, $E_4$ tend to the top and bottom of the sphere)} \\
 E_3:\quad \left|\mathbf r_1^P\right|^2 &amp;= \frac{4a^2}{\Lambda^2} + a^2\left(1 - \frac{4}{\Lambda^2}\right) = a^2 \quad &amp;\text{(check: on the sphere)}

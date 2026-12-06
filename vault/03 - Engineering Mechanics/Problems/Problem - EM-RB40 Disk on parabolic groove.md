@@ -80,7 +80,8 @@ From this point on, assume the function $\phi(x_P)$ is known, even if you did no
 > \mathbf j_0 &= \sin\beta\,\mathbf e_t + \cos\beta\,\mathbf e_n \quad &\text{(second row: the inverse is the transpose)} \\
 > \dot\beta &= \frac{d}{dt}\arctan\frac{x_P}{2R} = \frac{1}{1 + x_P^2/(4R^2)}\cdot\frac{\dot x_P}{2R} = \frac{2R\,\dot x_P}{s^2} \quad &\text{(chain rule)} \\
 > \dot{\mathbf e}_t &= \dot\beta\,\mathbf k_0\times\mathbf e_t = \dot\beta\,\mathbf e_n, \qquad \dot{\mathbf e}_n = \dot\beta\,\mathbf k_0\times\mathbf e_n = -\dot\beta\,\mathbf e_t \quad &\text{(Poisson)} \\
-> \rho_c &= \frac{\left|\dot{\mathbf r}_0^P\right|}{\left|\dot\beta\right|} = \frac{s/(2R)}{2R/s^2} = \frac{s^3}{4R^2} \ge \frac{(2R)^3}{4R^2} = 2R \quad &\text{(radius of curvature: arc rate over turning rate; speed of $P$ taken from the kinematics box below, which does not depend on this one; $s$ smallest at the vertex)}
+> \dot{\mathbf r}_0^P &= \frac{d}{dt}\left(x_P\,\mathbf i_0 + \frac{x_P^2}{4R}\,\mathbf j_0\right) = \dot x_P\left(\mathbf i_0 + \frac{x_P}{2R}\,\mathbf j_0\right) = \dot x_P\,\frac{s}{2R}\,\mathbf e_t \quad &\text{(velocity of the contact locus along the parabola; $2R\,\mathbf i_0 + x_P\,\mathbf j_0$ is $s\,\mathbf e_t$)} \\
+> \rho_c &= \frac{\left|\dot{\mathbf r}_0^P\right|}{\left|\dot\beta\right|} = \frac{\left|\dot x_P\right| s/(2R)}{\left|\dot x_P\right| 2R/s^2} = \frac{s^3}{4R^2} \ge \frac{(2R)^3}{4R^2} = 2R \quad &\text{(radius of curvature: arc rate over turning rate, $\dot x_P \ne 0$; $s$ smallest at the vertex)}
 > \end{aligned}$$
 >
 > $$\boxed{\mathbf e_t = \frac{2R\,\mathbf i_0 + x_P\,\mathbf j_0}{\sqrt{4R^2 + x_P^2}}, \qquad \mathbf e_n = \frac{-x_P\,\mathbf i_0 + 2R\,\mathbf j_0}{\sqrt{4R^2 + x_P^2}}, \qquad \dot\beta = \frac{2R\,\dot x_P}{4R^2 + x_P^2}}$$

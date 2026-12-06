@@ -141,14 +141,19 @@ No position vector is needed: the centre $O$ is fixed and only the attitude of t
 > **Law:** a simple rotation has the angular velocity of the rate of its angle along its axis; Poisson formula
 > **Source:** Notes.pdf, Eq. 3.3; [Lecture 7, Slide 12]
 >
-> Check for the outer gimbal with the derivative of one of its unit vectors.
+> Check each rotation with the derivative of one of its unit vectors in the preceding frame.
 >
 > $$\begin{aligned}
 > \left.\frac{d\mathbf k_1}{dt}\right|_0 &= \frac{d}{dt}(\sin\beta\,\mathbf i + \cos\beta\,\mathbf k) = \cos\beta\,\dot\beta\,\mathbf i - \sin\beta\,\dot\beta\,\mathbf k \quad &\text{(chain rule; $\mathbf i$, $\mathbf k$ fixed)} \\
 > &= \dot\beta\,\mathbf i_1 \quad &\text{(compare with $\mathbf i_1$)} \\
 > \dot\beta\,\mathbf j\times\mathbf k_1 &= \dot\beta\,\mathbf j_1\times\mathbf k_1 = \dot\beta\,\mathbf i_1 \quad &\text{($\mathbf j = \mathbf j_1$; right-handed $\mathcal B_1$)} \\
 > \boldsymbol\omega_{10} &= \dot\beta\,\mathbf j \quad &\text{(the Poisson formula holds with this vector)} \\
-> \boldsymbol\omega_{21} &= \dot\gamma\,\mathbf i_1, \quad \boldsymbol\omega_{B2} = \dot\theta\,\mathbf j_2 \quad &\text{(same argument for the other two rotations)}
+> \left.\frac{d\mathbf j_2}{dt}\right|_1 &= \frac{d}{dt}(\cos\gamma\,\mathbf j_1 + \sin\gamma\,\mathbf k_1) = -\sin\gamma\,\dot\gamma\,\mathbf j_1 + \cos\gamma\,\dot\gamma\,\mathbf k_1 = \dot\gamma\,\mathbf k_2 \quad &\text{(chain rule; $\mathbf j_1$, $\mathbf k_1$ fixed in $S_1$)} \\
+> \dot\gamma\,\mathbf i_1\times\mathbf j_2 &= \dot\gamma\,\mathbf i_2\times\mathbf j_2 = \dot\gamma\,\mathbf k_2 \quad &\text{($\mathbf i_1 = \mathbf i_2$; right-handed $\mathcal B_2$)} \\
+> \boldsymbol\omega_{21} &= \dot\gamma\,\mathbf i_1 \quad &\text{(the Poisson formula holds with this vector)} \\
+> \left.\frac{d\mathbf k_B}{dt}\right|_2 &= \frac{d}{dt}(\sin\theta\,\mathbf i_2 + \cos\theta\,\mathbf k_2) = \cos\theta\,\dot\theta\,\mathbf i_2 - \sin\theta\,\dot\theta\,\mathbf k_2 = \dot\theta\,\mathbf i_B \quad &\text{(chain rule; $\mathbf i_2$, $\mathbf k_2$ fixed in $S_2$)} \\
+> \dot\theta\,\mathbf j_2\times\mathbf k_B &= \dot\theta\,\mathbf j_B\times\mathbf k_B = \dot\theta\,\mathbf i_B \quad &\text{($\mathbf j_2 = \mathbf j_B$; right-handed $\mathcal B_B$)} \\
+> \boldsymbol\omega_{B2} &= \dot\theta\,\mathbf j_2 \quad &\text{(the Poisson formula holds with this vector)}
 > \end{aligned}$$
 >
 > $$\boxed{\boldsymbol\omega_{10} = \dot\beta\,\mathbf j, \qquad \boldsymbol\omega_{21} = \dot\gamma\,\mathbf i_1, \qquad \boldsymbol\omega_{B2} = \dot\theta\,\mathbf j_2}$$

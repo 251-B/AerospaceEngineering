@@ -132,8 +132,8 @@ Assuming that the thickness of the disc is negligible and that gravity $\mathbf{
 >
 > $$\begin{aligned}
 > I_{xx} &= \sigma\int_0^{2\pi}\!\!\int_0^R\rho^2\,\rho\,d\rho\,d\chi = \sigma\left[\chi\right]_0^{2\pi}\left[\frac{\rho^4}{4}\right]_0^R = \sigma\cdot 2\pi\cdot\frac{R^4}{4} = \frac{mR^2}{2} \quad &\text{(distance to the axis $\mathbf i_0$ is $\rho$; antiderivatives; Barrow's rule)} \\
-> I_{yy} &= \sigma\int_0^{2\pi}\!\!\int_0^R\rho^2\sin^2\chi\,\rho\,d\rho\,d\chi = \sigma\left[\frac{\chi}{2} - \frac{\sin 2\chi}{4}\right]_0^{2\pi}\left[\frac{\rho^4}{4}\right]_0^R \quad &\text{(squared distance to the axis $\mathbf j_0$ is the square of $\rho\sin\chi$)} \\
-> &= \sigma\left(\pi - 0\right)\frac{R^4}{4} = \frac{m}{\pi R^2}\cdot\frac{\pi R^4}{4} = \frac{mR^2}{4} \quad &\text{(Barrow's rule; value of $\sigma$)} \\
+> I_{yy} &= \sigma\int_0^{2\pi}\!\!\int_0^R\rho^2\sin^2\chi\,\rho\,d\rho\,d\chi = \sigma\int_0^{2\pi}\frac{1 - \cos 2\chi}{2}\,d\chi\int_0^R\rho^3\,d\rho \quad &\text{(squared distance $(\rho\sin\chi)^2$; half-angle identity $\sin^2\chi = (1 - \cos 2\chi)/2$)} \\
+> &= \sigma\left[\frac{\chi}{2} - \frac{\sin 2\chi}{4}\right]_0^{2\pi}\left[\frac{\rho^4}{4}\right]_0^R = \sigma\left(\pi - 0\right)\frac{R^4}{4} = \frac{m}{\pi R^2}\cdot\frac{\pi R^4}{4} = \frac{mR^2}{4} \quad &\text{(antiderivatives; Barrow's rule; value of $\sigma$)} \\
 > I_{zz} &= \frac{mR^2}{4} \quad &\text{(same integral with the cosine: the two diameters are equivalent)} \\
 > P_{yz} &= \sigma\int_0^{2\pi}\!\!\sin\chi\cos\chi\,d\chi\int_0^R\rho^3\,d\rho = \sigma\left[\frac{\sin^2\chi}{2}\right]_0^{2\pi}\frac{R^4}{4} = 0, \qquad P_{xy} = P_{xz} = 0 \quad &\text{(antiderivative and Barrow's rule; zero coordinate along $\mathbf i_0$)} \\
 > [{}_2R_0]\,\mathrm{diag}\!\left(A, B, B\right)[{}_2R_0]^T &= \mathrm{diag}\!\left(A, B, B\right) \quad &\text{(the lower block is $B$ times $R R^T$, the identity: same components in $\mathcal B_2$)}
@@ -283,7 +283,7 @@ The exploded view separates the two bodies at the bearing $CD$. The bearing acts
 > t &= \pm\int_{\theta_0}^{\theta}\frac{d\theta'}{\sqrt{2\left(E_\theta + K g\cos\theta'\right)/J}} \quad &\text{(separate the variables and integrate)}
 > \end{aligned}$$
 >
-> $$\boxed{\dot\varphi = C_1, \qquad \left(\frac{I_2}{2} + \frac{mR^2}{8} + \frac{mb^2}{2}\right)\dot\theta^2 + \frac{mR^2}{4}\dot\varphi^2 - \left(mb + Ma\right)g\cos\theta = C_2, \qquad t = \pm\int_{\theta_0}^{\theta}\frac{\sqrt J\,d\theta'}{\sqrt{2\left(E_\theta + Kg\cos\theta'\right)}}}$$
+> $$\boxed{\dot\varphi = C_1, \qquad \left(\frac{I_2}{2} + \frac{mR^2}{8} + \frac{mb^2}{2}\right)\dot\theta^2 + \frac{mR^2}{4}\dot\varphi^2 - \left(mb + Ma\right)g\cos\theta = C_2, \qquad t = \pm\int_{\theta_0}^{\theta}\frac{\sqrt J\,d\theta'}{\sqrt{2\left(E_\theta + Kg\cos\theta'\right)}}, \qquad J = I_2 + \frac{mR^2}{4} + mb^2, \quad K = Ma + mb, \quad E_\theta = \frac12 J\dot\theta_0^2 - Kg\cos\theta_0}$$
 >
 > **Units:** $[\mathrm{T^{-1}}]$; J; s
 > **Meaning:** the second boxed integral is the first integral of the swing plus the constant term of the spin, with the constant $C_2$ equal to the sum of $E_\theta$ and the spin term: it is the total mechanical energy, as checked with the power of the reactions in Answers and Checks. The last integral gives the time as a function of $\theta$; its inverse is the motion of the fork, and the spin rate stays constant while the spin angle grows linearly with time.
@@ -326,7 +326,7 @@ The exploded view separates the two bodies at the bearing $CD$. The bearing acts
 | (a) Kinetic energy relative to $S_1$ | $T_1 = \left(\tfrac{I_2}{2} + \tfrac{mR^2}{8} + \tfrac{mb^2}{2}\right)\dot\theta^2 + \tfrac{mR^2}{4}\dot\varphi^2$ |
 | (b) $\mathbf H_O$ of the disc, in $\mathcal B_2$ | $\tfrac{mR^2}{2}\dot\varphi\,\mathbf i_2 + \tfrac{mR^2}{4}\dot\theta\,\mathbf j_2$ |
 | (c) $\mathbf H_{O_1}$ of fork and disc, in $\mathcal B_1$ | $\tfrac{mR^2}{2}\dot\varphi\cos\theta\,\mathbf i_1 + \left(I_2 + \tfrac{mR^2}{4} + mb^2\right)\dot\theta\,\mathbf j_1 - \tfrac{mR^2}{2}\dot\varphi\sin\theta\,\mathbf k_1$ |
-| (d) Equations of motion and quadratures | $\left(I_2 + \tfrac{mR^2}{4} + mb^2\right)\ddot\theta + (Ma + mb)g\sin\theta = 0$, $\ddot\varphi = 0$; $\dot\varphi = C_1$; $\left(\tfrac{I_2}{2} + \tfrac{mR^2}{8} + \tfrac{mb^2}{2}\right)\dot\theta^2 + \tfrac{mR^2}{4}\dot\varphi^2 - (mb + Ma)g\cos\theta = C_2$; $t = \pm\int_{\theta_0}^{\theta}\sqrt J\,d\theta'/\sqrt{2(E_\theta + Kg\cos\theta')}$ |
+| (d) Equations of motion and quadratures | $\left(I_2 + \tfrac{mR^2}{4} + mb^2\right)\ddot\theta + (Ma + mb)g\sin\theta = 0$, $\ddot\varphi = 0$; $\dot\varphi = C_1$; $\left(\tfrac{I_2}{2} + \tfrac{mR^2}{8} + \tfrac{mb^2}{2}\right)\dot\theta^2 + \tfrac{mR^2}{4}\dot\varphi^2 - (mb + Ma)g\cos\theta = C_2$; $t = \pm\int_{\theta_0}^{\theta}\sqrt J\,d\theta'/\sqrt{2(E_\theta + Kg\cos\theta')}$ with $J = I_2 + \tfrac{mR^2}{4} + mb^2$, $K = Ma + mb$, $E_\theta = \tfrac12 J\dot\theta_0^2 - Kg\cos\theta_0$ |
 | (e) Axis $AB$ on the system, at $O_1$ | $\mathbf R_{O_1} = [(Ma + mb)\ddot\theta + (M + m)g\sin\theta]\,\mathbf i_2 - [(Ma + mb)\dot\theta^2 + (M + m)g\cos\theta]\,\mathbf k_2$; $\mathbf Q_{O_1} = -\tfrac{mR^2}{2}\dot\varphi\dot\theta\,\mathbf k_2$ |
 | (f) Axis $CD$ on the disc, at $O$ | $\mathbf R_O = (mb\ddot\theta + mg\sin\theta)\,\mathbf i_2 - (mb\dot\theta^2 + mg\cos\theta)\,\mathbf k_2$; $\mathbf Q_O = \tfrac{mR^2}{4}\ddot\theta\,\mathbf j_2 - \tfrac{mR^2}{2}\dot\varphi\dot\theta\,\mathbf k_2$ |
 

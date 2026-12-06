@@ -964,7 +964,7 @@ y_P &amp;= a\tan\theta \quad &amp;\text{(solve for $y_P$)} \\
 <h4 style="font-size: 0.95rem; font-weight: 700; color: var(--accent); margin: 16px 0 8px;">Angular velocity by additivity</h4>
 <div class="derivation-box">
   <div class="derivation-head">
-    <span class="derivation-title">Angular velocity of the first rotation, checked with the derivative of i1</span>
+    <span class="derivation-title">Angular velocities of the elementary rotations, checked with Poisson's formula</span>
     <span class="derivation-law"><strong>Law:</strong> a simple rotation has the angular velocity of the rate of its angle along its axis; Poisson formula</span>
     <span class="derivation-source"><strong>Source:</strong> Notes.pdf, Eq. <a class="src-cite" data-srclink href="../../../sources/cuatrimestre-1/03-engineering-mechanics/teoria/Notes.pdf#page=38" target="_blank" rel="noopener" title="Open Notes.pdf at page 38">3.3</a>; Notes.pdf, Eq. <a class="src-cite" data-srclink href="../../../sources/cuatrimestre-1/03-engineering-mechanics/teoria/Notes.pdf#page=80" target="_blank" rel="noopener" title="Open Notes.pdf at page 80">9.16</a>; [Lecture 7, Slide <a class="src-cite" data-srclink href="../../../sources/cuatrimestre-1/03-engineering-mechanics/unit-06-kinematics-rigid-bodies-inertia/slides/07-rigid-body-kinematics.pdf#page=12" target="_blank" rel="noopener" title="Open 07 Rigid body kinematics.pdf at page 12">12</a>]</span>
   </div>
@@ -974,12 +974,15 @@ y_P &amp;= a\tan\theta \quad &amp;\text{(solve for $y_P$)} \\
 \left.\frac{d\mathbf i_1}{dt}\right|_0 &amp;= \frac{d}{dt}(\cos\theta\,\mathbf i - \sin\theta\,\mathbf j) \quad &amp;\text{(the vectors $\mathbf i$, $\mathbf j$ are fixed in $S_0$)} \\
 &amp;= -\sin\theta\,\dot\theta\,\mathbf i - \cos\theta\,\dot\theta\,\mathbf j \quad &amp;\text{(chain rule: derivative with respect to $\theta$ times $\dot\theta$)} \\
 &amp;= -\dot\theta\,\mathbf j_1 \quad &amp;\text{(compare with $\mathbf j_1$ of the first rotation)} \\
-\boldsymbol\omega_{10}\times\mathbf i_1 &amp;= -\dot\theta\,\mathbf k_1\times\mathbf i_1 = -\dot\theta\,\mathbf j_1 \quad &amp;\text{($\mathbf k = \mathbf k_1$; right-handed $\mathcal B_1$: $\mathbf k_1\times\mathbf i_1 = \mathbf j_1$)}
+\boldsymbol\omega_{10}\times\mathbf i_1 &amp;= -\dot\theta\,\mathbf k_1\times\mathbf i_1 = -\dot\theta\,\mathbf j_1 \quad &amp;\text{($\mathbf k = \mathbf k_1$; right-handed $\mathcal B_1$: $\mathbf k_1\times\mathbf i_1 = \mathbf j_1$)} \\
+\boldsymbol\omega_{B1} &amp;= \dot\theta\,\mathbf i_1 \quad &amp;\text{(rotation angle $\theta$ about $\mathbf i_1$)} \\
+\left.\frac{d\mathbf j_B}{dt}\right|_1 &amp;= \frac{d}{dt}(\cos\theta\,\mathbf j_1 + \sin\theta\,\mathbf k_1) = -\sin\theta\,\dot\theta\,\mathbf j_1 + \cos\theta\,\dot\theta\,\mathbf k_1 = \dot\theta\,\mathbf k_B \quad &amp;\text{($\mathbf j_1$, $\mathbf k_1$ fixed in $S_1$; chain rule; compare with $\mathbf k_B$)} \\
+\boldsymbol\omega_{B1}\times\mathbf j_B &amp;= \dot\theta\,\mathbf i_1\times\mathbf j_B = \dot\theta\,\mathbf i_B\times\mathbf j_B = \dot\theta\,\mathbf k_B \quad &amp;\text{($\mathbf i_1 = \mathbf i_B$; right-handed $\mathcal B_B$: $\mathbf i_B\times\mathbf j_B = \mathbf k_B$)}
 \end{aligned}$$</div>
     <div class="derivation-result">$$\boxed{\boldsymbol\omega_{10} = -\dot\theta\,\mathbf k, \qquad \boldsymbol\omega_{B1} = \dot\theta\,\mathbf i_1}$$</div>
   </div>
   <p class="derivation-units"><strong>Units:</strong> $[\mathrm{T^{-1}}]$</p>
-  <p class="derivation-foot"><strong>Meaning:</strong> the Poisson formula holds with this vector. In the same way the second rotation, by $\theta$ about $\mathbf i_1$, contributes $\dot\theta$ along its own axis.</p>
+  <p class="derivation-foot"><strong>Meaning:</strong> the Poisson formula holds for both elementary rotations: the first contributes $-\dot\theta$ about $\mathbf k$ and the second $\dot\theta$ about $\mathbf i_1$.</p>
 </div>
 <div class="derivation-box">
   <div class="derivation-head">
@@ -1386,13 +1389,18 @@ y_P &amp;= a\tan\theta \quad &amp;\text{(solve for $y_P$)} \\
     <span class="derivation-source"><strong>Source:</strong> Notes.pdf, Eq. <a class="src-cite" data-srclink href="../../../sources/cuatrimestre-1/03-engineering-mechanics/teoria/Notes.pdf#page=38" target="_blank" rel="noopener" title="Open Notes.pdf at page 38">3.3</a>; [Lecture 7, Slide <a class="src-cite" data-srclink href="../../../sources/cuatrimestre-1/03-engineering-mechanics/unit-06-kinematics-rigid-bodies-inertia/slides/07-rigid-body-kinematics.pdf#page=12" target="_blank" rel="noopener" title="Open 07 Rigid body kinematics.pdf at page 12">12</a>]</span>
   </div>
   <div class="derivation-body">
-    <p>Check for the outer gimbal with the derivative of one of its unit vectors.</p>
+    <p>Check each rotation with the derivative of one of its unit vectors in the preceding frame.</p>
     <div class="derivation-steps">$$\begin{aligned}
 \left.\frac{d\mathbf k_1}{dt}\right|_0 &amp;= \frac{d}{dt}(\sin\beta\,\mathbf i + \cos\beta\,\mathbf k) = \cos\beta\,\dot\beta\,\mathbf i - \sin\beta\,\dot\beta\,\mathbf k \quad &amp;\text{(chain rule; $\mathbf i$, $\mathbf k$ fixed)} \\
 &amp;= \dot\beta\,\mathbf i_1 \quad &amp;\text{(compare with $\mathbf i_1$)} \\
 \dot\beta\,\mathbf j\times\mathbf k_1 &amp;= \dot\beta\,\mathbf j_1\times\mathbf k_1 = \dot\beta\,\mathbf i_1 \quad &amp;\text{($\mathbf j = \mathbf j_1$; right-handed $\mathcal B_1$)} \\
 \boldsymbol\omega_{10} &amp;= \dot\beta\,\mathbf j \quad &amp;\text{(the Poisson formula holds with this vector)} \\
-\boldsymbol\omega_{21} &amp;= \dot\gamma\,\mathbf i_1, \quad \boldsymbol\omega_{B2} = \dot\theta\,\mathbf j_2 \quad &amp;\text{(same argument for the other two rotations)}
+\left.\frac{d\mathbf j_2}{dt}\right|_1 &amp;= \frac{d}{dt}(\cos\gamma\,\mathbf j_1 + \sin\gamma\,\mathbf k_1) = -\sin\gamma\,\dot\gamma\,\mathbf j_1 + \cos\gamma\,\dot\gamma\,\mathbf k_1 = \dot\gamma\,\mathbf k_2 \quad &amp;\text{(chain rule; $\mathbf j_1$, $\mathbf k_1$ fixed in $S_1$)} \\
+\dot\gamma\,\mathbf i_1\times\mathbf j_2 &amp;= \dot\gamma\,\mathbf i_2\times\mathbf j_2 = \dot\gamma\,\mathbf k_2 \quad &amp;\text{($\mathbf i_1 = \mathbf i_2$; right-handed $\mathcal B_2$)} \\
+\boldsymbol\omega_{21} &amp;= \dot\gamma\,\mathbf i_1 \quad &amp;\text{(the Poisson formula holds with this vector)} \\
+\left.\frac{d\mathbf k_B}{dt}\right|_2 &amp;= \frac{d}{dt}(\sin\theta\,\mathbf i_2 + \cos\theta\,\mathbf k_2) = \cos\theta\,\dot\theta\,\mathbf i_2 - \sin\theta\,\dot\theta\,\mathbf k_2 = \dot\theta\,\mathbf i_B \quad &amp;\text{(chain rule; $\mathbf i_2$, $\mathbf k_2$ fixed in $S_2$)} \\
+\dot\theta\,\mathbf j_2\times\mathbf k_B &amp;= \dot\theta\,\mathbf j_B\times\mathbf k_B = \dot\theta\,\mathbf i_B \quad &amp;\text{($\mathbf j_2 = \mathbf j_B$; right-handed $\mathcal B_B$)} \\
+\boldsymbol\omega_{B2} &amp;= \dot\theta\,\mathbf j_2 \quad &amp;\text{(the Poisson formula holds with this vector)}
 \end{aligned}$$</div>
     <div class="derivation-result">$$\boxed{\boldsymbol\omega_{10} = \dot\beta\,\mathbf j, \qquad \boldsymbol\omega_{21} = \dot\gamma\,\mathbf i_1, \qquad \boldsymbol\omega_{B2} = \dot\theta\,\mathbf j_2}$$</div>
   </div>
@@ -2054,7 +2062,31 @@ v_{0\parallel} &amp;= \mathbf v_0^{C(B)}\cdot\frac{\boldsymbol\omega_{B0}}{\lver
 <p style="margin-bottom: 10px;"><strong>Check against the official key:</strong> the key (Problems.pdf, p. 79) defines the same basis (third vector along $\mathbf k$, first vector along the axis of the disc from $Oz$ towards the disc, second the vector product of the third and the first) and prints the angular velocity $\omega$ times the difference of $\mathbf k_1$ and $\mathbf i_1$, the angular acceleration minus the squared rate along $\mathbf j_1$, and the acceleration of the contact point of the disc $\omega^2 R$ times the sum of $\mathbf i_1$ and $\mathbf k_1$. All three coincide with the results above. The key prints nothing for part (c).</p>
 <p style="margin-bottom: 10px;"><strong>Limiting cases and consistency:</strong></p>
 <ul style="margin: 8px 0 12px 20px; display: flex; flex-direction: column; gap: 6px;">
-<li><strong>Rolling on a straight line.</strong> If the circle of the centre were very large, the turning of the plane of the disc would be negligible: the angular velocity would reduce to the spin and the contact point acceleration to the upward $\omega^2 R$ of a wheel rolling on a straight line. The outward part along $\mathbf i_1$ is the effect of the finite radius of the path.</li>
+<li><strong>Rolling on a straight line.</strong> Generalising the path radius of the centre from $R$ to $\rho$ at fixed speed (see the check box below) shows that as $\rho$ grows without bound the turning of the disc plane vanishes, the angular velocity reduces to the spin, and the contact point acceleration reduces to the upward acceleration of a wheel rolling on a straight line; the outward component along $\mathbf i_1$ is the effect of the finite path radius.</li>
+</ul>
+<div class="derivation-box">
+  <div class="derivation-head">
+    <span class="derivation-title">Check: generalisation to path radius rho and the straight-line limit</span>
+    <span class="derivation-law"><strong>Law:</strong> position and no-slip kinematics for a centre circle of arbitrary radius $\rho$ at constant speed $\omega R$, then the limit as $\rho$ grows without bound</span>
+    <span class="derivation-source"><strong>Source:</strong> Notes.pdf, Eq. <a class="src-cite" data-srclink href="../../../sources/cuatrimestre-1/03-engineering-mechanics/teoria/Notes.pdf#page=77" target="_blank" rel="noopener" title="Open Notes.pdf at page 77">9.3</a>; Notes.pdf, Eq. <a class="src-cite" data-srclink href="../../../sources/cuatrimestre-1/03-engineering-mechanics/teoria/Notes.pdf#page=77" target="_blank" rel="noopener" title="Open Notes.pdf at page 77">9.4</a>; Notes.pdf, Eq. <a class="src-cite" data-srclink href="../../../sources/cuatrimestre-1/03-engineering-mechanics/teoria/Notes.pdf#page=106" target="_blank" rel="noopener" title="Open Notes.pdf at page 106">13.5</a></span>
+  </div>
+  <div class="derivation-body">
+    <div class="derivation-steps">$$\begin{aligned}
+\mathbf r_0^G &amp;= \rho\,\mathbf i_1 + R\,\mathbf k_1, \qquad \mathbf v_0^G = \rho\dot\varphi\,\mathbf j_1 \quad &amp;\text{(circle of radius $\rho$)} \\
+\lvert\mathbf v_0^G\rvert &amp;= \rho\dot\varphi = \omega R \;\Rightarrow\; \dot\varphi = \frac{\omega R}{\rho} \quad &amp;\text{(keep the same speed of $G$)} \\
+\mathbf v_0^{C(B)} &amp;= \left(\omega R + R\dot\psi\right)\mathbf j_1 = \mathbf 0 \;\Rightarrow\; \dot\psi = -\omega \quad &amp;\text{(no slip at $C$)} \\
+\boldsymbol\omega_{B0} &amp;= -\omega\,\mathbf i_1 + \frac{\omega R}{\rho}\,\mathbf k_1, \qquad \boldsymbol\alpha_{B0} = -\omega\dot\varphi\,\mathbf j_1 = -\frac{\omega^2 R}{\rho}\,\mathbf j_1 \quad &amp;\text{(additivity and Poisson)} \\
+\mathbf a_0^G &amp;= -\rho\dot\varphi^2\,\mathbf i_1 = -\frac{\omega^2 R^2}{\rho}\,\mathbf i_1 \quad &amp;\text{(centripetal acceleration of $G$)} \\
+\mathbf a_0^{C(B)} &amp;= -\frac{\omega^2 R^2}{\rho}\,\mathbf i_1 + \left(-\frac{\omega^2 R}{\rho}\,\mathbf j_1\right)\times\left(-R\,\mathbf k_1\right) + \left(-\omega\,\mathbf i_1 + \frac{\omega R}{\rho}\,\mathbf k_1\right)\times\left(-\omega R\,\mathbf j_1\right) \quad &amp;\text{(Eq. 9.4 from $G$ to $C(B)$)} \\
+&amp;= \frac{\omega^2 R^2}{\rho}\,\mathbf i_1 + \omega^2 R\,\mathbf k_1 \quad &amp;\text{(the $-\omega^2 R^2/\rho\,\mathbf i_1$ terms cancel)} \\
+\rho \to \infty:\quad \dot\varphi &amp;\to 0, \qquad \boldsymbol\omega_{B0} \to -\omega\,\mathbf i_1, \qquad \boldsymbol\alpha_{B0} \to \mathbf 0, \qquad \mathbf a_0^{C(B)} \to \omega^2 R\,\mathbf k_1 \quad &amp;\text{(straight-line rolling limit)}
+\end{aligned}$$</div>
+    <div class="derivation-result">$$\boxed{\rho \to \infty:\quad \boldsymbol\omega_{B0} \to -\omega\,\mathbf i_1, \qquad \boldsymbol\alpha_{B0} \to \mathbf 0, \qquad \mathbf a_0^{C(B)} \to \omega^2 R\,\mathbf k_1}$$</div>
+  </div>
+  <p class="derivation-units"><strong>Units:</strong> $[\mathrm{T^{-1}}]$, $[\mathrm{T^{-2}}]$ and $[\mathrm{L\,T^{-2}}]$</p>
+  <p class="derivation-foot"><strong>Meaning:</strong> at $\rho$ equal to $R$ the general formulas recover the results of the problem; as $\rho$ tends to infinity, the disc rolls along a straight line at constant spin with purely vertical contact acceleration.</p>
+</div>
+<ul style="margin: 8px 0 12px 20px; display: flex; flex-direction: column; gap: 6px;">
 <li><strong>Speeds against distances to the axis.</strong> $G$ is at the distance $R/\sqrt2$ from the axis (half the diagonal of the square of side $R$ built on the meridian triangle), and its speed $\omega R$ equals the modulus $\sqrt2\,\omega$ of the angular velocity times that distance.</li>
 <li><strong>Contact velocity versus the geometric point.</strong> The geometric contact point moves on the plane with speed $\omega R$ along $\mathbf j_1$, while the body point that occupies it is at rest: the two velocities differ, as Eq. <a class="src-cite" data-srclink href="../../../sources/cuatrimestre-1/03-engineering-mechanics/teoria/Notes.pdf#page=80" target="_blank" rel="noopener" title="Open Notes.pdf at page 80">9.15</a> warns.</li>
 <li><strong>Dimensions.</strong> Angular velocity in rad/s, angular acceleration in rad/s², accelerations in m/s².</li>
@@ -2599,7 +2631,7 @@ v_{0\parallel} &amp;= \frac{\mathbf v_0^G\cdot\boldsymbol\omega}{\omega} \quad &
       </div>
       <div class="problem-statement">
 <p>Consider the following planar shapes (T,I,C shapes). Assuming the figures have uniform surface density $\sigma$, calculate:</p>
-<figure class="statement-figure"><img src="../../../vault/attachments/EM/T6-RB04-figure.png" alt="the three planar shapes T, I and C, with the dimensions $w$, $h$ and $t$" loading="lazy" style="max-width:100%;height:auto;display:block;margin:12px auto;background:#fff;border-radius:8px;padding:8px"><figcaption>Figure: the three planar shapes T, I and C, with the dimensions $w$, $h$ and $t$ (Problems.pdf, p. 38).</figcaption></figure>
+<figure class="statement-figure"><img src="../../../vault/attachments/EM/T6-RB04-figure.png" alt="the three planar shapes T, I and C, with the dimensions $w$, $h$ and $t$." loading="lazy" style="max-width:100%;height:auto;display:block;margin:12px auto;background:#fff;border-radius:8px;padding:8px"><figcaption>Figure: the three planar shapes T, I and C, with the dimensions $w$, $h$ and $t$. (Problems.pdf, p. 38).</figcaption></figure>
       </div>
       <ul class="questions-list">
 <li class="question-item">
@@ -2788,7 +2820,9 @@ I_{Ox} &amp;= \int (y^2 + z^2)\,dm \quad &amp;\text{(Eq. 10.11, axis $Ox$)} \\
 I_{Gx} &amp;= I_{Ox} - m\,y_G^2 \quad &amp;\text{(Steiner: the axes $Ox$ and $Gx$ are parallel, at the distance $y_G$)} \\
 &amp;= \tfrac{\sigma}{3}\big[w\,t^3 + t\,(h-t)^3\big] - \sigma\,t\,(w+h-t)\,\frac{\big[w\,t - (h-t)^2\big]^2}{4\,(w+h-t)^2} \quad &amp;\text{(substitute the mass and the ordinate of $G$)} \\
 &amp;= \sigma\,t\,\frac{4\,(w+h-t)\big[w\,t^2 + (h-t)^3\big] - 3\big[w\,t - (h-t)^2\big]^2}{12\,(w+h-t)} \quad &amp;\text{(common denominator)} \\
-&amp;= \sigma\,t\,\frac{(h-t)^4 + 4w(h-t)^3 + 6wt(h-t)^2 + 4wt^2(h-t) + w^2t^2}{12\,(w+h-t)} \quad &amp;\text{(expand: the terms in $w^2t^2$ and $(h-t)^4$ partly cancel)}
+&amp;= \sigma\,t\,\frac{4\,(w+a)\big(w\,t^2 + a^3\big) - 3\big(w\,t - a^2\big)^2}{12\,(w+h-t)} \quad &amp;\text{(set $a = h - t$)} \\
+&amp;= \sigma\,t\,\frac{4w^2t^2 + 4wa^3 + 4awt^2 + 4a^4 - 3w^2t^2 + 6wta^2 - 3a^4}{12\,(w+h-t)} \quad &amp;\text{(expand both products in the numerator)} \\
+&amp;= \sigma\,t\,\frac{(h-t)^4 + 4w(h-t)^3 + 6wt(h-t)^2 + 4wt^2(h-t) + w^2t^2}{12\,(w+h-t)} \quad &amp;\text{(collect like terms and restore $a = h - t$)}
 \end{aligned}$$</div>
     <div class="derivation-result">$$\boxed{I_{Gx}^{T} = \frac{\sigma}{3}\big[w\,t^3 + t\,(h-t)^3\big] - m\,y_G^2 = \frac{\sigma\,t\,\big[(h-t)^4 + 4w(h-t)^3 + 6wt(h-t)^2 + 4wt^2(h-t) + w^2t^2\big]}{12\,(w+h-t)}}$$</div>
   </div>
@@ -3095,7 +3129,9 @@ I_{O'y} &amp;= 2\,\sigma\,t\Big[\tfrac{x^3}{3}\Big]_0^{w} + \sigma\,(h-2t)\Big[\
 I_{Gy} &amp;= I_{O'y} - m\,x_G^2 \quad &amp;\text{(Steiner: the axes $O'y$ and $Gy$ are parallel, at the distance $x_G$)} \\
 &amp;= \tfrac{\sigma t}{3}\big[2\,w^3 + (h-2t)\,t^2\big] - \sigma\,t\,(2w+h-2t)\,\frac{\big[2w^2 + t(h-2t)\big]^2}{4\,(2w+h-2t)^2} \quad &amp;\text{(substitute the mass and the abscissa of $G$)} \\
 &amp;= \sigma\,t\,\frac{4\,(2w+h-2t)\big[2w^3 + (h-2t)t^2\big] - 3\big[2w^2 + t(h-2t)\big]^2}{12\,(2w+h-2t)} \quad &amp;\text{(common denominator)} \\
-&amp;= \sigma\,t\,\frac{4w^4 + 8(h-2t)w^3 - 12(h-2t)w^2t + 8(h-2t)wt^2 + (h-2t)^2t^2}{12\,(2w+h-2t)} \quad &amp;\text{(expand and collect)}
+&amp;= \sigma\,t\,\frac{4\,(2w+b)\big(2w^3 + b\,t^2\big) - 3\big(2w^2 + b\,t\big)^2}{12\,(2w+h-2t)} \quad &amp;\text{(set $b = h - 2t$)} \\
+&amp;= \sigma\,t\,\frac{16w^4 + 8bwt^2 + 8bw^3 + 4b^2t^2 - 12w^4 - 12bw^2t - 3b^2t^2}{12\,(2w+h-2t)} \quad &amp;\text{(expand both products in the numerator)} \\
+&amp;= \sigma\,t\,\frac{4w^4 + 8(h-2t)w^3 - 12(h-2t)w^2t + 8(h-2t)wt^2 + (h-2t)^2t^2}{12\,(2w+h-2t)} \quad &amp;\text{(collect like terms and restore $b = h - 2t$)}
 \end{aligned}$$</div>
     <div class="derivation-result">$$\boxed{I_{Gx}^{C} = \frac{\sigma}{12}\big[w\,h^3 - (w-t)(h-2t)^3\big], \qquad I_{Gy}^{C} = \frac{\sigma}{3}\big[2\,t\,w^3 + (h-2t)\,t^3\big] - m\,x_G^2}$$</div>
   </div>
@@ -3155,9 +3191,29 @@ I_{Gx}^{I} &amp;\approx \frac{\sigma\,t\,h^3}{12} + 2\,(\sigma\,w\,t)\Big(\frac 
   <p class="derivation-units"><strong>Units:</strong> $[\mathrm M\,\mathrm L^2]$</p>
   <p class="derivation-foot"><strong>Meaning:</strong> the limits are the central moments of a rectangle (the form of Eqs. 10.25 and 10.26 of the notes, with mass $\sigma t h$), so the three general results are consistent; in the thin-walled I the bars act as two point masses at the distance half of $h$ from the axis, plus the stem as a slender bar.</p>
 </div>
+<div class="derivation-box">
+  <div class="derivation-head">
+    <span class="derivation-title">Check: ordering of the C and I moments about Gy</span>
+    <span class="derivation-law"><strong>Law:</strong> direct subtraction of the two closed-form moments about $Gy$</span>
+    <span class="derivation-source"><strong>Source:</strong> Notes.pdf, Eq. <a class="src-cite" data-srclink href="../../../sources/cuatrimestre-1/03-engineering-mechanics/teoria/Notes.pdf#page=85" target="_blank" rel="noopener" title="Open Notes.pdf at page 85">10.11</a>; Notes.pdf, Eq. <a class="src-cite" data-srclink href="../../../sources/cuatrimestre-1/03-engineering-mechanics/teoria/Notes.pdf#page=89" target="_blank" rel="noopener" title="Open Notes.pdf at page 89">10.48</a></span>
+  </div>
+  <div class="derivation-body">
+    <p>Write $b$ for the back height $h - 2t$ (positive for any proper letter C or I).</p>
+    <div class="derivation-steps">$$\begin{aligned}
+I_{Gy}^{I} &amp;= \frac{\sigma\,t}{12}\big(2w^3 + b\,t^2\big) = \frac{\sigma\,t\,(2w + b)(2w^3 + b\,t^2)}{12\,(2w + b)} \quad &amp;\text{(common denominator $12(2w + b)$)} \\
+(2w + b)(2w^3 + b\,t^2) &amp;= 4w^4 + 2bwt^2 + 2bw^3 + b^2t^2 \quad &amp;\text{(expand the numerator of the I)} \\
+I_{Gy}^{C} - I_{Gy}^{I} &amp;= \frac{\sigma\,t}{12\,(2w + b)}\Big[\big(4w^4 + 8bw^3 - 12bw^2t + 8bwt^2 + b^2t^2\big) - \big(4w^4 + 2bw^3 + 2bwt^2 + b^2t^2\big)\Big] \quad &amp;\text{(subtract)} \\
+&amp;= \frac{\sigma\,t}{12\,(2w + b)}\big(6bw^3 - 12bw^2t + 6bwt^2\big) = \frac{\sigma\,t\,6bw\,(w - t)^2}{12\,(2w + b)} \quad &amp;\text{(collect like terms and factor $6bw(w - t)^2$)} \\
+&amp;= \frac{\sigma\,t\,w\,(h - 2t)(w - t)^2}{2\,(2w + h - 2t)} \ge 0 \quad &amp;\text{(simplify and restore $b = h - 2t$)}
+\end{aligned}$$</div>
+    <div class="derivation-result">$$\boxed{I_{Gy}^{C} - I_{Gy}^{I} = \frac{\sigma\,t\,w\,(h - 2t)(w - t)^2}{2\,(2w + h - 2t)} \ge 0}$$</div>
+  </div>
+  <p class="derivation-units"><strong>Units:</strong> $[\mathrm M\,\mathrm L^2]$</p>
+  <p class="derivation-foot"><strong>Meaning:</strong> every factor is positive for $h &gt; 2t$ and $w &gt; t$, so the C always has a larger moment about $Gy$ than the I, and the two coincide when $w$ equals $t$ (both collapse to a single rectangle).</p>
+</div>
 <ul style="margin: 8px 0 12px 20px; display: flex; flex-direction: column; gap: 6px;">
 <li><strong>Equal moments about the horizontal axis.</strong> The I and the C have the same moment about $Gx$, as they must: they differ only by a horizontal shift of the bars.</li>
-<li><strong>Ordering about the vertical axis.</strong> The moment of the C about $Gy$ is larger than that of the I with the same dimensions, because its mass is spread on one side of the back. Subtracting the two closed forms (checked with a computer algebra system) leaves $\sigma$ times $t\,w\,(h-2t)(w-t)^2$ over twice $(2w+h-2t)$, which is positive and vanishes for bars as long as they are thick, where both letters become the same rectangle.</li>
+<li><strong>Ordering about the vertical axis.</strong> The moment of the C about $Gy$ is larger than that of the I with the same dimensions, because its mass is spread on one side of the back; the explicit difference derived in the check box above is positive for $w &gt; t$ and vanishes when bars are as long as they are thick, where both letters become the same rectangle.</li>
 <li><strong>Dimensions.</strong> Areas in m², positions in m, moments of inertia in kg·m² (surface density times the fourth power of a length).</li>
 </ul>
 <div class="m3-sim" data-archetype="rb-inertia-principal" data-config='{&quot;title&quot;:&quot;Inertia of the T plate and Steiner (RB-04)&quot;,&quot;intro&quot;:&quot;Sample values: w = h = 1 m, t = 0.2 m, σ = 1 kg/m², so m = σ t (w + h − t) = 0.36 kg. The T is drawn in the frame S_O of the solution: O, at the origin, is the midpoint of the lower edge of the top bar, and the tensor of the simulator is taken at O, so G appears below it at y_G. Turning the axes by α about z shows the products of inertia appear and vanish again on the principal axes. The I and the C are not drawn; the same steps apply to them.&quot;,&quot;params&quot;:{&quot;shape&quot;:&quot;rects&quot;,&quot;rects&quot;:[[-0.5,0,1,0.2],[-0.1,-0.8,0.2,0.8]],&quot;m&quot;:0.36,&quot;dx&quot;:0,&quot;dy&quot;:0.1222222222,&quot;dz&quot;:0,&quot;axis&quot;:&quot;z&quot;,&quot;extent&quot;:0.75,&quot;w&quot;:1,&quot;h&quot;:1,&quot;t&quot;:0.2,&quot;sigma&quot;:1},&quot;defaults&quot;:{&quot;alpha&quot;:0},&quot;view&quot;:&quot;top&quot;,&quot;readouts&quot;:[{&quot;label&quot;:&quot;Area A_T = t (w + h − t)&quot;,&quot;expr&quot;:&quot;t*(w + h - t)&quot;,&quot;unit&quot;:&quot;m²&quot;,&quot;digits&quot;:4},{&quot;label&quot;:&quot;y_G = [w t − (h − t)²] / [2 (w + h − t)]&quot;,&quot;expr&quot;:&quot;(w*t - (h - t)^2)/(2*(w + h - t))&quot;,&quot;unit&quot;:&quot;m&quot;,&quot;digits&quot;:4},{&quot;label&quot;:&quot;I_Ox = (σ/3) [w t³ + t (h − t)³]&quot;,&quot;expr&quot;:&quot;sigma/3*(w*t^3 + t*(h - t)^3)&quot;,&quot;unit&quot;:&quot;kg m²&quot;,&quot;digits&quot;:5},{&quot;label&quot;:&quot;I_Gx = I_Ox − m y_G²&quot;,&quot;expr&quot;:&quot;sigma/3*(w*t^3 + t*(h - t)^3) - m*((w*t - (h - t)^2)/(2*(w + h - t)))^2&quot;,&quot;unit&quot;:&quot;kg m²&quot;,&quot;digits&quot;:5},{&quot;label&quot;:&quot;I_Gy = (σ t / 12) [w³ + (h − t) t²]&quot;,&quot;expr&quot;:&quot;sigma*t/12*(w^3 + (h - t)*t^2)&quot;,&quot;unit&quot;:&quot;kg m²&quot;,&quot;digits&quot;:5}]}'><p class="m3-fallback">Interactive geometry simulator: it needs JavaScript. The figures above show the same geometry.</p></div>
@@ -3227,8 +3283,8 @@ I_{Gx}^{I} &amp;\approx \frac{\sigma\,t\,h^3}{12} + 2\,(\sigma\,w\,t)\Big(\frac 
 </li>
       </ul>
       <div class="problem-statement">
-<figure class="statement-figure"><img src="../../../vault/attachments/EM/T6-RB05-figure.png" alt="slender bar with cross-sectional area $A$, cylinder with radius $R$, rectangular parallelepiped with sides $a$, $b$, $c$ and sphere with radius $R$, each with its center of mass $G$ and the axes $x, y, z$" loading="lazy" style="max-width:100%;height:auto;display:block;margin:12px auto;background:#fff;border-radius:8px;padding:8px"><figcaption>Figure: slender bar with cross-sectional area $A$, cylinder with radius $R$, rectangular parallelepiped with sides $a$, $b$, $c$ and sphere with radius $R$, each with its center of mass $G$ and the axes $x, y, z$ (Problems.pdf, p. 38).</figcaption></figure>
-<figure class="statement-figure"><img src="../../../vault/attachments/EM/T6-RB05-figure-b.png" alt="hemisphere with radius $R$ and dimension $3R/8$, right angular cone with radius $R$ and length $L$, thin disk with radius $R$ and thickness $h$, semicircular plate with radius $R$ and thickness $h$, and semicircular wire arc with radius $R$ and cross-sectional area $A$, each with its center of mass $G$ and the axes $x, y, z$" loading="lazy" style="max-width:100%;height:auto;display:block;margin:12px auto;background:#fff;border-radius:8px;padding:8px"><figcaption>Figure: hemisphere with radius $R$ and dimension $3R/8$, right angular cone with radius $R$ and length $L$, thin disk with radius $R$ and thickness $h$, semicircular plate with radius $R$ and thickness $h$, and semicircular wire arc with radius $R$ and cross-sectional area $A$, each with its center of mass $G$ and the axes $x, y, z$ (Problems.pdf, p. 39).</figcaption></figure>
+<figure class="statement-figure"><img src="../../../vault/attachments/EM/T6-RB05-figure.png" alt="slender bar with length $L$ ($L/2$ each side of $G$) and cross-sectional area $A$, cylinder with radius $R$ and length $L$ ($L/2$ each side of $G$), rectangular parallelepiped with sides $a$, $b$, $c$ (half-sides $a/2$, $b/2$, $c/2$) and sphere with radius $R$, each with its center of mass $G$ and the axes $x, y, z$." loading="lazy" style="max-width:100%;height:auto;display:block;margin:12px auto;background:#fff;border-radius:8px;padding:8px"><figcaption>Figure: slender bar with length $L$ ($L/2$ each side of $G$) and cross-sectional area $A$, cylinder with radius $R$ and length $L$ ($L/2$ each side of $G$), rectangular parallelepiped with sides $a$, $b$, $c$ (half-sides $a/2$, $b/2$, $c/2$) and sphere with radius $R$, each with its center of mass $G$ and the axes $x, y, z$. (Problems.pdf, p. 38).</figcaption></figure>
+<figure class="statement-figure"><img src="../../../vault/attachments/EM/T6-RB05-figure-b.png" alt="hemisphere with radius $R$ and centroid offset $3R/8$, right angular cone with radius $R$, length $L$ and centroid offset $3L/4$, thin disk with radius $R$ and thickness $h$, semicircular plate with radius $R$, thickness $h$ and centroid offset $4R/(3\pi)$, and semicircular wire arc with radius $R$, cross-sectional area $A$ and centroid offset $2R/\pi$, each with its center of mass $G$ and the axes $x, y, z$." loading="lazy" style="max-width:100%;height:auto;display:block;margin:12px auto;background:#fff;border-radius:8px;padding:8px"><figcaption>Figure: hemisphere with radius $R$ and centroid offset $3R/8$, right angular cone with radius $R$, length $L$ and centroid offset $3L/4$, thin disk with radius $R$ and thickness $h$, semicircular plate with radius $R$, thickness $h$ and centroid offset $4R/(3\pi)$, and semicircular wire arc with radius $R$, cross-sectional area $A$ and centroid offset $2R/\pi$, each with its center of mass $G$ and the axes $x, y, z$. (Problems.pdf, p. 39).</figcaption></figure>
       </div>
       <!-- Analytical Solution -->
       <details class="solution-details">

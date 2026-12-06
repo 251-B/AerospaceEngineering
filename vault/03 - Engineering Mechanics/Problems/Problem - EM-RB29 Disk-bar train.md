@@ -174,6 +174,24 @@ A homogeneous disk $D$ of radius $R$ and mass $m$ can rotate freely about its ce
 
 ### Linear Momentum, Angular Momentum and Kinetic Energy
 
+> [!derivation] Linear and angular momenta of the disk and of the bar
+> **Law:** linear momentum from the centre of mass; angular momentum about a fixed point (disk) and about the centre of mass (bar)
+> **Source:** Notes.pdf, Eq. 11.3; Notes.pdf, Eq. 11.12; Notes.pdf, Eq. 11.13; [Lecture 9, Slide 5]
+>
+> Both bodies move in the plane normal to $\mathbf k_0$, which is a principal axis of the disk at $O$ and of the bar at $G$ (all products of inertia with $\mathbf k_0$ vanish by planar symmetry).
+>
+> $$\begin{aligned}
+> \mathbf p_0^D &= m\,\mathbf v_0^O = \mathbf 0 \quad &\text{(Eq. 11.3; $O$ is fixed)} \\
+> \mathbf p_0^B &= 2m\,\mathbf v_0^G = 2m\left(R\dot\theta\,\mathbf j_2 - \frac L2\dot\varphi\,\mathbf i_1\right) \quad &\text{(Eq. 11.3; velocity of $G$ from part (c))} \\
+> \mathbf H_O^D &= I_O^D\,\dot\theta\,\mathbf k_0 = \frac{mR^2}{2}\,\dot\theta\,\mathbf k_0 \quad &\text{(Eq. 11.13; $O$ fixed on a principal axis)} \\
+> \mathbf H_G^B &= I_G^B\,\dot\varphi\,\mathbf k_0 = \frac{mL^2}{6}\,\dot\varphi\,\mathbf k_0 \quad &\text{(Eq. 11.12; $G$ centre of mass on a principal axis)}
+> \end{aligned}$$
+>
+> $$\boxed{\mathbf p_0^D = \mathbf 0, \qquad \mathbf p_0^B = 2m\left(R\dot\theta\,\mathbf j_2 - \frac L2\dot\varphi\,\mathbf i_1\right), \qquad \mathbf H_O^D = \frac{mR^2}{2}\,\dot\theta\,\mathbf k_0, \qquad \mathbf H_G^B = \frac{mL^2}{6}\,\dot\varphi\,\mathbf k_0}$$
+>
+> **Units:** kg m/s for the linear momenta; kg m$^2$/s for the angular momenta
+> **Meaning:** both angular momenta stay aligned with the fixed axis $\mathbf k_0$, so their rates in the dynamics section below only differentiate the angular rates.
+
 > [!derivation] Part (e): kinetic energy of the disk and of the bar
 > **Law:** kinetic energy about a fixed body point (disk); Koenig's theorem (bar)
 > **Source:** Notes.pdf, Eq. 11.32; Notes.pdf, Eq. 11.31; [Lecture 9, Slide 9]

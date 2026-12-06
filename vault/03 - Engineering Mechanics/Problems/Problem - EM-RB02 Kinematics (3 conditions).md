@@ -150,7 +150,7 @@ Determine the angular velocity of the body ($\boldsymbol{\omega}$) and the veloc
 
 #### Angular velocity by additivity
 
-> [!derivation] Angular velocity of the first rotation, checked with the derivative of i1
+> [!derivation] Angular velocities of the elementary rotations, checked with Poisson's formula
 > **Law:** a simple rotation has the angular velocity of the rate of its angle along its axis; Poisson formula
 > **Source:** Notes.pdf, Eq. 3.3; Notes.pdf, Eq. 9.16; [Lecture 7, Slide 12]
 >
@@ -159,13 +159,16 @@ Determine the angular velocity of the body ($\boldsymbol{\omega}$) and the veloc
 > \left.\frac{d\mathbf i_1}{dt}\right|_0 &= \frac{d}{dt}(\cos\theta\,\mathbf i - \sin\theta\,\mathbf j) \quad &\text{(the vectors $\mathbf i$, $\mathbf j$ are fixed in $S_0$)} \\
 > &= -\sin\theta\,\dot\theta\,\mathbf i - \cos\theta\,\dot\theta\,\mathbf j \quad &\text{(chain rule: derivative with respect to $\theta$ times $\dot\theta$)} \\
 > &= -\dot\theta\,\mathbf j_1 \quad &\text{(compare with $\mathbf j_1$ of the first rotation)} \\
-> \boldsymbol\omega_{10}\times\mathbf i_1 &= -\dot\theta\,\mathbf k_1\times\mathbf i_1 = -\dot\theta\,\mathbf j_1 \quad &\text{($\mathbf k = \mathbf k_1$; right-handed $\mathcal B_1$: $\mathbf k_1\times\mathbf i_1 = \mathbf j_1$)}
+> \boldsymbol\omega_{10}\times\mathbf i_1 &= -\dot\theta\,\mathbf k_1\times\mathbf i_1 = -\dot\theta\,\mathbf j_1 \quad &\text{($\mathbf k = \mathbf k_1$; right-handed $\mathcal B_1$: $\mathbf k_1\times\mathbf i_1 = \mathbf j_1$)} \\
+> \boldsymbol\omega_{B1} &= \dot\theta\,\mathbf i_1 \quad &\text{(rotation angle $\theta$ about $\mathbf i_1$)} \\
+> \left.\frac{d\mathbf j_B}{dt}\right|_1 &= \frac{d}{dt}(\cos\theta\,\mathbf j_1 + \sin\theta\,\mathbf k_1) = -\sin\theta\,\dot\theta\,\mathbf j_1 + \cos\theta\,\dot\theta\,\mathbf k_1 = \dot\theta\,\mathbf k_B \quad &\text{($\mathbf j_1$, $\mathbf k_1$ fixed in $S_1$; chain rule; compare with $\mathbf k_B$)} \\
+> \boldsymbol\omega_{B1}\times\mathbf j_B &= \dot\theta\,\mathbf i_1\times\mathbf j_B = \dot\theta\,\mathbf i_B\times\mathbf j_B = \dot\theta\,\mathbf k_B \quad &\text{($\mathbf i_1 = \mathbf i_B$; right-handed $\mathcal B_B$: $\mathbf i_B\times\mathbf j_B = \mathbf k_B$)}
 > \end{aligned}$$
 >
 > $$\boxed{\boldsymbol\omega_{10} = -\dot\theta\,\mathbf k, \qquad \boldsymbol\omega_{B1} = \dot\theta\,\mathbf i_1}$$
 >
 > **Units:** $[\mathrm{T^{-1}}]$
-> **Meaning:** the Poisson formula holds with this vector. In the same way the second rotation, by $\theta$ about $\mathbf i_1$, contributes $\dot\theta$ along its own axis.
+> **Meaning:** the Poisson formula holds for both elementary rotations: the first contributes $-\dot\theta$ about $\mathbf k$ and the second $\dot\theta$ about $\mathbf i_1$.
 
 > [!derivation] Angular velocity of the body in both bases
 > **Law:** additivity of angular velocities; change of basis

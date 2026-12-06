@@ -260,7 +260,7 @@ Two heavy particles of mass $m$ move without friction, $P$ on a circular wire of
 > $$\boxed{\begin{gathered} \mathbf N^P(t) = \left\{-ma\dot\varphi^2 + mg\sin\varphi - ka\left[1 - 2\cos\left(\varphi - \theta\right)\right] - m\Omega^2a\cos^2\varphi\right\}\mathbf e_r^P + 2m\Omega a\dot\varphi\sin\varphi\,\mathbf k_1 \cr \mathbf N^Q(t) = \left\{-2ma\dot\theta^2 + mg\sin\theta - ka\left[2 - \cos\left(\varphi - \theta\right)\right] - 2m\Omega^2a\cos^2\theta\right\}\mathbf e_r^Q + 4m\Omega a\dot\theta\sin\theta\,\mathbf k_1 \end{gathered}}$$
 >
 > **Units:** every term $[\mathrm{M\,L\,T^{-2}}]$
-> **Meaning:** with the solution of part (f) substituted, each reaction is an explicit function of time; the components normal to the plane come only from the Coriolis forces.
+> **Meaning:** with the solution of part (f) substituted, each reaction is an explicit function of time; the components normal to the plane come only from the Coriolis forces. Each out-of-plane component changes sign if the rotation sense of $\Omega$ is reversed, and also changes sign with the angular rate or the sine of the angle; in particular, for $\theta$ in $(-\pi, 0)$ with positive $\Omega$ and positive rate of $\theta$, $N_4$ is negative and points along minus $\mathbf k_1$.
 
 ### Answers and Checks
 

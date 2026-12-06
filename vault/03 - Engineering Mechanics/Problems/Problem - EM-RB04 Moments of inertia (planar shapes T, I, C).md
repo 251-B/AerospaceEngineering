@@ -16,7 +16,7 @@ tags: [engineering-mechanics, problem, topic-6]
 Consider the following planar shapes (T,I,C shapes). Assuming the figures have uniform surface density $\sigma$, calculate:
 
 ![[attachments/EM/T6-RB04-figure.png]]
-*Figure: the three planar shapes T, I and C, with the dimensions $w$, $h$ and $t$ Source: Problems.pdf, p. 38.*
+*Figure: the three planar shapes T, I and C, with the dimensions $w$, $h$ and $t$. Source: Problems.pdf, p. 38.*
 
 * **(a)** the area of each figure and the position of the center of mass $G$. Once you have found it, define axes $x, y$ with origin on $G$.
 * **(b)** the moment of inertia relative to the $x$ axis, $I_{Gx}$.
@@ -119,7 +119,9 @@ The T is the union of two rectangles in $S_O$: the top bar, with abscissa betwee
 > I_{Gx} &= I_{Ox} - m\,y_G^2 \quad &\text{(Steiner: the axes $Ox$ and $Gx$ are parallel, at the distance $y_G$)} \\
 > &= \tfrac{\sigma}{3}\big[w\,t^3 + t\,(h-t)^3\big] - \sigma\,t\,(w+h-t)\,\frac{\big[w\,t - (h-t)^2\big]^2}{4\,(w+h-t)^2} \quad &\text{(substitute the mass and the ordinate of $G$)} \\
 > &= \sigma\,t\,\frac{4\,(w+h-t)\big[w\,t^2 + (h-t)^3\big] - 3\big[w\,t - (h-t)^2\big]^2}{12\,(w+h-t)} \quad &\text{(common denominator)} \\
-> &= \sigma\,t\,\frac{(h-t)^4 + 4w(h-t)^3 + 6wt(h-t)^2 + 4wt^2(h-t) + w^2t^2}{12\,(w+h-t)} \quad &\text{(expand: the terms in $w^2t^2$ and $(h-t)^4$ partly cancel)}
+> &= \sigma\,t\,\frac{4\,(w+a)\big(w\,t^2 + a^3\big) - 3\big(w\,t - a^2\big)^2}{12\,(w+h-t)} \quad &\text{(set $a = h - t$)} \\
+> &= \sigma\,t\,\frac{4w^2t^2 + 4wa^3 + 4awt^2 + 4a^4 - 3w^2t^2 + 6wta^2 - 3a^4}{12\,(w+h-t)} \quad &\text{(expand both products in the numerator)} \\
+> &= \sigma\,t\,\frac{(h-t)^4 + 4w(h-t)^3 + 6wt(h-t)^2 + 4wt^2(h-t) + w^2t^2}{12\,(w+h-t)} \quad &\text{(collect like terms and restore $a = h - t$)}
 > \end{aligned}$$
 >
 > $$\boxed{I_{Gx}^{T} = \frac{\sigma}{3}\big[w\,t^3 + t\,(h-t)^3\big] - m\,y_G^2 = \frac{\sigma\,t\,\big[(h-t)^4 + 4w(h-t)^3 + 6wt(h-t)^2 + 4wt^2(h-t) + w^2t^2\big]}{12\,(w+h-t)}}$$
@@ -267,7 +269,9 @@ The C is the union of three rectangles in $S_{O'}$: the top bar (abscissa betwee
 > I_{Gy} &= I_{O'y} - m\,x_G^2 \quad &\text{(Steiner: the axes $O'y$ and $Gy$ are parallel, at the distance $x_G$)} \\
 > &= \tfrac{\sigma t}{3}\big[2\,w^3 + (h-2t)\,t^2\big] - \sigma\,t\,(2w+h-2t)\,\frac{\big[2w^2 + t(h-2t)\big]^2}{4\,(2w+h-2t)^2} \quad &\text{(substitute the mass and the abscissa of $G$)} \\
 > &= \sigma\,t\,\frac{4\,(2w+h-2t)\big[2w^3 + (h-2t)t^2\big] - 3\big[2w^2 + t(h-2t)\big]^2}{12\,(2w+h-2t)} \quad &\text{(common denominator)} \\
-> &= \sigma\,t\,\frac{4w^4 + 8(h-2t)w^3 - 12(h-2t)w^2t + 8(h-2t)wt^2 + (h-2t)^2t^2}{12\,(2w+h-2t)} \quad &\text{(expand and collect)}
+> &= \sigma\,t\,\frac{4\,(2w+b)\big(2w^3 + b\,t^2\big) - 3\big(2w^2 + b\,t\big)^2}{12\,(2w+h-2t)} \quad &\text{(set $b = h - 2t$)} \\
+> &= \sigma\,t\,\frac{16w^4 + 8bwt^2 + 8bw^3 + 4b^2t^2 - 12w^4 - 12bw^2t - 3b^2t^2}{12\,(2w+h-2t)} \quad &\text{(expand both products in the numerator)} \\
+> &= \sigma\,t\,\frac{4w^4 + 8(h-2t)w^3 - 12(h-2t)w^2t + 8(h-2t)wt^2 + (h-2t)^2t^2}{12\,(2w+h-2t)} \quad &\text{(collect like terms and restore $b = h - 2t$)}
 > \end{aligned}$$
 >
 > $$\boxed{I_{Gx}^{C} = \frac{\sigma}{12}\big[w\,h^3 - (w-t)(h-2t)^3\big], \qquad I_{Gy}^{C} = \frac{\sigma}{3}\big[2\,t\,w^3 + (h-2t)\,t^3\big] - m\,x_G^2}$$
@@ -337,8 +341,27 @@ The masses are $\sigma$ times the areas; the moments about $Gz$ are the sums of 
 > **Units:** $[\mathrm M\,\mathrm L^2]$
 > **Meaning:** the limits are the central moments of a rectangle (the form of Eqs. 10.25 and 10.26 of the notes, with mass $\sigma t h$), so the three general results are consistent; in the thin-walled I the bars act as two point masses at the distance half of $h$ from the axis, plus the stem as a slender bar.
 
+> [!derivation] Check: ordering of the C and I moments about Gy
+> **Law:** direct subtraction of the two closed-form moments about $Gy$
+> **Source:** Notes.pdf, Eq. 10.11; Notes.pdf, Eq. 10.48
+>
+> Write $b$ for the back height $h - 2t$ (positive for any proper letter C or I).
+>
+> $$\begin{aligned}
+> I_{Gy}^{I} &= \frac{\sigma\,t}{12}\big(2w^3 + b\,t^2\big) = \frac{\sigma\,t\,(2w + b)(2w^3 + b\,t^2)}{12\,(2w + b)} \quad &\text{(common denominator $12(2w + b)$)} \\
+> (2w + b)(2w^3 + b\,t^2) &= 4w^4 + 2bwt^2 + 2bw^3 + b^2t^2 \quad &\text{(expand the numerator of the I)} \\
+> I_{Gy}^{C} - I_{Gy}^{I} &= \frac{\sigma\,t}{12\,(2w + b)}\Big[\big(4w^4 + 8bw^3 - 12bw^2t + 8bwt^2 + b^2t^2\big) - \big(4w^4 + 2bw^3 + 2bwt^2 + b^2t^2\big)\Big] \quad &\text{(subtract)} \\
+> &= \frac{\sigma\,t}{12\,(2w + b)}\big(6bw^3 - 12bw^2t + 6bwt^2\big) = \frac{\sigma\,t\,6bw\,(w - t)^2}{12\,(2w + b)} \quad &\text{(collect like terms and factor $6bw(w - t)^2$)} \\
+> &= \frac{\sigma\,t\,w\,(h - 2t)(w - t)^2}{2\,(2w + h - 2t)} \ge 0 \quad &\text{(simplify and restore $b = h - 2t$)}
+> \end{aligned}$$
+>
+> $$\boxed{I_{Gy}^{C} - I_{Gy}^{I} = \frac{\sigma\,t\,w\,(h - 2t)(w - t)^2}{2\,(2w + h - 2t)} \ge 0}$$
+>
+> **Units:** $[\mathrm M\,\mathrm L^2]$
+> **Meaning:** every factor is positive for $h > 2t$ and $w > t$, so the C always has a larger moment about $Gy$ than the I, and the two coincide when $w$ equals $t$ (both collapse to a single rectangle).
+
 * **Equal moments about the horizontal axis.** The I and the C have the same moment about $Gx$, as they must: they differ only by a horizontal shift of the bars.
-* **Ordering about the vertical axis.** The moment of the C about $Gy$ is larger than that of the I with the same dimensions, because its mass is spread on one side of the back. Subtracting the two closed forms (checked with a computer algebra system) leaves $\sigma$ times $t\,w\,(h-2t)(w-t)^2$ over twice $(2w+h-2t)$, which is positive and vanishes for bars as long as they are thick, where both letters become the same rectangle.
+* **Ordering about the vertical axis.** The moment of the C about $Gy$ is larger than that of the I with the same dimensions, because its mass is spread on one side of the back; the explicit difference derived in the check box above is positive for $w > t$ and vanishes when bars are as long as they are thick, where both letters become the same rectangle.
 * **Dimensions.** Areas in m², positions in m, moments of inertia in kg·m² (surface density times the fourth power of a length).
 
 > [!example] Interactive simulator

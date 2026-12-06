@@ -27,10 +27,10 @@ Compute the full three dimensional inertia tensor of the following homogeneous r
 * **(j)** A flat sheet of length $L$ and width $w$, with respect [sic] a vertex $A$ and with respect to the center of mass $G$ (use the Steiner theorem)
 
 ![[attachments/EM/T6-RB05-figure.png]]
-*Figure: slender bar with cross-sectional area $A$, cylinder with radius $R$, rectangular parallelepiped with sides $a$, $b$, $c$ and sphere with radius $R$, each with its center of mass $G$ and the axes $x, y, z$ Source: Problems.pdf, p. 38.*
+*Figure: slender bar with length $L$ ($L/2$ each side of $G$) and cross-sectional area $A$, cylinder with radius $R$ and length $L$ ($L/2$ each side of $G$), rectangular parallelepiped with sides $a$, $b$, $c$ (half-sides $a/2$, $b/2$, $c/2$) and sphere with radius $R$, each with its center of mass $G$ and the axes $x, y, z$. Source: Problems.pdf, p. 38.*
 
 ![[attachments/EM/T6-RB05-figure-b.png]]
-*Figure: hemisphere with radius $R$ and dimension $3R/8$, right angular cone with radius $R$ and length $L$, thin disk with radius $R$ and thickness $h$, semicircular plate with radius $R$ and thickness $h$, and semicircular wire arc with radius $R$ and cross-sectional area $A$, each with its center of mass $G$ and the axes $x, y, z$ Source: Problems.pdf, p. 39.*
+*Figure: hemisphere with radius $R$ and centroid offset $3R/8$, right angular cone with radius $R$, length $L$ and centroid offset $3L/4$, thin disk with radius $R$ and thickness $h$, semicircular plate with radius $R$, thickness $h$ and centroid offset $4R/(3\pi)$, and semicircular wire arc with radius $R$, cross-sectional area $A$ and centroid offset $2R/\pi$, each with its center of mass $G$ and the axes $x, y, z$. Source: Problems.pdf, p. 39.*
 
 ---
 

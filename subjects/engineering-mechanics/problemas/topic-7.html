@@ -2500,7 +2500,7 @@ u_0\,\mathbf i_1 + v_0\,\mathbf j_1 &amp;= \left(\dot x_G + \frac{\sqrt3}{2}\,a\
   <div class="derivation-body">
     <div class="derivation-steps">$$\begin{aligned}
 \mathbf{AI} &amp;= \frac{\boldsymbol\omega_{B0}\times\mathbf v_0^A}{\omega_{B0}^2} = \frac{\mathbf k_1\times\left(u_0\,\mathbf i_1 + v_0\,\mathbf j_1\right)}{\dot\theta} \quad &amp;\text{(Eq. 9.10 from $A$)} \\
-&amp;= \frac{a}{v_0}\left(u_0\,\mathbf j_1 - v_0\,\mathbf i_1\right) = -a\,\mathbf i_1 + \frac{a\,u_0}{v_0}\,\mathbf j_1 \quad &amp;\text{($\mathbf k_1\times\mathbf i_1 = \mathbf j_1$, $\mathbf k_1\times\mathbf j_1 = -\mathbf i_1$; initial rate)} \\
+&amp;= \frac{a}{v_0}\left(u_0\,\mathbf j_1 - v_0\,\mathbf i_1\right) = -a\,\mathbf i_1 + \frac{a\,u_0}{v_0}\,\mathbf j_1 \quad &amp;\text{($\mathbf k_1\times\mathbf i_1 = \mathbf j_1$, $\mathbf k_1\times\mathbf j_1 = -\mathbf i_1$; initial rate, $v_0 \ne 0$)} \\
 \mathbf r_0^A(0) &amp;= a\,\mathbf i_1 + \left(\frac54\,a - \sqrt3\,a\right)\mathbf j_1 \quad &amp;\text{(position of $A$ with $\beta = 2\pi/3$, $x_G = a/2$)} \\
 \mathbf r_0^I &amp;= \mathbf r_0^A + \mathbf{AI} = \left(\frac54\,a - \sqrt3\,a + \frac{a\,u_0}{v_0}\right)\mathbf j_1 \quad &amp;\text{(add)}
 \end{aligned}$$</div>
@@ -3952,7 +3952,9 @@ n_{\text{equations}} &amp;= 3 + 3 + 2 = 8 \quad &amp;\text{(force equation, mome
     <div class="derivation-steps">$$\begin{aligned}
 \mathbf j_B &amp;= \cos\phi\,\mathbf j_2 + \sin\phi\,\mathbf k_2 \quad &amp;\text{(hypotenuse 1: adjacent leg along $\mathbf j_2$, opposite leg along $\mathbf k_2$)} \\
 \mathbf k_B &amp;= -\sin\phi\,\mathbf j_2 + \cos\phi\,\mathbf k_2 \quad &amp;\text{($\mathbf k_2$ turned counterclockwise about $\mathbf i_2$ (⊙) leans to negative $\mathbf j_2$)} \\
-\mathbf i_B &amp;= \mathbf i_2, \qquad \det[{}_2R_B] = \cos^2\phi + \sin^2\phi = 1 \quad &amp;\text{(the rotation axis does not move; expand along the first row)}
+\mathbf i_B &amp;= \mathbf i_2, \qquad [{}_2R_B] = \begin{bmatrix} 1 &amp; 0 &amp; 0 \cr 0 &amp; \cos\phi &amp; -\sin\phi \cr 0 &amp; \sin\phi &amp; \cos\phi \end{bmatrix} \quad &amp;\text{(columns: $\mathbf i_B$, $\mathbf j_B$, $\mathbf k_B$ in $\mathcal B_2$)} \\
+\det[{}_2R_B] &amp;= 1\cdot\left(\cos^2\phi + \sin^2\phi\right) = 1 \quad &amp;\text{(expand along the first row)} \\
+[{}_2R_B][{}_2R_B]^T &amp;= \begin{bmatrix} 1 &amp; 0 &amp; 0 \cr 0 &amp; \cos^2\phi + \sin^2\phi &amp; \cos\phi\sin\phi - \sin\phi\cos\phi \cr 0 &amp; \sin\phi\cos\phi - \cos\phi\sin\phi &amp; \sin^2\phi + \cos^2\phi \end{bmatrix} = [U] \quad &amp;\text{(row by row products)}
 \end{aligned}$$</div>
     <div class="derivation-result">$$\boxed{[{}_2R_B] = \begin{bmatrix} 1 &amp; 0 &amp; 0 \cr 0 &amp; \cos\phi &amp; -\sin\phi \cr 0 &amp; \sin\phi &amp; \cos\phi \end{bmatrix}}$$</div>
   </div>
@@ -4263,7 +4265,9 @@ T_0 &amp;= \frac12\,m\left(\dot x_G^2 + \dot y_G^2 + \dot z_G^2\right) + \frac12
 \mathbf M_G &amp;= \left(-l\,\mathbf i_2\right)\times\left[-\frac{T_C}{l}\left(\mathbf r_0^G - l\,\mathbf i_2\right)\right] + l\,\mathbf i_2\times\frac{T_D}{l}\left(3l\,\mathbf j - \mathbf r_0^G - l\,\mathbf i_2\right) \quad &amp;\text{(Eq. 12.14 with the forces of the table)} \\
 &amp;= \left(T_C - T_D\right)\mathbf i_2\times\mathbf r_0^G + 3l\,T_D\,\mathbf i_2\times\mathbf j \quad &amp;\text{($\mathbf i_2\times\mathbf i_2 = \mathbf 0$; collect)} \\
 \mathbf i_2\times\mathbf r_0^G &amp;= \begin{vmatrix} \mathbf i_2 &amp; \mathbf j_2 &amp; \mathbf k_2 \cr 1 &amp; 0 &amp; 0 \cr \mathbf r_0^G\cdot\mathbf i_2 &amp; \rho_2 &amp; \rho_3 \end{vmatrix} = -\rho_3\,\mathbf j_2 + \rho_2\,\mathbf k_2 \quad &amp;\text{(expand along the first row)} \\
-\mathbf i_2\times\mathbf j &amp;= \begin{vmatrix} \mathbf i_2 &amp; \mathbf j_2 &amp; \mathbf k_2 \cr 1 &amp; 0 &amp; 0 \cr \cos\theta\sin\beta &amp; \cos\beta &amp; \sin\theta\sin\beta \end{vmatrix} = -\sin\theta\sin\beta\,\mathbf j_2 + \cos\beta\,\mathbf k_2 \quad &amp;\text{(expand along the first row)}
+\mathbf i_2\times\mathbf j &amp;= \begin{vmatrix} \mathbf i_2 &amp; \mathbf j_2 &amp; \mathbf k_2 \cr 1 &amp; 0 &amp; 0 \cr \cos\theta\sin\beta &amp; \cos\beta &amp; \sin\theta\sin\beta \end{vmatrix} = -\sin\theta\sin\beta\,\mathbf j_2 + \cos\beta\,\mathbf k_2 \quad &amp;\text{(expand along the first row)} \\
+\mathbf M_G &amp;= \left[\left(T_D - T_C\right)\rho_3 - 3l\,T_D\sin\theta\sin\beta\right]\mathbf j_2 + \left[\left(T_C - T_D\right)\rho_2 + 3l\,T_D\cos\beta\right]\mathbf k_2 \quad &amp;\text{(substitute the two vector products)} \\
+\left(T_C - T_D\right)\rho_2 &amp;= \left(T_C - T_D\right)\left(-x_G\sin\beta + y_G\cos\beta\right) = \left(T_D - T_C\right)\left(x_G\sin\beta - y_G\cos\beta\right) \quad &amp;\text{(substitute $\rho_2$ from the inverse box)}
 \end{aligned}$$</div>
     <div class="derivation-result">$$\boxed{\mathbf M_G = \left[\left(T_D - T_C\right)\rho_3 - 3l\,T_D\sin\theta\sin\beta\right]\mathbf j_2 + \left[\left(T_D - T_C\right)\left(x_G\sin\beta - y_G\cos\beta\right) + 3l\,T_D\cos\beta\right]\mathbf k_2, \qquad \rho_3 = x_G\sin\theta\cos\beta + y_G\sin\theta\sin\beta + z_G\cos\theta}$$</div>
   </div>

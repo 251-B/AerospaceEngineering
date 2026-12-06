@@ -276,7 +276,27 @@ This section does not apply: the motion of the centre is prescribed and no force
 
 **Limiting cases and consistency:**
 
-* **Rolling on a straight line.** If the circle of the centre were very large, the turning of the plane of the disc would be negligible: the angular velocity would reduce to the spin and the contact point acceleration to the upward $\omega^2 R$ of a wheel rolling on a straight line. The outward part along $\mathbf i_1$ is the effect of the finite radius of the path.
+* **Rolling on a straight line.** Generalising the path radius of the centre from $R$ to $\rho$ at fixed speed (see the check box below) shows that as $\rho$ grows without bound the turning of the disc plane vanishes, the angular velocity reduces to the spin, and the contact point acceleration reduces to the upward acceleration of a wheel rolling on a straight line; the outward component along $\mathbf i_1$ is the effect of the finite path radius.
+
+> [!derivation] Check: generalisation to path radius rho and the straight-line limit
+> **Law:** position and no-slip kinematics for a centre circle of arbitrary radius $\rho$ at constant speed $\omega R$, then the limit as $\rho$ grows without bound
+> **Source:** Notes.pdf, Eq. 9.3; Notes.pdf, Eq. 9.4; Notes.pdf, Eq. 13.5
+>
+> $$\begin{aligned}
+> \mathbf r_0^G &= \rho\,\mathbf i_1 + R\,\mathbf k_1, \qquad \mathbf v_0^G = \rho\dot\varphi\,\mathbf j_1 \quad &\text{(circle of radius $\rho$)} \\
+> \lvert\mathbf v_0^G\rvert &= \rho\dot\varphi = \omega R \;\Rightarrow\; \dot\varphi = \frac{\omega R}{\rho} \quad &\text{(keep the same speed of $G$)} \\
+> \mathbf v_0^{C(B)} &= \left(\omega R + R\dot\psi\right)\mathbf j_1 = \mathbf 0 \;\Rightarrow\; \dot\psi = -\omega \quad &\text{(no slip at $C$)} \\
+> \boldsymbol\omega_{B0} &= -\omega\,\mathbf i_1 + \frac{\omega R}{\rho}\,\mathbf k_1, \qquad \boldsymbol\alpha_{B0} = -\omega\dot\varphi\,\mathbf j_1 = -\frac{\omega^2 R}{\rho}\,\mathbf j_1 \quad &\text{(additivity and Poisson)} \\
+> \mathbf a_0^G &= -\rho\dot\varphi^2\,\mathbf i_1 = -\frac{\omega^2 R^2}{\rho}\,\mathbf i_1 \quad &\text{(centripetal acceleration of $G$)} \\
+> \mathbf a_0^{C(B)} &= -\frac{\omega^2 R^2}{\rho}\,\mathbf i_1 + \left(-\frac{\omega^2 R}{\rho}\,\mathbf j_1\right)\times\left(-R\,\mathbf k_1\right) + \left(-\omega\,\mathbf i_1 + \frac{\omega R}{\rho}\,\mathbf k_1\right)\times\left(-\omega R\,\mathbf j_1\right) \quad &\text{(Eq. 9.4 from $G$ to $C(B)$)} \\
+> &= \frac{\omega^2 R^2}{\rho}\,\mathbf i_1 + \omega^2 R\,\mathbf k_1 \quad &\text{(the $-\omega^2 R^2/\rho\,\mathbf i_1$ terms cancel)} \\
+> \rho \to \infty:\quad \dot\varphi &\to 0, \qquad \boldsymbol\omega_{B0} \to -\omega\,\mathbf i_1, \qquad \boldsymbol\alpha_{B0} \to \mathbf 0, \qquad \mathbf a_0^{C(B)} \to \omega^2 R\,\mathbf k_1 \quad &\text{(straight-line rolling limit)}
+> \end{aligned}$$
+>
+> $$\boxed{\rho \to \infty:\quad \boldsymbol\omega_{B0} \to -\omega\,\mathbf i_1, \qquad \boldsymbol\alpha_{B0} \to \mathbf 0, \qquad \mathbf a_0^{C(B)} \to \omega^2 R\,\mathbf k_1}$$
+>
+> **Units:** $[\mathrm{T^{-1}}]$, $[\mathrm{T^{-2}}]$ and $[\mathrm{L\,T^{-2}}]$
+> **Meaning:** at $\rho$ equal to $R$ the general formulas recover the results of the problem; as $\rho$ tends to infinity, the disc rolls along a straight line at constant spin with purely vertical contact acceleration.
 * **Speeds against distances to the axis.** $G$ is at the distance $R/\sqrt2$ from the axis (half the diagonal of the square of side $R$ built on the meridian triangle), and its speed $\omega R$ equals the modulus $\sqrt2\,\omega$ of the angular velocity times that distance.
 * **Contact velocity versus the geometric point.** The geometric contact point moves on the plane with speed $\omega R$ along $\mathbf j_1$, while the body point that occupies it is at rest: the two velocities differ, as Eq. 9.15 warns.
 * **Dimensions.** Angular velocity in rad/s, angular acceleration in rad/s², accelerations in m/s².

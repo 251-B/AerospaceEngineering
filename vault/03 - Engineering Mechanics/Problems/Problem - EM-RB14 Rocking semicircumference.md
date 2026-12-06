@@ -24,7 +24,7 @@ A thin 2D semi-circular arc of mass $M$ and radius $R_0$ rests on a flat plane. 
 * What is the total kinetic energy in both translation and rotation as the arc passes through $\theta = 0$.
 
 ![[attachments/EM/T8-RB14-figure.png]]
-*Figure: Semi-circular arc $M$ of radius $R_0$ rolling on a flat plane, with the centre $C$, the centre of mass $G$ at distance $R_G$ from $C$, the angle $\theta_0$ and the displacement $X_C$ of the contact point Source: Problems.pdf, p. 45.*
+*Figure: Semi-circular arc $M$ of radius $R_0$ in its rest position (dashed, with centre $C$ and centre of mass $G_0$ at distance $R_G$ below $C$) and displaced by rolling to the left by $\theta_0$ (solid, with centre of mass $G$ and contact-point displacement $X_C$). Source: Problems.pdf, p. 45.*
 
 ---
 
@@ -35,7 +35,7 @@ A thin 2D semi-circular arc of mass $M$ and radius $R_0$ rests on a flat plane. 
 
 * **Physical system:** a thin homogeneous semicircular arc (a wire) of mass $M$, radius $R_0$ and centre $C$, standing on a horizontal plane with its convex side down, rolling on the plane without slipping, in its own vertical plane. Gravity acts downwards. It is turned by $\theta_0$, held at rest and released.
 * **Fixed frame:** $S_0\{Q; \mathcal B_0\}$, with origin $Q$ at the point of the plane touched in the rest position (straight below $C$ when the diameter is horizontal), $\mathbf i$ horizontal to the right, $\mathbf j$ vertical upwards, $\mathbf k$ out of the paper (⊙). It is inertial.
-* **Body frame:** $S_B\{C; \mathbf i_B, \mathbf j_B, \mathbf k\}$, with $\mathbf j_B$ along the axis of symmetry of the arc, from its middle point towards $C$, and $\mathbf i_B$ along the diameter that joins the two ends of the arc.
+* **Body frame:** $S_B\{C; \mathbf i_B, \mathbf j_B, \mathbf k\}$, with $\mathbf j_B$ along the axis of symmetry of the arc, from its middle point towards $C$, and $\mathbf i_B$ along the diameter that joins the two ends of the arc, oriented towards the right end of the arc in the rest position (so that $\mathbf i_B$ coincides with $\mathbf i$ at zero angle).
 * **Coordinates:** the abscissa $x_C$ of the centre $C$ (its height is fixed by the contact) and the angle $\theta$ from $\mathbf i$ to $\mathbf i_B$, positive counterclockwise about $\mathbf k$. Read from the figure: the displaced arc has rolled to the left, which with this convention is a positive angle.
 * **Points:** $G$ is the centre of mass, $G_0$ its position in the rest configuration, $P$ the contact point with the plane.
 * **Degrees of freedom:** three coordinates in plane motion; no penetration fixes the height of $C$; rolling without slipping links $x_C$ and $\theta$. One degree of freedom remains: $\theta$.

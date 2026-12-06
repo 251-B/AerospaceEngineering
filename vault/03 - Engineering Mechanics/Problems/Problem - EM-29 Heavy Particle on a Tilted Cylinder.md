@@ -35,7 +35,7 @@ A heavy particle of mass $m$ slides without friction on an infinitely long circu
 
 | Item | Definition |
 | :--- | :--- |
-| Fixed (inertial) frame | $S_0 = \{O;\ \mathcal B_1\}$ with $\mathcal B_1 = \{\mathbf i_1, \mathbf j_1, \mathbf k_1\}$ of the left panel: $\mathbf k_1$ vertical **upward**, $\mathbf i_1$ horizontal to the right, $\mathbf j_1$ horizontal, right-handed |
+| Fixed (inertial) frame | $S_0 = \{O;\ \mathcal B_1\}$ with $\mathcal B_1 = \{\mathbf i_1, \mathbf j_1, \mathbf k_1\}$ of the left panel (denoted $\mathcal B_1$ rather than $\mathcal B_0$ to match the $Oz_1$ label of the statement figure): $\mathbf k_1$ vertical **upward**, $\mathbf i_1$ horizontal to the right, $\mathbf j_1$ horizontal, right-handed |
 | Basis of the cylinder | $\mathcal B_2 = \{\mathbf i, \mathbf j, \mathbf k\}$ of the axes $x, y, z$ of the figure: $\mathbf k$ along the axis of the cylinder, $\mathbf j$ coincident with $\mathbf j_1$ ($y_1 \equiv y$), $\mathbf i$ completing the right-handed triad; fixed in $S_0$ |
 | Cylindrical basis | $\mathcal B_3 = \{\mathbf e_R, \mathbf e_\theta, \mathbf k\}$, $\mathcal B_2$ turned by $\theta$ about $\mathbf k$ (right panel) |
 | Coordinates | $z$ along the axis and $\theta$ from the axis $Ox$ in the cross-section (statement) |
@@ -47,9 +47,9 @@ A heavy particle of mass $m$ slides without friction on an infinitely long circu
 | Initial conditions | $z(0) = 0$, $\theta(0) = \pi/2$, $\dot z(0) = v_0$, $\dot\theta(0) = \omega_0$ (statement) |
 | Hypotheses | $0 \lt \alpha \lt \pi/2$ as in the figure; $\omega_0 \gt 0$ in parts (d) and (e) |
 
-![[attachments/EM-SOL/p29-rotation-j.svg]]
-
 ### Change of Basis and Position Vector
+
+![[attachments/EM-SOL/p29-rotation-j.svg]]
 
 > [!derivation] Basis of the cylinder: rotation about j1
 > **Law:** elementary rotation about the second axis; change of basis matrix and its checks

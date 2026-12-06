@@ -189,7 +189,7 @@ A heavy disk of radius $d$ and mass $2m$ is allowed to rotate inside a circular 
 > $$\boxed{T^D = \frac{25}{8}\,m d^2\dot\theta^2, \qquad T^A = T^B = T^C = \frac{75}{64}\,m d^2\dot\theta^2, \qquad T = \frac{425}{64}\,m d^2\dot\theta^2}$$
 >
 > **Units:** $[\mathrm M][\mathrm L^2][\mathrm{T^{-2}}]$, J in every term
-> **Meaning:** the disk carries 200 of the 425 parts of the kinetic energy (47.1 %, the ratio 200/425), because its moment of inertia about its axis is by far the largest of the three bodies (the bearings spin faster, but their moments are much smaller); in each bearing two thirds of the energy is translation (50 of 75 parts) and one third spin.
+> **Meaning:** the disk carries 200 of the 425 parts of the kinetic energy (47.1 %, the ratio 200/425), because its moment of inertia about its axis is by far the largest of the four bodies (the bearings spin faster, but their moments are much smaller); in each bearing two thirds of the energy is translation (50 of 75 parts) and one third spin.
 
 ### Free-Body Diagram and Equations of Motion
 

@@ -252,7 +252,7 @@ Determine the frequency of oscillation of the rectangle with respect to the equi
 >
 > $$\begin{aligned}
 > \mathbf{AI} &= \frac{\boldsymbol\omega_{B0}\times\mathbf v_0^A}{\omega_{B0}^2} = \frac{\mathbf k_1\times\left(u_0\,\mathbf i_1 + v_0\,\mathbf j_1\right)}{\dot\theta} \quad &\text{(Eq. 9.10 from $A$)} \\
-> &= \frac{a}{v_0}\left(u_0\,\mathbf j_1 - v_0\,\mathbf i_1\right) = -a\,\mathbf i_1 + \frac{a\,u_0}{v_0}\,\mathbf j_1 \quad &\text{($\mathbf k_1\times\mathbf i_1 = \mathbf j_1$, $\mathbf k_1\times\mathbf j_1 = -\mathbf i_1$; initial rate)} \\
+> &= \frac{a}{v_0}\left(u_0\,\mathbf j_1 - v_0\,\mathbf i_1\right) = -a\,\mathbf i_1 + \frac{a\,u_0}{v_0}\,\mathbf j_1 \quad &\text{($\mathbf k_1\times\mathbf i_1 = \mathbf j_1$, $\mathbf k_1\times\mathbf j_1 = -\mathbf i_1$; initial rate, $v_0 \ne 0$)} \\
 > \mathbf r_0^A(0) &= a\,\mathbf i_1 + \left(\frac54\,a - \sqrt3\,a\right)\mathbf j_1 \quad &\text{(position of $A$ with $\beta = 2\pi/3$, $x_G = a/2$)} \\
 > \mathbf r_0^I &= \mathbf r_0^A + \mathbf{AI} = \left(\frac54\,a - \sqrt3\,a + \frac{a\,u_0}{v_0}\right)\mathbf j_1 \quad &\text{(add)}
 > \end{aligned}$$

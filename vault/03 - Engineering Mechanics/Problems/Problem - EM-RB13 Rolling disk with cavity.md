@@ -23,7 +23,7 @@ A heavy homogeneous sheet is in the form of a disc that has a circular hole with
 * **(f)** Reduce the motion to quadratures for $\mu \to \infty$.
 
 ![[attachments/EM/T8-RB13-figure.png]]
-*Figure: Circular sheet of radius $R$ with a circular hole of diameter $R$ in contact with a horizontal line; the arrow marks the initial velocity $\omega R$ of $O$ Source: Problems.pdf, p. 45.*
+*Figure: Circular sheet of radius $R$ with a circular hole of diameter $R$ in contact with a horizontal line; the straight arrow marks the initial velocity $\omega R$ of $O$ and the curved clockwise arrow the initial spin. Source: Problems.pdf, p. 45.*
 
 (From Prieto's book)
 

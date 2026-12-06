@@ -16,7 +16,7 @@ tags: [engineering-mechanics, problem, topic-8]
 A bowling player, Jesús Quintana, is obsessed with the bowling league semifinals. In order to do the best possible throw, he decides to analyze the motion of the bowling ball along the lane. The bowling ball is modeled as a heavy sphere of mass $M$ and radius $a$. The inertial frame $S_0 : \{O, B_0\}$ with $B_0 : \{\mathbf{i}, \mathbf{j}, \mathbf{k}\}$ is defined as $Oxyz$ in the figure. The lane contains in the plane $Oxy$, with width $W$, length $l$, and friction coefficient $\mu$. The projection of the center of mass $G$ on $Oxy$ plane is given by the coordinates $x_G$ and $y_G$. The orientation of the ball is given by three Euler angles $\psi$, $\theta$, and $\phi$, with the order of rotation being $3-2-3$. After the second simple rotation, the $Gz_2$ axis of $S_2 : \{G, B_2\}$ is in the direction from $G$ to $A$ ($A$ is a point on the surface of the ball at which one of the holes is drilled, as shown in the figure).
 
 ![[attachments/EM/T8-RB18-figure.png]]
-*Figure: Sphere with the axes $x_2$, $y_2$, $z_2$ at $G$, the point $A$ and the inertial axes $x$, $y$, $z$ at $O$, and the lane seen from above with the holes of the ball. Source: Problems.pdf, p. 48.*
+*Figure: Sphere with the three holes (point $A$ at one of them), body axes $x_2$, $y_2$, $z_2$ at $G$, and inertial axes $x$, $y$, $z$ at $O$ (left); top view of the lane with the ball at $O$ and the ten pins at the far end (right). Source: Problems.pdf, p. 48.*
 
 * **(a)** For the condition of rolling with slip: determine the degree of freedom and the number of constraints; identify the necessary variables of the problem.
 * **(b)** For the condition of rolling without slip: determine the degree of freedom and the number of constraints; identify the necessary variables of the problem.
@@ -158,7 +158,8 @@ solve the whole motion of the ball along the lane and determine: 1) when and whe
 > \boldsymbol\omega_{b0}\cdot\mathbf j_1 &= -\omega_x\sin\psi + \omega_y\cos\psi \quad &\text{($\mathbf j_1$ in $\mathcal B_0$)} \\
 > \boldsymbol\omega_{b0}\cdot\mathbf i_1 &= \dot\varphi\,\mathbf k_2\cdot\mathbf i_1 = \dot\varphi\sin\theta \quad &\text{($\mathbf j_1$ and $\mathbf k$ are normal to $\mathbf i_1$)} \\
 > \boldsymbol\omega_{b0}\cdot\mathbf i_1 &= \omega_x\cos\psi + \omega_y\sin\psi \quad &\text{($\mathbf i_1$ in $\mathcal B_0$)} \\
-> \dot\psi &= \omega_z - \dot\varphi\cos\theta \quad &\text{(third component of the previous box)}
+> \dot\psi &= \omega_z - \dot\varphi\cos\theta \quad &\text{(third component of the previous box)} \\
+> \psi &= \varphi = 0,\ \omega_x = \omega_z = 0 \;\Rightarrow\; \dot\theta = \omega_y,\ \boldsymbol\omega_{b0} = \dot\theta\,\mathbf j \quad &\text{(regular branch at $\theta = 0$ with $\psi = \varphi = 0$ and $\dot\psi = \dot\varphi = 0$, avoiding $0/0$ in $\dot\varphi$)}
 > \end{aligned}$$
 >
 > $$\boxed{\dot\theta = -\omega_x\sin\psi + \omega_y\cos\psi, \qquad \dot\varphi = \frac{\omega_x\cos\psi + \omega_y\sin\psi}{\sin\theta}, \qquad \dot\psi = \omega_z - \dot\varphi\cos\theta}$$
