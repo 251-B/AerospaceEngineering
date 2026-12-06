@@ -15,6 +15,14 @@
  */
 window.AE_UPDATES = [
   {
+    "id": "2026-12-06-materials-test3-2023-paper",
+    "date": "2026-12-06",
+    "tag": "Aerospace Materials I",
+    "title": "Midterm 3 simulator now follows the 2023-24 paper",
+    "text": "The exam now has a 3-point composite rod and a 2-point ceramic cell, as in 2023-24, with both solved problems, eight new twins and thirty new test questions.",
+    "link": "subjects/aerospace-materials-1/simulator/index.html"
+  },
+  {
     "id": "2026-12-06-step-titles-with-formulas",
     "date": "2026-12-06",
     "tag": "Portal",

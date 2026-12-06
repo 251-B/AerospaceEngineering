@@ -110,6 +110,7 @@ MIN_PROBLEMS_BY_ARCHETYPE = {
     "phase-diagram-invariant": 4, "eutectic-lever-rule": 4, "fe-c-steels": 4, "tensile-test": 4, "loaded-bar": 4,
     "composite-unidirectional": 4, "composite-hybrid-specific": 3, "composite-selection-inverse": 3,
     "ceramic-structure": 3, "polymer-mw-crystallinity": 3,
+    "composite-test3": 4, "ceramic-cell-density": 4,
 }
 FORMATS = {
     "true-statement": "Which of the following statements is TRUE",
@@ -137,6 +138,8 @@ ARCHETYPES = {
     "composite-selection-inverse": "Composite design: reinforcement selection and inverse volume fraction",
     "ceramic-structure": "Ceramic crystal structure: stoichiometry, packing factor and densities",
     "polymer-mw-crystallinity": "Polymer molecular weight averages, PDI and crystallinity",
+    "composite-test3": "Composite rod: moduli, specific strength and fibre and matrix forces (Test 3 Problem 1)",
+    "ceramic-cell-density": "Ceramic cell as an ion packing: cell volume and density (Test 3 Problem 2)",
 }
 LEVELS = emb.LEVELS
 MAX_PER_CONCEPT = 4
@@ -146,11 +149,13 @@ ARCH_POINTS = {
     "tensile-test": 2.0, "loaded-bar": 2.0,
     "composite-unidirectional": 5.0, "composite-hybrid-specific": 5.0, "composite-selection-inverse": 5.0,
     "ceramic-structure": 5.0, "polymer-mw-crystallinity": 5.0,
+    # 2023-24 Test 3 (G45): Problem 1, composite, 3 x 1 point; Problem 2, ceramic cell, 2 points.
+    "composite-test3": 3.0, "ceramic-cell-density": 2.0,
 }
 ARCH_UNIT = {
     "phase-diagram-invariant": 4, "eutectic-lever-rule": 4, "fe-c-steels": 4, "tensile-test": 5, "loaded-bar": 5,
     "composite-unidirectional": 10, "composite-hybrid-specific": 10, "composite-selection-inverse": 10,
-    "ceramic-structure": 8, "polymer-mw-crystallinity": 9,
+    "ceramic-structure": 8, "polymer-mw-crystallinity": 9, "composite-test3": 10, "ceramic-cell-density": 8,
 }
 SIM_FAIL, SIM_WARN = 0.80, 0.65
 LETTERS = "abcd"
@@ -611,7 +616,8 @@ def check_bank(blocks, problems, partial=False):
 
 def check_blueprint(blueprint, blocks, problems, partial=False, name=BLUEPRINT):
     parts = blueprint.get("parts", [])
-    total = round(sum(p["count"] * p["points_each"] for p in parts), 4)
+    # A practice_only part (extra problem types for the problems practice mode) is not part of the paper.
+    total = round(sum(p["count"] * p["points_each"] for p in parts if not p.get("practice_only")), 4)
     if total != blueprint.get("total_points"):
         raise bpb.BankError(f"{name}: parts add up to {total}, not {blueprint.get('total_points')}")
     for part in parts:
@@ -878,7 +884,8 @@ def render_test_page(blocks, blueprint, exam_num="II", units=MT2_UNITS):
 
 def _problem_card(item):
     tag = (f"Part II problem · {UNITS[item['unit']].split(' · ')[0]} · {ARCHETYPES[item['archetype']]} · "
-           f"{emb._pts(item['points'])} · {item['time_minutes']} min · Practice item, not an official exercise")
+           f"{emb._pts(item['points'])} · {item['time_minutes']} min · "
+           + ("Official exam problem, adapted" if item.get("official") else "Practice item, not an official exercise"))
     out = [f'      <section class="problem-box" id="{item["id"]}">',
            f'        <span class="problem-tag">{html.escape(tag)}</span>',
            f'        <h4 class="problem-title">{html.escape(item["id"])} — {html.escape(item["title"])}</h4>',
@@ -929,20 +936,25 @@ def render_problems_page_mt3(problems):
         return ('      <p class="midterm-part-lead">The Part II problems of Assessment Test III are being written and will appear here. '
                 'Meanwhile, the official problems of Units 8 to 10 are solved on the <a href="../problemas/index.html">Problems</a> '
                 'page and the test questions are on the <a href="midterm-3-test.html">test page</a>.</p>\n')
-    lead = (f'      <p class="midterm-part-lead">{len(problems)} exam-style problems for Assessment Test III (5 points each). '
-            'Part II of the real third partial is a composite-materials problem (unidirectional rule of mixtures, hybrid specific '
-            'properties, or reinforcement selection). Ceramic crystal structure (Unit 8) and polymer molecular-weight/crystallinity '
-            '(Unit 9) problems from the finals are also available for targeted practice in the '
+    lead = (f'      <p class="midterm-part-lead">{len(problems)} exam-style problems for Assessment Test III. '
+            'Part II of the 2023-24 paper has two problems: a composite rod (3 points: longitudinal and transverse moduli, specific '
+            'strength, forces in fibre and matrix) and a ceramic unit cell described as a packing of ions (2 points: cell volume and '
+            'density). The two problems of that paper come first, each followed by practice problems of the same shape; the longer '
+            '5-point composite, ceramic and polymer problems of the 2020 paper and the finals follow, for extra practice in the '
             '<a href="../simulator/index.html?exam=midterm-3">Exam simulator</a>.</p>')
     order = list(ARCHETYPES)
     problems = sorted(problems, key=lambda p: (ARCH_UNIT[p["archetype"]], order.index(p["archetype"]), int(p["id"][1:])))
     out = [lead]
-    for unit, title in ((10, "Composite materials (Part II standard · 5 points)"),
-                        (8, "Ceramic crystal structures (Final exam practice · 5 points)"),
-                        (9, "Polymer molecular weight & crystallinity (Final exam practice · 5 points)")):
-        mine = [p for p in problems if ARCH_UNIT[p["archetype"]] == unit]
+    for anchor, title, kinds in (
+            ("problem-1", "Problem 1 · Composite rod (3 points)", ("composite-test3",)),
+            ("problem-2", "Problem 2 · Ceramic unit cell (2 points)", ("ceramic-cell-density",)),
+            ("unit-10", "Composite materials (2020 paper and finals · 5 points)",
+             ("composite-unidirectional", "composite-hybrid-specific", "composite-selection-inverse")),
+            ("unit-8", "Ceramic crystal structures (finals · 5 points)", ("ceramic-structure",)),
+            ("unit-9", "Polymer molecular weight & crystallinity (finals · 5 points)", ("polymer-mw-crystallinity",))):
+        mine = [p for p in problems if p["archetype"] in kinds]
         if mine:
-            out.append(f'      <h2 class="mcq-unit-title" id="unit-{unit}">{title} '
+            out.append(f'      <h2 class="mcq-unit-title" id="{anchor}">{title} '
                        f'<span class="mcq-unit-count">{len(mine)} problems</span></h2>')
             out += [_problem_card(p) for p in mine]
     return "\n".join(out) + "\n"
@@ -987,13 +999,13 @@ def render_hub(blocks, problems):
         if mt3_problems:
             cards3.append(emb._hub_card(
                 PROBLEMS_PAGE_MT3.name, "3rd Midterm • Problems", f"Exam-Style Problems {mt3_problems[0]['id']} to {mt3_problems[-1]['id']}",
-                f"{len(mt3_problems)} problems solved step by step: composite materials (Part II standard, 5 points), ceramic structures and polymers.",
-                mt3_problems, [f"{len(mt3_problems)} Problems", "5 points each", "Step-by-step solutions", "Results recomputed"]))
+                f"{len(mt3_problems)} problems solved step by step: the two problems of the 2023-24 paper (composite rod, ceramic cell) with practice twins, and longer composite, ceramic and polymer problems.",
+                mt3_problems, [f"{len(mt3_problems)} Problems", "Paper of 2023-24", "Step-by-step solutions", "Results recomputed"]))
         sections.append("\n".join([
             '    <section class="exam-block" id="midterm-3" aria-labelledby="midterm-3-title">',
             '      <h2 class="exam-block-title" id="midterm-3-title">3rd Midterm</h2>',
             '      <p class="exam-block-lead">Assessment Test III covers Units 8 to 11: ceramic materials, polymers, composite materials '
-            'and adhesives. It is a test of ten questions (5 points) and a composite-materials problem (5 points). Practise '
+            'and adhesives. In 2023-24 it was a test of ten questions (5 points) and two problems: a composite rod (3 points) and a ceramic unit cell (2 points). Practise '
             'by block or take a custom or full timed exam in the <a href="../simulator/index.html?exam=midterm-3">Exam simulator</a>.</p>',
             '      <div class="problem-sets-grid">', "\n\n".join(cards3), "      </div>", "    </section>"]))
     return "\n\n".join(sections) + "\n"

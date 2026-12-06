@@ -481,10 +481,13 @@ class RealBankTests(unittest.TestCase):
         self.assertIn("MATERIALS_SECONDPARTIAL_2019.pdf", bp["provenance"]["structure_source"])
 
         bp3 = json.loads((bmb.OUT_DIR / bmb.BLUEPRINT_MT3).read_text(encoding="utf-8"))
-        mc3, comp_prob = bp3["parts"]
+        mc3, rod, cell, longer = bp3["parts"]
         self.assertEqual((mc3["type"], mc3["count"], mc3["points_correct"], mc3["points_wrong"], mc3["points_blank"], mc3["floor"]),
                          ("multiple_choice", 10, 0.5, -0.15, 0, 0))
-        self.assertEqual((comp_prob["count"], comp_prob["points_each"], comp_prob["selection_rules"]["units"]), (1, 5.0, [10]))
+        # 2023-24 paper: a 3-point composite rod and a 2-point ceramic cell; the 5-point problems are practice only.
+        self.assertEqual((rod["count"], rod["points_each"], rod["selection_rules"]["units"]), (1, 3.0, [10]))
+        self.assertEqual((cell["count"], cell["points_each"], cell["selection_rules"]["units"]), (1, 2.0, [8]))
+        self.assertTrue(longer.get("practice_only"))
         self.assertEqual(bp3["total_points"], 10.0)
 
     def test_simulator_page_reads_the_bank_and_the_blueprint(self):

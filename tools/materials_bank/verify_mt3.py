@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Recompute every number of the Aerospace Materials I Midterm 3 bank (Blocks B63-B112, Problems P21-P36).
+"""Recompute every number of the Aerospace Materials I Midterm 3 bank (Blocks B63-B115, Problems P21-P46).
 
     python tools/materials_bank/verify_mt3.py                 # all Midterm 3 notes
     python tools/materials_bank/verify_mt3.py B63 P21         # only these notes

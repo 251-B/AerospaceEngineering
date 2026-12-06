@@ -192,7 +192,8 @@
       var cur3 = current(w);
       var mcs3 = cur3.items.filter(function (e) { return byId[e.id].kind === 'multiple_choice'; });
       var probs3 = cur3.items.filter(function (e) { return byId[e.id].kind !== 'multiple_choice'; });
-      ok('MT3 full exam draws 10 MCQs (3+3+2+2) and 1 composite problem', mcs3.length === 10 && probs3.length === 1 && JSON.stringify(mixOf(cur3)) === '{"8":3,"9":3,"10":2,"11":2}' && byId[probs3[0].id].unit === 10, JSON.stringify(mixOf(cur3)));
+      var arch3 = probs3.map(function (e) { return byId[e.id].archetype; }).sort().join(',');
+      ok('MT3 full exam draws 10 MCQs (3+3+2+2), the composite rod and the ceramic cell', mcs3.length === 10 && probs3.length === 2 && JSON.stringify(mixOf(cur3)) === '{"8":3,"9":3,"10":2,"11":2}' && arch3 === 'ceramic-cell-density,composite-test3', JSON.stringify(mixOf(cur3)) + ' ' + arch3);
       d.getElementById('simAbandon').click();
       // Test MT3 custom-test picking Units 8 and 11 mixed
       var mt3Custom = d.querySelector('#simModes input[value="custom-test"]');

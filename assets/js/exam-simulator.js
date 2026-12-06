@@ -279,7 +279,8 @@
       bp.mode = { id: mode.id, label: mode.label };
       return bp;
     }
-    bp.parts = bp.parts.filter(function (p) { return mode.include_problem !== false || p.type === 'multiple_choice'; });
+    // A practice_only part (extra problem types) is drawn only by a flexible mode that lists it.
+    bp.parts = bp.parts.filter(function (p) { return !p.practice_only && (mode.include_problem !== false || p.type === 'multiple_choice'); });
     bp.parts.forEach(function (p) {
       if (p.type === 'multiple_choice' && mode.per_unit) {
         p.selection_rules = p.selection_rules || {};

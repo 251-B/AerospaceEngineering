@@ -41,7 +41,8 @@ This note is the specification of the Midterm 3 bank: what the real paper looks 
 | Part II | One problem, "Part II (5 points)", on Composite Materials, four subquestions: 55 vol% unidirectional graphite-HM/epoxy plus 50 % Kevlar-49 hybrid replacement (a) 1.5 p, (b) 1.5 p, (c) 1.0 p, (d) 1.0 p | `2020`, p. 3; `V2`, p. 6 (plus an extra 4 × 1.25 p carbon/polyester problem on `V2`, p. 8) |
 | Figures | None in the 10 core Units 8–10 MCQs of 2020; four magnetic-dipole images in pasted Unit 7 items; property table printed in Part II | `2020`, pp. 1–3; `V2`, pp. 2–6 |
 | Duration | Not printed on either 2020 paper; `Schedule_MAT AERO I 2026 - 27.pdf` (p. 2, Session 26, 11 Dec) allocates one session to `TEST 3`. The simulator sets **60 minutes** as an assumption (with 50 / 60 / 75 min options) | `Schedule_MAT AERO I 2026 - 27.pdf`, p. 2; `exam-blueprint-midterm-3.json` |
-| 2026–27 scope | Topics 8, 9, 10, and 11 (**Adhesives added**, whereas 2020 Test 3 covered Units 8–10 plus two Unit 7 questions). Default blueprint mix: `U8 = 3, U9 = 3, U10 = 2, U11 = 2` (10 MCQs, 5.0 pts) + 1 Composites Part II problem (5.0 pts) | `Schedule_MAT AERO I 2026 - 27.pdf`, p. 2; `exam-blueprint-midterm-3.json` |
+| 2023–24 paper (group 45) | "Assessment Test 3", 2023–24: Part I a test of ten questions (5 points assumed, as in 2020) and Part II **two problems**: Problem 1, a carbon/polyester composite rod (3 × 1 point: $E_\parallel$ and $E_\perp$, specific strength, fibre and matrix forces) and Problem 2, perovskite BaTiO₃ as an FCC packing of Ba²⁺ and O²⁻ with Ti⁴⁺ in 1/4 of the octahedral sites (cell volume and density, 2 points assumed). Lecturer in class, 4 Dec 2026: the 2026–27 test will be "extremely similar" | Photographs of the projected key `Assessment_Test3_2023-2024 G45_AeroMaterials solutions_vfinal.docx` and of the blackboard (not in `sources/`; see 1.3) |
+| 2026–27 scope | Topics 8, 9, 10, and 11 (**Adhesives added**, whereas 2020 Test 3 covered Units 8–10 plus two Unit 7 questions). Default blueprint mix: `U8 = 3, U9 = 3, U10 = 2, U11 = 2` (10 MCQs, 5.0 pts) + the 2023–24 Part II: Problem 1 composite rod (3.0 pts) + Problem 2 ceramic unit cell (2.0 pts) | `Schedule_MAT AERO I 2026 - 27.pdf`, p. 2; `exam-blueprint-midterm-3.json` |
 
 ### 1.1 Wuolah student scan discrepancies verified against slides
 
@@ -52,14 +53,25 @@ Handwritten student marks on `MATERIALS_THIRDPARTIAL_2020_V2.pdf` are never trea
 - **Paper B Q9 (`When stress is applied perpendicular to fibers in a continuous fibers reinforced composite:`, `V2` p. 5):** No red grading tick appears on the scan and the student drew swap arrows before marking Option 2 (`Matrix is subjected to higher deformation`) with a blue `X`. Verified as **`Matrix is subjected to higher deformation`** against `Session 22` Slides 23–24: under transverse isostress loading, $\sigma_{2C} = \sigma_f = \sigma_m$ (which eliminates Options 3 and 4 claiming unequal stress), so $\varepsilon_f = \sigma_2 / E'_f$ and $\varepsilon_m = \sigma_2 / E_m$. Because $E'_f \gg E_m$, the matrix carries the larger strain ($\varepsilon_m > \varepsilon_f$).
 - **Other scan notes:** In Paper B Q6 (`V2` pp. 4–5), a stray pencil circle sits on `8` while the blue `X` and red grading tick sit on **`6`**, confirmed by `Session 16` Slides 8 and 14 (`CaO` has the rock salt structure with $\text{C.I.} = 6$ for both ions). Pages 3 and 5 of `V2` also carry four Unit 7 questions (Q9 paramagnetism, Q10 thermal expansion, Q11 ferrimagnetism, Q12 thermal expansion coefficient); in the 2026–27 syllabus Unit 7 belongs to Test 2 (`Schedule_MAT AERO I 2026 - 27.pdf`, p. 1), so those four questions stay in the Midterm 2 bank.
 
+### 1.3 The 2023–24 paper solved in class (4 December 2026)
+
+The lecturer projected the key of the 2023–24 Assessment Test 3 (group 45) and solved its two problems on the blackboard; the photographs are not stored in the repository (one shows the lecturer). What they show:
+
+- **Problem 1 (composite rod), three parts of 1 point.** A unidirectional carbon-fibre/polyester rod, $V_m = 0.40$; matrix $E = 4.0$ GPa, $\sigma_u = 60$ MPa, $\rho = 1.15$ g/cm³; fibre $E = 200$ GPa, $\sigma_u = 2000$ MPa, $\rho = 1.80$ g/cm³; rod of 12 mm diameter at 50 MPa. (a) longitudinal and transverse moduli; (b) specific tensile strength; (c) forces carried by fibres and matrix. Solved in [[Problem - Bank P37 - Test 3 2023-24 Problem 1 Carbon-Polyester Rod|P37]], with the key's slips (0.0987, 5664 N, 1540 kg/cm³) noted as discrepancies.
+- **Problem 2 (ceramic cell).** "The Perovskite structure (BaTiO₃) can be described as an FCC packing of Ba²⁺ and O²⁻ ions, on which Ti⁴⁺ occupies 1/4 of the octahedral sites": (a) cell volume, (b) density in g/cm³. Board: Ba–O contact along the face diagonal, $a\sqrt2 = 2r_{Ba} + 2r_O$. Solved in [[Problem - Bank P38 - Test 3 2023-24 Problem 2 Perovskite BaTiO3 Cell|P38]] (key 6.56 g/cm³ after rounding $V$; 6.58 unrounded).
+- **Blackboard, Unit 11.** Five adhesion mechanisms with an everyday example each: mechanical (velcro), electrostatic (balloon and hair), diffusive (typical in polymers), adsorption (Van der Waals forces) and chemical (covalent or ionic bonds), the last giving the highest adhesion strength. Block [[Quiz - Bank B115 - Unit 11 Adhesion Mechanisms with Everyday Examples|B115]] drills them.
+- **Not visible:** the ten test questions of Part I and the points of Part I and Problem 2. The bank assumes 5 points for Part I (as in 2020) and 2 for Problem 2, so the paper totals 10.
+
+Bank response: the twins `P39`–`P42` (`composite-test3`) and `P43`–`P46` (`ceramic-cell-density`) repeat the two problems with other data and other contact geometries, and blocks `B113`–`B115` cover ion packings, the rod checks and the adhesion mechanisms.
+
 ### 1.2 Simulator practice modes (`exam-blueprint-midterm-3.json`)
 
 The exam simulator offers four modes aligned with both the 2026–27 syllabus and the 2020 paper:
 
-1. **`full` (default):** 10 MCQs distributed **`U8 = 3, U9 = 3, U10 = 2, U11 = 2`** (5.0 pts, +0.5/-0.15/0, floor 0) plus **1 Part II Composites problem** (5.0 pts), 60 min (assumption; options 50, 60, 75 min).
-2. **`paper-2020`:** Reproduces the December 2020 distribution across Units 8–10 (**`U8 = 4, U9 = 3, U10 = 3`**) plus **1 Part II Composites problem** (5.0 pts), 60 min.
+1. **`full` (default, the 2023–24 paper):** 10 MCQs distributed **`U8 = 3, U9 = 3, U10 = 2, U11 = 2`** (5.0 pts, +0.5/-0.15/0, floor 0) plus **Problem 1, a composite rod** (`composite-test3`, 3.0 pts) and **Problem 2, a ceramic unit cell** (`ceramic-cell-density`, 2.0 pts), 60 min (assumption; options 50, 60, 75 min).
+2. **`paper-2020`:** the December 2020 test mix across Units 8–10 (**`U8 = 4, U9 = 3, U10 = 3`**) with the same 2023–24 Part II, 60 min.
 3. **`custom-test`:** Pick 1, 2, 3, or all 4 units (Units 8–11) and 5, 10, 15, 20, or 30 questions spread evenly across the selected units, either timed (default 20 min; options 10, 15, 20, 30, 45 min) or with instant feedback.
-4. **`problems`:** Practice 1 or 2 Part II / final calculation problems (default 1 problem, 35 min; options 25, 35, 50 min) chosen by archetype across Unit 10 (`composite-unidirectional`, `composite-hybrid-specific`, `composite-selection-inverse`), Unit 8 (`ceramic-structure`), and Unit 9 (`polymer-mw-crystallinity`).
+4. **`problems`:** Practice the two 2023–24 problem types and the longer 5-point problems of the 2020 paper and the finals (practice part `practice_only`, never drawn in a full paper), chosen by archetype across Unit 10 (`composite-test3`, `composite-unidirectional`, `composite-hybrid-specific`, `composite-selection-inverse`), Unit 8 (`ceramic-cell-density`, `ceramic-structure`), and Unit 9 (`polymer-mw-crystallinity`).
 
 The final exams are open-answer papers (`2 h 30 min`, `MATERIALS_FINALEXAM_2017_ORD.pdf`, p. 1) with no multiple-choice section; they supply the True/False statements, short-theory styles, and Unit 8 / Unit 9 / Unit 10 full calculation archetypes.
 
@@ -156,15 +168,15 @@ No absurd distractors: every wrong option corresponds to one nameable mistake, e
 
 ## 5. Frequency per unit and quota of the bank
 
-Official 2020 Test 3 allocated 4, 3, and 3 questions across Units 8, 9, and 10 (with 2 extra Unit 7 questions on `V2`) plus one 5-point Composite Materials problem. In 2026–27, Test 3 covers Units 8, 9, 10, and 11, so the blueprint default is `3 + 3 + 2 + 2` plus one Composite Materials problem (`U10`). The bank holds **500 MCQs across 50 blocks (`B63` to `B112`)** and **16 Part II / final calculation problems (`P21` to `P36`)**:
+Official 2020 Test 3 allocated 4, 3, and 3 questions across Units 8, 9, and 10 (with 2 extra Unit 7 questions on `V2`) plus one 5-point Composite Materials problem. In 2026–27, Test 3 covers Units 8, 9, 10, and 11, so the blueprint default is `3 + 3 + 2 + 2` plus one Composite Materials problem (`U10`). The bank holds **530 MCQs across 53 blocks (`B63` to `B115`)** and **26 Part II / final calculation problems (`P21` to `P46`)**:
 
 | Unit | Share of default 2026–27 test | Share of 2020 paper | MCQs in the bank | Blocks of ten | Block ids | Part II / final problems |
 | :--- | :--- | :--- | ---: | ---: | :--- | :--- |
-| 8 · Ceramic materials | 3 of 10 | 4 of 10 | 140 | 14 | `B63` to `B76` | 3 (`P31`–`P33`, `ceramic-structure`) |
+| 8 · Ceramic materials | 3 of 10 (+ 2 pt problem) | 4 of 10 | 150 | 15 | `B63` to `B76`, `B113` | 8 (`P31`–`P33` `ceramic-structure`; `P38`, `P43`–`P46` `ceramic-cell-density`) |
 | 9 · Polymers | 3 of 10 | 3 of 10 | 140 | 14 | `B77` to `B90` | 3 (`P34`–`P36`, `polymer-mw-crystallinity`) |
-| 10 · Composite materials | 2 of 10 (+ 5 pt problem) | 3 of 10 (+ 5 pt problem) | 140 | 14 | `B91` to `B104` | 10 (`P21`–`P30`, Composites) |
-| 11 · Adhesives | 2 of 10 | — | 80 | 8 | `B105` to `B112` | — |
-| **Total** | **10** | **10** | **500** | **50** | **`B63`–`B112`** | **16 (`P21`–`P36`)** |
+| 10 · Composite materials | 2 of 10 (+ 3 pt problem) | 3 of 10 (+ 5 pt problem) | 150 | 15 | `B91` to `B104`, `B114` | 15 (`P21`–`P30`; `P37`, `P39`–`P42` `composite-test3`) |
+| 11 · Adhesives | 2 of 10 | — | 90 | 9 | `B105` to `B112`, `B115` | — |
+| **Total** | **10** | **10** | **530** | **53** | **`B63`–`B115`** | **26 (`P21`–`P46`)** |
 
 Target format mix over the 500 MCQs (reflecting the strictly conceptual 2020 Part I papers): `topic-true` and `topic-false` 25 %, `true-statement` and `false-statement` 18 %, `identify` 18 %, `complete-sentence` 14 %, `cause-effect` 9 %, `what-happens` 5 %, `diagram-reading` and `choose-figure` 5 %, `ordering` 4 %, and `numeric` <= 8 % (strictly <= 1 quick conceptual calculation per block, hard-capped at <= 8 % per unit by `tools/build_materials_bank.py`). Right letters `a` to `d` are balanced between 20 % and 30 % across Midterm 3 with no four identical answers in a row, and at most four questions share a single `concept_id` (each differing in `(format, asks)`).
 
@@ -230,12 +242,14 @@ Target format mix over the 500 MCQs (reflecting the strictly conceptual 2020 Par
 | Adherent preparation (degreasing, abrasion, anodizing), primers, and curing triggers | `Session 24`, Slides 21–24 | 8 |
 | Testing (tack, peel brittle vs tough, normal/shear), failure modes (acceptable vs unacceptable), and environmental degradation (T, moisture hydrolysis/segregation, corrosion, UV/O₂ ageing) | `Session 24`, Slides 25–34 | 14 |
 
-## 6. Problem types of Part II and finals (`P21` to `P36`)
+## 6. Problem types of Part II and finals (`P21` to `P46`)
 
-Part II of Midterm 3 is **one 5.0-point Composite Materials problem** (`P21` to `P30`, Unit 10). In addition, final exams from 2012–2017 feature multi-part calculation problems on Unit 8 ceramic crystal structures (`P31` to `P33`) and Unit 9 polymer molecular weight and crystallinity (`P34` to `P36`), which the simulator makes available under the `problems` practice mode. Every problem carries **5.0 points** across 3 or 4 subquestions.
+Part II of the 2023–24 paper, which the lecturer says the 2026–27 test will follow closely, has **two problems**: a 3-point composite rod (`composite-test3`, `P37` official and `P39`–`P42`) and a 2-point ceramic unit cell (`ceramic-cell-density`, `P38` official and `P43`–`P46`). The 2020 paper had **one 5.0-point Composite Materials problem** (`P21` to `P30`, Unit 10). In addition, final exams from 2012–2017 feature multi-part calculation problems on Unit 8 ceramic crystal structures (`P31` to `P33`) and Unit 9 polymer molecular weight and crystallinity (`P34` to `P36`), which the simulator makes available under the `problems` practice mode. The 5-point types carry **5.0 points** across 3 or 4 subquestions.
 
 | Type (`archetype`) | Unit | Real exam & sheet models | Typical subquestions | Problems |
 | :--- | :--- | :--- | :--- | :--- |
+| `composite-test3` | 10 | 2023–24 Test 3, Problem 1 (carbon/polyester rod) | (a) $E_\parallel$ (isostrain) and $E_\perp$ (isostress); (b) specific strength $\sigma_C/\rho_C$; (c) forces $F_f$, $F_m$ from $F_f/F_C = E_fV_f/E_C$; 3 × 1.0 pt | `P37` official; `P39` to `P42` (4) |
+| `ceramic-cell-density` | 8 | 2023–24 Test 3, Problem 2 (perovskite BaTiO₃) | (a) cell volume from the touching ions (face diagonal, edge or body diagonal); (b) density from the ion count; 2 × 1.0 pt | `P38` official; `P43` to `P46` (4) |
 | `composite-unidirectional` | 10 | `2020_V2` p. 8 (carbon/polyester); `2013_EXTRA` Q3; `2014_EXTRA` Q2; `2012_EXTRA` Q4; `2017_ORD` Q9; `Problems T10`-01, 04, 05, 06, 08, 10 | composite density $\rho_c$; weight fraction $w_f$; longitudinal $E_{1C}$ and transverse $E_{2C}$; fibre-matrix load ratio $F_f/F_m$; phase stresses $\sigma_f,\sigma_m$ and forces $F_f,F_m$; elongation $\Delta L$; longitudinal strength $\sigma_C$ | `P21` to `P24` (4) |
 | `composite-hybrid-specific` | 10 | `2020` Model B Part II (`V2` p. 6, graphite-HM + Kevlar-49/epoxy); `Problems T10`-03, 07, 11 | hybrid density, modulus and tensile strength; specific modulus $E/\rho$ and specific strength $\sigma/\rho$; mass saving and comparison with Al 2024 / Ti alloys; transverse modulus $E_{2C}$ | `P25` to `P27` (3) |
 | `composite-selection-inverse` | 10 | `2012_ORD` Q5 (choice at $V_f \le 40\%$); `2016_ORD_SOL` Q10 (inverse $V_f$); `Problems T10`-02, 09, 12 | candidate fibre selection meeting minimum $E_c$ and $\sigma_c$ below $V_{\max}$; inverse volume fraction $V_f$ from applied load and fibre stress; required fibre mass or infiltrated porous density | `P28` to `P30` (3) |

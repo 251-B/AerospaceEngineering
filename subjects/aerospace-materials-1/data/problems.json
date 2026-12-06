@@ -29,7 +29,9 @@
   "composite-hybrid-specific": 5.0,
   "composite-selection-inverse": 5.0,
   "ceramic-structure": 5.0,
-  "polymer-mw-crystallinity": 5.0
+  "polymer-mw-crystallinity": 5.0,
+  "composite-test3": 3.0,
+  "ceramic-cell-density": 2.0
  },
  "pages": {
   "mt2_test_question": "midterm-2-test.html",
@@ -47,7 +49,9 @@
   "composite-hybrid-specific": "Hybrid composite: specific modulus, specific strength and weight comparison",
   "composite-selection-inverse": "Composite design: reinforcement selection and inverse volume fraction",
   "ceramic-structure": "Ceramic crystal structure: stoichiometry, packing factor and densities",
-  "polymer-mw-crystallinity": "Polymer molecular weight averages, PDI and crystallinity"
+  "polymer-mw-crystallinity": "Polymer molecular weight averages, PDI and crystallinity",
+  "composite-test3": "Composite rod: moduli, specific strength and fibre and matrix forces (Test 3 Problem 1)",
+  "ceramic-cell-density": "Ceramic cell as an ion packing: cell volume and density (Test 3 Problem 2)"
  },
  "levels": {
   "standard": "Standard exam level",
@@ -82,9 +86,9 @@
   "mt2_test_question": 620,
   "mt2_problem": 20,
   "mt2_test_block": 62,
-  "mt3_test_question": 500,
-  "mt3_problem": 16,
-  "mt3_test_block": 50
+  "mt3_test_question": 530,
+  "mt3_problem": 26,
+  "mt3_test_block": 53
  },
  "blocks": [
   {
@@ -2101,6 +2105,60 @@
     "B112-Q8",
     "B112-Q9",
     "B112-Q10"
+   ]
+  },
+  {
+   "id": "B113",
+   "unit": 8,
+   "exam": "midterm-3",
+   "title": "Ion Packings Interstitial Sites and Contact Geometry",
+   "items": [
+    "B113-Q1",
+    "B113-Q2",
+    "B113-Q3",
+    "B113-Q4",
+    "B113-Q5",
+    "B113-Q6",
+    "B113-Q7",
+    "B113-Q8",
+    "B113-Q9",
+    "B113-Q10"
+   ]
+  },
+  {
+   "id": "B114",
+   "unit": 10,
+   "exam": "midterm-3",
+   "title": "Exam Rod Checks Isostrain Isostress and Specific Strength",
+   "items": [
+    "B114-Q1",
+    "B114-Q2",
+    "B114-Q3",
+    "B114-Q4",
+    "B114-Q5",
+    "B114-Q6",
+    "B114-Q7",
+    "B114-Q8",
+    "B114-Q9",
+    "B114-Q10"
+   ]
+  },
+  {
+   "id": "B115",
+   "unit": 11,
+   "exam": "midterm-3",
+   "title": "Adhesion Mechanisms with Everyday Examples",
+   "items": [
+    "B115-Q1",
+    "B115-Q2",
+    "B115-Q3",
+    "B115-Q4",
+    "B115-Q5",
+    "B115-Q6",
+    "B115-Q7",
+    "B115-Q8",
+    "B115-Q9",
+    "B115-Q10"
    ]
   }
  ],
@@ -53626,6 +53684,1386 @@
    "vault_note": "vault/02 - Aerospace Materials I/Problem Bank/Quiz - Bank B112 - Unit 11 Environmental Degradation and Durability.md"
   },
   {
+   "id": "B113-Q1",
+   "category": "mt3_test_question",
+   "kind": "multiple_choice",
+   "block": "B113",
+   "number": 1,
+   "unit": 8,
+   "concept_id": "u8-pack-perovskite-description",
+   "theme": "u8-pack-perovskite-description",
+   "format": "identify",
+   "asks": "classification",
+   "origin": "practice",
+   "title": "Perovskite described as a packing",
+   "difficulty": 2,
+   "points": 0.5,
+   "statement_html": "<p>Which description of the BaTiO₃ perovskite structure as a packing of ions is correct:</p>",
+   "options": [
+    {
+     "label": "a",
+     "html": "Ba²⁺ ions alone form the FCC packing and Ti⁴⁺ fills all the octahedral sites"
+    },
+    {
+     "label": "b",
+     "html": "O²⁻ ions alone form the FCC packing and Ti⁴⁺ fills half of the tetrahedral sites"
+    },
+    {
+     "label": "c",
+     "html": "Ba²⁺ and O²⁻ ions together form the FCC packing and Ti⁴⁺ fills one quarter of the octahedral sites"
+    },
+    {
+     "label": "d",
+     "html": "Ti⁴⁺ and O²⁻ ions form an HCP packing and Ba²⁺ fills two thirds of the octahedral sites"
+    }
+   ],
+   "answer": "c",
+   "explanation_html": "<p>Session 16, Slide 12: in the perovskite ABO₃ the large A cation and the oxygen ions share one FCC packing (A at the corners, O at the face centres) and the small B cation takes 1/4 of the octahedral sites, the body centre, with coordination 6.</p>",
+   "distractors": {
+    "a": "Treats the large Ba²⁺ as the only packed ion and fills every octahedral site; with all four sites filled the cell would hold four Ti⁴⁺ and could not be neutral.",
+    "b": "Gives the oxygen alone the packing and puts Ti⁴⁺ in tetrahedral sites; that is the pattern of zinc blende (half of the tetrahedral sites), not of perovskite.",
+    "d": "Describes corundum (HCP oxygen packing with Al³⁺ in 2/3 of the octahedral sites) with the perovskite ions substituted in."
+   },
+   "source_html": "<p>Session 16, Slide 12; Topic 8, Section 7.</p>",
+   "calc": null,
+   "check": null,
+   "vault_note": "vault/02 - Aerospace Materials I/Problem Bank/Quiz - Bank B113 - Unit 8 Ion Packings Interstitial Sites and Contact Geometry.md"
+  },
+  {
+   "id": "B113-Q2",
+   "category": "mt3_test_question",
+   "kind": "multiple_choice",
+   "block": "B113",
+   "number": 2,
+   "unit": 8,
+   "concept_id": "u8-pack-perovskite-quarter-reason",
+   "theme": "u8-pack-perovskite-quarter-reason",
+   "format": "cause-effect",
+   "asks": "cause",
+   "origin": "practice",
+   "title": "Why Ti⁴⁺ takes only one octahedral site in four",
+   "difficulty": 2,
+   "points": 0.5,
+   "statement_html": "<p>In BaTiO₃ the Ti⁴⁺ cations occupy only one quarter of the octahedral sites of the FCC packing of Ba²⁺ and O²⁻ because:</p>",
+   "options": [
+    {
+     "label": "a",
+     "html": "only the body-centre site is surrounded by oxygen alone, while the edge-centre sites border large Ba²⁺ ions"
+    },
+    {
+     "label": "b",
+     "html": "Ti⁴⁺ is larger than Ba²⁺ and fits only the largest hole of the packing"
+    },
+    {
+     "label": "c",
+     "html": "the edge-centre octahedral sites are filled by additional O²⁻ ions"
+    },
+    {
+     "label": "d",
+     "html": "half of the octahedral sites must stay empty so that the Ba²⁺ ions can touch each other"
+    }
+   ],
+   "answer": "a",
+   "explanation_html": "<p>Topic 8, Section 7 (extension, site count): an FCC cell has four octahedral sites, the body centre and the 12 edge centres ($1 + 12\\times\\tfrac14 = 4$). Only the body centre has six oxygen neighbours; the edge centres touch Ba²⁺, so Ti⁴⁺ takes one site per cell, i.e. one in four, and the cell stays neutral ($+2+4-3\\times2=0$ for the Ca analogue; $+2+4-6=0$ for Ba).</p>",
+   "distractors": {
+    "b": "Reverses the size order: $r_A \\gg r_B$, so Ti⁴⁺ is the small cation.",
+    "c": "The oxygen ions sit at the face centres only; the edge centres are empty octahedral sites, not oxygen positions.",
+    "d": "Invents a \"half\" occupancy: the fraction is one quarter, and it follows from which sites are surrounded by oxygen, not from contact between the A cations."
+   },
+   "source_html": "<p>Session 16, Slide 12; Topic 8, Section 7 (the explanation of the quarter is an extension).</p>",
+   "calc": null,
+   "check": null,
+   "vault_note": "vault/02 - Aerospace Materials I/Problem Bank/Quiz - Bank B113 - Unit 8 Ion Packings Interstitial Sites and Contact Geometry.md"
+  },
+  {
+   "id": "B113-Q3",
+   "category": "mt3_test_question",
+   "kind": "multiple_choice",
+   "block": "B113",
+   "number": 3,
+   "unit": 8,
+   "concept_id": "u8-pack-octahedral-count",
+   "theme": "u8-pack-octahedral-count",
+   "format": "numeric",
+   "asks": "calculation",
+   "origin": "practice",
+   "title": "Octahedral sites per FCC cell",
+   "difficulty": 2,
+   "points": 0.5,
+   "statement_html": "<p>The octahedral interstitial sites of an FCC unit cell are one at the body centre (entirely inside the cell) and one at the centre of each of the 12 edges (each edge shared by four cells). How many octahedral sites belong to one FCC cell:</p>",
+   "options": [
+    {
+     "label": "a",
+     "html": "2 sites"
+    },
+    {
+     "label": "b",
+     "html": "6 sites"
+    },
+    {
+     "label": "c",
+     "html": "8 sites"
+    },
+    {
+     "label": "d",
+     "html": "4 sites"
+    }
+   ],
+   "answer": "d",
+   "explanation_html": "<p>Topic 8, Section 7 (extension): $N_{oct} = 1 + 12\\times\\tfrac14 = 1 + 3 = 4$ sites, the same number as lattice points of the FCC cell (4), so rock salt (all octahedral sites filled) has the 1:1 ratio. Dimensional check: dimensionless count of sites.</p>",
+   "distractors": {
+    "a": "Weights each edge-centre site by 1/12 instead of 1/4: $1 + 12\\times\\tfrac1{12} = 2$.",
+    "b": "Uses the coordination number 6 of an octahedral site as if it were the number of sites per cell.",
+    "c": "Gives the number of tetrahedral sites of the FCC cell (8), a different kind of hole."
+   },
+   "source_html": "<p>Session 16, Slides 8-9; Topic 8, Sections 5-7 (extension for the site count).</p>",
+   "calc": "1 + 12*(1/4)",
+   "check": null,
+   "vault_note": "vault/02 - Aerospace Materials I/Problem Bank/Quiz - Bank B113 - Unit 8 Ion Packings Interstitial Sites and Contact Geometry.md"
+  },
+  {
+   "id": "B113-Q4",
+   "category": "mt3_test_question",
+   "kind": "multiple_choice",
+   "block": "B113",
+   "number": 4,
+   "unit": 8,
+   "concept_id": "u8-pack-perovskite-ions-per-cell",
+   "theme": "u8-pack-perovskite-ions-per-cell",
+   "format": "complete-sentence",
+   "asks": "application",
+   "origin": "practice",
+   "title": "Ions per cell in BaTiO₃",
+   "difficulty": 2,
+   "points": 0.5,
+   "statement_html": "<p>In the BaTiO₃ unit cell, Ba²⁺ ions sit at the 8 corners, O²⁻ ions at the 6 face centres and one Ti⁴⁺ ion at the body centre, so the cell contains:</p>",
+   "options": [
+    {
+     "label": "a",
+     "html": "1 Ba²⁺, 6 O²⁻ and 1 Ti⁴⁺"
+    },
+    {
+     "label": "b",
+     "html": "1 Ba²⁺, 3 O²⁻ and 1 Ti⁴⁺"
+    },
+    {
+     "label": "c",
+     "html": "8 Ba²⁺, 3 O²⁻ and 1 Ti⁴⁺"
+    },
+    {
+     "label": "d",
+     "html": "1 Ba²⁺, 3 O²⁻ and 4 Ti⁴⁺"
+    }
+   ],
+   "answer": "b",
+   "explanation_html": "<p>Session 16, Slide 12: a corner ion belongs to 8 cells ($8\\times\\tfrac18=1$), a face-centre ion to 2 cells ($6\\times\\tfrac12=3$) and the body-centre ion wholly to the cell (1). Electroneutrality: $+2+4+3(-2)=0$.</p>",
+   "distractors": {
+    "a": "Counts each face-centre oxygen as a whole ion ($6$) and breaks neutrality ($+6-12\\neq0$).",
+    "c": "Counts each corner Ba²⁺ as a whole ion (8), forgetting that a corner is shared by eight cells.",
+    "d": "Counts the four octahedral sites as if all were occupied by Ti⁴⁺, which would give a charge of $+2+16-6=+12$."
+   },
+   "source_html": "<p>Session 16, Slide 12.</p>",
+   "calc": null,
+   "check": null,
+   "vault_note": "vault/02 - Aerospace Materials I/Problem Bank/Quiz - Bank B113 - Unit 8 Ion Packings Interstitial Sites and Contact Geometry.md"
+  },
+  {
+   "id": "B113-Q5",
+   "category": "mt3_test_question",
+   "kind": "multiple_choice",
+   "block": "B113",
+   "number": 5,
+   "unit": 8,
+   "concept_id": "u8-pack-contact-direction",
+   "theme": "u8-pack-contact-direction",
+   "format": "identify",
+   "asks": "cause",
+   "origin": "practice",
+   "title": "Direction of ion contact",
+   "difficulty": 2,
+   "points": 0.5,
+   "statement_html": "<p>In the BaTiO₃ unit cell of edge $a$, the Ba²⁺ and O²⁻ ions that form the FCC packing touch each other along:</p>",
+   "options": [
+    {
+     "label": "a",
+     "html": "the face diagonal"
+    },
+    {
+     "label": "b",
+     "html": "the cube edge"
+    },
+    {
+     "label": "c",
+     "html": "the body diagonal"
+    },
+    {
+     "label": "d",
+     "html": "the line joining the cell centre to a face centre"
+    }
+   ],
+   "answer": "a",
+   "explanation_html": "<p>Topic 8, Section 7 (extension): Ba²⁺ at a corner and O²⁻ at the neighbouring face centre lie on the face diagonal, so $a\\sqrt2 = 2(r_{Ba}+r_{O})$. As in any FCC packing, the contact is along the face diagonal.</p>",
+   "distractors": {
+    "b": "Along the edge two corner ions are one lattice parameter $a$ apart and no ion sits between them in the packing; the edge is the contact direction of simple cubic packing.",
+    "c": "The body diagonal is the contact direction of BCC, and in perovskite the body centre holds the small Ti⁴⁺ ion, not a packed ion.",
+    "d": "That line is $a/2$ long and ends in the Ti⁴⁺ site and an O²⁻ ion; the Ti-O distance is set by the size of the octahedral hole, not by the contact of the packing."
+   },
+   "source_html": "<p>Topic 8, Section 7 (extension); Session 16, Slide 12.</p>",
+   "calc": null,
+   "check": null,
+   "vault_note": "vault/02 - Aerospace Materials I/Problem Bank/Quiz - Bank B113 - Unit 8 Ion Packings Interstitial Sites and Contact Geometry.md"
+  },
+  {
+   "id": "B113-Q6",
+   "category": "mt3_test_question",
+   "kind": "multiple_choice",
+   "block": "B113",
+   "number": 6,
+   "unit": 8,
+   "concept_id": "u8-pack-occupancy-pairing",
+   "theme": "u8-pack-occupancy-pairing",
+   "format": "topic-true",
+   "asks": "classification",
+   "origin": "practice",
+   "title": "Structure and site occupancy pairings",
+   "difficulty": 2,
+   "points": 0.5,
+   "statement_html": "<p>Referring to the filling of the interstitial sites of close-packed anion lattices, which pairing of structure and occupancy is CORRECT:</p>",
+   "options": [
+    {
+     "label": "a",
+     "html": "Zinc blende: cations in all the tetrahedral sites of an FCC packing"
+    },
+    {
+     "label": "b",
+     "html": "Fluorite: cations in half of the tetrahedral sites of an FCC packing"
+    },
+    {
+     "label": "c",
+     "html": "Corundum: Al³⁺ in two thirds of the octahedral sites of an HCP packing"
+    },
+    {
+     "label": "d",
+     "html": "Rock salt: cations in half of the octahedral sites of an FCC packing"
+    }
+   ],
+   "answer": "c",
+   "explanation_html": "<p>Session 16, Slides 8-13: rock salt, all octahedral sites of FCC; zinc blende, 1/2 of the tetrahedral sites; fluorite, all tetrahedral sites; perovskite, 1/4 of the octahedral sites; corundum, 2/3 of the octahedral sites of an HCP packing.</p>",
+   "distractors": {
+    "a": "Swaps fluorite and zinc blende: zinc blende fills only half of the tetrahedral sites (4 Zn²⁺ for 8 sites).",
+    "b": "Swaps the same pair the other way: fluorite fills all the tetrahedral sites (8 F⁻ for 4 Ca²⁺).",
+    "d": "Rock salt fills all the octahedral sites (4 Na⁺ for 4 octahedral sites); half occupancy would give a formula MX₂ with the wrong ratio."
+   },
+   "source_html": "<p>Session 16, Slides 8-13; Topic 8, Sections 4-8.</p>",
+   "calc": null,
+   "check": null,
+   "vault_note": "vault/02 - Aerospace Materials I/Problem Bank/Quiz - Bank B113 - Unit 8 Ion Packings Interstitial Sites and Contact Geometry.md"
+  },
+  {
+   "id": "B113-Q7",
+   "category": "mt3_test_question",
+   "kind": "multiple_choice",
+   "block": "B113",
+   "number": 7,
+   "unit": 8,
+   "concept_id": "u8-pack-tetra-charge",
+   "theme": "u8-pack-tetra-charge",
+   "format": "complete-sentence",
+   "asks": "application",
+   "origin": "practice",
+   "title": "Charge of a cation in all the tetrahedral sites",
+   "difficulty": 2,
+   "points": 0.5,
+   "statement_html": "<p>A cation M fills all the tetrahedral sites of an FCC packing of O²⁻ ions (8 tetrahedral sites per 4 oxygen ions). For the compound to be electrically neutral the cation charge must be:</p>",
+   "options": [
+    {
+     "label": "a",
+     "html": "4+"
+    },
+    {
+     "label": "b",
+     "html": "3+"
+    },
+    {
+     "label": "c",
+     "html": "2+"
+    },
+    {
+     "label": "d",
+     "html": "1+"
+    }
+   ],
+   "answer": "d",
+   "explanation_html": "<p>Topic 8, Section 6 (anti-fluorite, Li₂O): 8 M ions per 4 O²⁻ ions give the formula M₂O, so $2z - 2 = 0$ and $z = 1$. Check with Li⁺ in Li₂O.</p>",
+   "distractors": {
+    "a": "Assumes the formula MO₂ (as in fluorite with the roles reversed); that needs one M per two oxygens, i.e. half of the sites empty.",
+    "b": "Corresponds to M₂O₃ (as in corundum), where the cations fill octahedral sites in a 2:3 ratio.",
+    "c": "Assumes a 1:1 ratio (MO, rock-salt-like), which would need only 4 of the 8 tetrahedral sites."
+   },
+   "source_html": "<p>Session 16, Slide 11; Topic 8, Section 6.</p>",
+   "calc": null,
+   "check": null,
+   "vault_note": "vault/02 - Aerospace Materials I/Problem Bank/Quiz - Bank B113 - Unit 8 Ion Packings Interstitial Sites and Contact Geometry.md"
+  },
+  {
+   "id": "B113-Q8",
+   "category": "mt3_test_question",
+   "kind": "multiple_choice",
+   "block": "B113",
+   "number": 8,
+   "unit": 8,
+   "concept_id": "u8-pack-perovskite-ci",
+   "theme": "u8-pack-perovskite-ci",
+   "format": "identify",
+   "asks": "classification",
+   "origin": "practice",
+   "title": "Coordination numbers in perovskite",
+   "difficulty": 2,
+   "points": 0.5,
+   "statement_html": "<p>In the perovskite ABO₃ structure, the coordination numbers of the large A cation and of the small B cation are, respectively:</p>",
+   "options": [
+    {
+     "label": "a",
+     "html": "6 and 12"
+    },
+    {
+     "label": "b",
+     "html": "12 and 6"
+    },
+    {
+     "label": "c",
+     "html": "8 and 6"
+    },
+    {
+     "label": "d",
+     "html": "12 and 4"
+    }
+   ],
+   "answer": "b",
+   "explanation_html": "<p>Session 16, Slide 12: the A cation sits in the FCC packing and touches 12 oxygens (C.I. = 12); the B cation sits in an octahedral site surrounded by six oxygens (C.I. = 6), as the table of structures also lists.</p>",
+   "distractors": {
+    "a": "Swaps the two cations: the large cation has the larger coordination number.",
+    "c": "Uses 8, the coordination number of the large ion in the fluorite structure.",
+    "d": "Pairs the right 12 with 4, the coordination of a tetrahedral site, which Ti⁴⁺ does not occupy."
+   },
+   "source_html": "<p>Session 16, Slide 12; Topic 8, Section 7 (table of structures).</p>",
+   "calc": null,
+   "check": null,
+   "vault_note": "vault/02 - Aerospace Materials I/Problem Bank/Quiz - Bank B113 - Unit 8 Ion Packings Interstitial Sites and Contact Geometry.md"
+  },
+  {
+   "id": "B113-Q9",
+   "category": "mt3_test_question",
+   "kind": "multiple_choice",
+   "block": "B113",
+   "number": 9,
+   "unit": 8,
+   "concept_id": "u8-pack-zincblende-full-fill",
+   "theme": "u8-pack-zincblende-full-fill",
+   "format": "what-happens",
+   "asks": "effect",
+   "origin": "practice",
+   "title": "Filling every tetrahedral site in zinc blende",
+   "difficulty": 2,
+   "points": 0.5,
+   "statement_html": "<p>In zinc blende, ZnS, the S²⁻ ions form an FCC packing and Zn²⁺ occupies half of the tetrahedral sites. If Zn²⁺ ions filled all the tetrahedral sites of the same packing, the cell would:</p>",
+   "options": [
+    {
+     "label": "a",
+     "html": "keep the formula ZnS because the packing is unchanged"
+    },
+    {
+     "label": "b",
+     "html": "contain 4 Zn²⁺ for 8 S²⁻ ions and become anion-deficient"
+    },
+    {
+     "label": "c",
+     "html": "contain 8 Zn²⁺ for 4 S²⁻ ions, an excess of positive charge not balanced by S²⁻"
+    },
+    {
+     "label": "d",
+     "html": "contain 8 Zn²⁺ for 4 S²⁻ ions and remain neutral through Zn⁺ ions"
+    }
+   ],
+   "answer": "c",
+   "explanation_html": "<p>Session 16, Slide 9: zinc blende has 4 Zn²⁺ and 4 S²⁻ per cell. With all 8 tetrahedral sites filled the cell holds $8\\times(+2) + 4\\times(-2) = +8$, a formula Zn₂S that violates electroneutrality.</p>",
+   "distractors": {
+    "a": "Confuses the packing with its occupancy: doubling the number of cations changes the Zn:S ratio from 1:1 to 2:1.",
+    "b": "Inverts the counts: the number of tetrahedral sites (8) is twice the number of S²⁻ ions (4), so cations, not anions, would double.",
+    "d": "Changes the charge of the cation to rescue neutrality; the question keeps Zn²⁺, and a lower charge is not a consequence of site filling."
+   },
+   "source_html": "<p>Session 16, Slide 9; Topic 8, Section 5.</p>",
+   "calc": null,
+   "check": null,
+   "vault_note": "vault/02 - Aerospace Materials I/Problem Bank/Quiz - Bank B113 - Unit 8 Ion Packings Interstitial Sites and Contact Geometry.md"
+  },
+  {
+   "id": "B113-Q10",
+   "category": "mt3_test_question",
+   "kind": "multiple_choice",
+   "block": "B113",
+   "number": 10,
+   "unit": 8,
+   "concept_id": "u8-pack-site-counts-compare",
+   "theme": "u8-pack-site-counts-compare",
+   "format": "topic-true",
+   "asks": "comparison",
+   "origin": "practice",
+   "title": "Tetrahedral versus octahedral sites of an FCC packing",
+   "difficulty": 2,
+   "points": 0.5,
+   "statement_html": "<p>Regarding the interstitial sites of one FCC packing cell, which one of the following statements is TRUE:</p>",
+   "options": [
+    {
+     "label": "a",
+     "html": "There are twice as many tetrahedral sites as octahedral sites, and a cation in a tetrahedral site has four anion neighbours"
+    },
+    {
+     "label": "b",
+     "html": "There are as many tetrahedral sites as octahedral sites, and both give coordination number 6"
+    },
+    {
+     "label": "c",
+     "html": "There are half as many tetrahedral sites as octahedral sites, and a cation in a tetrahedral site has eight neighbours"
+    },
+    {
+     "label": "d",
+     "html": "There are twice as many tetrahedral sites as octahedral sites, and a cation in a tetrahedral site has six neighbours"
+    }
+   ],
+   "answer": "a",
+   "explanation_html": "<p>Topic 8, Sections 5-6 (extension for the counts): an FCC cell has 8 tetrahedral sites (all lie inside the cell) and 4 octahedral sites, and a tetrahedral site has four nearest anions (C.I. = 4) while an octahedral site has six (C.I. = 6).</p>",
+   "distractors": {
+    "b": "Equal numbers and equal coordination ignore that the two holes differ in size and in number.",
+    "c": "Reverses the ratio and gives the 8-fold coordination of the large ion in fluorite.",
+    "d": "Right ratio, but six neighbours is the octahedral coordination number."
+   },
+   "source_html": "<p>Session 16, Slides 8-10; Topic 8, Sections 4-6 (extension).</p>",
+   "calc": null,
+   "check": null,
+   "vault_note": "vault/02 - Aerospace Materials I/Problem Bank/Quiz - Bank B113 - Unit 8 Ion Packings Interstitial Sites and Contact Geometry.md"
+  },
+  {
+   "id": "B114-Q1",
+   "category": "mt3_test_question",
+   "kind": "multiple_choice",
+   "block": "B114",
+   "number": 1,
+   "unit": 10,
+   "concept_id": "u10-rod-model-choice",
+   "theme": "u10-rod-model-choice",
+   "format": "true-statement",
+   "asks": "classification",
+   "origin": "practice",
+   "title": "Which model for a rod loaded along the fibres",
+   "difficulty": 2,
+   "points": 0.5,
+   "statement_html": "<p>Which of the following statements about a unidirectional fibre composite rod pulled along the fibres is TRUE:</p>",
+   "options": [
+    {
+     "label": "a",
+     "html": "The fibres and matrix carry the same stress, and $1/E_{1C} = V_f/E_f + V_m/E_m$"
+    },
+    {
+     "label": "b",
+     "html": "The fibres and matrix stretch the same amount, and $E_{1C} = V_fE_f + (1-V_f)E_m$"
+    },
+    {
+     "label": "c",
+     "html": "The fibres and matrix carry the same stress, and $E_{1C} = V_fE_f + (1-V_f)E_m$"
+    },
+    {
+     "label": "d",
+     "html": "The fibres and matrix stretch the same amount, and $1/E_{1C} = V_f/E_f + V_m/E_m$"
+    }
+   ],
+   "answer": "b",
+   "explanation_html": "<p>Session 22, Slides 21-22: along the fibres, with a good bond, fibre, matrix and composite have the same strain (isostrain) and the forces add, giving the rule of mixtures $E_{1C} = V_fE_f + (1-V_f)E_m$.</p>",
+   "distractors": {
+    "a": "Gives the isostress condition and its harmonic formula, which belong to loading across the fibres.",
+    "c": "Pairs the right formula with the wrong condition: with equal stress in unequal-stiffness phases the strains could not match.",
+    "d": "Pairs the right condition with the harmonic formula of the transverse case."
+   },
+   "source_html": "<p>Session 22, Slides 21-22.</p>",
+   "calc": null,
+   "check": null,
+   "vault_note": "vault/02 - Aerospace Materials I/Problem Bank/Quiz - Bank B114 - Unit 10 Exam Rod Checks Isostrain Isostress and Specific Strength.md"
+  },
+  {
+   "id": "B114-Q2",
+   "category": "mt3_test_question",
+   "kind": "multiple_choice",
+   "block": "B114",
+   "number": 2,
+   "unit": 10,
+   "concept_id": "u10-rod-transverse-deformation",
+   "theme": "u10-rod-transverse-deformation",
+   "format": "what-happens",
+   "asks": "effect",
+   "origin": "practice",
+   "title": "Which phase deforms more across the fibres",
+   "difficulty": 2,
+   "points": 0.5,
+   "statement_html": "<p>A unidirectional fibre composite is loaded perpendicular to the fibres. Compared with the fibres, the matrix:</p>",
+   "options": [
+    {
+     "label": "a",
+     "html": "deforms less, because the fibres are stiffer and carry more of the stress"
+    },
+    {
+     "label": "b",
+     "html": "deforms the same amount, because both phases are bonded at the interface"
+    },
+    {
+     "label": "c",
+     "html": "deforms less, because it carries a lower stress than the fibres"
+    },
+    {
+     "label": "d",
+     "html": "deforms more, because both phases carry the same stress and the matrix has the lower modulus"
+    }
+   ],
+   "answer": "d",
+   "explanation_html": "<p>Session 22, Slides 23-25: across the fibres the layers act in series and carry the same stress, so $\\varepsilon = \\sigma/E$ is larger in the compliant matrix, and $\\varepsilon_{2C} = V_f\\varepsilon_{2f} + V_m\\varepsilon_{2m}$ is dominated by the matrix; this is why the transverse modulus stays close to $E_m$.</p>",
+   "distractors": {
+    "a": "Applies the along-the-fibres picture (unequal stresses) to the transverse load.",
+    "b": "Equal strain is the longitudinal condition; across the fibres the equal quantity is the stress.",
+    "c": "Also assumes unequal stresses; with equal stress the stiffness alone decides the strain."
+   },
+   "source_html": "<p>Session 22, Slides 23-25.</p>",
+   "calc": null,
+   "check": null,
+   "vault_note": "vault/02 - Aerospace Materials I/Problem Bank/Quiz - Bank B114 - Unit 10 Exam Rod Checks Isostrain Isostress and Specific Strength.md"
+  },
+  {
+   "id": "B114-Q3",
+   "category": "mt3_test_question",
+   "kind": "multiple_choice",
+   "block": "B114",
+   "number": 3,
+   "unit": 10,
+   "concept_id": "u10-rod-load-share-calc",
+   "theme": "u10-rod-load-share-calc",
+   "format": "numeric",
+   "asks": "calculation",
+   "origin": "practice",
+   "title": "Load share of the fibres",
+   "difficulty": 2,
+   "points": 0.5,
+   "statement_html": "<p>A rod has $V_f = 0.40$ of continuous fibres with $E_f = 200\\text{ GPa}$ in a matrix with $E_m = 5\\text{ GPa}$, loaded along the fibres. The fraction of the total load carried by the fibres, $F_f/F_C = V_fE_f/E_{1C}$, is:</p>",
+   "options": [
+    {
+     "label": "a",
+     "html": "0.96"
+    },
+    {
+     "label": "b",
+     "html": "0.40"
+    },
+    {
+     "label": "c",
+     "html": "0.60"
+    },
+    {
+     "label": "d",
+     "html": "0.04"
+    }
+   ],
+   "answer": "a",
+   "explanation_html": "<p>Session 22, Slide 22 and Topic 10, Section 23: $E_{1C} = 0.40(200)+0.60(5) = 83\\text{ GPa}$ and $F_f/F_C = 0.40\\times200/83 = 80/83 = 0.96$. Dimensional check: the moduli cancel, the ratio is dimensionless and lies between 0 and 1.</p>",
+   "distractors": {
+    "b": "Uses the fibre volume fraction as the load fraction, forgetting that the fibres are 40 times stiffer than the matrix and carry far more than their share of volume.",
+    "c": "Gives the matrix volume fraction, mixing up which phase is asked.",
+    "d": "Is the matrix share of the load, $0.60\\times5/83 = 0.04$."
+   },
+   "source_html": "<p>Session 22, Slide 22; Topic 10, Section 23.</p>",
+   "calc": "0.4*200/(0.4*200 + 0.6*5)",
+   "check": null,
+   "vault_note": "vault/02 - Aerospace Materials I/Problem Bank/Quiz - Bank B114 - Unit 10 Exam Rod Checks Isostrain Isostress and Specific Strength.md"
+  },
+  {
+   "id": "B114-Q4",
+   "category": "mt3_test_question",
+   "kind": "multiple_choice",
+   "block": "B114",
+   "number": 4,
+   "unit": 10,
+   "concept_id": "u10-rod-stress-ratio",
+   "theme": "u10-rod-stress-ratio",
+   "format": "complete-sentence",
+   "asks": "definition",
+   "origin": "practice",
+   "title": "Ratio of the phase stresses",
+   "difficulty": 2,
+   "points": 0.5,
+   "statement_html": "<p>For a composite loaded along continuous fibres, the ratio of the stress in the fibres to the stress in the matrix, $\\sigma_f/\\sigma_m$, equals:</p>",
+   "options": [
+    {
+     "label": "a",
+     "html": "$V_f/V_m$"
+    },
+    {
+     "label": "b",
+     "html": "$E_m/E_f$"
+    },
+    {
+     "label": "c",
+     "html": "$E_f/E_m$"
+    },
+    {
+     "label": "d",
+     "html": "1"
+    }
+   ],
+   "answer": "c",
+   "explanation_html": "<p>Session 22, Slide 22: both phases have the same strain, $\\sigma_f = E_f\\varepsilon$ and $\\sigma_m = E_m\\varepsilon$, so $\\sigma_f/\\sigma_m = E_f/E_m$. For $E_f \\gg E_m$ the fibres carry almost all the load.</p>",
+   "distractors": {
+    "a": "Confuses the stress ratio with the volume-fraction ratio; volume fractions only weight the forces.",
+    "b": "Inverts the modulus ratio, which would put the larger stress in the compliant matrix.",
+    "d": "Equal stress is the transverse (isostress) condition, not the longitudinal one."
+   },
+   "source_html": "<p>Session 22, Slide 22; Topic 10, Section 23.</p>",
+   "calc": null,
+   "check": null,
+   "vault_note": "vault/02 - Aerospace Materials I/Problem Bank/Quiz - Bank B114 - Unit 10 Exam Rod Checks Isostrain Isostress and Specific Strength.md"
+  },
+  {
+   "id": "B114-Q5",
+   "category": "mt3_test_question",
+   "kind": "multiple_choice",
+   "block": "B114",
+   "number": 5,
+   "unit": 10,
+   "concept_id": "u10-rod-specific-strength-units",
+   "theme": "u10-rod-specific-strength-units",
+   "format": "identify",
+   "asks": "definition",
+   "origin": "practice",
+   "title": "Units of specific strength",
+   "difficulty": 2,
+   "points": 0.5,
+   "statement_html": "<p>Specific strength is the strength divided by the density. Written in SI base units, its dimension is equivalent to:</p>",
+   "options": [
+    {
+     "label": "a",
+     "html": "N/m"
+    },
+    {
+     "label": "b",
+     "html": "m²/s²"
+    },
+    {
+     "label": "c",
+     "html": "kg/m²"
+    },
+    {
+     "label": "d",
+     "html": "m/s"
+    }
+   ],
+   "answer": "b",
+   "explanation_html": "<p>Session 21, Slide 43 (the chart is given in MJ/kg = m²/s²): $\\text{Pa}/(\\text{kg/m}^3) = \\text{N}\\cdot\\text{m}/\\text{kg} = \\text{J/kg} = \\text{m}^2/\\text{s}^2$, since $1\\text{ N} = 1\\text{ kg}\\cdot\text{m/s}^2$.</p>",
+   "distractors": {
+    "a": "Is the unit of a surface energy or line load, not of stress divided by density.",
+    "c": "Is a mass per area, the unit of an areal density.",
+    "d": "Is the square root of the right unit, a velocity; it would apply to a wave speed, not to specific strength."
+   },
+   "source_html": "<p>Session 21, Slide 43; Topic 10, Section 21.</p>",
+   "calc": null,
+   "check": null,
+   "vault_note": "vault/02 - Aerospace Materials I/Problem Bank/Quiz - Bank B114 - Unit 10 Exam Rod Checks Isostrain Isostress and Specific Strength.md"
+  },
+  {
+   "id": "B114-Q6",
+   "category": "mt3_test_question",
+   "kind": "multiple_choice",
+   "block": "B114",
+   "number": 6,
+   "unit": 10,
+   "concept_id": "u10-rod-specific-strength-conversion",
+   "theme": "u10-rod-specific-strength-conversion",
+   "format": "complete-sentence",
+   "asks": "application",
+   "origin": "practice",
+   "title": "The g/cm³ conversion trap",
+   "difficulty": 2,
+   "points": 0.5,
+   "statement_html": "<p>A specific strength is quoted as a strength in MPa divided by a density in g/cm³. One unit of MPa/(g/cm³) is equal to:</p>",
+   "options": [
+    {
+     "label": "a",
+     "html": "1 000 000 J/kg"
+    },
+    {
+     "label": "b",
+     "html": "0.001 J/kg"
+    },
+    {
+     "label": "c",
+     "html": "1 J/kg"
+    },
+    {
+     "label": "d",
+     "html": "1000 J/kg, i.e. 1 kJ/kg"
+    }
+   ],
+   "answer": "d",
+   "explanation_html": "<p>Unit arithmetic (extension): $1\\text{ MPa} = 10^6\\text{ Pa}$ and $1\\text{ g/cm}^3 = 10^3\\text{ kg/m}^3$, so $10^6/10^3 = 10^3\\text{ Pa}\\cdot\text{m}^3/\\text{kg} = 10^3\\text{ J/kg} = 1\\text{ kJ/kg}$. Dividing MPa by g/cm³ already gives kJ/kg numerically; the density factor is $10^3$, not $10^6$.</p>",
+   "distractors": {
+    "a": "Converts the stress to pascals but leaves the density in g/cm³ as if it were kg/m³.",
+    "b": "Applies the density conversion in the wrong direction.",
+    "c": "Treats MPa/(g/cm³) as if it were already J/kg."
+   },
+   "source_html": "<p>Session 21, Slide 43 (specific strength, units); the conversion factors are unit arithmetic (extension).</p>",
+   "calc": null,
+   "check": null,
+   "vault_note": "vault/02 - Aerospace Materials I/Problem Bank/Quiz - Bank B114 - Unit 10 Exam Rod Checks Isostrain Isostress and Specific Strength.md"
+  },
+  {
+   "id": "B114-Q7",
+   "category": "mt3_test_question",
+   "kind": "multiple_choice",
+   "block": "B114",
+   "number": 7,
+   "unit": 10,
+   "concept_id": "u10-rod-density-mixture",
+   "theme": "u10-rod-density-mixture",
+   "format": "true-statement",
+   "asks": "definition",
+   "origin": "practice",
+   "title": "Density of a composite",
+   "difficulty": 2,
+   "points": 0.5,
+   "statement_html": "<p>Which of the following statements about the density of a fibre composite is TRUE:</p>",
+   "options": [
+    {
+     "label": "a",
+     "html": "It follows the rule of mixtures with volume fractions and lies between the densities of the matrix and the fibres"
+    },
+    {
+     "label": "b",
+     "html": "It follows the harmonic (isostress) mean of the densities of the matrix and the fibres"
+    },
+    {
+     "label": "c",
+     "html": "It is the mass-fraction average of the densities of the two phases"
+    },
+    {
+     "label": "d",
+     "html": "It can exceed that of the denser phase when the interface bond is strong"
+    }
+   ],
+   "answer": "a",
+   "explanation_html": "<p>Session 22, Slide 27: density is an additive property by volume, $\\rho_C = V_f\\rho_f + V_m\\rho_m$, so a composite density lies between $\\rho_m$ and $\\rho_f$ and needs no isostrain or isostress assumption.</p>",
+   "distractors": {
+    "b": "The harmonic mean belongs to the transverse modulus; mass per unit volume simply adds.",
+    "c": "Weights the densities by mass fraction, which would give a wrong result; the weights must be volume fractions.",
+    "d": "A strong bond changes stress transfer, not density; a mean of two values cannot exceed the larger one."
+   },
+   "source_html": "<p>Session 22, Slide 27; Session 21, Slide 4.</p>",
+   "calc": null,
+   "check": null,
+   "vault_note": "vault/02 - Aerospace Materials I/Problem Bank/Quiz - Bank B114 - Unit 10 Exam Rod Checks Isostrain Isostress and Specific Strength.md"
+  },
+  {
+   "id": "B114-Q8",
+   "category": "mt3_test_question",
+   "kind": "multiple_choice",
+   "block": "B114",
+   "number": 8,
+   "unit": 10,
+   "concept_id": "u10-rod-strength-matrix-term",
+   "theme": "u10-rod-strength-matrix-term",
+   "format": "complete-sentence",
+   "asks": "definition",
+   "origin": "practice",
+   "title": "Matrix term in the strength of a rod",
+   "difficulty": 2,
+   "points": 0.5,
+   "statement_html": "<p>In the rule of mixtures for the tensile strength of a unidirectional composite, $\\sigma_C = \\sigma_fV_f + (\\ldots)(1-V_f)$, the matrix term uses:</p>",
+   "options": [
+    {
+     "label": "a",
+     "html": "the ultimate tensile strength of the matrix"
+    },
+    {
+     "label": "b",
+     "html": "zero, since the matrix does not carry any load"
+    },
+    {
+     "label": "c",
+     "html": "the matrix stress at the strain at which the fibres fracture, about its yield stress"
+    },
+    {
+     "label": "d",
+     "html": "the fibre strength multiplied by the ratio $E_m/E_f$"
+    }
+   ],
+   "answer": "c",
+   "explanation_html": "<p>Session 22, Slide 26: the fibres, the more brittle phase, fracture first; at that strain the matrix has only reached about its yield stress, so $\\sigma_C = \\sigma_fV_f + \\sigma_{y,m}(1-V_f)$.</p>",
+   "distractors": {
+    "a": "Uses the matrix ultimate strength, which is reached only at a strain far larger than the fibre failure strain.",
+    "b": "Ignores the matrix contribution; the matrix still carries about its yield stress over its fraction of the area.",
+    "d": "Would give the matrix stress as $\\sigma_f E_m/E_f$ at the fibre strength, but the matrix has yielded by then, so the elastic ratio no longer holds."
+   },
+   "source_html": "<p>Session 22, Slide 26; Topic 10, Section 25.</p>",
+   "calc": null,
+   "check": null,
+   "vault_note": "vault/02 - Aerospace Materials I/Problem Bank/Quiz - Bank B114 - Unit 10 Exam Rod Checks Isostrain Isostress and Specific Strength.md"
+  },
+  {
+   "id": "B114-Q9",
+   "category": "mt3_test_question",
+   "kind": "multiple_choice",
+   "block": "B114",
+   "number": 9,
+   "unit": 10,
+   "concept_id": "u10-rod-matrix-modulus-change",
+   "theme": "u10-rod-matrix-modulus-change",
+   "format": "what-happens",
+   "asks": "effect",
+   "origin": "practice",
+   "title": "Changing the matrix modulus",
+   "difficulty": 2,
+   "points": 0.5,
+   "statement_html": "<p>A rod of continuous fibres with $E_f \\gg E_m$ and $V_f = 0.6$ is loaded along the fibres. If a stiffer matrix with twice the original $E_m$ is used, the longitudinal modulus $E_{1C}$ will:</p>",
+   "options": [
+    {
+     "label": "a",
+     "html": "double"
+    },
+    {
+     "label": "b",
+     "html": "be halved"
+    },
+    {
+     "label": "c",
+     "html": "stay exactly constant"
+    },
+    {
+     "label": "d",
+     "html": "change only slightly, because $E_{1C}\\approx V_fE_f$"
+    }
+   ],
+   "answer": "d",
+   "explanation_html": "<p>Session 22, Slide 22: $E_{1C} = V_fE_f + (1-V_f)E_m \\approx V_fE_f$ when $E_f \\gg E_m$, so doubling $E_m$ adds only a small term and the fibres still control the longitudinal stiffness.</p>",
+   "distractors": {
+    "a": "Treats the composite modulus as proportional to the matrix modulus.",
+    "b": "Predicts a decrease for a stiffer matrix, against the additive formula.",
+    "c": "Exactly constant would need $V_m=0$; the matrix term is small but not zero."
+   },
+   "source_html": "<p>Session 22, Slide 22; Topic 10, Section 23.</p>",
+   "calc": null,
+   "check": null,
+   "vault_note": "vault/02 - Aerospace Materials I/Problem Bank/Quiz - Bank B114 - Unit 10 Exam Rod Checks Isostrain Isostress and Specific Strength.md"
+  },
+  {
+   "id": "B114-Q10",
+   "category": "mt3_test_question",
+   "kind": "multiple_choice",
+   "block": "B114",
+   "number": 10,
+   "unit": 10,
+   "concept_id": "u10-rod-anisotropy-false",
+   "theme": "u10-rod-anisotropy-false",
+   "format": "false-statement",
+   "asks": "comparison",
+   "origin": "practice",
+   "title": "Anisotropy of a unidirectional rod",
+   "difficulty": 2,
+   "points": 0.5,
+   "statement_html": "<p>Which one of the following statements about a unidirectional fibre composite is FALSE:</p>",
+   "options": [
+    {
+     "label": "a",
+     "html": "The longitudinal modulus is an upper bound of the modulus for the same fibre content"
+    },
+    {
+     "label": "b",
+     "html": "The transverse modulus is controlled by the fibres and is nearly $V_fE_f$"
+    },
+    {
+     "label": "c",
+     "html": "The material is anisotropic, with $E_{1C}$ different from $E_{2C}$"
+    },
+    {
+     "label": "d",
+     "html": "The transverse modulus stays close to $E_m$ until $V_f$ is large"
+    }
+   ],
+   "answer": "b",
+   "explanation_html": "<p>Session 22, Slides 25 and 27: isostrain gives the upper bound and isostress the lower bound, so $E_{1C} &gt; E_{2C}$ and the material is anisotropic; across the fibres $E_{2C}\\approx E_m/V_m$ and for E-glass/epoxy the curve stays near $E_m$ until $V_f$ is large. Option b describes the longitudinal modulus, so it is false for the transverse one.</p>",
+   "distractors": {
+    "a": "True: isostrain is the upper bound ($n=1$).",
+    "c": "True: the two moduli differ.",
+    "d": "True: this is the isostress behaviour of the E-glass/epoxy example."
+   },
+   "source_html": "<p>Session 22, Slides 24-27; Topic 10, Sections 24 and 26.</p>",
+   "calc": null,
+   "check": null,
+   "vault_note": "vault/02 - Aerospace Materials I/Problem Bank/Quiz - Bank B114 - Unit 10 Exam Rod Checks Isostrain Isostress and Specific Strength.md"
+  },
+  {
+   "id": "B115-Q1",
+   "category": "mt3_test_question",
+   "kind": "multiple_choice",
+   "block": "B115",
+   "number": 1,
+   "unit": 11,
+   "concept_id": "u11-ex-example-pairing",
+   "theme": "u11-ex-example-pairing",
+   "format": "topic-true",
+   "asks": "classification",
+   "origin": "practice",
+   "title": "Matching an everyday example to its mechanism",
+   "difficulty": 2,
+   "points": 0.5,
+   "statement_html": "<p>Regarding everyday examples of adhesion mechanisms, which one of the following pairings is CORRECT:</p>",
+   "options": [
+    {
+     "label": "a",
+     "html": "A hook-and-loop fastener: electrostatic adhesion"
+    },
+    {
+     "label": "b",
+     "html": "A balloon rubbed on hair that then clings to a wall: adsorption through van der Waals forces"
+    },
+    {
+     "label": "c",
+     "html": "Two thermoplastic films fused by chain migration: chemical adhesion through covalent bonds"
+    },
+    {
+     "label": "d",
+     "html": "A balloon rubbed on hair that then clings to a wall: electrostatic adhesion"
+    }
+   ],
+   "answer": "d",
+   "explanation_html": "<p>Session 24, Slides 6-8 (Velcro is the example of mechanical interlocking) and the lecturer's in-class example (extension): rubbing transfers charge and the opposite charges attract, which is electrostatic adhesion.</p>",
+   "distractors": {
+    "a": "A hook-and-loop fastener works by physical interlocking of hooks and loops, i.e. mechanical adhesion.",
+    "b": "Van der Waals forces are the short-range attraction between molecular dipoles of an adhesive that wets the surface; a charged balloon acts through net charge.",
+    "c": "Fusing films by interdiffusion of polymer chains is diffusive adhesion; no covalent bond between adhesive and adherend is needed."
+   },
+   "source_html": "<p>Session 24, Slides 6-8; the balloon example is the lecturer's (extension).</p>",
+   "calc": null,
+   "check": null,
+   "vault_note": "vault/02 - Aerospace Materials I/Problem Bank/Quiz - Bank B115 - Unit 11 Adhesion Mechanisms with Everyday Examples.md"
+  },
+  {
+   "id": "B115-Q2",
+   "category": "mt3_test_question",
+   "kind": "multiple_choice",
+   "block": "B115",
+   "number": 2,
+   "unit": 11,
+   "concept_id": "u11-ex-chemical-reactive-adhesive",
+   "theme": "u11-ex-chemical-reactive-adhesive",
+   "format": "identify",
+   "asks": "classification",
+   "origin": "practice",
+   "title": "Reactive adhesives and primary bonds",
+   "difficulty": 2,
+   "points": 0.5,
+   "statement_html": "<p>Which adhesion mechanism needs a reactive adhesive, such as an epoxy or a cyanoacrylate, and can be promoted by a surface treatment of the substrate:</p>",
+   "options": [
+    {
+     "label": "a",
+     "html": "Electrostatic adhesion"
+    },
+    {
+     "label": "b",
+     "html": "Chemical adhesion"
+    },
+    {
+     "label": "c",
+     "html": "Adsorption adhesion"
+    },
+    {
+     "label": "d",
+     "html": "Mechanical adhesion"
+    }
+   ],
+   "answer": "b",
+   "explanation_html": "<p>Session 24, Slide 8 and Topic 11, Section 4.5: chemical adhesion (chemisorption) forms primary ionic or covalent bonds between adhesive and adherend, which requires reactive chemistry and a surface able to react.</p>",
+   "distractors": {
+    "a": "Electrostatic adhesion comes from charge transfer between dissimilar materials, with no new bond.",
+    "c": "Adsorption relies on secondary van der Waals forces and needs wetting, not a reaction.",
+    "d": "Mechanical adhesion needs penetration into roughness and pores, not reactive groups."
+   },
+   "source_html": "<p>Session 24, Slide 8; Topic 11, Section 4.5.</p>",
+   "calc": null,
+   "check": null,
+   "vault_note": "vault/02 - Aerospace Materials I/Problem Bank/Quiz - Bank B115 - Unit 11 Adhesion Mechanisms with Everyday Examples.md"
+  },
+  {
+   "id": "B115-Q3",
+   "category": "mt3_test_question",
+   "kind": "multiple_choice",
+   "block": "B115",
+   "number": 3,
+   "unit": 11,
+   "concept_id": "u11-ex-wetting-mechanism",
+   "theme": "u11-ex-wetting-mechanism",
+   "format": "identify",
+   "asks": "cause",
+   "origin": "practice",
+   "title": "Wetting as the key condition",
+   "difficulty": 2,
+   "points": 0.5,
+   "statement_html": "<p>Intimate molecular contact obtained by wetting the whole surface is the essential condition of which adhesion mechanism:</p>",
+   "options": [
+    {
+     "label": "a",
+     "html": "Chemical adhesion through covalent bonds"
+    },
+    {
+     "label": "b",
+     "html": "Electrostatic adhesion"
+    },
+    {
+     "label": "c",
+     "html": "Adsorption adhesion through van der Waals forces"
+    },
+    {
+     "label": "d",
+     "html": "Mechanical adhesion"
+    }
+   ],
+   "answer": "c",
+   "explanation_html": "<p>Session 24, Slide 7: van der Waals forces act only at very short distances, so adhesion by adsorption is produced when the adhesive wets the adherend and good wetting is necessary.</p>",
+   "distractors": {
+    "a": "Chemical bonding needs reactive groups; wetting helps contact but is not the defining condition.",
+    "b": "Electrostatic adhesion depends on the charge transfer between dissimilar materials.",
+    "d": "Mechanical adhesion depends on the adhesive penetrating pores and roughness, a geometric condition."
+   },
+   "source_html": "<p>Session 24, Slide 7; Topic 11, Section 4.4.</p>",
+   "calc": null,
+   "check": null,
+   "vault_note": "vault/02 - Aerospace Materials I/Problem Bank/Quiz - Bank B115 - Unit 11 Adhesion Mechanisms with Everyday Examples.md"
+  },
+  {
+   "id": "B115-Q4",
+   "category": "mt3_test_question",
+   "kind": "multiple_choice",
+   "block": "B115",
+   "number": 4,
+   "unit": 11,
+   "concept_id": "u11-ex-electrostatic-origin",
+   "theme": "u11-ex-electrostatic-origin",
+   "format": "complete-sentence",
+   "asks": "cause",
+   "origin": "practice",
+   "title": "Origin of electrostatic adhesion",
+   "difficulty": 2,
+   "points": 0.5,
+   "statement_html": "<p>Electrostatic adhesion arises because, at the interface of two dissimilar materials:</p>",
+   "options": [
+    {
+     "label": "a",
+     "html": "electrons transfer from one material to the other, forming opposite charges that attract like a capacitor"
+    },
+    {
+     "label": "b",
+     "html": "the molecules of both materials interdiffuse until the interface disappears"
+    },
+    {
+     "label": "c",
+     "html": "atoms of the two materials share electron pairs in covalent bonds"
+    },
+    {
+     "label": "d",
+     "html": "the adhesive solidifies inside pores like a key in a lock"
+    }
+   ],
+   "answer": "a",
+   "explanation_html": "<p>Session 24, Slide 6: in a metal/adhesive joint electrons pass from the metal to the adhesive, a charge difference forms and the structure resembles a capacitor whose opposite charges attract.</p>",
+   "distractors": {
+    "b": "Is diffusive adhesion, which needs mobile, mutually soluble molecules.",
+    "c": "Is chemical adhesion with primary bonds.",
+    "d": "Is mechanical interlocking."
+   },
+   "source_html": "<p>Session 24, Slide 6; Topic 11, Section 4.2.</p>",
+   "calc": null,
+   "check": null,
+   "vault_note": "vault/02 - Aerospace Materials I/Problem Bank/Quiz - Bank B115 - Unit 11 Adhesion Mechanisms with Everyday Examples.md"
+  },
+  {
+   "id": "B115-Q5",
+   "category": "mt3_test_question",
+   "kind": "multiple_choice",
+   "block": "B115",
+   "number": 5,
+   "unit": 11,
+   "concept_id": "u11-ex-adherend-definition",
+   "theme": "u11-ex-adherend-definition",
+   "format": "true-statement",
+   "asks": "definition",
+   "origin": "practice",
+   "title": "Adherend versus adhesive",
+   "difficulty": 2,
+   "points": 0.5,
+   "statement_html": "<p>Which of the following statements about the parts of a bonded joint is TRUE:</p>",
+   "options": [
+    {
+     "label": "a",
+     "html": "The adherend is the substance that hardens between the parts"
+    },
+    {
+     "label": "b",
+     "html": "The adherend is the intermolecular force holding the adhesive together"
+    },
+    {
+     "label": "c",
+     "html": "The adherend is the layer of the adhesive that fails at the interface"
+    },
+    {
+     "label": "d",
+     "html": "The adherend is the substrate to which the adhesive is applied"
+    }
+   ],
+   "answer": "d",
+   "explanation_html": "<p>Session 24, Slide 3: the adherent (written adherend in later slides) is the substrate over which the adhesive is applied; the adhesive is the substance that holds the two adherends together.</p>",
+   "distractors": {
+    "a": "Describes the adhesive, not the adherend.",
+    "b": "Describes cohesion of the adhesive.",
+    "c": "Mixes the idea of an interface failure with the name of a part of the joint."
+   },
+   "source_html": "<p>Session 24, Slide 3; Topic 11, Section 2.</p>",
+   "calc": null,
+   "check": null,
+   "vault_note": "vault/02 - Aerospace Materials I/Problem Bank/Quiz - Bank B115 - Unit 11 Adhesion Mechanisms with Everyday Examples.md"
+  },
+  {
+   "id": "B115-Q6",
+   "category": "mt3_test_question",
+   "kind": "multiple_choice",
+   "block": "B115",
+   "number": 6,
+   "unit": 11,
+   "concept_id": "u11-ex-cohesive-failure-reading",
+   "theme": "u11-ex-cohesive-failure-reading",
+   "format": "what-happens",
+   "asks": "effect",
+   "origin": "practice",
+   "title": "Reading a failure surface",
+   "difficulty": 2,
+   "points": 0.5,
+   "statement_html": "<p>A bonded joint is pulled apart and a layer of adhesive remains attached to both adherends. This shows that the joint failed:</p>",
+   "options": [
+    {
+     "label": "a",
+     "html": "at the interface, because adhesion between adhesive and adherend was weak"
+    },
+    {
+     "label": "b",
+     "html": "in the adherend, because it was weaker than the adhesive"
+    },
+    {
+     "label": "c",
+     "html": "inside the adhesive, because its cohesion was exceeded while the interface held"
+    },
+    {
+     "label": "d",
+     "html": "in the electrostatic double layer, because the charges recombined"
+    }
+   ],
+   "answer": "c",
+   "explanation_html": "<p>Session 24, Slides 4 and 30: failure within a phase is cohesive; adhesive on both faces means the break crossed the adhesive, so the adhesion at the interface was stronger than the cohesion of the adhesive.</p>",
+   "distractors": {
+    "a": "An adhesive failure leaves one adherend bare, with the adhesive on the other.",
+    "b": "An adherend failure shows broken substrate, not an intact adhesive layer on both parts.",
+    "d": "Invents a failure site; the electrostatic layer is one of the mechanisms of adhesion, not a place where a joint breaks."
+   },
+   "source_html": "<p>Session 24, Slides 4 and 30; Topic 11, Sections 3 and 14.</p>",
+   "calc": null,
+   "check": null,
+   "vault_note": "vault/02 - Aerospace Materials I/Problem Bank/Quiz - Bank B115 - Unit 11 Adhesion Mechanisms with Everyday Examples.md"
+  },
+  {
+   "id": "B115-Q7",
+   "category": "mt3_test_question",
+   "kind": "multiple_choice",
+   "block": "B115",
+   "number": 7,
+   "unit": 11,
+   "concept_id": "u11-ex-bond-strength-order",
+   "theme": "u11-ex-bond-strength-order",
+   "format": "ordering",
+   "asks": "comparison",
+   "origin": "practice",
+   "title": "Ordering bond types by strength",
+   "difficulty": 2,
+   "points": 0.5,
+   "statement_html": "<p>Ranking the types of bond at an adhesive interface from the weakest to the strongest gives:</p>",
+   "options": [
+    {
+     "label": "a",
+     "html": "hydrogen bond, van der Waals force, covalent or ionic bond"
+    },
+    {
+     "label": "b",
+     "html": "van der Waals force, hydrogen bond, covalent or ionic bond"
+    },
+    {
+     "label": "c",
+     "html": "covalent or ionic bond, hydrogen bond, van der Waals force"
+    },
+    {
+     "label": "d",
+     "html": "van der Waals force, covalent or ionic bond, hydrogen bond"
+    }
+   ],
+   "answer": "b",
+   "explanation_html": "<p>Session 24, Slides 7-8 and Topic 11, Section 4.5: van der Waals and hydrogen bonds are secondary, the hydrogen bond being the stronger (extension from Topic 1), and covalent or ionic bonds are primary and the strongest, which is why chemical adhesion gives the highest adhesion strength.</p>",
+   "distractors": {
+    "a": "Swaps the two secondary bonds.",
+    "c": "Reverses the whole ranking.",
+    "d": "Places the hydrogen bond above the primary bonds, but primary bonds are much stronger."
+   },
+   "source_html": "<p>Session 24, Slides 7-8; Topic 11, Section 4.5; Topic 1 (extension for the order of the secondary bonds).</p>",
+   "calc": null,
+   "check": null,
+   "vault_note": "vault/02 - Aerospace Materials I/Problem Bank/Quiz - Bank B115 - Unit 11 Adhesion Mechanisms with Everyday Examples.md"
+  },
+  {
+   "id": "B115-Q8",
+   "category": "mt3_test_question",
+   "kind": "multiple_choice",
+   "block": "B115",
+   "number": 8,
+   "unit": 11,
+   "concept_id": "u11-ex-adhesion-vs-cohesion",
+   "theme": "u11-ex-adhesion-vs-cohesion",
+   "format": "true-statement",
+   "asks": "definition",
+   "origin": "practice",
+   "title": "Adhesion versus cohesion",
+   "difficulty": 2,
+   "points": 0.5,
+   "statement_html": "<p>Which of the following statements is TRUE:</p>",
+   "options": [
+    {
+     "label": "a",
+     "html": "Adhesion bonds the adhesive to the adherend, whereas cohesion holds the molecules of the adhesive together"
+    },
+    {
+     "label": "b",
+     "html": "Adhesion holds the molecules of the adhesive together, whereas cohesion bonds the adhesive to the adherend"
+    },
+    {
+     "label": "c",
+     "html": "Adhesion and cohesion both describe the bond between the adhesive and the adherend"
+    },
+    {
+     "label": "d",
+     "html": "Cohesion is the mechanism of adhesion by interlocking in surface pores"
+    }
+   ],
+   "answer": "a",
+   "explanation_html": "<p>Session 24, Slide 4: a joint has two links in series, adhesion at the interface and cohesion inside the adhesive, and it breaks through the weaker one.</p>",
+   "distractors": {
+    "b": "Swaps the two terms: it puts the interface bond under cohesion and the adhesive's internal forces under adhesion.",
+    "c": "Merges two different links of the joint into one.",
+    "d": "Confuses cohesion with one of the mechanisms of adhesion, the mechanical one."
+   },
+   "source_html": "<p>Session 24, Slide 4; Topic 11, Section 3.</p>",
+   "calc": null,
+   "check": null,
+   "vault_note": "vault/02 - Aerospace Materials I/Problem Bank/Quiz - Bank B115 - Unit 11 Adhesion Mechanisms with Everyday Examples.md"
+  },
+  {
+   "id": "B115-Q9",
+   "category": "mt3_test_question",
+   "kind": "multiple_choice",
+   "block": "B115",
+   "number": 9,
+   "unit": 11,
+   "concept_id": "u11-ex-false-adsorption-primary",
+   "theme": "u11-ex-false-adsorption-primary",
+   "format": "false-statement",
+   "asks": "comparison",
+   "origin": "practice",
+   "title": "False statement on the mechanisms",
+   "difficulty": 2,
+   "points": 0.5,
+   "statement_html": "<p>Which of the following statements about the mechanisms of adhesion is FALSE:</p>",
+   "options": [
+    {
+     "label": "a",
+     "html": "In practical joints more than one mechanism usually acts at the same time"
+    },
+    {
+     "label": "b",
+     "html": "Adsorption adhesion relies on primary covalent bonds across the interface"
+    },
+    {
+     "label": "c",
+     "html": "Diffusive adhesion between polymers requires them to be soluble in each other"
+    },
+    {
+     "label": "d",
+     "html": "Mechanical adhesion is favoured by a rough, porous surface"
+    }
+   ],
+   "answer": "b",
+   "explanation_html": "<p>Session 24, Slides 5-8: adsorption (physical adsorption) is due to secondary bonds, van der Waals or hydrogen, and primary covalent or ionic bonds define chemical adhesion; option b mixes the two.</p>",
+   "distractors": {
+    "a": "True: no universal theory exists and several mechanisms act together.",
+    "c": "True: chain migration needs mutually soluble polymers.",
+    "d": "True: more roughness and penetration favour interlocking."
+   },
+   "source_html": "<p>Session 24, Slides 5-8; Topic 11, Section 4.</p>",
+   "calc": null,
+   "check": null,
+   "vault_note": "vault/02 - Aerospace Materials I/Problem Bank/Quiz - Bank B115 - Unit 11 Adhesion Mechanisms with Everyday Examples.md"
+  },
+  {
+   "id": "B115-Q10",
+   "category": "mt3_test_question",
+   "kind": "multiple_choice",
+   "block": "B115",
+   "number": 10,
+   "unit": 11,
+   "concept_id": "u11-ex-diffusive-polymers",
+   "theme": "u11-ex-diffusive-polymers",
+   "format": "cause-effect",
+   "asks": "cause",
+   "origin": "practice",
+   "title": "Why diffusive adhesion is typical in polymers",
+   "difficulty": 2,
+   "points": 0.5,
+   "statement_html": "<p>Diffusive adhesion is typical in polymer joints because:</p>",
+   "options": [
+    {
+     "label": "a",
+     "html": "the polymer surfaces exchange electrons and the opposite charges attract"
+    },
+    {
+     "label": "b",
+     "html": "the hydrogen atoms of the two polymers form covalent bonds across the interface"
+    },
+    {
+     "label": "c",
+     "html": "a rough surface lets the polymer solidify inside pores"
+    },
+    {
+     "label": "d",
+     "html": "the mobile chains of both polymers are soluble in each other and migrate across the interface"
+    }
+   ],
+   "answer": "d",
+   "explanation_html": "<p>Session 24, Slide 7: when the molecules of adhesive and adherend are mobile and mutually soluble they interdiffuse and the interface becomes an interphase; polymers explain this by chain migration.</p>",
+   "distractors": {
+    "a": "Describes electrostatic adhesion.",
+    "b": "Describes chemical adhesion, which needs reactive groups, not mobility.",
+    "c": "Describes mechanical interlocking."
+   },
+   "source_html": "<p>Session 24, Slide 7; Topic 11, Section 4.3.</p>",
+   "calc": null,
+   "check": null,
+   "vault_note": "vault/02 - Aerospace Materials I/Problem Bank/Quiz - Bank B115 - Unit 11 Adhesion Mechanisms with Everyday Examples.md"
+  },
+  {
    "id": "P01",
    "category": "mt2_problem",
    "archetype": "phase-diagram-invariant",
@@ -59154,6 +60592,1136 @@
      "expr": "(0.9450-(1/(1/0.9695+0.800*((1/0.9233-1/0.9695)/0.350))))/((1/(1/0.9695-0.200*((1/0.9233-1/0.9695)/0.350)))-(1/(1/0.9695+0.800*((1/0.9233-1/0.9695)/0.350))))*100",
      "stated": 58.58,
      "text": "58.58"
+    }
+   ]
+  },
+  {
+   "id": "P37",
+   "category": "mt3_problem",
+   "archetype": "composite-test3",
+   "theme": "composite-test3",
+   "level": "standard",
+   "unit": 10,
+   "title": "Test 3 2023-24, Problem 1: carbon fibre-polyester rod",
+   "difficulty": 1,
+   "points": 3.0,
+   "time_minutes": 15,
+   "tags": [
+    "midterm-3",
+    "unit-10",
+    "composite-materials",
+    "rule-of-mixtures",
+    "isostrain",
+    "isostress",
+    "official-exam"
+   ],
+   "official": true,
+   "source": "Problem 1 of Part II of Assessment Test 3, 2023-24, group 45 (key 'Assessment_Test3_2023-2024 G45_AeroMaterials solutions_vfinal.docx', p. 3), transcribed from photographs of the lecturer's projection and blackboard, class of 4 December 2026; not in sources/. Verified with tools/materials_bank/verify_mt3.py",
+   "vault_note": "vault/02 - Aerospace Materials I/Problem Bank/Problem - Bank P37 - Test 3 2023-24 Problem 1 Carbon-Polyester Rod.md",
+   "statement_html": "<p>Consider a carbon fiber-reinforced polyester matrix composite with a 40% volume fraction of the matrix:</p>\n<div class=\"table-container\"><table class=\"data-table\"><thead><tr><th>Material</th><th style=\"text-align:right\">E (GPa)</th><th style=\"text-align:right\">σ (MPa)</th><th style=\"text-align:right\">ρ (g/cm³)</th></tr></thead><tbody><tr><td>Polyester matrix</td><td style=\"text-align:right\">4.0</td><td style=\"text-align:right\">60.0</td><td style=\"text-align:right\">1.15</td></tr><tr><td>Carbon fiber</td><td style=\"text-align:right\">200.0</td><td style=\"text-align:right\">2000.0</td><td style=\"text-align:right\">1.80</td></tr></tbody></table></div>",
+   "setup_html": "<h4 class=\"step-title\">Data</h4>\n<div class=\"table-container\"><table class=\"data-table\"><thead><tr><th>Quantity</th><th>Symbol</th><th style=\"text-align:right\">Value given</th><th style=\"text-align:right\">In SI</th></tr></thead><tbody><tr><td>Matrix volume fraction</td><td>$V_m$</td><td style=\"text-align:right\">$40\\ \\%$</td><td style=\"text-align:right\">$0.40$ (dimensionless)</td></tr><tr><td>Fibre volume fraction</td><td>$V_f$</td><td style=\"text-align:right\">$1 - V_m = 60\\ \\%$</td><td style=\"text-align:right\">$0.60$ (dimensionless)</td></tr><tr><td>Matrix modulus</td><td>$E_m$</td><td style=\"text-align:right\">$4.0\\ \\text{GPa}$</td><td style=\"text-align:right\">$4.0\\times10^{9}\\ \\text{Pa}$</td></tr><tr><td>Fibre modulus</td><td>$E_f$</td><td style=\"text-align:right\">$200.0\\ \\text{GPa}$</td><td style=\"text-align:right\">$200\\times10^{9}\\ \\text{Pa}$</td></tr><tr><td>Matrix tensile strength</td><td>$\\sigma_m$</td><td style=\"text-align:right\">$60.0\\ \\text{MPa}$</td><td style=\"text-align:right\">$60.0\\times10^{6}\\ \\text{Pa}$</td></tr><tr><td>Fibre tensile strength</td><td>$\\sigma_f$</td><td style=\"text-align:right\">$2000.0\\ \\text{MPa}$</td><td style=\"text-align:right\">$2.000\\times10^{9}\\ \\text{Pa}$</td></tr><tr><td>Matrix density</td><td>$\\rho_m$</td><td style=\"text-align:right\">$1.15\\ \\text{g/cm}^3$</td><td style=\"text-align:right\">$1150\\ \\text{kg/m}^3$</td></tr><tr><td>Fibre density</td><td>$\\rho_f$</td><td style=\"text-align:right\">$1.80\\ \\text{g/cm}^3$</td><td style=\"text-align:right\">$1800\\ \\text{kg/m}^3$</td></tr><tr><td>Rod diameter (part c)</td><td>$d$</td><td style=\"text-align:right\">$12\\ \\text{mm}$</td><td style=\"text-align:right\">$1.2\\times10^{-2}\\ \\text{m}$</td></tr><tr><td>Longitudinal stress (part c)</td><td>$\\sigma_C$</td><td style=\"text-align:right\">$50\\ \\text{MPa}$</td><td style=\"text-align:right\">$50\\times10^{6}\\ \\text{Pa}$</td></tr></tbody></table></div>\n<h4 class=\"step-title\">Model</h4>\n<ul><li>Longitudinal loading is isostrain: $\\varepsilon_C = \\varepsilon_f = \\varepsilon_m$, so $E_{C\\parallel} = E_m V_m + E_f V_f$ and $\\sigma_C = \\sigma_m V_m + \\sigma_f V_f$ [Session 22, Slides 21–22 and 26].</li><li>Transverse loading is isostress: $\\sigma_C = \\sigma_f = \\sigma_m$, so $\\dfrac{1}{E_{C\\perp}} = \\dfrac{V_f}{E_f} + \\dfrac{V_m}{E_m}$, that is $E_{C\\perp} = \\dfrac{E_f E_m}{E_m V_f + E_f V_m}$ [Session 22, Slides 23–24].</li><li>Composite density by the rule of mixtures, $\\rho_C = \\rho_m V_m + \\rho_f V_f$ [Session 22, Slide 27]; specific strength $\\sigma_C/\\rho_C$ [Session 21, Slide 43].</li><li>Hypotheses: no porosity ($V_f + V_m = 1$), continuous aligned fibres, both phases linear elastic, perfect bonding.</li></ul>",
+   "subquestions": [
+    {
+     "label": "a",
+     "points": 1.0,
+     "prompt_html": "<p>Determine the modulus of elasticity in the longitudinal and transverse directions.</p>",
+     "hint_html": "<p>Along the fibres both phases stretch together (isostrain); across them both carry the same stress (isostress). Write $V_f = 1 - V_m$ first.</p>",
+     "checkpoint_html": "<ul><li>$E_{C\\parallel} = 121.6\\ \\text{GPa}$</li><li>$E_{C\\perp} = 9.71\\ \\text{GPa}$</li></ul>",
+     "solution_html": "<h4 class=\"step-title\">Volume fractions</h4>\n<p>The statement gives the matrix fraction, $V_m = 0.40$, so with no porosity $V_f = 1 - V_m = 1 - 0.40 = 0.60$.</p>\n<h4 class=\"step-title\">Longitudinal modulus (isostrain)</h4>\n<div class=\"math-block\">$$E_{C\\parallel} = E_m V_m + E_f V_f = (4.0)(0.40) + (200)(0.60) = 1.6 + 120 = 121.6\\ \\text{GPa}$$</div>\n<h4 class=\"step-title\">Transverse modulus (isostress)</h4>\n<div class=\"math-block\">$$E_{C\\perp} = \\frac{E_f E_m}{E_m V_f + E_f V_m} = \\frac{(200)(4.0)}{(4.0)(0.60) + (200)(0.40)} = \\frac{800}{2.4 + 80} = \\frac{800}{82.4} = 9.71\\ \\text{GPa}$$</div>\n<p>Units: $\\text{GPa}\\cdot\\text{GPa}/\\text{GPa} = \\text{GPa}$. The two moduli differ by a factor $121.6/9.71 = 12.5$: the composite is strongly anisotropic.</p>"
+    },
+    {
+     "label": "b",
+     "points": 1.0,
+     "prompt_html": "<p>Estimate the specific tensile strength of the composite.</p>",
+     "hint_html": "<p>Specific strength is strength divided by density. Get both by the rule of mixtures, then put the density in $\\text{kg/m}^3$ so the result comes out in $\\text{N}\\cdot\\text{m/kg}$.</p>",
+     "checkpoint_html": "<ul><li>$\\sigma_C = 1224\\ \\text{MPa}$</li><li>$\\rho_C = 1.54\\ \\text{g/cm}^3 = 1540\\ \\text{kg/m}^3$</li><li>$\\sigma_C/\\rho_C = 794.8\\ \\text{kN}\\cdot\\text{m/kg}$</li></ul>",
+     "solution_html": "<h4 class=\"step-title\">Tensile strength of the composite</h4>\n<div class=\"math-block\">$$\\sigma_C = \\sigma_m V_m + \\sigma_f V_f = (60)(0.40) + (2000)(0.60) = 24 + 1200 = 1224\\ \\text{MPa}$$</div>\n<h4 class=\"step-title\">Density of the composite</h4>\n<div class=\"math-block\">$$\\rho_C = \\rho_m V_m + \\rho_f V_f = (1.15)(0.40) + (1.80)(0.60) = 0.46 + 1.08 = 1.54\\ \\text{g/cm}^3 = 1540\\ \\text{kg/m}^3$$</div>\n<h4 class=\"step-title\">Specific tensile strength</h4>\n<div class=\"math-block\">$$\\frac{\\sigma_C}{\\rho_C} = \\frac{1224\\times10^{6}\\ \\text{Pa}}{1540\\ \\text{kg/m}^3} = 7.948\\times10^{5}\\ \\frac{\\text{N}\\cdot\\text{m}}{\\text{kg}} = 794.8\\ \\frac{\\text{kN}\\cdot\\text{m}}{\\text{kg}}$$</div>\n<p>Units: $\\text{Pa}/(\\text{kg/m}^3) = (\\text{N/m}^2)(\\text{m}^3/\\text{kg}) = \\text{N}\\cdot\\text{m/kg}$. The key writes the density on the blackboard as $1540\\ \\text{kg/cm}^3$; the unit is $\\text{kg/m}^3$.</p>"
+    },
+    {
+     "label": "c",
+     "points": 1.0,
+     "prompt_html": "<p>If a cylindrical rod with a diameter of 12 mm made of this composite is stressed in the longitudinal direction to 50 MPa, determine the forces in the fiber and matrix phases, respectively. Assume isostrain conditions.</p>",
+     "hint_html": "<p>Find the total force $F_C = \\sigma_C A$. Under isostrain each phase carries a share of the force proportional to $E_i V_i$, so $F_f/F_C = E_f V_f/E_{C\\parallel}$.</p>",
+     "checkpoint_html": "<ul><li>$A = 1.131\\times10^{-4}\\ \\text{m}^2$, $F_C = 5655\\ \\text{N}$</li><li>$F_f/F_C = 0.987$</li><li>$F_f = 5580\\ \\text{N}$, $F_m = 74\\ \\text{N}$</li></ul>",
+     "solution_html": "<h4 class=\"step-title\">Total force on the rod</h4>\n<div class=\"math-block\">$$r = \\frac{12}{2} = 6\\ \\text{mm} = 0.006\\ \\text{m}, \\qquad A = \\pi r^2 = \\pi(0.006)^2 = 1.131\\times10^{-4}\\ \\text{m}^2$$</div>\n<div class=\"math-block\">$$F_C = \\sigma_C A = (50\\times10^{6})(1.131\\times10^{-4}) = 5655\\ \\text{N}$$</div>\n<h4 class=\"step-title\">Share of the fibres</h4>\n<p>Each phase carries $F_i = \\sigma_i A_i$, with $\\sigma_i = E_i\\varepsilon$ (same strain, isostrain) and $A_i = V_i A$ (aligned fibres: area fraction equals volume fraction). Dividing by $F_C = E_{C\\parallel}\\varepsilon A$:</p>\n<div class=\"math-block\">$$\\frac{F_f}{F_C} = \\frac{\\sigma_f A_f}{\\sigma_C A_C} = \\frac{E_f\\varepsilon A_f}{E_C\\varepsilon A_C} = \\frac{E_f V_f}{E_C} = \\frac{(200)(0.60)}{121.6} = 0.987$$</div>\n<h4 class=\"step-title\">Forces in fibre and matrix</h4>\n<div class=\"math-block\">$$F_f = 0.987\\,F_C = 0.98684 \\times 5655 = 5580\\ \\text{N}$$</div>\n<p>Since $F_C = F_f + F_m$:</p>\n<div class=\"math-block\">$$F_m = F_C - F_f = 5655 - 5580 = 74\\ \\text{N}$$</div>\n<p>Check: $F_m/F_C = E_m V_m/E_C = (4.0)(0.40)/121.6 = 0.0132$, and $0.0132 \\times 5655 = 74\\ \\text{N}$.</p>\n<div class=\"callout callout-warning\"><div class=\"callout-title\">Discrepancy with the official solution</div><p>The key gives $F_f = 5581\\ \\text{N}$ and $F_m = 73\\ \\text{N}$: it rounds the ratio to $0.987$ before multiplying and then subtracts. Kept unrounded, $F_f = 5580\\ \\text{N}$ and $F_m = 74.4\\ \\text{N}$. The key also prints \"$F_f = 0.0987 \\cdot F_c$\" and \"$F_m = 5664 - 5581$\"; both are typing slips for $0.987$ and $5654$, as its own numbers show.</p></div>"
+    }
+   ],
+   "interpretation_html": "<ul><li>The fibres take 98.7 % of the load although they are 60 % of the volume, because the load splits in proportion to $E_i V_i$, not to $V_i$. The stresses show it directly: $\\varepsilon = 50\\times10^{6}/121.6\\times10^{9} = 4.11\\times10^{-4}$, so $\\sigma_f = E_f\\varepsilon = 82.2\\ \\text{MPa}$ and $\\sigma_m = E_m\\varepsilon = 1.64\\ \\text{MPa}$, far below the strengths 2000 and 60 MPa.</li><li>Limiting cases: with $V_f \\to 0$ every result returns to the polyester ($E = 4.0\\ \\text{GPa}$, $F_m = F_C$); with $E_m \\to 0$, $E_{C\\parallel} \\to V_f E_f = 120\\ \\text{GPa}$, $F_f \\to F_C$ and $E_{C\\perp} \\to 0$.</li><li>Common mistakes: splitting the force by volume ($F_f = 0.60\\,F_C = 3393\\ \\text{N}$); using the isostrain formula across the fibres ($121.6\\ \\text{GPa}$ instead of $9.71\\ \\text{GPa}$); dividing MPa by $\\text{g/cm}^3$ without converting, which gives $794.8$ with the wrong unit; using the diameter instead of the radius in $\\pi r^2$ (four times the area).</li></ul>",
+   "figures": [],
+   "verify": [
+    {
+     "label": "E_par (GPa)",
+     "expr": "4.0*0.40 + 200*0.60",
+     "stated": 121.6,
+     "text": "121.6"
+    },
+    {
+     "label": "E_perp (GPa)",
+     "expr": "200*4.0/(4.0*0.60 + 200*0.40)",
+     "stated": 9.71,
+     "text": "9.71"
+    },
+    {
+     "label": "E_par over E_perp",
+     "expr": "(4.0*0.40 + 200*0.60)/(200*4.0/(4.0*0.60 + 200*0.40))",
+     "stated": 12.5,
+     "text": "12.5"
+    },
+    {
+     "label": "sigma_C (MPa)",
+     "expr": "60*0.40 + 2000*0.60",
+     "stated": 1224.0,
+     "text": "1224"
+    },
+    {
+     "label": "rho_C (kg/m^3)",
+     "expr": "1150*0.40 + 1800*0.60",
+     "stated": 1540.0,
+     "text": "1540"
+    },
+    {
+     "label": "specific strength (kN*m/kg)",
+     "expr": "(60*0.40 + 2000*0.60)*1e6/(1150*0.40 + 1800*0.60)/1e3",
+     "stated": 794.8,
+     "text": "794.8"
+    },
+    {
+     "label": "A (m^2)",
+     "expr": "pi*0.006**2",
+     "stated": 0.0001131,
+     "text": "1.131e-4"
+    },
+    {
+     "label": "F_C (N)",
+     "expr": "50e6*pi*0.006**2",
+     "stated": 5655.0,
+     "text": "5655"
+    },
+    {
+     "label": "F_f over F_C",
+     "expr": "200*0.60/(4.0*0.40 + 200*0.60)",
+     "stated": 0.9868,
+     "text": "0.9868"
+    },
+    {
+     "label": "F_f (N)",
+     "expr": "50e6*pi*0.006**2*200*0.60/(4.0*0.40 + 200*0.60)",
+     "stated": 5580.0,
+     "text": "5580"
+    },
+    {
+     "label": "F_m (N)",
+     "expr": "50e6*pi*0.006**2*4.0*0.40/(4.0*0.40 + 200*0.60)",
+     "stated": 74.4,
+     "text": "74.4"
+    },
+    {
+     "label": "strain",
+     "expr": "50e6/((4.0*0.40 + 200*0.60)*1e9)",
+     "stated": 0.000411,
+     "text": "4.11e-4"
+    },
+    {
+     "label": "sigma_f (MPa)",
+     "expr": "200e9*50e6/((4.0*0.40 + 200*0.60)*1e9)/1e6",
+     "stated": 82.2,
+     "text": "82.2"
+    },
+    {
+     "label": "sigma_m (MPa)",
+     "expr": "4.0e9*50e6/((4.0*0.40 + 200*0.60)*1e9)/1e6",
+     "stated": 1.64,
+     "text": "1.64"
+    }
+   ]
+  },
+  {
+   "id": "P38",
+   "category": "mt3_problem",
+   "archetype": "ceramic-cell-density",
+   "theme": "ceramic-cell-density",
+   "level": "standard",
+   "unit": 8,
+   "title": "Test 3 2023-24, Problem 2: perovskite BaTiO3 unit cell",
+   "difficulty": 1,
+   "points": 2.0,
+   "time_minutes": 12,
+   "tags": [
+    "midterm-3",
+    "unit-8",
+    "ceramic-materials",
+    "perovskite",
+    "unit-cell",
+    "density",
+    "official-exam"
+   ],
+   "official": true,
+   "source": "Problem 2 of Part II of Assessment Test 3, 2023-24, group 45 (key 'Assessment_Test3_2023-2024 G45_AeroMaterials solutions_vfinal.docx', pp. 3-4), transcribed from photographs of the lecturer's projection and blackboard, class of 4 December 2026; not in sources/. The points of each part are not visible in the photographs (2 points assumed). Verified with tools/materials_bank/verify_mt3.py",
+   "vault_note": "vault/02 - Aerospace Materials I/Problem Bank/Problem - Bank P38 - Test 3 2023-24 Problem 2 Perovskite BaTiO3 Cell.md",
+   "statement_html": "<p>The Perovskite structure (BaTiO₃) can be described as an FCC packing of Ba²⁺ and O²⁻ ions, on which Ti⁴⁺ occupies 1/4 of the octahedral sites. Calculate:</p>\n<p>Data: $r(\\text{Ba}^{2+}) = 0.135\\ \\text{nm}$, $r(\\text{O}^{2-}) = 0.140\\ \\text{nm}$, $r(\\text{Ti}^{4+}) = 0.040\\ \\text{nm}$; $M(\\text{Ba}) = 137.33\\ \\text{g/mol}$, $M(\\text{O}) = 16.00\\ \\text{g/mol}$, $M(\\text{Ti}) = 47.90\\ \\text{g/mol}$.</p>",
+   "setup_html": "<h4 class=\"step-title\">Data</h4>\n<div class=\"table-container\"><table class=\"data-table\"><thead><tr><th>Quantity</th><th>Symbol</th><th style=\"text-align:right\">Value given</th><th style=\"text-align:right\">In SI</th></tr></thead><tbody><tr><td>Radius of Ba²⁺</td><td>$r_{Ba}$</td><td style=\"text-align:right\">$0.135\\ \\text{nm}$</td><td style=\"text-align:right\">$1.35\\times10^{-10}\\ \\text{m}$</td></tr><tr><td>Radius of O²⁻</td><td>$r_{O}$</td><td style=\"text-align:right\">$0.140\\ \\text{nm}$</td><td style=\"text-align:right\">$1.40\\times10^{-10}\\ \\text{m}$</td></tr><tr><td>Radius of Ti⁴⁺</td><td>$r_{Ti}$</td><td style=\"text-align:right\">$0.040\\ \\text{nm}$</td><td style=\"text-align:right\">$4.0\\times10^{-11}\\ \\text{m}$</td></tr><tr><td>Molar mass of Ba</td><td>$M_{Ba}$</td><td style=\"text-align:right\">$137.33\\ \\text{g/mol}$</td><td style=\"text-align:right\">$0.13733\\ \\text{kg/mol}$</td></tr><tr><td>Molar mass of O</td><td>$M_{O}$</td><td style=\"text-align:right\">$16.00\\ \\text{g/mol}$</td><td style=\"text-align:right\">$0.01600\\ \\text{kg/mol}$</td></tr><tr><td>Molar mass of Ti</td><td>$M_{Ti}$</td><td style=\"text-align:right\">$47.90\\ \\text{g/mol}$</td><td style=\"text-align:right\">$0.04790\\ \\text{kg/mol}$</td></tr><tr><td>Avogadro's number</td><td>$N_A$</td><td style=\"text-align:right\">$6.023\\times10^{23}\\ \\text{mol}^{-1}$</td><td style=\"text-align:right\">$6.023\\times10^{23}\\ \\text{mol}^{-1}$</td></tr></tbody></table></div>\n<h4 class=\"step-title\">Model</h4>\n<ul><li>Perovskite ABO₃: the large Ba²⁺ and the O²⁻ form the FCC packing together, Ba²⁺ at the corners and O²⁻ at the face centres; the small Ti⁴⁺ sits in the octahedral site at the body centre, surrounded only by oxygen, which is 1 of the 4 octahedral sites of the FCC cell [Session 16, Slide 12].</li><li>Ions that form a close packing touch along the close-packed direction, the face diagonal of the FCC cell: $a\\sqrt2 = 2r_{Ba} + 2r_O$ (as written on the blackboard).</li><li>Density of a crystal: $\\rho = \\dfrac{\\sum_i n_i M_i}{N_A\\,V_{cell}}$, with $n_i$ the ions of each kind per cell (Topic 2).</li></ul>",
+   "subquestions": [
+    {
+     "label": "a",
+     "points": 1.0,
+     "prompt_html": "<p>The volume of the unit cell.</p>",
+     "hint_html": "<p>Draw the cube: Ba²⁺ at the corners, O²⁻ at the face centres, Ti⁴⁺ at the body centre. Which ions touch along the face diagonal? Get $a$ from that contact and cube it.</p>",
+     "checkpoint_html": "<ul><li>$a = 0.389\\ \\text{nm}$</li><li>$V_{cell} = 0.0588\\ \\text{nm}^3 \\approx 0.059\\ \\text{nm}^3 = 5.88\\times10^{-23}\\ \\text{cm}^3$</li></ul>",
+     "solution_html": "<h4 class=\"step-title\">Contact along the face diagonal</h4>\n<p>On one face the diagonal runs corner (Ba²⁺) – face centre (O²⁻) – corner (Ba²⁺). The diagonal of a square of side $a$ is the hypotenuse of a right triangle with two legs $a$, so its length is $\\sqrt{a^2 + a^2} = \\sqrt2\\,a$. Along it lie one Ba²⁺ radius, one O²⁻ diameter and another Ba²⁺ radius:</p>\n<div class=\"math-block\">$$\\sqrt2\\,a = r_{Ba} + 2r_O + r_{Ba} = 2r_{Ba} + 2r_O$$</div>\n<div class=\"math-block\">$$a = \\frac{2(0.135) + 2(0.140)}{\\sqrt2} = \\frac{0.550}{1.4142} = 0.389\\ \\text{nm}$$</div>\n<h4 class=\"step-title\">Check that Ti⁴⁺ fits</h4>\n<p>The Ti⁴⁺–O²⁻ distance runs from the body centre to a face centre, of length $a/2 = 0.1945\\ \\text{nm}$. It must be at least $r_{Ti} + r_O = 0.040 + 0.140 = 0.180\\ \\text{nm}$: it is ($0.1945 &gt; 0.180$), so the Ba–O contact, not the Ti–O one, fixes $a$.</p>\n<h4 class=\"step-title\">Volume of the cell</h4>\n<div class=\"math-block\">$$V_{cell} = a^3 = (0.389)^3 = 0.0588\\ \\text{nm}^3 \\approx 0.059\\ \\text{nm}^3$$</div>\n<p>With $1\\ \\text{nm} = 10^{-7}\\ \\text{cm}$, $1\\ \\text{nm}^3 = 10^{-21}\\ \\text{cm}^3$, so $V_{cell} = 5.88\\times10^{-23}\\ \\text{cm}^3$.</p>"
+    },
+    {
+     "label": "b",
+     "points": 1.0,
+     "prompt_html": "<p>The volumetric density expressed in g/cm³.</p>",
+     "hint_html": "<p>Count the ions in the cell with the share of each position (corner 1/8, face 1/2, body centre 1), add their molar masses and divide by $N_A V_{cell}$.</p>",
+     "checkpoint_html": "<ul><li>Per cell: 1 Ba²⁺, 3 O²⁻, 1 Ti⁴⁺ (one BaTiO₃ formula unit)</li><li>$\\rho = 6.58\\ \\text{g/cm}^3$ (the key, with $V_{cell}$ rounded to $5.9\\times10^{-23}\\ \\text{cm}^3$: $6.56\\ \\text{g/cm}^3$)</li></ul>",
+     "solution_html": "<h4 class=\"step-title\">Ions in the cell</h4>\n<ul><li>Ba²⁺ at the 8 corners, each shared by 8 cells: $8\\times\\frac18 = 1$.</li><li>O²⁻ at the 6 face centres, each shared by 2 cells: $6\\times\\frac12 = 3$.</li><li>Ti⁴⁺ at the body centre, not shared: $1$.</li></ul>\n<p>The cell holds one BaTiO₃ unit and is neutral: $+2 + 4 - 3\\times2 = 0$.</p>\n<h4 class=\"step-title\">Density</h4>\n<div class=\"math-block\">$$\\rho = \\frac{1\\cdot M_{Ba} + 3\\cdot M_O + 1\\cdot M_{Ti}}{N_A\\,V_{cell}} = \\frac{137.33 + 3(16.00) + 47.90}{(6.023\\times10^{23})(5.88\\times10^{-23})} = \\frac{233.23\\ \\text{g/mol}}{35.43\\ \\text{cm}^3/\\text{mol}} = 6.58\\ \\text{g/cm}^3$$</div>\n<p>Units: $(\\text{g/mol})/(\\text{mol}^{-1}\\cdot\\text{cm}^3) = \\text{g/cm}^3$.</p>\n<div class=\"callout callout-warning\"><div class=\"callout-title\">Discrepancy with the official solution</div><p>The key rounds the cell volume to $0.059\\ \\text{nm}^3$ before dividing and gets $\\rho = 6.56\\ \\text{g/cm}^3$. Kept unrounded ($a = 0.3889\\ \\text{nm}$, $V_{cell} = 5.882\\times10^{-23}\\ \\text{cm}^3$) the density is $6.58\\ \\text{g/cm}^3$. Both answers come from the same method; the difference is rounding only.</p></div>"
+    }
+   ],
+   "interpretation_html": "<ul><li>The cell holds exactly one formula unit, so the density is just the formula mass over $N_A$ times the cell volume. Only one of the four octahedral sites of the FCC cell is filled because the other three, at the edge centres, would sit next to Ba²⁺; filling one in four also keeps the charge balance of BaTiO₃.</li><li>Limiting checks: the measured density of BaTiO₃ is about 6.0 g/cm³ (extension), close to the hard-sphere estimate; the contact model slightly overestimates the density when the real cell is a little larger.</li><li>Common mistakes: using the edge as the contact, $a = 2r_{Ba} + 2r_O = 0.550\\ \\text{nm}$ (a cell 2.8 times larger in volume, density 2.33 g/cm³); taking 4 Ba and 4 O as in a plain FCC of one kind of ion; forgetting $1\\ \\text{nm}^3 = 10^{-21}\\ \\text{cm}^3$.</li></ul>",
+   "figures": [],
+   "verify": [
+    {
+     "label": "a (nm)",
+     "expr": "(2*0.135 + 2*0.140)/2**0.5",
+     "stated": 0.389,
+     "text": "0.389"
+    },
+    {
+     "label": "a / 2 (nm)",
+     "expr": "(2*0.135 + 2*0.140)/2**0.5/2",
+     "stated": 0.1945,
+     "text": "0.1945"
+    },
+    {
+     "label": "V_cell (nm^3)",
+     "expr": "((2*0.135 + 2*0.140)/2**0.5)**3",
+     "stated": 0.0588,
+     "text": "0.0588"
+    },
+    {
+     "label": "formula mass (g/mol)",
+     "expr": "137.33 + 3*16.00 + 47.90",
+     "stated": 233.23,
+     "text": "233.23"
+    },
+    {
+     "label": "N_A V (cm^3/mol)",
+     "expr": "6.023e23*((2*0.135 + 2*0.140)/2**0.5)**3*1e-21",
+     "stated": 35.43,
+     "text": "35.43"
+    },
+    {
+     "label": "rho (g/cm^3)",
+     "expr": "(137.33 + 3*16.00 + 47.90)/(6.023e23*((2*0.135 + 2*0.140)/2**0.5)**3*1e-21)",
+     "stated": 6.58,
+     "text": "6.58"
+    },
+    {
+     "label": "rho key rounding (g/cm^3)",
+     "expr": "(137.33 + 3*16.00 + 47.90)/(6.023e23*5.9e-23)",
+     "stated": 6.56,
+     "text": "6.56"
+    },
+    {
+     "label": "wrong edge contact rho (g/cm^3)",
+     "expr": "(137.33 + 3*16.00 + 47.90)/(6.023e23*(2*0.135 + 2*0.140)**3*1e-21)",
+     "stated": 2.33,
+     "text": "2.33"
+    }
+   ]
+  },
+  {
+   "id": "P39",
+   "category": "mt3_problem",
+   "archetype": "composite-test3",
+   "theme": "composite-test3",
+   "level": "standard",
+   "unit": 10,
+   "title": "Test 3 twin: E-glass-epoxy rod",
+   "difficulty": 1,
+   "points": 3.0,
+   "time_minutes": 15,
+   "tags": [
+    "midterm-3",
+    "unit-10",
+    "composite-materials",
+    "rule-of-mixtures",
+    "isostrain",
+    "isostress"
+   ],
+   "official": false,
+   "source": "Problem written for the bank as a twin of Problem 1 of Assessment Test 3 2023-24 (group 45); not an official exercise. Verified with tools/materials_bank/verify_mt3.py",
+   "vault_note": "vault/02 - Aerospace Materials I/Problem Bank/Problem - Bank P39 - Test 3 Twin E-glass Epoxy Rod.md",
+   "statement_html": "<p>Consider a glass fibre-reinforced epoxy matrix composite with a 55% volume fraction of the fibres:</p>\n<div class=\"table-container\"><table class=\"data-table\"><thead><tr><th>Material</th><th style=\"text-align:right\">E (GPa)</th><th style=\"text-align:right\">σ (MPa)</th><th style=\"text-align:right\">ρ (g/cm³)</th></tr></thead><tbody><tr><td>Epoxy matrix</td><td style=\"text-align:right\">3.2</td><td style=\"text-align:right\">68.0</td><td style=\"text-align:right\">1.20</td></tr><tr><td>E-glass fibre</td><td style=\"text-align:right\">72.5</td><td style=\"text-align:right\">3450.0</td><td style=\"text-align:right\">2.58</td></tr></tbody></table></div>\n<p>(a) Determine the modulus of elasticity in the longitudinal and transverse directions. (b) Estimate the specific tensile strength of the composite. (c) If a cylindrical rod with a diameter of 10 mm made of this composite is stressed in the longitudinal direction to 40 MPa, determine the forces in the fibre and matrix phases, respectively. Assume isostrain conditions.</p>",
+   "setup_html": "<h4 class=\"step-title\">Data table</h4>\n<div class=\"table-container\"><table class=\"data-table\"><thead><tr><th>Quantity</th><th>Symbol</th><th style=\"text-align:right\">Value given</th><th style=\"text-align:right\">In SI</th></tr></thead><tbody><tr><td>Fibre volume fraction</td><td>$V_f$</td><td style=\"text-align:right\">$55\\ \\%$</td><td style=\"text-align:right\">$0.55$ (dimensionless)</td></tr><tr><td>Matrix volume fraction</td><td>$V_m$</td><td style=\"text-align:right\">$1 - V_f = 45\\ \\%$</td><td style=\"text-align:right\">$0.45$ (dimensionless)</td></tr><tr><td>Matrix modulus</td><td>$E_m$</td><td style=\"text-align:right\">$3.2\\ \\text{GPa}$</td><td style=\"text-align:right\">$3.2\\times10^{9}\\ \\text{Pa}$</td></tr><tr><td>Fibre modulus</td><td>$E_f$</td><td style=\"text-align:right\">$72.5\\ \\text{GPa}$</td><td style=\"text-align:right\">$72.5\\times10^{9}\\ \\text{Pa}$</td></tr><tr><td>Matrix tensile strength</td><td>$\\sigma_m$</td><td style=\"text-align:right\">$68.0\\ \\text{MPa}$</td><td style=\"text-align:right\">$68\\times10^{6}\\ \\text{Pa}$</td></tr><tr><td>Fibre tensile strength</td><td>$\\sigma_f$</td><td style=\"text-align:right\">$3450.0\\ \\text{MPa}$</td><td style=\"text-align:right\">$3450\\times10^{6}\\ \\text{Pa}$</td></tr><tr><td>Matrix density</td><td>$\\rho_m$</td><td style=\"text-align:right\">$1.20\\ \\text{g/cm}^3$</td><td style=\"text-align:right\">$1200\\ \\text{kg/m}^3$</td></tr><tr><td>Fibre density</td><td>$\\rho_f$</td><td style=\"text-align:right\">$2.58\\ \\text{g/cm}^3$</td><td style=\"text-align:right\">$2580\\ \\text{kg/m}^3$</td></tr><tr><td>Rod diameter (part c)</td><td>$d$</td><td style=\"text-align:right\">$10\\ \\text{mm}$</td><td style=\"text-align:right\">$0.01\\ \\text{m}$</td></tr><tr><td>Longitudinal stress (part c)</td><td>$\\sigma_C$</td><td style=\"text-align:right\">$40\\ \\text{MPa}$</td><td style=\"text-align:right\">$40\\times10^{6}\\ \\text{Pa}$</td></tr></tbody></table></div>\n<h4 class=\"step-title\">Model</h4>\n<ul><li>Longitudinal loading is isostrain: $\\varepsilon_C = \\varepsilon_f = \\varepsilon_m$, so $E_{C\\parallel} = E_m V_m + E_f V_f$ and $\\sigma_C = \\sigma_m V_m + \\sigma_f V_f$ [Session 22, Slides 21–22 and 26].</li><li>Transverse loading is isostress: $\\sigma_C = \\sigma_f = \\sigma_m$, so $\\dfrac{1}{E_{C\\perp}} = \\dfrac{V_f}{E_f} + \\dfrac{V_m}{E_m}$, that is $E_{C\\perp} = \\dfrac{E_f E_m}{E_m V_f + E_f V_m}$ [Session 22, Slides 23–24].</li><li>Composite density by the rule of mixtures, $\\rho_C = \\rho_m V_m + \\rho_f V_f$ [Session 22, Slide 27]; specific strength $\\sigma_C/\\rho_C$ [Session 21, Slide 43].</li><li>Hypotheses: no porosity ($V_f + V_m = 1$), continuous aligned fibres, both phases linear elastic, perfect bonding.</li></ul>",
+   "subquestions": [
+    {
+     "label": "a",
+     "points": 1.0,
+     "prompt_html": "<p>Determine the modulus of elasticity in the longitudinal and transverse directions.</p>",
+     "hint_html": "<p>Along the fibres both phases stretch together (isostrain); across them both carry the same stress (isostress). Get both volume fractions first, with $V_f + V_m = 1$.</p>",
+     "checkpoint_html": "<ul><li>$E_{C\\parallel} = 41.31\\ \\text{GPa}$</li><li>$E_{C\\perp} = 6.75\\ \\text{GPa}$</li></ul>",
+     "solution_html": "<h4 class=\"step-title\">Volume fractions</h4>\n<p>The statement gives the fibre fraction, $V_f = 0.55$, so with no porosity $V_m = 1 - V_f = 1 - 0.55 = 0.45$.</p>\n<h4 class=\"step-title\">Longitudinal modulus (isostrain)</h4>\n<div class=\"math-block\">$$E_{C\\parallel} = E_m V_m + E_f V_f = (3.2)(0.45) + (72.5)(0.55) = 1.44 + 39.875 = 41.31\\ \\text{GPa}$$</div>\n<h4 class=\"step-title\">Transverse modulus (isostress)</h4>\n<div class=\"math-block\">$$E_{C\\perp} = \\frac{E_f E_m}{E_m V_f + E_f V_m} = \\frac{(72.5)(3.2)}{(3.2)(0.55) + (72.5)(0.45)} = \\frac{232}{1.76 + 32.625} = \\frac{232}{34.385} = 6.75\\ \\text{GPa}$$</div>\n<p>Units: $\\text{GPa}\\cdot\\text{GPa}/\\text{GPa} = \\text{GPa}$. The two moduli differ by a factor $E_{C\\parallel}/E_{C\\perp} = 6.1$: the composite is strongly anisotropic.</p>"
+    },
+    {
+     "label": "b",
+     "points": 1.0,
+     "prompt_html": "<p>Estimate the specific tensile strength of the composite.</p>",
+     "hint_html": "<p>Specific strength is strength divided by density. Get both by the rule of mixtures, then put the density in $\\text{kg/m}^3$ so the result comes out in $\\text{N}\\cdot\\text{m/kg}$.</p>",
+     "checkpoint_html": "<ul><li>$\\sigma_C = 1928.1\\ \\text{MPa}$</li><li>$\\rho_C = 1.959\\ \\text{g/cm}^3 = 1959\\ \\text{kg/m}^3$</li><li>$\\sigma_C/\\rho_C = 984.2\\ \\text{kN}\\cdot\\text{m/kg}$</li></ul>",
+     "solution_html": "<h4 class=\"step-title\">Tensile strength of the composite</h4>\n<div class=\"math-block\">$$\\sigma_C = \\sigma_m V_m + \\sigma_f V_f = (68)(0.45) + (3450)(0.55) = 30.6 + 1897.5 = 1928.1\\ \\text{MPa}$$</div>\n<h4 class=\"step-title\">Density of the composite</h4>\n<div class=\"math-block\">$$\\rho_C = \\rho_m V_m + \\rho_f V_f = (1.20)(0.45) + (2.58)(0.55) = 0.54 + 1.419 = 1.959\\ \\text{g/cm}^3 = 1959\\ \\text{kg/m}^3$$</div>\n<h4 class=\"step-title\">Specific tensile strength</h4>\n<div class=\"math-block\">$$\\frac{\\sigma_C}{\\rho_C} = \\frac{1928.1\\times10^{6}\\ \\text{Pa}}{1959\\ \\text{kg/m}^3} = 9.842\times10^{5}\\ \\frac{\\text{N}\\cdot\\text{m}}{\\text{kg}} = 984.2\\ \\frac{\\text{kN}\\cdot\\text{m}}{\\text{kg}}$$</div>\n<p>Units: $\\text{Pa}/(\\text{kg/m}^3) = (\\text{N/m}^2)(\\text{m}^3/\\text{kg}) = \\text{N}\\cdot\\text{m/kg}$.</p>"
+    },
+    {
+     "label": "c",
+     "points": 1.0,
+     "prompt_html": "<p>If a cylindrical rod with a diameter of 10 mm made of this composite is stressed in the longitudinal direction to 40 MPa, determine the forces in the fibre and matrix phases, respectively. Assume isostrain conditions.</p>",
+     "hint_html": "<p>Find the total force $F_C = \\sigma_C A$. Under isostrain each phase carries a share of the force proportional to $E_i V_i$, so $F_f/F_C = E_f V_f/E_{C\\parallel}$.</p>",
+     "checkpoint_html": "<ul><li>$A = 7.854\\times10^{-5}\\ \\text{m}^2$, $F_C = 3142\\ \\text{N}$</li><li>$F_f/F_C = 0.9651$</li><li>$F_f = 3032\\ \\text{N}$, $F_m = 109\\ \\text{N}$</li></ul>",
+     "solution_html": "<h4 class=\"step-title\">Total force on the rod</h4>\n<div class=\"math-block\">$$r = \\frac{10}{2} = 5\\ \\text{mm} = 0.005\\ \\text{m}, \\qquad A = \\pi r^2 = \\pi(0.005)^2 = 7.854\\times10^{-5}\\ \\text{m}^2$$</div>\n<div class=\"math-block\">$$F_C = \\sigma_C A = (40\\times10^{6})(7.854\\times10^{-5}) = 3142\\ \\text{N}$$</div>\n<h4 class=\"step-title\">Share of the fibres</h4>\n<p>Each phase carries $F_i = \\sigma_i A_i$, with $\\sigma_i = E_i\\varepsilon$ (same strain, isostrain) and $A_i = V_i A$ (aligned fibres: area fraction equals volume fraction). Dividing by $F_C = E_{C\\parallel}\\varepsilon A$:</p>\n<div class=\"math-block\">$$\\frac{F_f}{F_C} = \\frac{E_f V_f}{E_{C\\parallel}} = \\frac{(72.5)(0.55)}{41.31} = 0.9651$$</div>\n<h4 class=\"step-title\">Forces in fibre and matrix</h4>\n<div class=\"math-block\">$$F_f = 0.9651\\,F_C = 0.9651 \\times 3142 = 3032\\ \\text{N}$$</div>\n<p>Since $F_C = F_f + F_m$:</p>\n<div class=\"math-block\">$$F_m = F_C - F_f = 3142 - 3032 = 109\\ \\text{N}$$</div>\n<p>Check: $F_m/F_C = E_m V_m/E_{C\\parallel} = (3.2)(0.45)/41.31 = 0.0349$, and $0.0349 \\times 3142 = 109\\ \\text{N}$.</p>"
+    }
+   ],
+   "interpretation_html": "<ul><li>The fibres take 96.5 % of the load although they are 55 % of the volume, because the load splits in proportion to $E_i V_i$, not to $V_i$. The strain is $\\varepsilon = \\sigma_C/E_{C\\parallel} = 9.682\times10^{-4}$, so the fibre stress is 70.2 MPa and the matrix stress 3.10 MPa, below the strengths 3450 and 68 MPa.</li><li>Limiting cases: with $V_f \\to 0$ every result returns to the matrix ($E = 3.2\\ \\text{GPa}$, $F_m = F_C$); with $E_m \\to 0$, $E_{C\\parallel} \\to V_f E_f = 39.875\\ \\text{GPa}$, $F_f \\to F_C$ and $E_{C\\perp} \\to 0$.</li><li>Common mistakes: splitting the force by volume ($F_f = 0.55\\,F_C = 1728\\ \\text{N}$); using the isostrain formula across the fibres (41.31 GPa instead of 6.75 GPa); dividing MPa by $\\text{g/cm}^3$ without converting; using the diameter instead of the radius in $\\pi r^2$ (four times the area).</li></ul>",
+   "figures": [],
+   "verify": [
+    {
+     "label": "E_par (GPa)",
+     "expr": "3.2*0.45 + 72.5*0.55",
+     "stated": 41.31,
+     "text": "41.31"
+    },
+    {
+     "label": "E_perp (GPa)",
+     "expr": "72.5*3.2/(3.2*0.55 + 72.5*0.45)",
+     "stated": 6.75,
+     "text": "6.75"
+    },
+    {
+     "label": "sigma_C composite (MPa)",
+     "expr": "68*0.45 + 3450*0.55",
+     "stated": 1928.1,
+     "text": "1928.1"
+    },
+    {
+     "label": "rho_C (kg/m^3)",
+     "expr": "1200*0.45 + 2580*0.55",
+     "stated": 1959.0,
+     "text": "1959"
+    },
+    {
+     "label": "specific strength (kN*m/kg)",
+     "expr": "(68*0.45 + 3450*0.55)*1e6/(1200*0.45 + 2580*0.55)/1e3",
+     "stated": 984.2,
+     "text": "984.2"
+    },
+    {
+     "label": "A (m^2)",
+     "expr": "pi*0.005**2",
+     "stated": 7.854e-05,
+     "text": "7.854e-05"
+    },
+    {
+     "label": "F_C (N)",
+     "expr": "40e6*pi*0.005**2",
+     "stated": 3142.0,
+     "text": "3142"
+    },
+    {
+     "label": "F_f over F_C",
+     "expr": "72.5*0.55/(3.2*0.45 + 72.5*0.55)",
+     "stated": 0.9651,
+     "text": "0.9651"
+    },
+    {
+     "label": "F_f (N)",
+     "expr": "40e6*pi*0.005**2*72.5*0.55/(3.2*0.45 + 72.5*0.55)",
+     "stated": 3032.0,
+     "text": "3032"
+    },
+    {
+     "label": "F_m (N)",
+     "expr": "40e6*pi*0.005**2*3.2*0.45/(3.2*0.45 + 72.5*0.55)",
+     "stated": 109.0,
+     "text": "109"
+    },
+    {
+     "label": "anisotropy E_par over E_perp",
+     "expr": "(3.2*0.45 + 72.5*0.55)/(72.5*3.2/(3.2*0.55 + 72.5*0.45))",
+     "stated": 6.1,
+     "text": "6.1"
+    }
+   ]
+  },
+  {
+   "id": "P40",
+   "category": "mt3_problem",
+   "archetype": "composite-test3",
+   "theme": "composite-test3",
+   "level": "standard",
+   "unit": 10,
+   "title": "Test 3 twin: aramid-epoxy rod under axial force",
+   "difficulty": 2,
+   "points": 3.0,
+   "time_minutes": 15,
+   "tags": [
+    "midterm-3",
+    "unit-10",
+    "composite-materials",
+    "rule-of-mixtures",
+    "isostrain",
+    "isostress"
+   ],
+   "official": false,
+   "source": "Problem written for the bank as a twin of Problem 1 of Assessment Test 3 2023-24 (group 45); not an official exercise. Verified with tools/materials_bank/verify_mt3.py",
+   "vault_note": "vault/02 - Aerospace Materials I/Problem Bank/Problem - Bank P40 - Test 3 Twin Aramid Epoxy Rod Axial Force.md",
+   "statement_html": "<p>Consider a aramid fibre-reinforced epoxy matrix composite with a 45% volume fraction of the matrix:</p>\n<div class=\"table-container\"><table class=\"data-table\"><thead><tr><th>Material</th><th style=\"text-align:right\">E (GPa)</th><th style=\"text-align:right\">σ (MPa)</th><th style=\"text-align:right\">ρ (g/cm³)</th></tr></thead><tbody><tr><td>Epoxy matrix</td><td style=\"text-align:right\">3.2</td><td style=\"text-align:right\">68.0</td><td style=\"text-align:right\">1.20</td></tr><tr><td>Aramid (Kevlar 49) fibre</td><td style=\"text-align:right\">131.0</td><td style=\"text-align:right\">3600.0</td><td style=\"text-align:right\">1.44</td></tr></tbody></table></div>\n<p>(a) Determine the modulus of elasticity in the longitudinal and transverse directions. (b) Estimate the specific tensile strength of the composite. (c) If a cylindrical rod with a diameter of 8 mm made of this composite is loaded in the longitudinal direction by a total axial force of 8.0 kN, determine the stress in each phase and the forces carried by the fibre and matrix phases, respectively. Assume isostrain conditions.</p>",
+   "setup_html": "<h4 class=\"step-title\">Data table</h4>\n<div class=\"table-container\"><table class=\"data-table\"><thead><tr><th>Quantity</th><th>Symbol</th><th style=\"text-align:right\">Value given</th><th style=\"text-align:right\">In SI</th></tr></thead><tbody><tr><td>Matrix volume fraction</td><td>$V_m$</td><td style=\"text-align:right\">$45\\ \\%$</td><td style=\"text-align:right\">$0.45$ (dimensionless)</td></tr><tr><td>Fibre volume fraction</td><td>$V_f$</td><td style=\"text-align:right\">$1 - V_m = 55\\ \\%$</td><td style=\"text-align:right\">$0.55$ (dimensionless)</td></tr><tr><td>Matrix modulus</td><td>$E_m$</td><td style=\"text-align:right\">$3.2\\ \\text{GPa}$</td><td style=\"text-align:right\">$3.2\\times10^{9}\\ \\text{Pa}$</td></tr><tr><td>Fibre modulus</td><td>$E_f$</td><td style=\"text-align:right\">$131.0\\ \\text{GPa}$</td><td style=\"text-align:right\">$131\\times10^{9}\\ \\text{Pa}$</td></tr><tr><td>Matrix tensile strength</td><td>$\\sigma_m$</td><td style=\"text-align:right\">$68.0\\ \\text{MPa}$</td><td style=\"text-align:right\">$68\\times10^{6}\\ \\text{Pa}$</td></tr><tr><td>Fibre tensile strength</td><td>$\\sigma_f$</td><td style=\"text-align:right\">$3600.0\\ \\text{MPa}$</td><td style=\"text-align:right\">$3600\\times10^{6}\\ \\text{Pa}$</td></tr><tr><td>Matrix density</td><td>$\\rho_m$</td><td style=\"text-align:right\">$1.20\\ \\text{g/cm}^3$</td><td style=\"text-align:right\">$1200\\ \\text{kg/m}^3$</td></tr><tr><td>Fibre density</td><td>$\\rho_f$</td><td style=\"text-align:right\">$1.44\\ \\text{g/cm}^3$</td><td style=\"text-align:right\">$1440\\ \\text{kg/m}^3$</td></tr><tr><td>Rod diameter (part c)</td><td>$d$</td><td style=\"text-align:right\">$8\\ \\text{mm}$</td><td style=\"text-align:right\">$0.008\\ \\text{m}$</td></tr><tr><td>Total axial force (part c)</td><td>$F_C$</td><td style=\"text-align:right\">$8.0\\ \\text{kN}$</td><td style=\"text-align:right\">$8000\\ \\text{N}$</td></tr></tbody></table></div>\n<h4 class=\"step-title\">Model</h4>\n<ul><li>Longitudinal loading is isostrain: $\\varepsilon_C = \\varepsilon_f = \\varepsilon_m$, so $E_{C\\parallel} = E_m V_m + E_f V_f$ and $\\sigma_C = \\sigma_m V_m + \\sigma_f V_f$ [Session 22, Slides 21–22 and 26].</li><li>Transverse loading is isostress: $\\sigma_C = \\sigma_f = \\sigma_m$, so $\\dfrac{1}{E_{C\\perp}} = \\dfrac{V_f}{E_f} + \\dfrac{V_m}{E_m}$, that is $E_{C\\perp} = \\dfrac{E_f E_m}{E_m V_f + E_f V_m}$ [Session 22, Slides 23–24].</li><li>Composite density by the rule of mixtures, $\\rho_C = \\rho_m V_m + \\rho_f V_f$ [Session 22, Slide 27]; specific strength $\\sigma_C/\\rho_C$ [Session 21, Slide 43].</li><li>Hypotheses: no porosity ($V_f + V_m = 1$), continuous aligned fibres, both phases linear elastic, perfect bonding.</li></ul>",
+   "subquestions": [
+    {
+     "label": "a",
+     "points": 1.0,
+     "prompt_html": "<p>Determine the modulus of elasticity in the longitudinal and transverse directions.</p>",
+     "hint_html": "<p>Along the fibres both phases stretch together (isostrain); across them both carry the same stress (isostress). Get both volume fractions first, with $V_f + V_m = 1$.</p>",
+     "checkpoint_html": "<ul><li>$E_{C\\parallel} = 73.49\\ \\text{GPa}$</li><li>$E_{C\\perp} = 6.90\\ \\text{GPa}$</li></ul>",
+     "solution_html": "<h4 class=\"step-title\">Volume fractions</h4>\n<p>The statement gives the matrix fraction, $V_m = 0.45$, so with no porosity $V_f = 1 - V_m = 1 - 0.45 = 0.55$.</p>\n<h4 class=\"step-title\">Longitudinal modulus (isostrain)</h4>\n<div class=\"math-block\">$$E_{C\\parallel} = E_m V_m + E_f V_f = (3.2)(0.45) + (131)(0.55) = 1.44 + 72.05 = 73.49\\ \\text{GPa}$$</div>\n<h4 class=\"step-title\">Transverse modulus (isostress)</h4>\n<div class=\"math-block\">$$E_{C\\perp} = \\frac{E_f E_m}{E_m V_f + E_f V_m} = \\frac{(131)(3.2)}{(3.2)(0.55) + (131)(0.45)} = \\frac{419.2}{1.76 + 58.95} = \\frac{419.2}{60.71} = 6.90\\ \\text{GPa}$$</div>\n<p>Units: $\\text{GPa}\\cdot\\text{GPa}/\\text{GPa} = \\text{GPa}$. The two moduli differ by a factor $E_{C\\parallel}/E_{C\\perp} = 10.6$: the composite is strongly anisotropic.</p>"
+    },
+    {
+     "label": "b",
+     "points": 1.0,
+     "prompt_html": "<p>Estimate the specific tensile strength of the composite.</p>",
+     "hint_html": "<p>Specific strength is strength divided by density. Get both by the rule of mixtures, then put the density in $\\text{kg/m}^3$ so the result comes out in $\\text{N}\\cdot\\text{m/kg}$.</p>",
+     "checkpoint_html": "<ul><li>$\\sigma_C = 2010.6\\ \\text{MPa}$</li><li>$\\rho_C = 1.332\\ \\text{g/cm}^3 = 1332\\ \\text{kg/m}^3$</li><li>$\\sigma_C/\\rho_C = 1509.5\\ \\text{kN}\\cdot\\text{m/kg}$</li></ul>",
+     "solution_html": "<h4 class=\"step-title\">Tensile strength of the composite</h4>\n<div class=\"math-block\">$$\\sigma_C = \\sigma_m V_m + \\sigma_f V_f = (68)(0.45) + (3600)(0.55) = 30.6 + 1980 = 2010.6\\ \\text{MPa}$$</div>\n<h4 class=\"step-title\">Density of the composite</h4>\n<div class=\"math-block\">$$\\rho_C = \\rho_m V_m + \\rho_f V_f = (1.20)(0.45) + (1.44)(0.55) = 0.54 + 0.792 = 1.332\\ \\text{g/cm}^3 = 1332\\ \\text{kg/m}^3$$</div>\n<h4 class=\"step-title\">Specific tensile strength</h4>\n<div class=\"math-block\">$$\\frac{\\sigma_C}{\\rho_C} = \\frac{2010.6\\times10^{6}\\ \\text{Pa}}{1332\\ \\text{kg/m}^3} = 1.509\times10^{6}\\ \\frac{\\text{N}\\cdot\\text{m}}{\\text{kg}} = 1509.5\\ \\frac{\\text{kN}\\cdot\\text{m}}{\\text{kg}}$$</div>\n<p>Units: $\\text{Pa}/(\\text{kg/m}^3) = (\\text{N/m}^2)(\\text{m}^3/\\text{kg}) = \\text{N}\\cdot\\text{m/kg}$.</p>"
+    },
+    {
+     "label": "c",
+     "points": 1.0,
+     "prompt_html": "<p>If a cylindrical rod with a diameter of 8 mm made of this composite is loaded in the longitudinal direction by a total axial force of 8.0 kN, determine the stress in each phase and the forces carried by the fibre and matrix phases, respectively. Assume isostrain conditions.</p>",
+     "hint_html": "<p>The force is given, so find first the stress $\\sigma_C = F_C/A$. Under isostrain each phase carries a share of the force proportional to $E_i V_i$, so $F_f/F_C = E_f V_f/E_{C\\parallel}$.</p>",
+     "checkpoint_html": "<ul><li>$A = 5.027\\times10^{-5}\\ \\text{m}^2$, $\\sigma_C = 159.2\\ \\text{MPa}$</li><li>$F_f/F_C = 0.9804$</li><li>$F_f = 7843\\ \\text{N}$, $F_m = 157\\ \\text{N}$</li><li>$\\sigma_f = 283.7\\ \\text{MPa}$, $\\sigma_m = 6.93\\ \\text{MPa}$</li></ul>",
+     "solution_html": "<h4 class=\"step-title\">Area and stress on the rod</h4>\n<div class=\"math-block\">$$r = \\frac{8}{2} = 4\\ \\text{mm} = 0.004\\ \\text{m}, \\qquad A = \\pi r^2 = \\pi(0.004)^2 = 5.027\\times10^{-5}\\ \\text{m}^2$$</div>\n<p>The applied force is $F_C = 8.0\\ \\text{kN} = 8000\\ \\text{N}$, so the longitudinal stress is</p>\n<div class=\"math-block\">$$\\sigma_C = \\frac{F_C}{A} = \\frac{8000}{5.027\\times10^{-5}} = 1.592\\times10^{8}\\ \\text{Pa} = 159.2\\ \\text{MPa}$$</div>\n<h4 class=\"step-title\">Share of the fibres</h4>\n<p>Each phase carries $F_i = \\sigma_i A_i$, with $\\sigma_i = E_i\\varepsilon$ (same strain, isostrain) and $A_i = V_i A$ (aligned fibres: area fraction equals volume fraction). Dividing by $F_C = E_{C\\parallel}\\varepsilon A$:</p>\n<div class=\"math-block\">$$\\frac{F_f}{F_C} = \\frac{E_f V_f}{E_{C\\parallel}} = \\frac{(131)(0.55)}{73.49} = 0.9804$$</div>\n<h4 class=\"step-title\">Forces in fibre and matrix</h4>\n<div class=\"math-block\">$$F_f = 0.9804\\,F_C = 0.9804 \\times 8000 = 7843\\ \\text{N}$$</div>\n<p>Since $F_C = F_f + F_m$:</p>\n<div class=\"math-block\">$$F_m = F_C - F_f = 8000 - 7843 = 157\\ \\text{N}$$</div>\n<p>Check: $F_m/F_C = E_m V_m/E_{C\\parallel} = (3.2)(0.45)/73.49 = 0.0196$, and $0.0196 \\times 8000 = 157\\ \\text{N}$.</p>\n<h4 class=\"step-title\">Stress in each phase</h4>\n<p>Under isostrain both phases have the strain $\\varepsilon = \\sigma_C/E_{C\\parallel} = (159.2\\times10^{6})/(73.49\\times10^{9}) = 2.166\times10^{-3}$ (dimensionless), so</p>\n<div class=\"math-block\">$$\\sigma_f = E_f\\varepsilon = (131\\times10^{9})(2.166\times10^{-3}) = 283.7\\ \\text{MPa}, \\qquad \\sigma_m = E_m\\varepsilon = (3.2\\times10^{9})(2.166\times10^{-3}) = 6.93\\ \\text{MPa}$$</div>\n<p>Check: $\\sigma_f V_f + \\sigma_m V_m = (283.7)(0.55) + (6.93)(0.45) = 159.2\\ \\text{MPa} = \\sigma_C$.</p>"
+    }
+   ],
+   "interpretation_html": "<ul><li>The fibres take 98.0 % of the load although they are 55 % of the volume, because the load splits in proportion to $E_i V_i$, not to $V_i$. The strain is $\\varepsilon = \\sigma_C/E_{C\\parallel} = 2.166\times10^{-3}$, so the fibre stress is 283.7 MPa and the matrix stress 6.93 MPa, below the strengths 3600 and 68 MPa.</li><li>Limiting cases: with $V_f \\to 0$ every result returns to the matrix ($E = 3.2\\ \\text{GPa}$, $F_m = F_C$); with $E_m \\to 0$, $E_{C\\parallel} \\to V_f E_f = 72.05\\ \\text{GPa}$, $F_f \\to F_C$ and $E_{C\\perp} \\to 0$.</li><li>Common mistakes: splitting the force by volume ($F_f = 0.55\\,F_C = 4400\\ \\text{N}$); using the isostrain formula across the fibres (73.49 GPa instead of 6.90 GPa); dividing MPa by $\\text{g/cm}^3$ without converting; using the diameter instead of the radius in $\\pi r^2$ (four times the area).</li></ul>",
+   "figures": [],
+   "verify": [
+    {
+     "label": "E_par (GPa)",
+     "expr": "3.2*0.45 + 131*0.55",
+     "stated": 73.49,
+     "text": "73.49"
+    },
+    {
+     "label": "E_perp (GPa)",
+     "expr": "131*3.2/(3.2*0.55 + 131*0.45)",
+     "stated": 6.9,
+     "text": "6.90"
+    },
+    {
+     "label": "sigma_C composite (MPa)",
+     "expr": "68*0.45 + 3600*0.55",
+     "stated": 2010.6,
+     "text": "2010.6"
+    },
+    {
+     "label": "rho_C (kg/m^3)",
+     "expr": "1200*0.45 + 1440*0.55",
+     "stated": 1332.0,
+     "text": "1332"
+    },
+    {
+     "label": "specific strength (kN*m/kg)",
+     "expr": "(68*0.45 + 3600*0.55)*1e6/(1200*0.45 + 1440*0.55)/1e3",
+     "stated": 1509.5,
+     "text": "1509.5"
+    },
+    {
+     "label": "A (m^2)",
+     "expr": "pi*0.004**2",
+     "stated": 5.027e-05,
+     "text": "5.027e-05"
+    },
+    {
+     "label": "sigma_C applied (MPa)",
+     "expr": "8000/(pi*0.004**2)/1e6",
+     "stated": 159.2,
+     "text": "159.2"
+    },
+    {
+     "label": "F_C (N)",
+     "expr": "8.0e3",
+     "stated": 8000.0,
+     "text": "8000"
+    },
+    {
+     "label": "F_f over F_C",
+     "expr": "131*0.55/(3.2*0.45 + 131*0.55)",
+     "stated": 0.9804,
+     "text": "0.9804"
+    },
+    {
+     "label": "F_f (N)",
+     "expr": "8000*131*0.55/(3.2*0.45 + 131*0.55)",
+     "stated": 7843.0,
+     "text": "7843"
+    },
+    {
+     "label": "F_m (N)",
+     "expr": "8000*3.2*0.45/(3.2*0.45 + 131*0.55)",
+     "stated": 157.0,
+     "text": "157"
+    },
+    {
+     "label": "sigma_f (MPa)",
+     "expr": "131e9*(8000/(pi*0.004**2))/((3.2*0.45 + 131*0.55)*1e9)/1e6",
+     "stated": 283.7,
+     "text": "283.7"
+    },
+    {
+     "label": "sigma_m (MPa)",
+     "expr": "3.2e9*(8000/(pi*0.004**2))/((3.2*0.45 + 131*0.55)*1e9)/1e6",
+     "stated": 6.93,
+     "text": "6.93"
+    },
+    {
+     "label": "anisotropy E_par over E_perp",
+     "expr": "(3.2*0.45 + 131*0.55)/(131*3.2/(3.2*0.55 + 131*0.45))",
+     "stated": 10.6,
+     "text": "10.6"
+    }
+   ]
+  },
+  {
+   "id": "P41",
+   "category": "mt3_problem",
+   "archetype": "composite-test3",
+   "theme": "composite-test3",
+   "level": "standard",
+   "unit": 10,
+   "title": "Test 3 twin: carbon-PEEK square bar",
+   "difficulty": 1,
+   "points": 3.0,
+   "time_minutes": 15,
+   "tags": [
+    "midterm-3",
+    "unit-10",
+    "composite-materials",
+    "rule-of-mixtures",
+    "isostrain",
+    "isostress"
+   ],
+   "official": false,
+   "source": "Problem written for the bank as a twin of Problem 1 of Assessment Test 3 2023-24 (group 45); not an official exercise. Verified with tools/materials_bank/verify_mt3.py",
+   "vault_note": "vault/02 - Aerospace Materials I/Problem Bank/Problem - Bank P41 - Test 3 Twin Carbon PEEK Square Bar.md",
+   "statement_html": "<p>Consider a carbon fibre-reinforced PEEK matrix composite with a 60% volume fraction of the fibres:</p>\n<div class=\"table-container\"><table class=\"data-table\"><thead><tr><th>Material</th><th style=\"text-align:right\">E (GPa)</th><th style=\"text-align:right\">σ (MPa)</th><th style=\"text-align:right\">ρ (g/cm³)</th></tr></thead><tbody><tr><td>PEEK matrix</td><td style=\"text-align:right\">3.6</td><td style=\"text-align:right\">100.0</td><td style=\"text-align:right\">1.30</td></tr><tr><td>High-modulus carbon fibre</td><td style=\"text-align:right\">390.0</td><td style=\"text-align:right\">2500.0</td><td style=\"text-align:right\">1.85</td></tr></tbody></table></div>\n<p>(a) Determine the modulus of elasticity in the longitudinal and transverse directions. (b) Estimate the specific tensile strength of the composite. (c) If a bar of square cross-section, 8 mm x 8 mm, made of this composite is stressed in the longitudinal direction to 120 MPa, determine the forces in the fibre and matrix phases, respectively. Assume isostrain conditions.</p>",
+   "setup_html": "<h4 class=\"step-title\">Data table</h4>\n<div class=\"table-container\"><table class=\"data-table\"><thead><tr><th>Quantity</th><th>Symbol</th><th style=\"text-align:right\">Value given</th><th style=\"text-align:right\">In SI</th></tr></thead><tbody><tr><td>Fibre volume fraction</td><td>$V_f$</td><td style=\"text-align:right\">$60\\ \\%$</td><td style=\"text-align:right\">$0.60$ (dimensionless)</td></tr><tr><td>Matrix volume fraction</td><td>$V_m$</td><td style=\"text-align:right\">$1 - V_f = 40\\ \\%$</td><td style=\"text-align:right\">$0.40$ (dimensionless)</td></tr><tr><td>Matrix modulus</td><td>$E_m$</td><td style=\"text-align:right\">$3.6\\ \\text{GPa}$</td><td style=\"text-align:right\">$3.6\\times10^{9}\\ \\text{Pa}$</td></tr><tr><td>Fibre modulus</td><td>$E_f$</td><td style=\"text-align:right\">$390.0\\ \\text{GPa}$</td><td style=\"text-align:right\">$390\\times10^{9}\\ \\text{Pa}$</td></tr><tr><td>Matrix tensile strength</td><td>$\\sigma_m$</td><td style=\"text-align:right\">$100.0\\ \\text{MPa}$</td><td style=\"text-align:right\">$100\\times10^{6}\\ \\text{Pa}$</td></tr><tr><td>Fibre tensile strength</td><td>$\\sigma_f$</td><td style=\"text-align:right\">$2500.0\\ \\text{MPa}$</td><td style=\"text-align:right\">$2500\\times10^{6}\\ \\text{Pa}$</td></tr><tr><td>Matrix density</td><td>$\\rho_m$</td><td style=\"text-align:right\">$1.30\\ \\text{g/cm}^3$</td><td style=\"text-align:right\">$1300\\ \\text{kg/m}^3$</td></tr><tr><td>Fibre density</td><td>$\\rho_f$</td><td style=\"text-align:right\">$1.85\\ \\text{g/cm}^3$</td><td style=\"text-align:right\">$1850\\ \\text{kg/m}^3$</td></tr><tr><td>Bar side (part c)</td><td>$a$</td><td style=\"text-align:right\">$8\\ \\text{mm}\\times 8\\ \\text{mm}$</td><td style=\"text-align:right\">$0.008\\ \\text{m}$</td></tr><tr><td>Longitudinal stress (part c)</td><td>$\\sigma_C$</td><td style=\"text-align:right\">$120\\ \\text{MPa}$</td><td style=\"text-align:right\">$120\\times10^{6}\\ \\text{Pa}$</td></tr></tbody></table></div>\n<h4 class=\"step-title\">Model</h4>\n<ul><li>Longitudinal loading is isostrain: $\\varepsilon_C = \\varepsilon_f = \\varepsilon_m$, so $E_{C\\parallel} = E_m V_m + E_f V_f$ and $\\sigma_C = \\sigma_m V_m + \\sigma_f V_f$ [Session 22, Slides 21–22 and 26].</li><li>Transverse loading is isostress: $\\sigma_C = \\sigma_f = \\sigma_m$, so $\\dfrac{1}{E_{C\\perp}} = \\dfrac{V_f}{E_f} + \\dfrac{V_m}{E_m}$, that is $E_{C\\perp} = \\dfrac{E_f E_m}{E_m V_f + E_f V_m}$ [Session 22, Slides 23–24].</li><li>Composite density by the rule of mixtures, $\\rho_C = \\rho_m V_m + \\rho_f V_f$ [Session 22, Slide 27]; specific strength $\\sigma_C/\\rho_C$ [Session 21, Slide 43].</li><li>Hypotheses: no porosity ($V_f + V_m = 1$), continuous aligned fibres, both phases linear elastic, perfect bonding.</li></ul>",
+   "subquestions": [
+    {
+     "label": "a",
+     "points": 1.0,
+     "prompt_html": "<p>Determine the modulus of elasticity in the longitudinal and transverse directions.</p>",
+     "hint_html": "<p>Along the fibres both phases stretch together (isostrain); across them both carry the same stress (isostress). Get both volume fractions first, with $V_f + V_m = 1$.</p>",
+     "checkpoint_html": "<ul><li>$E_{C\\parallel} = 235.44\\ \\text{GPa}$</li><li>$E_{C\\perp} = 8.88\\ \\text{GPa}$</li></ul>",
+     "solution_html": "<h4 class=\"step-title\">Volume fractions</h4>\n<p>The statement gives the fibre fraction, $V_f = 0.60$, so with no porosity $V_m = 1 - V_f = 1 - 0.60 = 0.40$.</p>\n<h4 class=\"step-title\">Longitudinal modulus (isostrain)</h4>\n<div class=\"math-block\">$$E_{C\\parallel} = E_m V_m + E_f V_f = (3.6)(0.40) + (390)(0.60) = 1.44 + 234 = 235.44\\ \\text{GPa}$$</div>\n<h4 class=\"step-title\">Transverse modulus (isostress)</h4>\n<div class=\"math-block\">$$E_{C\\perp} = \\frac{E_f E_m}{E_m V_f + E_f V_m} = \\frac{(390)(3.6)}{(3.6)(0.60) + (390)(0.40)} = \\frac{1404}{2.16 + 156} = \\frac{1404}{158.16} = 8.88\\ \\text{GPa}$$</div>\n<p>Units: $\\text{GPa}\\cdot\\text{GPa}/\\text{GPa} = \\text{GPa}$. The two moduli differ by a factor $E_{C\\parallel}/E_{C\\perp} = 26.5$: the composite is strongly anisotropic.</p>"
+    },
+    {
+     "label": "b",
+     "points": 1.0,
+     "prompt_html": "<p>Estimate the specific tensile strength of the composite.</p>",
+     "hint_html": "<p>Specific strength is strength divided by density. Get both by the rule of mixtures, then put the density in $\\text{kg/m}^3$ so the result comes out in $\\text{N}\\cdot\\text{m/kg}$.</p>",
+     "checkpoint_html": "<ul><li>$\\sigma_C = 1540.0\\ \\text{MPa}$</li><li>$\\rho_C = 1.63\\ \\text{g/cm}^3 = 1630\\ \\text{kg/m}^3$</li><li>$\\sigma_C/\\rho_C = 944.8\\ \\text{kN}\\cdot\\text{m/kg}$</li></ul>",
+     "solution_html": "<h4 class=\"step-title\">Tensile strength of the composite</h4>\n<div class=\"math-block\">$$\\sigma_C = \\sigma_m V_m + \\sigma_f V_f = (100)(0.40) + (2500)(0.60) = 40 + 1500 = 1540.0\\ \\text{MPa}$$</div>\n<h4 class=\"step-title\">Density of the composite</h4>\n<div class=\"math-block\">$$\\rho_C = \\rho_m V_m + \\rho_f V_f = (1.30)(0.40) + (1.85)(0.60) = 0.52 + 1.11 = 1.63\\ \\text{g/cm}^3 = 1630\\ \\text{kg/m}^3$$</div>\n<h4 class=\"step-title\">Specific tensile strength</h4>\n<div class=\"math-block\">$$\\frac{\\sigma_C}{\\rho_C} = \\frac{1540.0\\times10^{6}\\ \\text{Pa}}{1630\\ \\text{kg/m}^3} = 9.448\times10^{5}\\ \\frac{\\text{N}\\cdot\\text{m}}{\\text{kg}} = 944.8\\ \\frac{\\text{kN}\\cdot\\text{m}}{\\text{kg}}$$</div>\n<p>Units: $\\text{Pa}/(\\text{kg/m}^3) = (\\text{N/m}^2)(\\text{m}^3/\\text{kg}) = \\text{N}\\cdot\\text{m/kg}$.</p>"
+    },
+    {
+     "label": "c",
+     "points": 1.0,
+     "prompt_html": "<p>If a bar of square cross-section, 8 mm x 8 mm, made of this composite is stressed in the longitudinal direction to 120 MPa, determine the forces in the fibre and matrix phases, respectively. Assume isostrain conditions.</p>",
+     "hint_html": "<p>Find the total force $F_C = \\sigma_C A$. Under isostrain each phase carries a share of the force proportional to $E_i V_i$, so $F_f/F_C = E_f V_f/E_{C\\parallel}$.</p>",
+     "checkpoint_html": "<ul><li>$A = 6.400\\times10^{-5}\\ \\text{m}^2$, $F_C = 7680\\ \\text{N}$</li><li>$F_f/F_C = 0.9939$</li><li>$F_f = 7633\\ \\text{N}$, $F_m = 47\\ \\text{N}$</li></ul>",
+     "solution_html": "<h4 class=\"step-title\">Total force on the bar</h4>\n<div class=\"math-block\">$$A = a^2 = (0.008\\ \\text{m})^2 = 6.400\\times10^{-5}\\ \\text{m}^2$$</div>\n<div class=\"math-block\">$$F_C = \\sigma_C A = (120\\times10^{6})(6.400\\times10^{-5}) = 7680\\ \\text{N}$$</div>\n<h4 class=\"step-title\">Share of the fibres</h4>\n<p>Each phase carries $F_i = \\sigma_i A_i$, with $\\sigma_i = E_i\\varepsilon$ (same strain, isostrain) and $A_i = V_i A$ (aligned fibres: area fraction equals volume fraction). Dividing by $F_C = E_{C\\parallel}\\varepsilon A$:</p>\n<div class=\"math-block\">$$\\frac{F_f}{F_C} = \\frac{E_f V_f}{E_{C\\parallel}} = \\frac{(390)(0.60)}{235.44} = 0.9939$$</div>\n<h4 class=\"step-title\">Forces in fibre and matrix</h4>\n<div class=\"math-block\">$$F_f = 0.9939\\,F_C = 0.9939 \\times 7680 = 7633\\ \\text{N}$$</div>\n<p>Since $F_C = F_f + F_m$:</p>\n<div class=\"math-block\">$$F_m = F_C - F_f = 7680 - 7633 = 47\\ \\text{N}$$</div>\n<p>Check: $F_m/F_C = E_m V_m/E_{C\\parallel} = (3.6)(0.40)/235.44 = 0.0061$, and $0.0061 \\times 7680 = 47\\ \\text{N}$.</p>"
+    }
+   ],
+   "interpretation_html": "<ul><li>The fibres take 99.4 % of the load although they are 60 % of the volume, because the load splits in proportion to $E_i V_i$, not to $V_i$. The strain is $\\varepsilon = \\sigma_C/E_{C\\parallel} = 5.097\times10^{-4}$, so the fibre stress is 198.8 MPa and the matrix stress 1.83 MPa, below the strengths 2500 and 100 MPa.</li><li>Limiting cases: with $V_f \\to 0$ every result returns to the matrix ($E = 3.6\\ \\text{GPa}$, $F_m = F_C$); with $E_m \\to 0$, $E_{C\\parallel} \\to V_f E_f = 234\\ \\text{GPa}$, $F_f \\to F_C$ and $E_{C\\perp} \\to 0$.</li><li>Common mistakes: splitting the force by volume ($F_f = 0.60\\,F_C = 4608\\ \\text{N}$); using the isostrain formula across the fibres (235.44 GPa instead of 8.88 GPa); dividing MPa by $\\text{g/cm}^3$ without converting; treating the side as a diameter and using $\\pi r^2$ (about 21 % too much area).</li></ul>",
+   "figures": [],
+   "verify": [
+    {
+     "label": "E_par (GPa)",
+     "expr": "3.6*0.40 + 390*0.60",
+     "stated": 235.44,
+     "text": "235.44"
+    },
+    {
+     "label": "E_perp (GPa)",
+     "expr": "390*3.6/(3.6*0.60 + 390*0.40)",
+     "stated": 8.88,
+     "text": "8.88"
+    },
+    {
+     "label": "sigma_C composite (MPa)",
+     "expr": "100*0.40 + 2500*0.60",
+     "stated": 1540.0,
+     "text": "1540.0"
+    },
+    {
+     "label": "rho_C (kg/m^3)",
+     "expr": "1300*0.40 + 1850*0.60",
+     "stated": 1630.0,
+     "text": "1630"
+    },
+    {
+     "label": "specific strength (kN*m/kg)",
+     "expr": "(100*0.40 + 2500*0.60)*1e6/(1300*0.40 + 1850*0.60)/1e3",
+     "stated": 944.8,
+     "text": "944.8"
+    },
+    {
+     "label": "A (m^2)",
+     "expr": "0.008*0.008",
+     "stated": 6.4e-05,
+     "text": "6.400e-05"
+    },
+    {
+     "label": "F_C (N)",
+     "expr": "120e6*0.008*0.008",
+     "stated": 7680.0,
+     "text": "7680"
+    },
+    {
+     "label": "F_f over F_C",
+     "expr": "390*0.60/(3.6*0.40 + 390*0.60)",
+     "stated": 0.9939,
+     "text": "0.9939"
+    },
+    {
+     "label": "F_f (N)",
+     "expr": "120e6*0.008*0.008*390*0.60/(3.6*0.40 + 390*0.60)",
+     "stated": 7633.0,
+     "text": "7633"
+    },
+    {
+     "label": "F_m (N)",
+     "expr": "120e6*0.008*0.008*3.6*0.40/(3.6*0.40 + 390*0.60)",
+     "stated": 47.0,
+     "text": "47"
+    },
+    {
+     "label": "anisotropy E_par over E_perp",
+     "expr": "(3.6*0.40 + 390*0.60)/(390*3.6/(3.6*0.60 + 390*0.40))",
+     "stated": 26.5,
+     "text": "26.5"
+    }
+   ]
+  },
+  {
+   "id": "P42",
+   "category": "mt3_problem",
+   "archetype": "composite-test3",
+   "theme": "composite-test3",
+   "level": "standard",
+   "unit": 10,
+   "title": "Test 3 twin: boron-aluminium rod",
+   "difficulty": 2,
+   "points": 3.0,
+   "time_minutes": 15,
+   "tags": [
+    "midterm-3",
+    "unit-10",
+    "composite-materials",
+    "rule-of-mixtures",
+    "isostrain",
+    "isostress"
+   ],
+   "official": false,
+   "source": "Problem written for the bank as a twin of Problem 1 of Assessment Test 3 2023-24 (group 45); not an official exercise. Verified with tools/materials_bank/verify_mt3.py",
+   "vault_note": "vault/02 - Aerospace Materials I/Problem Bank/Problem - Bank P42 - Test 3 Twin Boron Aluminium Rod.md",
+   "statement_html": "<p>Consider a boron fibre-reinforced aluminium matrix composite with a 50% volume fraction of the fibres:</p>\n<div class=\"table-container\"><table class=\"data-table\"><thead><tr><th>Material</th><th style=\"text-align:right\">E (GPa)</th><th style=\"text-align:right\">σ (MPa)</th><th style=\"text-align:right\">ρ (g/cm³)</th></tr></thead><tbody><tr><td>Aluminium matrix</td><td style=\"text-align:right\">70.0</td><td style=\"text-align:right\">90.0</td><td style=\"text-align:right\">2.70</td></tr><tr><td>Boron fibre</td><td style=\"text-align:right\">390.0</td><td style=\"text-align:right\">3600.0</td><td style=\"text-align:right\">2.35</td></tr></tbody></table></div>\n<p>(a) Determine the modulus of elasticity in the longitudinal and transverse directions. (b) Estimate the specific tensile strength of the composite. (c) If a cylindrical rod with a diameter of 6 mm made of this composite is stressed in the longitudinal direction to 300 MPa, determine the forces carried by the fibre and matrix phases, respectively, and the percentage of the load taken by the matrix. Assume isostrain conditions.</p>",
+   "setup_html": "<h4 class=\"step-title\">Data table</h4>\n<div class=\"table-container\"><table class=\"data-table\"><thead><tr><th>Quantity</th><th>Symbol</th><th style=\"text-align:right\">Value given</th><th style=\"text-align:right\">In SI</th></tr></thead><tbody><tr><td>Fibre volume fraction</td><td>$V_f$</td><td style=\"text-align:right\">$50\\ \\%$</td><td style=\"text-align:right\">$0.50$ (dimensionless)</td></tr><tr><td>Matrix volume fraction</td><td>$V_m$</td><td style=\"text-align:right\">$1 - V_f = 50\\ \\%$</td><td style=\"text-align:right\">$0.50$ (dimensionless)</td></tr><tr><td>Matrix modulus</td><td>$E_m$</td><td style=\"text-align:right\">$70.0\\ \\text{GPa}$</td><td style=\"text-align:right\">$70\\times10^{9}\\ \\text{Pa}$</td></tr><tr><td>Fibre modulus</td><td>$E_f$</td><td style=\"text-align:right\">$390.0\\ \\text{GPa}$</td><td style=\"text-align:right\">$390\\times10^{9}\\ \\text{Pa}$</td></tr><tr><td>Matrix tensile strength</td><td>$\\sigma_m$</td><td style=\"text-align:right\">$90.0\\ \\text{MPa}$</td><td style=\"text-align:right\">$90\\times10^{6}\\ \\text{Pa}$</td></tr><tr><td>Fibre tensile strength</td><td>$\\sigma_f$</td><td style=\"text-align:right\">$3600.0\\ \\text{MPa}$</td><td style=\"text-align:right\">$3600\\times10^{6}\\ \\text{Pa}$</td></tr><tr><td>Matrix density</td><td>$\\rho_m$</td><td style=\"text-align:right\">$2.70\\ \\text{g/cm}^3$</td><td style=\"text-align:right\">$2700\\ \\text{kg/m}^3$</td></tr><tr><td>Fibre density</td><td>$\\rho_f$</td><td style=\"text-align:right\">$2.35\\ \\text{g/cm}^3$</td><td style=\"text-align:right\">$2350\\ \\text{kg/m}^3$</td></tr><tr><td>Rod diameter (part c)</td><td>$d$</td><td style=\"text-align:right\">$6\\ \\text{mm}$</td><td style=\"text-align:right\">$0.006\\ \\text{m}$</td></tr><tr><td>Longitudinal stress (part c)</td><td>$\\sigma_C$</td><td style=\"text-align:right\">$300\\ \\text{MPa}$</td><td style=\"text-align:right\">$300\\times10^{6}\\ \\text{Pa}$</td></tr></tbody></table></div>\n<h4 class=\"step-title\">Model</h4>\n<ul><li>Longitudinal loading is isostrain: $\\varepsilon_C = \\varepsilon_f = \\varepsilon_m$, so $E_{C\\parallel} = E_m V_m + E_f V_f$ and $\\sigma_C = \\sigma_m V_m + \\sigma_f V_f$ [Session 22, Slides 21–22 and 26].</li><li>Transverse loading is isostress: $\\sigma_C = \\sigma_f = \\sigma_m$, so $\\dfrac{1}{E_{C\\perp}} = \\dfrac{V_f}{E_f} + \\dfrac{V_m}{E_m}$, that is $E_{C\\perp} = \\dfrac{E_f E_m}{E_m V_f + E_f V_m}$ [Session 22, Slides 23–24].</li><li>Composite density by the rule of mixtures, $\\rho_C = \\rho_m V_m + \\rho_f V_f$ [Session 22, Slide 27]; specific strength $\\sigma_C/\\rho_C$ [Session 21, Slide 43].</li><li>Hypotheses: no porosity ($V_f + V_m = 1$), continuous aligned fibres, both phases linear elastic, perfect bonding.</li></ul>",
+   "subquestions": [
+    {
+     "label": "a",
+     "points": 1.0,
+     "prompt_html": "<p>Determine the modulus of elasticity in the longitudinal and transverse directions.</p>",
+     "hint_html": "<p>Along the fibres both phases stretch together (isostrain); across them both carry the same stress (isostress). Get both volume fractions first, with $V_f + V_m = 1$.</p>",
+     "checkpoint_html": "<ul><li>$E_{C\\parallel} = 230.00\\ \\text{GPa}$</li><li>$E_{C\\perp} = 118.70\\ \\text{GPa}$</li></ul>",
+     "solution_html": "<h4 class=\"step-title\">Volume fractions</h4>\n<p>The statement gives the fibre fraction, $V_f = 0.50$, so with no porosity $V_m = 1 - V_f = 1 - 0.50 = 0.50$.</p>\n<h4 class=\"step-title\">Longitudinal modulus (isostrain)</h4>\n<div class=\"math-block\">$$E_{C\\parallel} = E_m V_m + E_f V_f = (70)(0.50) + (390)(0.50) = 35 + 195 = 230.00\\ \\text{GPa}$$</div>\n<h4 class=\"step-title\">Transverse modulus (isostress)</h4>\n<div class=\"math-block\">$$E_{C\\perp} = \\frac{E_f E_m}{E_m V_f + E_f V_m} = \\frac{(390)(70)}{(70)(0.50) + (390)(0.50)} = \\frac{27300}{35 + 195} = \\frac{27300}{230} = 118.70\\ \\text{GPa}$$</div>\n<p>Units: $\\text{GPa}\\cdot\\text{GPa}/\\text{GPa} = \\text{GPa}$. The two moduli differ by a factor $E_{C\\parallel}/E_{C\\perp} = 1.9$: the composite is strongly anisotropic.</p>"
+    },
+    {
+     "label": "b",
+     "points": 1.0,
+     "prompt_html": "<p>Estimate the specific tensile strength of the composite.</p>",
+     "hint_html": "<p>Specific strength is strength divided by density. Get both by the rule of mixtures, then put the density in $\\text{kg/m}^3$ so the result comes out in $\\text{N}\\cdot\\text{m/kg}$.</p>",
+     "checkpoint_html": "<ul><li>$\\sigma_C = 1845.0\\ \\text{MPa}$</li><li>$\\rho_C = 2.525\\ \\text{g/cm}^3 = 2525\\ \\text{kg/m}^3$</li><li>$\\sigma_C/\\rho_C = 730.7\\ \\text{kN}\\cdot\\text{m/kg}$</li></ul>",
+     "solution_html": "<h4 class=\"step-title\">Tensile strength of the composite</h4>\n<div class=\"math-block\">$$\\sigma_C = \\sigma_m V_m + \\sigma_f V_f = (90)(0.50) + (3600)(0.50) = 45 + 1800 = 1845.0\\ \\text{MPa}$$</div>\n<h4 class=\"step-title\">Density of the composite</h4>\n<div class=\"math-block\">$$\\rho_C = \\rho_m V_m + \\rho_f V_f = (2.70)(0.50) + (2.35)(0.50) = 1.35 + 1.175 = 2.525\\ \\text{g/cm}^3 = 2525\\ \\text{kg/m}^3$$</div>\n<h4 class=\"step-title\">Specific tensile strength</h4>\n<div class=\"math-block\">$$\\frac{\\sigma_C}{\\rho_C} = \\frac{1845.0\\times10^{6}\\ \\text{Pa}}{2525\\ \\text{kg/m}^3} = 7.307\times10^{5}\\ \\frac{\\text{N}\\cdot\\text{m}}{\\text{kg}} = 730.7\\ \\frac{\\text{kN}\\cdot\\text{m}}{\\text{kg}}$$</div>\n<p>Units: $\\text{Pa}/(\\text{kg/m}^3) = (\\text{N/m}^2)(\\text{m}^3/\\text{kg}) = \\text{N}\\cdot\\text{m/kg}$.</p>"
+    },
+    {
+     "label": "c",
+     "points": 1.0,
+     "prompt_html": "<p>If a cylindrical rod with a diameter of 6 mm made of this composite is stressed in the longitudinal direction to 300 MPa, determine the forces carried by the fibre and matrix phases, respectively, and the percentage of the load taken by the matrix. Assume isostrain conditions.</p>",
+     "hint_html": "<p>Find the total force $F_C = \\sigma_C A$. Under isostrain each phase carries a share of the force proportional to $E_i V_i$, so $F_f/F_C = E_f V_f/E_{C\\parallel}$.</p>",
+     "checkpoint_html": "<ul><li>$A = 2.827\\times10^{-5}\\ \\text{m}^2$, $F_C = 8482\\ \\text{N}$</li><li>$F_f/F_C = 0.8478$</li><li>$F_f = 7192\\ \\text{N}$, $F_m = 1291\\ \\text{N}$</li><li>$F_m/F_C = 15.2\\ \\%$</li></ul>",
+     "solution_html": "<h4 class=\"step-title\">Total force on the rod</h4>\n<div class=\"math-block\">$$r = \\frac{6}{2} = 3\\ \\text{mm} = 0.003\\ \\text{m}, \\qquad A = \\pi r^2 = \\pi(0.003)^2 = 2.827\\times10^{-5}\\ \\text{m}^2$$</div>\n<div class=\"math-block\">$$F_C = \\sigma_C A = (300\\times10^{6})(2.827\\times10^{-5}) = 8482\\ \\text{N}$$</div>\n<h4 class=\"step-title\">Share of the fibres</h4>\n<p>Each phase carries $F_i = \\sigma_i A_i$, with $\\sigma_i = E_i\\varepsilon$ (same strain, isostrain) and $A_i = V_i A$ (aligned fibres: area fraction equals volume fraction). Dividing by $F_C = E_{C\\parallel}\\varepsilon A$:</p>\n<div class=\"math-block\">$$\\frac{F_f}{F_C} = \\frac{E_f V_f}{E_{C\\parallel}} = \\frac{(390)(0.50)}{230.00} = 0.8478$$</div>\n<h4 class=\"step-title\">Forces in fibre and matrix</h4>\n<div class=\"math-block\">$$F_f = 0.8478\\,F_C = 0.8478 \\times 8482 = 7192\\ \\text{N}$$</div>\n<p>Since $F_C = F_f + F_m$:</p>\n<div class=\"math-block\">$$F_m = F_C - F_f = 8482 - 7192 = 1291\\ \\text{N}$$</div>\n<p>Check: $F_m/F_C = E_m V_m/E_{C\\parallel} = (70)(0.50)/230.00 = 0.1522$, and $0.1522 \\times 8482 = 1291\\ \\text{N}$.</p>\n<h4 class=\"step-title\">Percentage of the load taken by the matrix</h4>\n<div class=\"math-block\">$$\\frac{F_m}{F_C} = \\frac{1291}{8482} = 15.2\\ \\% \\quad\\left(= \\frac{E_m V_m}{E_{C\\parallel}} = \\frac{(70)(0.50)}{230.0}\\right)$$</div>\n<p>The matrix is 50 % of the volume but carries only 15.2 % of the load.</p>"
+    }
+   ],
+   "interpretation_html": "<ul><li>The fibres take 84.8 % of the load although they are 50 % of the volume, because the load splits in proportion to $E_i V_i$, not to $V_i$. The strain is $\\varepsilon = \\sigma_C/E_{C\\parallel} = 1.304\times10^{-3}$, so the fibre stress is 508.7 MPa and the matrix stress 91.30 MPa. The fibre is far below its strength of 3600 MPa, but the aluminium is just above its 90 MPa: at 300 MPa the matrix starts to yield, so the elastic load share holds only up to about 296 MPa, and beyond that the fibres take an even larger part of the load. Always compare the phase stresses with the phase strengths.</li><li>Limiting cases: with $V_f \\to 0$ every result returns to the matrix ($E = 70\\ \\text{GPa}$, $F_m = F_C$); with $E_m \\to 0$, $E_{C\\parallel} \\to V_f E_f = 195\\ \\text{GPa}$, $F_f \\to F_C$ and $E_{C\\perp} \\to 0$.</li><li>Common mistakes: splitting the force by volume ($F_f = 0.50\\,F_C = 4241\\ \\text{N}$); using the isostrain formula across the fibres (230.00 GPa instead of 118.70 GPa); dividing MPa by $\\text{g/cm}^3$ without converting; using the diameter instead of the radius in $\\pi r^2$ (four times the area).</li></ul>",
+   "figures": [],
+   "verify": [
+    {
+     "label": "E_par (GPa)",
+     "expr": "70*0.50 + 390*0.50",
+     "stated": 230.0,
+     "text": "230.00"
+    },
+    {
+     "label": "E_perp (GPa)",
+     "expr": "390*70/(70*0.50 + 390*0.50)",
+     "stated": 118.7,
+     "text": "118.70"
+    },
+    {
+     "label": "sigma_C composite (MPa)",
+     "expr": "90*0.50 + 3600*0.50",
+     "stated": 1845.0,
+     "text": "1845.0"
+    },
+    {
+     "label": "rho_C (kg/m^3)",
+     "expr": "2700*0.50 + 2350*0.50",
+     "stated": 2525.0,
+     "text": "2525"
+    },
+    {
+     "label": "specific strength (kN*m/kg)",
+     "expr": "(90*0.50 + 3600*0.50)*1e6/(2700*0.50 + 2350*0.50)/1e3",
+     "stated": 730.7,
+     "text": "730.7"
+    },
+    {
+     "label": "A (m^2)",
+     "expr": "pi*0.003**2",
+     "stated": 2.827e-05,
+     "text": "2.827e-05"
+    },
+    {
+     "label": "F_C (N)",
+     "expr": "300e6*pi*0.003**2",
+     "stated": 8482.0,
+     "text": "8482"
+    },
+    {
+     "label": "F_f over F_C",
+     "expr": "390*0.50/(70*0.50 + 390*0.50)",
+     "stated": 0.8478,
+     "text": "0.8478"
+    },
+    {
+     "label": "F_f (N)",
+     "expr": "300e6*pi*0.003**2*390*0.50/(70*0.50 + 390*0.50)",
+     "stated": 7192.0,
+     "text": "7192"
+    },
+    {
+     "label": "F_m (N)",
+     "expr": "300e6*pi*0.003**2*70*0.50/(70*0.50 + 390*0.50)",
+     "stated": 1291.0,
+     "text": "1291"
+    },
+    {
+     "label": "matrix share (%)",
+     "expr": "100*70*0.50/(70*0.50 + 390*0.50)",
+     "stated": 15.2,
+     "text": "15.2"
+    },
+    {
+     "label": "anisotropy E_par over E_perp",
+     "expr": "(70*0.50 + 390*0.50)/(390*70/(70*0.50 + 390*0.50))",
+     "stated": 1.9,
+     "text": "1.9"
+    },
+    {
+     "label": "sigma_C at matrix yield onset (MPa)",
+     "expr": "90*(0.5*390 + 0.5*70)/70",
+     "stated": 296.0,
+     "text": "296"
+    }
+   ]
+  },
+  {
+   "id": "P43",
+   "category": "mt3_problem",
+   "archetype": "ceramic-cell-density",
+   "theme": "ceramic-cell-density",
+   "level": "standard",
+   "unit": 8,
+   "title": "Perovskite SrTiO3 unit cell and density",
+   "difficulty": 1,
+   "points": 2.0,
+   "time_minutes": 12,
+   "tags": [
+    "midterm-3",
+    "unit-8",
+    "ceramic-materials",
+    "perovskite",
+    "unit-cell",
+    "density"
+   ],
+   "official": false,
+   "source": "Problem written for the bank as a twin of Problem 2 of Assessment Test 3 2023-24 (group 45); not an official exercise. Verified with tools/materials_bank/verify_mt3.py",
+   "vault_note": "vault/02 - Aerospace Materials I/Problem Bank/Problem - Bank P43 - SrTiO3 Perovskite Unit Cell and Density.md",
+   "statement_html": "<p>The perovskite SrTiO₃ can be described as an FCC packing of Sr²⁺ and O²⁻ ions, on which Ti⁴⁺ occupies 1/4 of the octahedral sites. Calculate:</p>\n<p>(a) The volume of the unit cell.</p>\n<p>(b) The volumetric density expressed in g/cm³.</p>\n<p>Data: $r(\\text{Sr}^{2+}) = 0.132\\ \\text{nm}$, $r(\\text{O}^{2-}) = 0.140\\ \\text{nm}$, $r(\\text{Ti}^{4+}) = 0.040\\ \\text{nm}$; $M(\\text{Sr}) = 87.62\\ \\text{g/mol}$, $M(\\text{O}) = 16.00\\ \\text{g/mol}$, $M(\\text{Ti}) = 47.90\\ \\text{g/mol}$.</p>",
+   "setup_html": "<h4 class=\"step-title\">Data</h4>\n<div class=\"table-container\"><table class=\"data-table\"><thead><tr><th>Quantity</th><th>Symbol</th><th style=\"text-align:right\">Value given</th><th style=\"text-align:right\">In SI</th></tr></thead><tbody><tr><td>Radius of Sr²⁺</td><td>$r_{Sr}$</td><td style=\"text-align:right\">$0.132\\ \\text{nm}$</td><td style=\"text-align:right\">$1.32\\times10^{-10}\\ \\text{m}$</td></tr><tr><td>Radius of O²⁻</td><td>$r_{O}$</td><td style=\"text-align:right\">$0.140\\ \\text{nm}$</td><td style=\"text-align:right\">$1.40\\times10^{-10}\\ \\text{m}$</td></tr><tr><td>Radius of Ti⁴⁺</td><td>$r_{Ti}$</td><td style=\"text-align:right\">$0.040\\ \\text{nm}$</td><td style=\"text-align:right\">$4.00\\times10^{-11}\\ \\text{m}$</td></tr><tr><td>Molar mass of Sr</td><td>$M_{Sr}$</td><td style=\"text-align:right\">$87.62\\ \\text{g/mol}$</td><td style=\"text-align:right\">$0.08762\\ \\text{kg/mol}$</td></tr><tr><td>Molar mass of O</td><td>$M_{O}$</td><td style=\"text-align:right\">$16.00\\ \\text{g/mol}$</td><td style=\"text-align:right\">$0.016\\ \\text{kg/mol}$</td></tr><tr><td>Molar mass of Ti</td><td>$M_{Ti}$</td><td style=\"text-align:right\">$47.90\\ \\text{g/mol}$</td><td style=\"text-align:right\">$0.0479\\ \\text{kg/mol}$</td></tr><tr><td>Avogadro's number</td><td>$N_A$</td><td style=\"text-align:right\">$6.023\\times10^{23}\\ \\text{mol}^{-1}$</td><td style=\"text-align:right\">$6.023\\times10^{23}\\ \\text{mol}^{-1}$</td></tr></tbody></table></div>\n<h4 class=\"step-title\">Model</h4>\n<ul><li>Perovskite ABO₃: Sr²⁺ at the corners and O²⁻ at the face centres form the FCC packing; Ti⁴⁺ sits in the octahedral site at the body centre, surrounded only by oxygen, 1 of the 4 octahedral sites of the cell [Session 16, Slide 12].</li><li>The packing ions touch along the face diagonal: $a\\sqrt2 = 2r_{Sr} + 2r_O$.</li><li>Density of a crystal: $\\rho = \\dfrac{\\sum_i n_i M_i}{N_A\\,V_{cell}}$, with $n_i$ the ions of each kind per cell (Topic 2).</li></ul>",
+   "subquestions": [
+    {
+     "label": "a",
+     "points": 1.0,
+     "prompt_html": "<p>The volume of the unit cell.</p>",
+     "hint_html": "<p>Which ions touch along the face diagonal? Get $a$ from that contact and cube it.</p>",
+     "checkpoint_html": "<ul><li>$a = 0.385\\ \\text{nm}$</li><li>$V_{cell} = 0.0569\\ \\text{nm}^3 = 5.69\\times10^{-23}\\ \\text{cm}^3$</li></ul>",
+     "solution_html": "<h4 class=\"step-title\">Contact along the face diagonal</h4>\n<p>On one face the diagonal is the hypotenuse of a right triangle with two legs $a$, so its length is $\\sqrt{a^2+a^2} = \\sqrt2\\,a$. Along it lie one Sr²⁺ radius, one O²⁻ diameter and another Sr²⁺ radius:</p>\n<div class=\"math-block\">$$\\sqrt2\\,a = 2r_{Sr} + 2r_O \\;\\Rightarrow\\; a = \\frac{2(0.132) + 2(0.140)}{\\sqrt2} = \\frac{0.544}{1.4142} = 0.385\\ \\text{nm}$$</div>\n<h4 class=\"step-title\">Check that Ti⁴⁺ fits</h4>\n<p>The Ti–O distance is $a/2 = 0.192\\ \\text{nm}$ (body centre to face centre). It must be at least $r_{Ti} + r_O = 0.180\\ \\text{nm}$: it is, so the Sr–O contact fixes $a$.</p>\n<h4 class=\"step-title\">Volume of the cell</h4>\n<div class=\"math-block\">$$V_{cell} = a^3 = (0.385)^3 = 0.0569\\ \\text{nm}^3$$</div>\n<p>With $1\\ \\text{nm} = 10^{-7}\\ \\text{cm}$, $1\\ \\text{nm}^3 = 10^{-21}\\ \\text{cm}^3$, so $V_{cell} = 5.69\\times10^{-23}\\ \\text{cm}^3$.</p>"
+    },
+    {
+     "label": "b",
+     "points": 1.0,
+     "prompt_html": "<p>The volumetric density expressed in g/cm³.</p>",
+     "hint_html": "<p>Count the ions in the cell with the share of each position (corner 1/8, edge 1/4, face 1/2, body centre 1), add their molar masses and divide by $N_A V_{cell}$.</p>",
+     "checkpoint_html": "<ul><li>Per cell: 1 Sr²⁺, 3 O²⁻, 1 Ti⁴⁺ (one SrTiO₃ formula unit)</li><li>$\\rho = 5.35\\ \\text{g/cm}^3$</li></ul>",
+     "solution_html": "<h4 class=\"step-title\">Ions in the cell</h4>\n<ul><li>Sr²⁺ at the 8 corners: $8\\times\\frac18 = 1$.</li><li>O²⁻ at the 6 face centres: $6\\times\\frac12 = 3$.</li><li>Ti⁴⁺ at the body centre: $1$.</li></ul>\n<p>Charge: $+2 + 4 - 3\\times2 = 0$, neutral.</p>\n<h4 class=\"step-title\">Density</h4>\n<div class=\"math-block\">$$\\rho = \\frac{M_{Sr} + 3M_O + M_{Ti}}{N_A\\,V_{cell}} = \\frac{87.62 + 3(16.00) + 47.90}{(6.023\\times10^{23})(5.69\\times10^{-23})} = \\frac{183.52\\ \\text{g/mol}}{34.28\\ \\text{cm}^3/\\text{mol}} = 5.35\\ \\text{g/cm}^3$$</div>\n<p>Units: $(\\text{g/mol})/(\\text{mol}^{-1}\\cdot\\text{cm}^3) = \\text{g/cm}^3$.</p>"
+    }
+   ],
+   "interpretation_html": "<ul><li>One formula unit per cell: the density is the formula mass over $N_A V_{cell}$. The Ti⁴⁺ only fits because $a/2 &gt; r_{Ti}+r_O$; if it did not, the Ti–O contact would fix $a$ and the Sr–O contact would be loose.</li><li>Limiting check: the measured density of SrTiO₃ is about 5.1 g/cm³ (extension), close to the hard-sphere estimate.</li><li>Common mistakes: using the edge as the contact, $a = 2r_{Sr}+2r_O = 0.544\\ \\text{nm}$ (density 1.89 g/cm³); counting 4 Sr and 4 O as in a plain FCC; forgetting $1\\ \\text{nm}^3 = 10^{-21}\\ \\text{cm}^3$.</li></ul>",
+   "figures": [],
+   "verify": [
+    {
+     "label": "a (nm)",
+     "expr": "(2*0.132 + 2*0.140)/2**0.5",
+     "stated": 0.385,
+     "text": "0.385"
+    },
+    {
+     "label": "a / 2 (nm)",
+     "expr": "(2*0.132 + 2*0.140)/2**0.5/2",
+     "stated": 0.192,
+     "text": "0.192"
+    },
+    {
+     "label": "r_Ti + r_O (nm)",
+     "expr": "0.040 + 0.140",
+     "stated": 0.18,
+     "text": "0.180"
+    },
+    {
+     "label": "V_cell (nm^3)",
+     "expr": "((2*0.132 + 2*0.140)/2**0.5)**3",
+     "stated": 0.0569,
+     "text": "0.0569"
+    },
+    {
+     "label": "formula mass (g/mol)",
+     "expr": "87.62 + 3*16.00 + 47.90",
+     "stated": 183.52,
+     "text": "183.52"
+    },
+    {
+     "label": "N_A V (cm^3/mol)",
+     "expr": "6.023e23*((2*0.132 + 2*0.140)/2**0.5)**3*1e-21",
+     "stated": 34.28,
+     "text": "34.28"
+    },
+    {
+     "label": "rho (g/cm^3)",
+     "expr": "(87.62 + 3*16.00 + 47.90)/(6.023e23*((2*0.132 + 2*0.140)/2**0.5)**3*1e-21)",
+     "stated": 5.35,
+     "text": "5.35"
+    },
+    {
+     "label": "wrong edge contact rho (g/cm^3)",
+     "expr": "(87.62 + 3*16.00 + 47.90)/(6.023e23*(2*0.132 + 2*0.140)**3*1e-21)",
+     "stated": 1.89,
+     "text": "1.89"
+    }
+   ]
+  },
+  {
+   "id": "P44",
+   "category": "mt3_problem",
+   "archetype": "ceramic-cell-density",
+   "theme": "ceramic-cell-density",
+   "level": "standard",
+   "unit": 8,
+   "title": "Rock salt NiO unit cell and density",
+   "difficulty": 1,
+   "points": 2.0,
+   "time_minutes": 12,
+   "tags": [
+    "midterm-3",
+    "unit-8",
+    "ceramic-materials",
+    "rock-salt",
+    "unit-cell",
+    "density"
+   ],
+   "official": false,
+   "source": "Problem written for the bank as a twin of Problem 2 of Assessment Test 3 2023-24 (group 45); not an official exercise. Verified with tools/materials_bank/verify_mt3.py",
+   "vault_note": "vault/02 - Aerospace Materials I/Problem Bank/Problem - Bank P44 - NiO Rock Salt Unit Cell and Density.md",
+   "statement_html": "<p>NiO can be described as an FCC packing of O²⁻ ions, in which Ni²⁺ ions occupy all the octahedral sites. Calculate:</p>\n<p>(a) The volume of the unit cell.</p>\n<p>(b) The volumetric density expressed in g/cm³.</p>\n<p>Data: $r(\\text{Ni}^{2+}) = 0.069\\ \\text{nm}$, $r(\\text{O}^{2-}) = 0.140\\ \\text{nm}$; $M(\\text{Ni}) = 58.69\\ \\text{g/mol}$, $M(\\text{O}) = 16.00\\ \\text{g/mol}$.</p>",
+   "setup_html": "<h4 class=\"step-title\">Data</h4>\n<div class=\"table-container\"><table class=\"data-table\"><thead><tr><th>Quantity</th><th>Symbol</th><th style=\"text-align:right\">Value given</th><th style=\"text-align:right\">In SI</th></tr></thead><tbody><tr><td>Radius of Ni²⁺</td><td>$r_{Ni}$</td><td style=\"text-align:right\">$0.069\\ \\text{nm}$</td><td style=\"text-align:right\">$6.90\\times10^{-11}\\ \\text{m}$</td></tr><tr><td>Radius of O²⁻</td><td>$r_{O}$</td><td style=\"text-align:right\">$0.140\\ \\text{nm}$</td><td style=\"text-align:right\">$1.40\\times10^{-10}\\ \\text{m}$</td></tr><tr><td>Molar mass of Ni</td><td>$M_{Ni}$</td><td style=\"text-align:right\">$58.69\\ \\text{g/mol}$</td><td style=\"text-align:right\">$0.05869\\ \\text{kg/mol}$</td></tr><tr><td>Molar mass of O</td><td>$M_{O}$</td><td style=\"text-align:right\">$16.00\\ \\text{g/mol}$</td><td style=\"text-align:right\">$0.016\\ \\text{kg/mol}$</td></tr><tr><td>Avogadro's number</td><td>$N_A$</td><td style=\"text-align:right\">$6.023\\times10^{23}\\ \\text{mol}^{-1}$</td><td style=\"text-align:right\">$6.023\\times10^{23}\\ \\text{mol}^{-1}$</td></tr></tbody></table></div>\n<h4 class=\"step-title\">Model</h4>\n<ul><li>Rock salt: O²⁻ at the corners and face centres (FCC packing), Ni²⁺ in all four octahedral sites (body centre and the 12 edge centres) [Session 16, Slide 8].</li><li>Cation and anion touch along the cube edge, which runs anion – cation – anion: $a = 2(r_{Ni} + r_O)$.</li><li>Density of a crystal: $\\rho = \\dfrac{\\sum_i n_i M_i}{N_A\\,V_{cell}}$, with $n_i$ the ions of each kind per cell (Topic 2).</li></ul>",
+   "subquestions": [
+    {
+     "label": "a",
+     "points": 1.0,
+     "prompt_html": "<p>The volume of the unit cell.</p>",
+     "hint_html": "<p>Along an edge the sequence is O²⁻ (corner), Ni²⁺ (edge centre), O²⁻ (corner). Which radii add up to $a$?</p>",
+     "checkpoint_html": "<ul><li>$a = 0.418\\ \\text{nm}$</li><li>$V_{cell} = 0.0730\\ \\text{nm}^3 = 7.30\\times10^{-23}\\ \\text{cm}^3$</li></ul>",
+     "solution_html": "<h4 class=\"step-title\">Contact along the edge</h4>\n<p>Along one edge of length $a$ lie half an O²⁻ at each corner, and between them one Ni²⁺ at the edge centre: $a = r_O + 2r_{Ni} + r_O = 2(r_{Ni} + r_O)$ (corner to corner measured through the cation, anion–cation touching on both sides):</p>\n<div class=\"math-block\">$$a = 2(0.069 + 0.140) = 0.418\\ \\text{nm}$$</div>\n<h4 class=\"step-title\">Check that the anions do not overlap</h4>\n<p>Neighbouring O²⁻ along the face diagonal are separated by $\\sqrt2\\,a/2$ (the diagonal $\\sqrt{a^2+a^2} = \\sqrt2\\,a$ is the hypotenuse, with two diameters in it): $\\sqrt2\\,a/2 = 0.296\\ \\text{nm} \\ge 2r_O = 0.280\\ \\text{nm}$. They do not overlap, so the cation–anion contact fixes $a$.</p>\n<h4 class=\"step-title\">Volume of the cell</h4>\n<div class=\"math-block\">$$V_{cell} = a^3 = (0.418)^3 = 0.0730\\ \\text{nm}^3 = 7.30\\times10^{-23}\\ \\text{cm}^3\\quad(1\\ \\text{nm}^3 = 10^{-21}\\ \\text{cm}^3)$$</div>"
+    },
+    {
+     "label": "b",
+     "points": 1.0,
+     "prompt_html": "<p>The volumetric density expressed in g/cm³.</p>",
+     "hint_html": "<p>Count the ions in the cell with the share of each position (corner 1/8, edge 1/4, face 1/2, body centre 1), add their molar masses and divide by $N_A V_{cell}$.</p>",
+     "checkpoint_html": "<ul><li>Per cell: 4 Ni²⁺, 4 O²⁻</li><li>$\\rho = 6.79\\ \\text{g/cm}^3$</li></ul>",
+     "solution_html": "<h4 class=\"step-title\">Ions in the cell</h4>\n<ul><li>O²⁻ at 8 corners and 6 face centres: $8\\times\\frac18 + 6\\times\\frac12 = 4$.</li><li>Ni²⁺ at the 12 edge centres and the body centre: $12\\times\\frac14 + 1 = 4$.</li></ul>\n<p>Charge: $4(+2) + 4(-2) = 0$, neutral; 4 formula units per cell.</p>\n<h4 class=\"step-title\">Density</h4>\n<div class=\"math-block\">$$\\rho = \\frac{4M_{Ni} + 4M_O}{N_A\\,V_{cell}} = \\frac{4(58.69) + 4(16.00)}{(6.023\\times10^{23})(7.30\\times10^{-23})} = \\frac{298.76\\ \\text{g/mol}}{43.99\\ \\text{cm}^3/\\text{mol}} = 6.79\\ \\text{g/cm}^3$$</div>\n<p>Units: $(\\text{g/mol})/(\\text{mol}^{-1}\\cdot\\text{cm}^3) = \\text{g/cm}^3$.</p>"
+    }
+   ],
+   "interpretation_html": "<ul><li>Four formula units per cell, the same count as NaCl; the contact is along the edge here, not along the face diagonal as in the perovskite.</li><li>Limiting check: the measured density of NiO is about 6.7 g/cm³ (extension), within 2% of the estimate.</li><li>Common mistakes: using the face diagonal as the contact, $a = 2(r_{Ni}+r_O)/\\sqrt2 = 0.296\\ \\text{nm}$ (density 19.2 g/cm³, impossible); counting only 1 formula unit; forgetting the $10^{-21}$ conversion.</li></ul>",
+   "figures": [],
+   "verify": [
+    {
+     "label": "a (nm)",
+     "expr": "2*(0.069 + 0.140)",
+     "stated": 0.418,
+     "text": "0.418"
+    },
+    {
+     "label": "anion distance (nm)",
+     "expr": "2*(0.069 + 0.140)*2**0.5/2",
+     "stated": 0.296,
+     "text": "0.296"
+    },
+    {
+     "label": "2 r_O (nm)",
+     "expr": "2*0.140",
+     "stated": 0.28,
+     "text": "0.280"
+    },
+    {
+     "label": "V_cell (nm^3)",
+     "expr": "(2*(0.069 + 0.140))**3",
+     "stated": 0.073,
+     "text": "0.0730"
+    },
+    {
+     "label": "cell mass (g/mol)",
+     "expr": "4*58.69 + 4*16.00",
+     "stated": 298.76,
+     "text": "298.76"
+    },
+    {
+     "label": "N_A V (cm^3/mol)",
+     "expr": "6.023e23*(2*(0.069 + 0.140))**3*1e-21",
+     "stated": 43.99,
+     "text": "43.99"
+    },
+    {
+     "label": "rho (g/cm^3)",
+     "expr": "(4*58.69 + 4*16.00)/(6.023e23*(2*(0.069 + 0.140))**3*1e-21)",
+     "stated": 6.79,
+     "text": "6.79"
+    },
+    {
+     "label": "wrong face diagonal contact rho (g/cm^3)",
+     "expr": "(4*58.69 + 4*16.00)/(6.023e23*(2*(0.069 + 0.140)/2**0.5)**3*1e-21)",
+     "stated": 19.2,
+     "text": "19.2"
+    }
+   ]
+  },
+  {
+   "id": "P45",
+   "category": "mt3_problem",
+   "archetype": "ceramic-cell-density",
+   "theme": "ceramic-cell-density",
+   "level": "standard",
+   "unit": 8,
+   "title": "Zinc blende ZnS unit cell and density",
+   "difficulty": 2,
+   "points": 2.0,
+   "time_minutes": 12,
+   "tags": [
+    "midterm-3",
+    "unit-8",
+    "ceramic-materials",
+    "zinc-blende",
+    "unit-cell",
+    "density"
+   ],
+   "official": false,
+   "source": "Problem written for the bank as a twin of Problem 2 of Assessment Test 3 2023-24 (group 45); not an official exercise. Verified with tools/materials_bank/verify_mt3.py",
+   "vault_note": "vault/02 - Aerospace Materials I/Problem Bank/Problem - Bank P45 - ZnS Zinc Blende Unit Cell and Density.md",
+   "statement_html": "<p>ZnS (zinc blende) can be described as an FCC packing of S²⁻ ions, in which Zn²⁺ ions occupy 1/2 of the tetrahedral sites. Calculate:</p>\n<p>(a) The volume of the unit cell.</p>\n<p>(b) The volumetric density expressed in g/cm³.</p>\n<p>Data: $r(\\text{Zn}^{2+}) = 0.074\\ \\text{nm}$, $r(\\text{S}^{2-}) = 0.184\\ \\text{nm}$; $M(\\text{Zn}) = 65.38\\ \\text{g/mol}$, $M(\\text{S}) = 32.06\\ \\text{g/mol}$.</p>",
+   "setup_html": "<h4 class=\"step-title\">Data</h4>\n<div class=\"table-container\"><table class=\"data-table\"><thead><tr><th>Quantity</th><th>Symbol</th><th style=\"text-align:right\">Value given</th><th style=\"text-align:right\">In SI</th></tr></thead><tbody><tr><td>Radius of Zn²⁺</td><td>$r_{Zn}$</td><td style=\"text-align:right\">$0.074\\ \\text{nm}$</td><td style=\"text-align:right\">$7.40\\times10^{-11}\\ \\text{m}$</td></tr><tr><td>Radius of S²⁻</td><td>$r_{S}$</td><td style=\"text-align:right\">$0.184\\ \\text{nm}$</td><td style=\"text-align:right\">$1.84\\times10^{-10}\\ \\text{m}$</td></tr><tr><td>Molar mass of Zn</td><td>$M_{Zn}$</td><td style=\"text-align:right\">$65.38\\ \\text{g/mol}$</td><td style=\"text-align:right\">$0.06538\\ \\text{kg/mol}$</td></tr><tr><td>Molar mass of S</td><td>$M_{S}$</td><td style=\"text-align:right\">$32.06\\ \\text{g/mol}$</td><td style=\"text-align:right\">$0.03206\\ \\text{kg/mol}$</td></tr><tr><td>Avogadro's number</td><td>$N_A$</td><td style=\"text-align:right\">$6.023\\times10^{23}\\ \\text{mol}^{-1}$</td><td style=\"text-align:right\">$6.023\\times10^{23}\\ \\text{mol}^{-1}$</td></tr></tbody></table></div>\n<h4 class=\"step-title\">Model</h4>\n<ul><li>Zinc blende: S²⁻ at the corners and face centres (FCC packing); Zn²⁺ in 4 of the 8 tetrahedral sites, at $(\\frac14,\\frac14,\\frac14)$ and its equivalents, each at the centre of a small cube of side $a/2$ [Session 16, Slide 9].</li><li>Each Zn²⁺ touches the S²⁻ at the nearest corner, along a quarter of the body diagonal: $\\dfrac{\\sqrt3\\,a}{4} = r_{Zn} + r_S$.</li><li>Density of a crystal: $\\rho = \\dfrac{\\sum_i n_i M_i}{N_A\\,V_{cell}}$, with $n_i$ the ions of each kind per cell (Topic 2).</li></ul>",
+   "subquestions": [
+    {
+     "label": "a",
+     "points": 1.0,
+     "prompt_html": "<p>The volume of the unit cell.</p>",
+     "hint_html": "<p>The body diagonal of the cube has length $\\sqrt3\\,a$. What fraction of it separates a corner anion from the nearest cation?</p>",
+     "checkpoint_html": "<ul><li>$a = 0.596\\ \\text{nm}$</li><li>$V_{cell} = 0.212\\ \\text{nm}^3 = 2.12\\times10^{-22}\\ \\text{cm}^3$</li></ul>",
+     "solution_html": "<h4 class=\"step-title\">Contact along the body diagonal</h4>\n<p>The body diagonal is the hypotenuse of a right triangle whose legs are a face diagonal $\\sqrt2\\,a$ and an edge $a$: $\\sqrt{2a^2 + a^2} = \\sqrt3\\,a$. The cation at $(\\frac14,\\frac14,\\frac14)$ lies a quarter of the way from the corner anion, so the cation–anion contact is $\\frac{\\sqrt3}{4}a$:</p>\n<div class=\"math-block\">$$\\frac{\\sqrt3\\,a}{4} = r_{Zn} + r_S \\;\\Rightarrow\\; a = \\frac{4(0.074 + 0.184)}{\\sqrt3} = \\frac{1.032}{1.7321} = 0.596\\ \\text{nm}$$</div>\n<h4 class=\"step-title\">Check that the anions do not overlap</h4>\n<p>The nearest S²⁻–S²⁻ distance is half a face diagonal, $a/\\sqrt2 = 0.421\\ \\text{nm} \\ge 2r_S = 0.368\\ \\text{nm}$: no overlap, so the Zn–S contact fixes $a$.</p>\n<h4 class=\"step-title\">Volume of the cell</h4>\n<div class=\"math-block\">$$V_{cell} = a^3 = (0.596)^3 = 0.212\\ \\text{nm}^3 = 2.12\\times10^{-22}\\ \\text{cm}^3\\quad(1\\ \\text{nm}^3 = 10^{-21}\\ \\text{cm}^3)$$</div>"
+    },
+    {
+     "label": "b",
+     "points": 1.0,
+     "prompt_html": "<p>The volumetric density expressed in g/cm³.</p>",
+     "hint_html": "<p>Count the ions in the cell with the share of each position (corner 1/8, edge 1/4, face 1/2, body centre 1), add their molar masses and divide by $N_A V_{cell}$.</p>",
+     "checkpoint_html": "<ul><li>Per cell: 4 S²⁻, 4 Zn²⁺</li><li>$\\rho = 3.06\\ \\text{g/cm}^3$</li></ul>",
+     "solution_html": "<h4 class=\"step-title\">Ions in the cell</h4>\n<ul><li>S²⁻ at 8 corners and 6 face centres: $8\\times\\frac18 + 6\\times\\frac12 = 4$.</li><li>Zn²⁺ in 4 tetrahedral sites fully inside the cell: $4\\times1 = 4$ (half of the 8 tetrahedral sites).</li></ul>\n<p>Charge: $4(+2) + 4(-2) = 0$, neutral; 4 formula units per cell.</p>\n<h4 class=\"step-title\">Density</h4>\n<div class=\"math-block\">$$\\rho = \\frac{4M_{Zn} + 4M_S}{N_A\\,V_{cell}} = \\frac{4(65.38) + 4(32.06)}{(6.023\\times10^{23})(2.12\\times10^{-22})} = \\frac{389.76\\ \\text{g/mol}}{127.40\\ \\text{cm}^3/\\text{mol}} = 3.06\\ \\text{g/cm}^3$$</div>\n<p>Units: $(\\text{g/mol})/(\\text{mol}^{-1}\\cdot\\text{cm}^3) = \\text{g/cm}^3$.</p>"
+    }
+   ],
+   "interpretation_html": "<ul><li>With 4 + 4 ions, the cell is the same as in rock salt but the cations sit in tetrahedral holes, which lowers the coordination from 6 to 4 and calls for a larger cell for the same radii.</li><li>Limiting check: the measured density of ZnS (sphalerite) is about 4.1 g/cm³ (extension); the estimate is low because ionic radii overestimate $r_S$ in a covalent crystal (real $a = 0.541\\ \\text{nm}$).</li><li>Common mistakes: using the edge as the contact, $a = 2(r_{Zn}+r_S) = 0.516\\ \\text{nm}$ (density 4.71 g/cm³); using $\\sqrt3\\,a/2$ instead of $\\sqrt3\\,a/4$; counting 8 cations (all tetrahedral sites).</li></ul>",
+   "figures": [],
+   "verify": [
+    {
+     "label": "a (nm)",
+     "expr": "4*(0.074 + 0.184)/3**0.5",
+     "stated": 0.596,
+     "text": "0.596"
+    },
+    {
+     "label": "anion distance a/sqrt2 (nm)",
+     "expr": "4*(0.074 + 0.184)/3**0.5/2**0.5",
+     "stated": 0.421,
+     "text": "0.421"
+    },
+    {
+     "label": "2 r_S (nm)",
+     "expr": "2*0.184",
+     "stated": 0.368,
+     "text": "0.368"
+    },
+    {
+     "label": "V_cell (nm^3)",
+     "expr": "(4*(0.074 + 0.184)/3**0.5)**3",
+     "stated": 0.212,
+     "text": "0.212"
+    },
+    {
+     "label": "cell mass (g/mol)",
+     "expr": "4*65.38 + 4*32.06",
+     "stated": 389.76,
+     "text": "389.76"
+    },
+    {
+     "label": "N_A V (cm^3/mol)",
+     "expr": "6.023e23*(4*(0.074 + 0.184)/3**0.5)**3*1e-21",
+     "stated": 127.4,
+     "text": "127.40"
+    },
+    {
+     "label": "rho (g/cm^3)",
+     "expr": "(4*65.38 + 4*32.06)/(6.023e23*(4*(0.074 + 0.184)/3**0.5)**3*1e-21)",
+     "stated": 3.06,
+     "text": "3.06"
+    },
+    {
+     "label": "wrong edge contact rho (g/cm^3)",
+     "expr": "(4*65.38 + 4*32.06)/(6.023e23*(2*(0.074 + 0.184))**3*1e-21)",
+     "stated": 4.71,
+     "text": "4.71"
+    }
+   ]
+  },
+  {
+   "id": "P46",
+   "category": "mt3_problem",
+   "archetype": "ceramic-cell-density",
+   "theme": "ceramic-cell-density",
+   "level": "standard",
+   "unit": 8,
+   "title": "Fluorite CaF2 unit cell and density",
+   "difficulty": 2,
+   "points": 2.0,
+   "time_minutes": 12,
+   "tags": [
+    "midterm-3",
+    "unit-8",
+    "ceramic-materials",
+    "fluorite",
+    "unit-cell",
+    "density"
+   ],
+   "official": false,
+   "source": "Problem written for the bank as a twin of Problem 2 of Assessment Test 3 2023-24 (group 45); not an official exercise. Verified with tools/materials_bank/verify_mt3.py",
+   "vault_note": "vault/02 - Aerospace Materials I/Problem Bank/Problem - Bank P46 - CaF2 Fluorite Unit Cell and Density.md",
+   "statement_html": "<p>Fluorite CaF₂ can be described as an FCC packing of Ca²⁺ ions, in which F⁻ ions occupy all the tetrahedral sites. Calculate:</p>\n<p>(a) The volume of the unit cell.</p>\n<p>(b) The volumetric density expressed in g/cm³.</p>\n<p>Data: $r(\\text{Ca}^{2+}) = 0.100\\ \\text{nm}$, $r(\\text{F}^{-}) = 0.133\\ \\text{nm}$; $M(\\text{Ca}) = 40.08\\ \\text{g/mol}$, $M(\\text{F}) = 19.00\\ \\text{g/mol}$.</p>",
+   "setup_html": "<h4 class=\"step-title\">Data</h4>\n<div class=\"table-container\"><table class=\"data-table\"><thead><tr><th>Quantity</th><th>Symbol</th><th style=\"text-align:right\">Value given</th><th style=\"text-align:right\">In SI</th></tr></thead><tbody><tr><td>Radius of Ca²⁺</td><td>$r_{Ca}$</td><td style=\"text-align:right\">$0.100\\ \\text{nm}$</td><td style=\"text-align:right\">$1.00\\times10^{-10}\\ \\text{m}$</td></tr><tr><td>Radius of F⁻</td><td>$r_{F}$</td><td style=\"text-align:right\">$0.133\\ \\text{nm}$</td><td style=\"text-align:right\">$1.33\\times10^{-10}\\ \\text{m}$</td></tr><tr><td>Molar mass of Ca</td><td>$M_{Ca}$</td><td style=\"text-align:right\">$40.08\\ \\text{g/mol}$</td><td style=\"text-align:right\">$0.04008\\ \\text{kg/mol}$</td></tr><tr><td>Molar mass of F</td><td>$M_{F}$</td><td style=\"text-align:right\">$19.00\\ \\text{g/mol}$</td><td style=\"text-align:right\">$0.019\\ \\text{kg/mol}$</td></tr><tr><td>Avogadro's number</td><td>$N_A$</td><td style=\"text-align:right\">$6.023\\times10^{23}\\ \\text{mol}^{-1}$</td><td style=\"text-align:right\">$6.023\\times10^{23}\\ \\text{mol}^{-1}$</td></tr></tbody></table></div>\n<h4 class=\"step-title\">Model</h4>\n<ul><li>Fluorite: Ca²⁺ at the corners and face centres (FCC packing); F⁻ in all 8 tetrahedral sites, at $(\\pm\\frac14,\\pm\\frac14,\\pm\\frac14)$ from the cube centre, i.e. at $(\\frac14,\\frac14,\\frac14)$ and its equivalents [Session 16, Slide 10].</li><li>Each F⁻ touches the Ca²⁺ at the nearest corner along a quarter of the body diagonal: $\\dfrac{\\sqrt3\\,a}{4} = r_{Ca} + r_F$.</li><li>Density of a crystal: $\\rho = \\dfrac{\\sum_i n_i M_i}{N_A\\,V_{cell}}$, with $n_i$ the ions of each kind per cell (Topic 2).</li></ul>",
+   "subquestions": [
+    {
+     "label": "a",
+     "points": 1.0,
+     "prompt_html": "<p>The volume of the unit cell.</p>",
+     "hint_html": "<p>Same diagonal as in zinc blende, but now all 8 tetrahedral sites are filled. Find $a$, then check that the F⁻ ions along the edge do not overlap.</p>",
+     "checkpoint_html": "<ul><li>$a = 0.538\\ \\text{nm}$</li><li>$V_{cell} = 0.156\\ \\text{nm}^3 = 1.56\\times10^{-22}\\ \\text{cm}^3$</li></ul>",
+     "solution_html": "<h4 class=\"step-title\">Contact along the body diagonal</h4>\n<p>The body diagonal is the hypotenuse of a right triangle with legs $\\sqrt2\\,a$ (face diagonal) and $a$ (edge), of length $\\sqrt3\\,a$. The nearest F⁻ is a quarter of it from the corner Ca²⁺:</p>\n<div class=\"math-block\">$$\\frac{\\sqrt3\\,a}{4} = r_{Ca} + r_F \\;\\Rightarrow\\; a = \\frac{4(0.100 + 0.133)}{\\sqrt3} = \\frac{0.932}{1.7321} = 0.538\\ \\text{nm}$$</div>\n<h4 class=\"step-title\">Check that the anions do not overlap</h4>\n<p>Neighbouring F⁻ ions are $a/2$ apart (the cube of side $a/2$ they form): $a/2 = 0.269\\ \\text{nm} \\ge 2r_F = 0.266\\ \\text{nm}$. It holds by a thin margin (1%); if it failed, the F–F contact would fix $a = 4r_F$ and the Ca–F contact would be loose.</p>\n<h4 class=\"step-title\">Volume of the cell</h4>\n<div class=\"math-block\">$$V_{cell} = a^3 = (0.538)^3 = 0.156\\ \\text{nm}^3 = 1.56\\times10^{-22}\\ \\text{cm}^3\\quad(1\\ \\text{nm}^3 = 10^{-21}\\ \\text{cm}^3)$$</div>"
+    },
+    {
+     "label": "b",
+     "points": 1.0,
+     "prompt_html": "<p>The volumetric density expressed in g/cm³.</p>",
+     "hint_html": "<p>Count the ions in the cell with the share of each position (corner 1/8, edge 1/4, face 1/2, body centre 1), add their molar masses and divide by $N_A V_{cell}$.</p>",
+     "checkpoint_html": "<ul><li>Per cell: 4 Ca²⁺, 8 F⁻ (4 CaF₂ formula units)</li><li>$\\rho = 3.33\\ \\text{g/cm}^3$</li></ul>",
+     "solution_html": "<h4 class=\"step-title\">Ions in the cell</h4>\n<ul><li>Ca²⁺ at 8 corners and 6 face centres: $8\\times\\frac18 + 6\\times\\frac12 = 4$.</li><li>F⁻ in the 8 tetrahedral sites, all inside the cell: $8\\times1 = 8$.</li></ul>\n<p>Charge: $4(+2) + 8(-1) = 0$, neutral.</p>\n<h4 class=\"step-title\">Density</h4>\n<div class=\"math-block\">$$\\rho = \\frac{4M_{Ca} + 8M_F}{N_A\\,V_{cell}} = \\frac{4(40.08) + 8(19.00)}{(6.023\\times10^{23})(1.56\\times10^{-22})} = \\frac{312.32\\ \\text{g/mol}}{93.84\\ \\text{cm}^3/\\text{mol}} = 3.33\\ \\text{g/cm}^3$$</div>\n<p>Units: $(\\text{g/mol})/(\\text{mol}^{-1}\\cdot\\text{cm}^3) = \\text{g/cm}^3$.</p>"
+    }
+   ],
+   "interpretation_html": "<ul><li>Twice as many anions as cations, as the formula demands; all tetrahedral holes are filled, so the F⁻ form a simple cubic array inside the Ca²⁺ FCC lattice. For Li₂O (antifluorite) the roles swap.</li><li>Limiting check: the measured density of CaF₂ is about 3.18 g/cm³ (extension), within 5% of the estimate.</li><li>Common mistakes: using the edge as the contact, $a = 2(r_{Ca}+r_F) = 0.466\\ \\text{nm}$ (density 5.12 g/cm³); counting only 4 F⁻ (half of the tetrahedral sites, as in zinc blende); skipping the F–F overlap check.</li></ul>",
+   "figures": [],
+   "verify": [
+    {
+     "label": "a (nm)",
+     "expr": "4*(0.100 + 0.133)/3**0.5",
+     "stated": 0.538,
+     "text": "0.538"
+    },
+    {
+     "label": "anion distance a/2 (nm)",
+     "expr": "4*(0.100 + 0.133)/3**0.5/2",
+     "stated": 0.269,
+     "text": "0.269"
+    },
+    {
+     "label": "2 r_F (nm)",
+     "expr": "2*0.133",
+     "stated": 0.266,
+     "text": "0.266"
+    },
+    {
+     "label": "V_cell (nm^3)",
+     "expr": "(4*(0.100 + 0.133)/3**0.5)**3",
+     "stated": 0.156,
+     "text": "0.156"
+    },
+    {
+     "label": "cell mass (g/mol)",
+     "expr": "4*40.08 + 8*19.00",
+     "stated": 312.32,
+     "text": "312.32"
+    },
+    {
+     "label": "N_A V (cm^3/mol)",
+     "expr": "6.023e23*(4*(0.100 + 0.133)/3**0.5)**3*1e-21",
+     "stated": 93.84,
+     "text": "93.84"
+    },
+    {
+     "label": "rho (g/cm^3)",
+     "expr": "(4*40.08 + 8*19.00)/(6.023e23*(4*(0.100 + 0.133)/3**0.5)**3*1e-21)",
+     "stated": 3.33,
+     "text": "3.33"
+    },
+    {
+     "label": "wrong edge contact rho (g/cm^3)",
+     "expr": "(4*40.08 + 8*19.00)/(6.023e23*(2*(0.100 + 0.133))**3*1e-21)",
+     "stated": 5.12,
+     "text": "5.12"
     }
    ]
   }

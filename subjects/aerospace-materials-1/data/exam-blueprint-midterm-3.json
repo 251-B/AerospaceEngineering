@@ -4,12 +4,13 @@
   "title": "Aerospace Materials I — Assessment Test III (Midterm 3)",
   "short_title": "Midterm 3",
   "generate_label": "Generate New Midterm 3 Exam",
-  "note": "Assessment Test III of 16 December 2020 (Model B and Paper B) has Part I (10 test questions with four options and one right answer: +0.5 right, -0.15 wrong, 0 blank, floor 0; 5 points) and Part II (one 5-point composite-materials problem). For 2026-27 Test 3 covers Topics 8, 9, 10 and 11 (ceramics, polymers, composites and adhesives), so the default mode draws 3 + 3 + 2 + 2 questions and one composites problem. The 2020 paper mix mode draws 4 + 3 + 3 across Units 8 to 10, while the custom modes let you pick any subset of units or practise Unit 8, 9 or 10 problem types. No paper prints a duration; 60 minutes is the standard here.",
+  "note": "The 2023-24 Assessment Test 3 (group 45), whose problems the lecturer solved in class on 4 December 2026 and said the 2026-27 test will follow very closely, has Part II made of two problems: Problem 1, a composite rod (three parts of 1 point: longitudinal and transverse moduli, specific tensile strength, forces in fibre and matrix of a loaded rod) and Problem 2, a ceramic unit cell described as a packing of ions (unit-cell volume and density). Part I is taken as the ten-question test of the 2020 paper (+0.5 right, -0.15 wrong, 0 blank, floor 0; 5 points), so Problem 2 is worth the remaining 2 points. For 2026-27 the test covers Topics 8 to 11, drawn 3 + 3 + 2 + 2. No paper prints a duration; 60 minutes is the standard here.",
   "provenance": {
     "structure_source": "sources/cuatrimestre-1/02-aerospace-materials-1/examenes/MATERIALS_THIRDPARTIAL_2020.pdf and MATERIALS_THIRDPARTIAL_2020_V2.pdf (Assessment Test III of 16 December 2020, Model B and Paper B: Part I 10 multiple-choice questions for 5 points with +0.5/-0.15/0 and floor 0; Part II one 5-point composite-materials problem).",
     "duration_source": "Not printed on either 2020 paper. Schedule_MAT AERO I 2026 - 27.pdf (p. 2, Session 26) lists 'TEST 3 (Topics 8, 9, 10 and 11)' as one session. 60 minutes is an assumption.",
-    "verify_when": "The official duration and topic weights of the current course's Test 3 are confirmed; update this file and drop this note.",
-    "problem_archetypes_source": "2012-2017 final exams (MATERIALS_FINALEXAM_2012_ORD.pdf through MATERIALS_FINALEXAM_2017_EXTRA.pdf) and 2020 Test 3 papers (MATERIALS_THIRDPARTIAL_2020.pdf, MATERIALS_THIRDPARTIAL_2020_V2.pdf) for Unit 8 ceramic structure, Unit 9 polymer molecular weight and crystallinity, and Unit 10 composite-materials problems."
+    "verify_when": "The points of Part I and of Problem 2 of the 2023-24 paper (not visible in the photographs) and the duration are confirmed; update this file and drop this note.",
+    "problem_archetypes_source": "2012-2017 final exams (MATERIALS_FINALEXAM_2012_ORD.pdf through MATERIALS_FINALEXAM_2017_EXTRA.pdf) and 2020 Test 3 papers (MATERIALS_THIRDPARTIAL_2020.pdf, MATERIALS_THIRDPARTIAL_2020_V2.pdf) for Unit 8 ceramic structure, Unit 9 polymer molecular weight and crystallinity, and Unit 10 composite-materials problems.",
+    "paper_2024_source": "Photographs of the lecturer's projected key 'Assessment_Test3_2023-2024 G45_AeroMaterials solutions_vfinal.docx' (pp. 2-4) and of the blackboard, class of 4 December 2026; not in sources/. Transcribed in vault note 'Rules - Midterm 3 Exam Style Analysis', section 1.3."
   },
   "content_scope_source": "Units 8 to 11: ceramic materials, polymers, composite materials, adhesives (Sessions 16, 18 to 24).",
   "simulator_page": "subjects/aerospace-materials-1/simulator/index.html?exam=midterm-3",
@@ -53,22 +54,74 @@
     },
     {
       "id": "part-2",
-      "label": "Part II — Problem · Composite materials",
+      "label": "Part II — Problem 1 · Composite rod",
       "category": "mt3_problem",
       "count": 1,
-      "points_each": 5.0,
-      "points_total": 5.0,
-      "description": "One composite-materials problem (unidirectional rule of mixtures, hybrid specific properties, or fiber selection and inverse volume fraction), with three to four parts.",
+      "points_each": 3.0,
+      "points_total": 3.0,
+      "description": "A unidirectional composite in three 1-point parts: longitudinal and transverse moduli, specific tensile strength, and the forces carried by fibres and matrix in a rod under a longitudinal stress (isostrain).",
       "selection_rules": {
         "distinct_units": false,
         "distinct_themes": false,
         "units": [
           10
         ],
-        "archetypes": [
+        "must_archetypes": [
+          "composite-test3"
+        ]
+      },
+      "grading_steps": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ]
+    },
+    {
+      "id": "part-3",
+      "label": "Part II — Problem 2 · Ceramic unit cell",
+      "category": "mt3_problem",
+      "count": 1,
+      "points_each": 2.0,
+      "points_total": 2.0,
+      "description": "A ceramic crystal described as a cubic packing of ions with cations in a fraction of the interstitial sites: unit-cell volume from the touching ions, and density in g/cm3.",
+      "selection_rules": {
+        "distinct_units": false,
+        "distinct_themes": false,
+        "units": [
+          8
+        ],
+        "must_archetypes": [
+          "ceramic-cell-density"
+        ]
+      },
+      "grading_steps": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ]
+    },
+    {
+      "id": "part-4",
+      "label": "Longer problem (2020 paper and finals)",
+      "category": "mt3_problem",
+      "count": 1,
+      "points_each": 5.0,
+      "points_total": 5.0,
+      "practice_only": true,
+      "description": "Practice only: the 5-point composite problem of the 2020 paper and the ceramic and polymer problems of the finals.",
+      "selection_rules": {
+        "distinct_units": false,
+        "distinct_themes": false,
+        "must_archetypes": [
           "composite-unidirectional",
           "composite-hybrid-specific",
-          "composite-selection-inverse"
+          "composite-selection-inverse",
+          "ceramic-structure",
+          "polymer-mw-crystallinity"
         ]
       },
       "grading_steps": [
@@ -88,10 +141,10 @@
   "modes": [
     {
       "id": "full",
-      "label": "Full Midterm 3 (Units 8–11)",
+      "label": "Full Midterm 3 (2023-24 paper, Units 8–11)",
       "default": true,
       "include_problem": true,
-      "description": "The 2026-27 scope: 3 + 3 + 2 + 2 questions (Units 8, 9, 10, 11) and one Part II composite-materials problem (5 points).",
+      "description": "The paper the lecturer pointed to: ten questions drawn 3 + 3 + 2 + 2 from Units 8, 9, 10 and 11 (5 points), Problem 1 on a composite rod (3 points) and Problem 2 on a ceramic unit cell (2 points).",
       "per_unit": {
         "8": 3,
         "9": 3,
@@ -101,9 +154,9 @@
     },
     {
       "id": "paper-2020",
-      "label": "2020 paper mix (Units 8–10)",
+      "label": "2020 test mix (Units 8–10)",
       "include_problem": true,
-      "description": "The December 2020 Test III mix: 4 + 3 + 3 questions (Units 8, 9, 10) and one Part II composite-materials problem (5 points).",
+      "description": "The December 2020 test mix, 4 + 3 + 3 questions from Units 8, 9 and 10, with the two Part II problems of the 2023-24 paper.",
       "per_unit": {
         "8": 4,
         "9": 3,
@@ -139,18 +192,13 @@
     },
     {
       "id": "problems",
-      "label": "Part II & final problems practice",
+      "label": "Part II & longer problems practice",
       "parts": [
-        "part-2"
+        "part-2",
+        "part-3",
+        "part-4"
       ],
       "archetype_picker": true,
-      "archetypes": [
-        "composite-unidirectional",
-        "composite-hybrid-specific",
-        "composite-selection-inverse",
-        "ceramic-structure",
-        "polymer-mw-crystallinity"
-      ],
       "count_options": [
         1,
         2
@@ -163,7 +211,7 @@
         50
       ],
       "generate_label": "Start Problems Practice",
-      "description": "Practise Unit 10 composite problems, Unit 8 ceramic crystal structure problems, or Unit 9 polymer problems, timed and graded part by part."
+      "description": "Practise Problem 1 (composite rod, 3 points) and Problem 2 (ceramic unit cell, 2 points) of the 2023-24 paper, or the longer 5-point composite, ceramic and polymer problems, timed and graded part by part."
     }
   ]
 }

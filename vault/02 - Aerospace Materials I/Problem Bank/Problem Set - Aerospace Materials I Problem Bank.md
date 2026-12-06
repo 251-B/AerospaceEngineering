@@ -150,6 +150,7 @@ Practice and official-exam-tagged items written for the portal in the style of A
 - [[Quiz - Bank B74 - Unit 8 Colloidal Shaping Slip Tape Extrusion and Injection|B74]]: Colloidal shaping: slip, tape, extrusion and injection
 - [[Quiz - Bank B75 - Unit 8 Drying Debinding and Sintering of Ceramics|B75]]: Drying, debinding and sintering of ceramics
 - [[Quiz - Bank B76 - Unit 8 Glass Processing Tempering and Aerospace Ceramics|B76]]: Glass processing, tempering and aerospace ceramics
+- [[Quiz - Bank B113 - Unit 8 Ion Packings Interstitial Sites and Contact Geometry|B113]]: Ion packings, interstitial sites and contact geometry
 
 ### Unit 9 · Polymeric materials
 
@@ -184,6 +185,7 @@ Practice and official-exam-tagged items written for the portal in the style of A
 - [[Quiz - Bank B102 - Unit 10 Metal Matrix Composites and Processing|B102]]: Metal matrix composites and processing
 - [[Quiz - Bank B103 - Unit 10 Ceramic Matrix Composites and Toughening|B103]]: Ceramic matrix composites and toughening
 - [[Quiz - Bank B104 - Unit 10 Aerospace Composite Applications and Certification|B104]]: Aerospace composite applications and certification
+- [[Quiz - Bank B114 - Unit 10 Exam Rod Checks Isostrain Isostress and Specific Strength|B114]]: Exam rod checks: isostrain, isostress and specific strength
 
 ### Unit 11 · Structural adhesives
 
@@ -195,8 +197,25 @@ Practice and official-exam-tagged items written for the portal in the style of A
 - [[Quiz - Bank B110 - Unit 11 Surface Preparation Primers and Joint Production|B110]]: Surface preparation, primers and joint production
 - [[Quiz - Bank B111 - Unit 11 Adhesive Testing and Failure Modes|B111]]: Adhesive testing and failure modes
 - [[Quiz - Bank B112 - Unit 11 Environmental Degradation and Durability|B112]]: Environmental degradation and durability
+- [[Quiz - Bank B115 - Unit 11 Adhesion Mechanisms with Everyday Examples|B115]]: Adhesion mechanisms with everyday examples
 
 ## Midterm 3 Part II and final-style problems
+
+### The 2023-24 paper: composite rod (Problem 1, 3 points)
+
+- [[Problem - Bank P37 - Test 3 2023-24 Problem 1 Carbon-Polyester Rod|P37]]: Test 3 2023-24, Problem 1: carbon fibre-polyester rod
+- [[Problem - Bank P39 - Test 3 Twin E-glass Epoxy Rod|P39]]: Test 3 twin: E-glass-epoxy rod
+- [[Problem - Bank P40 - Test 3 Twin Aramid Epoxy Rod Axial Force|P40]]: Test 3 twin: aramid-epoxy rod under axial force
+- [[Problem - Bank P41 - Test 3 Twin Carbon PEEK Square Bar|P41]]: Test 3 twin: carbon-PEEK square bar
+- [[Problem - Bank P42 - Test 3 Twin Boron Aluminium Rod|P42]]: Test 3 twin: boron-aluminium rod
+
+### The 2023-24 paper: ceramic unit cell (Problem 2, 2 points)
+
+- [[Problem - Bank P38 - Test 3 2023-24 Problem 2 Perovskite BaTiO3 Cell|P38]]: Test 3 2023-24, Problem 2: perovskite BaTiO3 unit cell
+- [[Problem - Bank P43 - SrTiO3 Perovskite Unit Cell and Density|P43]]: Perovskite SrTiO3 unit cell and density
+- [[Problem - Bank P44 - NiO Rock Salt Unit Cell and Density|P44]]: Rock salt NiO unit cell and density
+- [[Problem - Bank P45 - ZnS Zinc Blende Unit Cell and Density|P45]]: Zinc blende ZnS unit cell and density
+- [[Problem - Bank P46 - CaF2 Fluorite Unit Cell and Density|P46]]: Fluorite CaF2 unit cell and density
 
 ### Unidirectional composite micromechanics
 
