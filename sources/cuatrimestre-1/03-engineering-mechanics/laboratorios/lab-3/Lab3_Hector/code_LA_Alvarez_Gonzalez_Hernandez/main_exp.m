@@ -238,7 +238,7 @@ plot(t, V_tot, 'r')
 plot(t, E_tot, 'k')
 plot(t_avg, E_avg, 'ko', 'MarkerFaceColor', 'k'); grid on
 xlim([0 t(end)])
-xlabel('$t$ (s)'); ylabel('$E$ (J)'); title('(a) Energy')
+xlabel('$t$ (s)'); ylabel('Energy (J)'); title('(a) Energy')
 legend('$T$', '$V$', '$E = T + V$', '$E$, 1 s mean', 'Location', 'northoutside', 'Orientation', 'horizontal')
 
 subplot(2,1,2)

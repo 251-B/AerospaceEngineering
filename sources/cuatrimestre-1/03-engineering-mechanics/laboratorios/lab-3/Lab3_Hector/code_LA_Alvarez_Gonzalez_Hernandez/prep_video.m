@@ -12,6 +12,12 @@ firstFrame = 53;                  % first frame after the release
 L1 = 0.247;                       % pivot distance of bar 1 (m)
 L2 = 0.247;                       % pivot distance of bar 2 (m)
 
+if ~isfile(originalVideo)
+    fprintf('%s is not included; video_crop.mp4 and pivot_pos.mat are already given.
+', originalVideo);
+    return
+end
+
 % frame times of the original video
 v = VideoReader(originalVideo);
 k = 0;

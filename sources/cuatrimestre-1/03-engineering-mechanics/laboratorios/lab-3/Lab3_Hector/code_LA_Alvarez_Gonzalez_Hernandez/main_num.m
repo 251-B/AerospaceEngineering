@@ -179,7 +179,7 @@ plot(t, T1, 'b'); hold on
 plot(t, V1, 'r')
 plot(t, E1, 'k'); grid on; axis padded
 xlim([0 t(end)])
-ylabel('$E$ (J)'); title('(a) Bar 1')
+xlabel('$t$ (s)'); ylabel('Energy (J)'); title('(a) Bar 1')
 legend('$T_i$', '$V_i$', '$E_i = T_i + V_i$', 'Location', 'northoutside', 'Orientation', 'horizontal')
 
 subplot(3,1,2)
@@ -187,7 +187,7 @@ plot(t, T2, 'b'); hold on
 plot(t, V2, 'r')
 plot(t, E2, 'k'); grid on; axis padded
 xlim([0 t(end)])
-ylabel('$E$ (J)'); title('(b) Bar 2')
+xlabel('$t$ (s)'); ylabel('Energy (J)'); title('(b) Bar 2')
 
 % E - E(0) in its own panel, at the scale of J it looks flat
 subplot(3,1,3)
@@ -197,7 +197,8 @@ xlabel('$t$ (s)'); ylabel('$E - E(0)$ (J)'); title('(c) Change of the total ener
 exportgraphics(gcf, 'Fig_5.png', 'Resolution', 600)
 
 %% Figure 6: model against experiment
-grey = [0.45 0.45 0.45];   % video points
+grey = [0.45 0.45 0.45];   % video points (pivots)
+lightGrey = [0.75 0.75 0.75];  % video points (centres of mass)
 tZoom = 3;                 % the curves separate after a few seconds
 iZ = find(t <= tZoom);
 iZe = find(t_exp <= tZoom);
@@ -233,7 +234,7 @@ xlabel('$t$ (s)'); ylabel('$\theta_2$ (rad)'); title('(d) Bar 2, first 3 s')
 
 subplot(3,2,5)
 plot(xP2_exp(iZe), yP2_exp(iZe), '.', 'Color', grey); hold on
-plot(xG1_exp(iZe), yG1_exp(iZe), '.', 'Color', grey)
+plot(xG1_exp(iZe), yG1_exp(iZe), '.', 'Color', lightGrey)
 plot(xP2(iZ), yP2(iZ), 'b')
 plot(x1(iZ), y1(iZ), 'Color', [0 0.6 0.6])
 plot(0, 0, 'ko', 'MarkerFaceColor', 'k'); grid on
@@ -242,7 +243,7 @@ xlabel('$x$ (m)'); ylabel('$y$ (m)'); title('(e) $P_2$ and $G_1$, first 3 s')
 
 subplot(3,2,6)
 plot(xP3_exp(iZe), yP3_exp(iZe), '.', 'Color', grey); hold on
-plot(xG2_exp(iZe), yG2_exp(iZe), '.', 'Color', grey)
+plot(xG2_exp(iZe), yG2_exp(iZe), '.', 'Color', lightGrey)
 plot(xP3(iZ), yP3(iZ), 'r')
 plot(x2(iZ), y2(iZ), 'm')
 plot(0, 0, 'ko', 'MarkerFaceColor', 'k'); grid on
