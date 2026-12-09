@@ -1,6 +1,6 @@
 %% Lab 3-4 - Compound double pendulum, Session 1 (experimental)
 % Mechanics Applied to Aerospace Engineering (UC3M)
-% Group LA: Álvarez Iglesias, González Rodríguez, Hernández Bejarano
+% Group LA: Alvarez Iglesias, Gonzalez Rodriguez, Hernandez Bejarano
 % Needs video_crop.mp4 and pivot_pos.mat (made once by prep_video.m).
 % Base MATLAB only, no toolboxes needed.
 clear; clc; close all;
@@ -176,6 +176,7 @@ E_tot = T_tot + V_tot;
 % one-second averages to see the trend under the noise
 nAvg = round(frameRate);
 nSec = floor(nF/nAvg);
+E_avg = zeros(1, nSec);  t_avg = zeros(1, nSec);
 for i = 1:nSec
     E_avg(i) = mean(E_tot((i-1)*nAvg+1 : i*nAvg));
     t_avg(i) = mean(t((i-1)*nAvg+1 : i*nAvg));
@@ -185,7 +186,10 @@ E_rest = -m1*g*R1 - m2*g*(L1 + R2);   % both bars hanging at rest
 fprintf('Energy above rest: %.4f J in the first second, %.4f J in the last one (%.0f %% lost between the first and the last second)\n', ...
         E_avg(1) - E_rest, E_avg(end) - E_rest, 100*(E_avg(1) - E_avg(end))/(E_avg(1) - E_rest));
 fprintf('Largest jump of E between two frames: %.4f J\n', max(abs(diff(E_tot))));
-fprintf('Max speed: G1 %.2f m/s, G2 %.2f m/s\n', max(sqrt(vxG1.^2 + vyG1.^2)), max(sqrt(vxG2.^2 + vyG2.^2)));
+vG1 = sqrt(vxG1.^2 + vyG1.^2);   % speed of the centre of mass of bar 1
+vG2 = sqrt(vxG2.^2 + vyG2.^2);
+[vmax1, i1] = max(vG1);  [vmax2, i2] = max(vG2);
+fprintf('Max speed: G1 %.2f m/s at t = %.2f s, G2 %.2f m/s at t = %.2f s\n', vmax1, t(i1), vmax2, t(i2));
 
 %% Figure 1: first frame with the pivots
 frame1 = read(VideoReader(videoFile), 1);
@@ -197,25 +201,26 @@ plot(pix(2,1), pix(2,2), 'wo', 'MarkerSize', 10, 'LineWidth', 1.5)
 plot(pix(3,1), pix(3,2), 'wo', 'MarkerSize', 10, 'LineWidth', 1.5)
 text(pix(1,1) - 60, pix(1,2) + 45, '$P_1$', 'Color', 'w')
 text(pix(2,1) + 25, pix(2,2) + 30, '$P_2$', 'Color', 'w')
-text(pix(3,1) - 75, pix(3,2) + 10, '$P_3$', 'Color', 'w')
+text(pix(3,1) - 110, pix(3,2) + 10, '$P_3$', 'Color', 'w')
 exportgraphics(gcf, 'Fig_1.png', 'Resolution', 600)
 
 %% Figure 2: angles and trajectories
 figure('Units', 'centimeters', 'Position', [2 2 17 13])
 subplot(2,2,[1 2])
-plot(t, theta1, 'b'); hold on
-plot(t, theta2, 'r'); grid on
-xlim([0 t(end)])
-xlabel('$t$ (s)'); ylabel('$\theta$ (rad)'); title('(a) Measured angles')
-legend('$\theta_1$', '$\theta_2$', 'Location', 'southwest')
+% theta2 spans about 50 rad and theta1 about 4 rad, so two vertical axes
+yyaxis left
+plot(t, theta1, 'b'); ylabel('$\theta_1$ (rad)'); set(gca, 'YColor', 'b')
+yyaxis right
+plot(t, theta2, 'r'); ylabel('$\theta_2$ (rad)'); set(gca, 'YColor', 'r')
+grid on; xlim([0 t(end)])
+xlabel('$t$ (s)'); title('(a) Measured angles')
 
 subplot(2,2,3)
 plot(xP2, yP2, 'b'); hold on
-plot(xG1, yG1, 'c'); grid on
+plot(xG1, yG1, 'Color', [0 0.6 0.6]); grid on
 plot(0, 0, 'ko', 'MarkerFaceColor', 'k')
 axis equal; xlim([-0.55 0.55]); ylim([-0.55 0.55])
 xlabel('$x$ (m)'); ylabel('$y$ (m)'); title('(b) Bar 1')
-legend('$P_2$', '$G_1$', 'Location', 'northoutside', 'Orientation', 'horizontal')
 
 subplot(2,2,4)
 plot(xP3, yP3, 'r'); hold on
@@ -223,18 +228,25 @@ plot(xG2, yG2, 'm'); grid on
 plot(0, 0, 'ko', 'MarkerFaceColor', 'k')
 axis equal; xlim([-0.55 0.55]); ylim([-0.55 0.55])
 xlabel('$x$ (m)'); ylabel('$y$ (m)'); title('(c) Bar 2')
-legend('$P_3$', '$G_2$', 'Location', 'northoutside', 'Orientation', 'horizontal')
 exportgraphics(gcf, 'Fig_2.png', 'Resolution', 600)
 
-%% Figure 3: energy of the system
-figure('Units', 'centimeters', 'Position', [2 2 17 7])
+%% Figure 3: energy of the system and speed of the centres of mass
+figure('Units', 'centimeters', 'Position', [2 2 17 14])
+subplot(2,1,1)
 plot(t, T_tot, 'b'); hold on
 plot(t, V_tot, 'r')
 plot(t, E_tot, 'k')
 plot(t_avg, E_avg, 'ko', 'MarkerFaceColor', 'k'); grid on
 xlim([0 t(end)])
-xlabel('$t$ (s)'); ylabel('$E$ (J)')
-legend('$T$', '$V$', '$E = T + V$', '$E$, 1 s mean', 'Location', 'eastoutside')
+xlabel('$t$ (s)'); ylabel('$E$ (J)'); title('(a) Energy')
+legend('$T$', '$V$', '$E = T + V$', '$E$, 1 s mean', 'Location', 'northoutside', 'Orientation', 'horizontal')
+
+subplot(2,1,2)
+plot(t, vG1, 'Color', [0 0.6 0.6]); hold on
+plot(t, vG2, 'm'); grid on
+xlim([0 t(end)])
+xlabel('$t$ (s)'); ylabel('$v$ (m/s)'); title('(b) Speed of the centres of mass')
+legend('$G_1$', '$G_2$', 'Location', 'northoutside', 'Orientation', 'horizontal')
 exportgraphics(gcf, 'Fig_3.png', 'Resolution', 600)
 
 %% Data for main_num.m
