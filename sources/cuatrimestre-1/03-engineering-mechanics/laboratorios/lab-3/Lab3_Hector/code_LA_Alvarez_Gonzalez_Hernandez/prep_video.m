@@ -2,8 +2,8 @@
 % Crops the original video from the release to the end and finds the
 % three pivots on the first frame. Same idea as video_preproc.m, but the
 % crop, the start frame and the pivots are fixed here (no getrect or ginput).
-% Needs the original video, which is not included; its outputs
-% (video_crop.mp4 and pivot_pos.mat) are included, so main_exp.m runs without it.
+% Needs the original video. Only *.m and *.mat files are delivered, so the
+% videos are not included and main_exp.m reads track_data.mat instead.
 clear; clc; close all;
 
 originalVideo = 'G46-LA-3MM.mp4';
@@ -13,8 +13,7 @@ L1 = 0.247;                       % pivot distance of bar 1 (m)
 L2 = 0.247;                       % pivot distance of bar 2 (m)
 
 if ~isfile(originalVideo)
-    fprintf('%s is not included; video_crop.mp4 and pivot_pos.mat are already given.
-', originalVideo);
+    fprintf('%s is not included; main_exp.m reads the tracked pivots from track_data.mat.\n', originalVideo);
     return
 end
 

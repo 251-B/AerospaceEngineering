@@ -1,7 +1,8 @@
 %% Lab 3-4 - Compound double pendulum, Session 1 (experimental)
 % Mechanics Applied to Aerospace Engineering (UC3M)
 % Group LA: Alvarez Iglesias, Gonzalez Rodriguez, Hernandez Bejarano
-% Needs video_crop.mp4 and pivot_pos.mat (made once by prep_video.m).
+% Needs track_data.mat (the tracked pivots). With video_crop.mp4 and
+% pivot_pos.mat in the folder it tracks the video again and rewrites it.
 % Base MATLAB only, no toolboxes needed.
 clear; clc; close all;
 
@@ -45,74 +46,83 @@ I2 = mrect2*((l2 - w)^2 + w^2)/12 + 2*mh2*(r^2/2 + a2^2 + 2*a2*d);
 fprintf('I1 = %.3e kg m^2, I2 = %.3e kg m^2 (thin bar m l^2/12 = %.3e kg m^2)\n', I1, I2, m1*l1^2/12);
 
 %% Video tracking (from Track_Video_DoublePendulum_v2.m)
+% the video is not delivered (only *.m and *.mat files), so the tracked
+% positions are saved in track_data.mat and read from there
 videoFile = 'video_crop.mp4';
-thrFrac   = [0.35 0.35 0.25];   % blue, red, green threshold over the calibration score
-blurSigma = 1.5;                % Gaussian blur (px)
-R_blue    = 25;                 % search radius around the blue pivot (px)
-ringHalf  = 35;                 % half width of the ring around the parent pivot (px)
-searchR   = [0 120 200];        % prediction window (px)
-minArea   = 15;                 % blobs smaller than this are ignored (px)
 smoothWin = 7;                  % Savitzky-Golay window (frames)
-markerCh  = [3 1 2];            % RGB channel of blue, red, green
+if isfile(videoFile)
+    thrFrac   = [0.35 0.35 0.25];   % blue, red, green threshold over the calibration score
+    blurSigma = 1.5;                % Gaussian blur (px)
+    R_blue    = 25;                 % search radius around the blue pivot (px)
+    ringHalf  = 35;                 % half width of the ring around the parent pivot (px)
+    searchR   = [0 120 200];        % prediction window (px)
+    minArea   = 15;                 % blobs smaller than this are ignored (px)
+    markerCh  = [3 1 2];            % RGB channel of blue, red, green
 
-load('pivot_pos.mat', 'referenceFrame');
-pix   = referenceFrame.PivotPix;
-thr   = thrFrac .* referenceFrame.RefScore;
-ringR = [L1 L2] * referenceFrame.Resolution;   % expected bar lengths (px)
+    load('pivot_pos.mat', 'referenceFrame');
+    pix   = referenceFrame.PivotPix;
+    thr   = thrFrac .* referenceFrame.RefScore;
+    ringR = [L1 L2] * referenceFrame.Resolution;   % expected bar lengths (px)
 
-vr = VideoReader(videoFile);
-frameRate = vr.FrameRate;
-H = vr.Height;
-W = vr.Width;
-[xx, yy] = meshgrid(1:W, 1:H);
-P      = nan(vr.NumFrames + 10, 2, 3);   % frame x [x y] x marker
-status = zeros(vr.NumFrames + 10, 3);    % 1 window, 2 full ring, 0 missed
-prev   = pix;
-lastK  = ones(3,1);
-vel    = zeros(3,2);
-k = 0;
-while hasFrame(vr)
-    k = k + 1;
-    frame = readFrame(vr);
+    vr = VideoReader(videoFile);
+    frameRate = vr.FrameRate;
+    H = vr.Height;
+    W = vr.Width;
+    [xx, yy] = meshgrid(1:W, 1:H);
+    P      = nan(vr.NumFrames + 10, 2, 3);   % frame x [x y] x marker
+    status = zeros(vr.NumFrames + 10, 3);    % 1 window, 2 full ring, 0 missed
+    prev   = pix;
+    lastK  = ones(3,1);
+    vel    = zeros(3,2);
+    k = 0;
+    while hasFrame(vr)
+        k = k + 1;
+        frame = readFrame(vr);
 
-    % blue (fixed pivot)
-    S   = smoothScore(frame, markerCh(1), blurSigma);
-    roi = (xx-pix(1,1)).^2 + (yy-pix(1,2)).^2 <= R_blue^2;
-    [p, ok] = detectMarker(S, roi, thr(1), minArea);
-    if ok
-        P(k,:,1) = p;  status(k,1) = 1;  parent = p;
-    else
-        parent = pix(1,:);
-    end
-
-    % red, then green, each on a ring around its parent
-    for m = 2:3
-        S    = smoothScore(frame, markerCh(m), blurSigma);
-        dPar = hypot(xx-parent(1), yy-parent(2));
-        ring = abs(dPar - ringR(m-1)) <= ringHalf;
-        pred = prev(m,:) + vel(m,:)*(k - lastK(m));
-        rWin = searchR(m) + 0.5*norm(vel(m,:));
-        win  = (xx-pred(1)).^2 + (yy-pred(2)).^2 <= rWin^2;
-        [p, ok] = detectMarker(S, ring & win, thr(m), minArea);
+        % blue (fixed pivot)
+        S   = smoothScore(frame, markerCh(1), blurSigma);
+        roi = (xx-pix(1,1)).^2 + (yy-pix(1,2)).^2 <= R_blue^2;
+        [p, ok] = detectMarker(S, roi, thr(1), minArea);
         if ok
-            status(k,m) = 1;
+            P(k,:,1) = p;  status(k,1) = 1;  parent = p;
         else
-            [p, ok] = detectMarker(S, ring, thr(m), minArea);
-            if ok, status(k,m) = 2; end
+            parent = pix(1,:);
         end
-        if ok
-            P(k,:,m) = p;
-            if k > 1, vel(m,:) = (p - prev(m,:))/(k - lastK(m)); end
-            prev(m,:) = p;  lastK(m) = k;
-            parent = p;
-        else
-            parent = pred;
+
+        % red, then green, each on a ring around its parent
+        for m = 2:3
+            S    = smoothScore(frame, markerCh(m), blurSigma);
+            dPar = hypot(xx-parent(1), yy-parent(2));
+            ring = abs(dPar - ringR(m-1)) <= ringHalf;
+            pred = prev(m,:) + vel(m,:)*(k - lastK(m));
+            rWin = searchR(m) + 0.5*norm(vel(m,:));
+            win  = (xx-pred(1)).^2 + (yy-pred(2)).^2 <= rWin^2;
+            [p, ok] = detectMarker(S, ring & win, thr(m), minArea);
+            if ok
+                status(k,m) = 1;
+            else
+                [p, ok] = detectMarker(S, ring, thr(m), minArea);
+                if ok, status(k,m) = 2; end
+            end
+            if ok
+                P(k,:,m) = p;
+                if k > 1, vel(m,:) = (p - prev(m,:))/(k - lastK(m)); end
+                prev(m,:) = p;  lastK(m) = k;
+                parent = p;
+            else
+                parent = pred;
+            end
         end
     end
+    P = P(1:k,:,:);
+    status = status(1:k,:);
+    frame1 = read(VideoReader(videoFile), 1);   % for Figure 1
+    save('track_data.mat', 'P', 'status', 'frameRate', 'H', 'frame1', 'referenceFrame');
+else
+    load('track_data.mat');
 end
-nF = k;
-P = P(1:nF,:,:);
-status = status(1:nF,:);
+pix = referenceFrame.PivotPix;
+nF = size(P, 1);
 t = (0:nF-1)'/frameRate;   % time vector from the frames really read
 fprintf('Video: %d frames at %.2f fps, %.2f s\n', nF, frameRate, t(end));
 fprintf('Missed frames: blue %d, red %d, green %d (wide search: red %d, green %d)\n', ...
@@ -192,7 +202,6 @@ vG2 = sqrt(vxG2.^2 + vyG2.^2);
 fprintf('Max speed: G1 %.2f m/s at t = %.2f s, G2 %.2f m/s at t = %.2f s\n', vmax1, t(i1), vmax2, t(i2));
 
 %% Figure 1: first frame with the pivots
-frame1 = read(VideoReader(videoFile), 1);
 figure('Units', 'centimeters', 'Position', [2 2 17 9])
 image(frame1); axis image off; hold on
 plot(pix(:,1), pix(:,2), 'w-', 'LineWidth', 1.5)
@@ -205,8 +214,8 @@ text(pix(3,1) - 110, pix(3,2) + 10, '$P_3$', 'Color', 'w')
 exportgraphics(gcf, 'Fig_1.png', 'Resolution', 600)
 
 %% Figure 2: angles and trajectories
-figure('Units', 'centimeters', 'Position', [2 2 17 13])
-subplot(2,2,[1 2])
+figure('Units', 'centimeters', 'Position', [2 2 17 12])
+subplot(2,3,[1 2 3])
 % theta2 spans about 50 rad and theta1 about 4 rad, so two vertical axes
 yyaxis left
 plot(t, theta1, 'b'); ylabel('$\theta_1$ (rad)'); set(gca, 'YColor', 'b')
@@ -215,19 +224,26 @@ plot(t, theta2, 'r'); ylabel('$\theta_2$ (rad)'); set(gca, 'YColor', 'r')
 grid on; xlim([0 t(end)])
 xlabel('$t$ (s)'); title('(a) Measured angles')
 
-subplot(2,2,3)
+subplot(2,3,4)
 plot(xP2, yP2, 'b'); hold on
 plot(xG1, yG1, 'Color', [0 0.6 0.6]); grid on
 plot(0, 0, 'ko', 'MarkerFaceColor', 'k')
 axis equal; xlim([-0.55 0.55]); ylim([-0.55 0.55])
 xlabel('$x$ (m)'); ylabel('$y$ (m)'); title('(b) Bar 1')
 
-subplot(2,2,4)
+subplot(2,3,5)
 plot(xP3, yP3, 'r'); hold on
 plot(xG2, yG2, 'm'); grid on
 plot(0, 0, 'ko', 'MarkerFaceColor', 'k')
 axis equal; xlim([-0.55 0.55]); ylim([-0.55 0.55])
 xlabel('$x$ (m)'); ylabel('$y$ (m)'); title('(c) Bar 2')
+
+% P3 seen from P2, as in the course tracker: a circle of radius L2
+subplot(2,3,6)
+plot(xP3 - xP2, yP3 - yP2, 'r'); hold on
+plot(0, 0, 'ko', 'MarkerFaceColor', 'k'); grid on
+axis equal; xlim([-0.3 0.3]); ylim([-0.3 0.3])
+xlabel('$x_{P_3} - x_{P_2}$ (m)'); ylabel('$y_{P_3} - y_{P_2}$ (m)'); title('(d) $P_3$ from $P_2$')
 exportgraphics(gcf, 'Fig_2.png', 'Resolution', 600)
 
 %% Figure 3: energy of the system and speed of the centres of mass
