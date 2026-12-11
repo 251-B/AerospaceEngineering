@@ -255,14 +255,14 @@ plot(t, E_tot, 'k')
 plot(t_avg, E_avg, 'ko', 'MarkerFaceColor', 'k'); grid on
 xlim([0 t(end)])
 xlabel('$t$ (s)'); ylabel('Energy (J)'); title('(a) Energy')
-legend('$T$', '$V$', '$E = T + V$', '$E$, 1 s mean', 'Location', 'northoutside', 'Orientation', 'horizontal')
+legend('$T$', '$V$', '$E = T + V$', '$E$, 1 s mean', 'Location', 'northeast', 'Orientation', 'horizontal')
 
 subplot(2,1,2)
 plot(t, vG1, 'Color', [0 0.6 0.6]); hold on
 plot(t, vG2, 'm'); grid on
 xlim([0 t(end)])
 xlabel('$t$ (s)'); ylabel('$v$ (m/s)'); title('(b) Speed of the centres of mass')
-legend('$G_1$', '$G_2$', 'Location', 'northoutside', 'Orientation', 'horizontal')
+legend('$G_1$', '$G_2$', 'Location', 'northeast', 'Orientation', 'horizontal')
 exportgraphics(gcf, 'Fig_3.png', 'Resolution', 600)
 
 %% Data for main_num.m

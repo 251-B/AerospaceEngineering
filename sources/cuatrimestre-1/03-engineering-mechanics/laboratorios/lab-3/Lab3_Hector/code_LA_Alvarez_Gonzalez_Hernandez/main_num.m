@@ -2,6 +2,7 @@
 % Mechanics Applied to Aerospace Engineering (UC3M)
 % Group LA: Alvarez Iglesias, Gonzalez Rodriguez, Hernandez Bejarano
 % Needs exp_data.mat (made by main_exp.m).
+% Runtime: about 5 min (grid search of c and Task 5 with RelTol 1e-12).
 clear; clc; close all;
 
 % plot style (Script 6 of the guidelines)
@@ -72,6 +73,8 @@ dth2 = abs(theta2(iF) - theta2_exp);
 iSep = find(dth1 > 1 | dth2 > 1, 1);
 tSep = t_exp(iSep);
 fprintf('Model and experiment separate (|dtheta| > 1 rad) at t = %.2f s\n', tSep);
+iSep05 = find(dth1 > 0.5 | dth2 > 0.5, 1);   % check of the threshold
+fprintf('With a threshold of 0.5 rad they separate at t = %.2f s\n', t_exp(iSep05));
 i1 = find(t_exp <= 1, 1, 'last');
 fprintf('First second: max |dtheta1| = %.3f rad, max |dtheta2| = %.3f rad\n', max(dth1(1:i1)), max(dth2(1:i1)));
 dP3 = sqrt((xP3(iF) - xP3_exp).^2 + (yP3(iF) - yP3_exp).^2);
@@ -152,7 +155,7 @@ th1w(abs([0; diff(th1w)]) > pi) = NaN;
 th2w(abs([0; diff(th2w)]) > pi) = NaN;
 
 figure('Units', 'centimeters', 'Position', [2 2 17 12])
-subplot(2,2,[1 2])
+subplot(2,3,[1 2])
 % theta2 spans about 90 rad and theta1 about 5 rad, so two vertical axes
 yyaxis left
 plot(t, theta1, 'b'); ylabel('$\theta_1$ (rad)'); set(gca, 'YColor', 'b'); ylim([-3 3])
@@ -160,16 +163,26 @@ yyaxis right
 plot(t, theta2, 'r'); ylabel('$\theta_2$ (rad)'); set(gca, 'YColor', 'r')
 grid on; xlim([0 t(end)])
 xlabel('$t$ (s)'); title('(a) Model angles')
+ax = gca; ax.Position(3) = ax.Position(3) - 0.05;   % room for the label of (d)
 
-subplot(2,2,3)
+subplot(2,3,4)
 plot(th1w, omega1, 'b'); grid on
 xlim([-pi pi])
 xlabel('$\theta_1$ (rad)'); ylabel('$\dot\theta_1$ (rad/s)'); title('(b) Bar 1')
 
-subplot(2,2,4)
+subplot(2,3,5)
 plot(th2w, omega2, 'r'); grid on
 xlim([-pi pi])
 xlabel('$\theta_2$ (rad)'); ylabel('$\dot\theta_2$ (rad/s)'); title('(c) Bar 2')
+
+ax = subplot(2,3,3); ax.Position(1) = ax.Position(1) + 0.05;   % room for the right axis of (a)
+plot(th1w, th2w, 'k'); grid on
+axis([-pi pi -pi pi])
+xlabel('$\theta_1$ (rad)'); ylabel('$\theta_2$ (rad)'); title('(d) $\theta_2$ vs $\theta_1$')
+
+ax = subplot(2,3,6); ax.Position(1) = ax.Position(1) + 0.05;
+plot(omega1, omega2, 'k'); grid on
+xlabel('$\dot\theta_1$ (rad/s)'); ylabel('$\dot\theta_2$ (rad/s)'); title('(e) $\dot\theta_2$ vs $\dot\theta_1$')
 exportgraphics(gcf, 'Fig_4.png', 'Resolution', 600)
 
 %% Figure 5: energy of each bar and change of the total energy
