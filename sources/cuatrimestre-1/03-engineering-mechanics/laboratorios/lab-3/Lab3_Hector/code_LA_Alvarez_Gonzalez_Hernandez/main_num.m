@@ -239,7 +239,6 @@ plot(t, theta2, 'r'); grid on
 xline(tSep, 'k--', 'LineWidth', 1.5); axis padded
 xlim([0 t(end)])
 xlabel('$t$ (s)'); ylabel('$\theta_2$ (rad)'); title('(b) Bar 2')
-legend('Video', 'Model', 'Separation', 'Location', 'north')
 
 subplot(3,2,3)
 plot(t_exp(iZe), theta1_exp(iZe), '.', 'Color', grey); hold on
@@ -254,6 +253,7 @@ plot(t(iZ), theta2(iZ), 'r'); grid on
 xline(tSep, 'k--', 'LineWidth', 1.5); axis padded
 xlim([0 tZoom])
 xlabel('$t$ (s)'); ylabel('$\theta_2$ (rad)'); title('(d) Bar 2, first 3 s')
+legend('Video', 'Model', 'Separation', 'Location', 'southwest', 'Box', 'on', 'Color', 'w')
 
 subplot(3,2,5)
 plot(xP2_exp(iZe), yP2_exp(iZe), '.', 'Color', grey); hold on
