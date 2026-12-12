@@ -208,9 +208,18 @@ plot(pix(:,1), pix(:,2), 'w-', 'LineWidth', 1.5)
 plot(pix(1,1), pix(1,2), 'wo', 'MarkerSize', 10, 'LineWidth', 1.5)
 plot(pix(2,1), pix(2,2), 'wo', 'MarkerSize', 10, 'LineWidth', 1.5)
 plot(pix(3,1), pix(3,2), 'wo', 'MarkerSize', 10, 'LineWidth', 1.5)
-text(pix(1,1) - 60, pix(1,2) + 45, '$P_1$', 'Color', 'w')
+text(pix(1,1) - 85, pix(1,2) + 45, '$P_1$', 'Color', 'w')
 text(pix(2,1) + 25, pix(2,2) + 30, '$P_2$', 'Color', 'w')
 text(pix(3,1) - 110, pix(3,2) + 10, '$P_3$', 'Color', 'w')
+% axes of the reference frame at P1 (x right, y up; image rows grow downwards)
+La = 0.08*res;                                 % arrow length, 0.08 m in px
+yel = [1 0.9 0];
+plot(pix(1,1)*[1 1], [pix(1,2) size(frame1,1)], '--', 'Color', yel, 'LineWidth', 1)   % downward vertical: theta = 0
+quiver(pix(1,1), pix(1,2), La, 0, 0, 'Color', yel, 'LineWidth', 1.5, 'MaxHeadSize', 0.6)
+quiver(pix(1,1), pix(1,2), 0, -La, 0, 'Color', yel, 'LineWidth', 1.5, 'MaxHeadSize', 0.6)
+text(pix(1,1) + La + 8, pix(1,2) + 18, '$x$', 'Color', yel)
+text(pix(1,1) + 10, pix(1,2) - La, '$y$', 'Color', yel)
+text(pix(1,1) + 10, pix(1,2) + 1.6*La, '$\theta_1, \theta_2 = 0$', 'Color', yel)
 exportgraphics(gcf, 'Fig_1.png', 'Resolution', 600)
 
 %% Figure 2: angles and trajectories

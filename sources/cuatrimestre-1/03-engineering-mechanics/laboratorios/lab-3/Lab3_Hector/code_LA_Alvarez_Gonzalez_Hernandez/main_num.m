@@ -32,16 +32,25 @@ R2 = L2/2;     % pivot 2 to G2 (m)
 fprintf('I1 = %.3e kg m^2, I2 = %.3e kg m^2\n', I1, I2);
 
 options = odeset('RelTol', 1e-8, 'AbsTol', 1e-10);
+optPert = odeset('RelTol', 1e-12, 'AbsTol', 1e-14);   % converged runs (Task 1 and Task 5)
 
 %% Task 1: integration with the measured initial conditions
 % state X = [theta1; theta2; omega1; omega2], the bars start from rest
 X0 = [theta1_0; theta2_0; 0; 0];
 fprintf('Initial conditions: theta1 = %.4f rad, theta2 = %.4f rad, omega1 = omega2 = 0\n', theta1_0, theta2_0);
+Xd0 = diffeq(0, X0, g, m1, m2, L1, R1, R2, I1, I2);
+fprintf('From rest: theta1dd(0) = %.1f rad/s^2, theta2dd(0) = %.1f rad/s^2\n', Xd0(3), Xd0(4));
 % 20 points per video frame, so the fast parts are drawn smoothly;
 % every 20th point is at the time of a video frame
 nSub = 20;
 t = linspace(0, t_exp(end), nSub*(numel(t_exp) - 1) + 1)';
-[t, X] = ode23s(@(t,X) diffeq(t, X, g, m1, m2, L1, R1, R2, I1, I2), t, X0, options);
+% run with RelTol 1e-8, kept to show until when it is converged
+[~, X8] = ode23s(@(t,X) diffeq(t, X, g, m1, m2, L1, R1, R2, I1, I2), t, X0, options);
+[t, X] = ode23s(@(t,X) diffeq(t, X, g, m1, m2, L1, R1, R2, I1, I2), t, X0, optPert);
+E8 = energyOf(X8, g, m1, m2, L1, R1, R2, I1, I2);
+i8 = find(abs(X8(:,1) - X(:,1)) > 0.1 | abs(X8(:,2) - X(:,2)) > 0.1, 1);
+fprintf('RelTol 1e-8 run: max |E - E(0)| = %.2e J, theta2 from %.2f to %.2f rad; differs from the 1e-12 run by 0.1 rad at t = %.2f s\n', ...
+        max(abs(E8 - E8(1))), min(X8(:,2)), max(X8(:,2)), t(i8));
 iF = 1:nSub:numel(t);   % model points at the video frames
 theta1 = X(:,1);  theta2 = X(:,2);
 omega1 = X(:,3);  omega2 = X(:,4);
@@ -102,6 +111,7 @@ for k = 1:numel(cGrid)
     Ec = energyOf(Xc, g, m1, m2, L1, R1, R2, I1, I2);
     err(k) = sqrt(mean((secondMeans(Ec, nAvg, numel(E_avg_exp)) - E_avg_exp).^2));
 end
+fprintf('c (1e-4 N m s): rms error (J) %s\n', sprintf('%g: %.2f  ', [cGrid*1e4; err]));
 [~, kBest] = min(err);
 c = cGrid(kBest);
 [~, Xd] = ode23s(@(t,X) diffeqDamped(t, X, c, g, m1, m2, L1, R1, R2, I1, I2), t_exp, X0, options);
@@ -127,8 +137,7 @@ fprintf('Air drag: about %.2f J in %.2f s; the pivot torques of the damped model
         trapz(t_exp, Pd), t_exp(end), Ed(1) - Ed(end));
 
 %% Task 5 (extra): theta1(0) = theta2(0) = theta0 and theta0 + eps
-% tolerances far below eps, so the difference is not integration error
-optPert = odeset('RelTol', 1e-12, 'AbsTol', 1e-14);
+% tolerances far below eps (optPert), so the difference is not integration error
 eps0 = 1e-10;
 tE = 0:0.005:20;   % same times for both runs, so they can be subtracted
 th0 = [45 135]*pi/180;
@@ -181,8 +190,9 @@ axis([-pi pi -pi pi])
 xlabel('$\theta_1$ (rad)'); ylabel('$\theta_2$ (rad)'); title('(d) $\theta_2$ vs $\theta_1$')
 
 ax = subplot(2,3,6); ax.Position(1) = ax.Position(1) + 0.05;
-plot(omega1, omega2, 'k'); grid on
-xlabel('$\dot\theta_1$ (rad/s)'); ylabel('$\dot\theta_2$ (rad/s)'); title('(e) $\dot\theta_2$ vs $\dot\theta_1$')
+plot(t, omega2, 'r'); hold on
+plot(t, omega1, 'b'); grid on; xlim([0 t(end)])
+xlabel('$t$ (s)'); ylabel('$\dot\theta_i$ (rad/s)'); title('(e) $\dot\theta_1$ (blue), $\dot\theta_2$ (red)')
 exportgraphics(gcf, 'Fig_4.png', 'Resolution', 600)
 
 %% Figure 5: energy of each bar and change of the total energy
